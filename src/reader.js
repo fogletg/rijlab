@@ -39,7 +39,7 @@ function unitPanel(u,modalMode=false){
 }
 function loadCase(n,j){
  const u=courseUnits[n],id=u.ids[j],q=bank[id]
- const diagram=q.type==='image'?'<div class="caseSigns">'+q.opts.map(x=>'<div>'+pic(x)+'<small>'+esc(x)+'</small></div>').join(''):(q.art?q.art():'')
+ const diagram=q.type==='image'?'<div class="caseSigns">'+q.opts.map(x=>'<div>'+pic(x)+'<small>'+esc(x)+'</small></div>').join('')+'</div>':(q.art?q.art():'')
  const options=q.type==='image'||!q.opts?'':'<ul>'+q.opts.map(x=>'<li>'+esc(x)+'</li>').join('')+'</ul>'
  const answer=q.type==='image'?q.ans+' · '+format(q,q.ans):format(q,q.ans)
  $('case'+n).innerHTML=`<div class="casecontrols">${button('Previous','loadCase('+n+','+(j-1)+')','text','',j===0?'disabled':'')}

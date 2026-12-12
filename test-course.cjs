@@ -29,6 +29,8 @@ for(const u of courseUnits){
   loadCase(u.index,j)
   const out=$('case'+u.index).innerHTML
   assert(out.includes(esc(bank[id].why))&&!out.includes('undefined'),id)
+  const beforeAnswer=out.split('<details>')[0]
+  assert.equal(beforeAnswer.split('<div').length,beforeAnswer.split('</div>').length,'Artwork must close before answer '+id)
   focusRule(id);assert(dialog.innerHTML.includes(esc(u.rule)))
  }
  db.run=null;unitPractice(u.index)
