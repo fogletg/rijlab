@@ -1,9 +1,9 @@
-# Licence scope
+# Reuse of Free Driving Theory
 
-The MIT licence covers the application, drawing logic, deployment scripts and MCP implementation.
+Versions carrying the [Free Driving Theory Free Use Licence 1.0](LICENSE) are source-available. You may study, adapt, host and share the original code and educational materials for free, with attribution. This includes original questions, explanations, diagrams, chapter text, JSON exports and material served through the MCP server. You need separate written permission to include them in a paid course, paid app or subscription, even as a bonus.
 
-Original educational content, including Rijlab's questions, answers, original illustrations and explanations, is available under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) to the extent rights apply. Credit [Rijlab contributors](https://github.com/fogletg/rijlab), link the licence and indicate changes. The same scope applies to the data files and the content embedded in the HTML.
+An example credit for an adaptation is “Based on [Free Driving Theory](https://github.com/fogletg/rijlab) by Free Driving Theory contributors. [Free Use Licence 1.0](https://github.com/fogletg/rijlab/blob/main/LICENSE). Translated and shortened.”
 
-Traffic laws, official symbols, external websites, third-party marks and source materials retain their own status. The licences grant no rights to use another party's trademarks or publisher account. Do not imply endorsement. The road views include AI illustrations. These are independent practice questions, not actual CBR exam items.
+The [previous release](https://github.com/fogletg/rijlab/tree/c5b035ee96330ea38b820dc1f28e6051ca9f7b46) and earlier copies keep their applicable permissions. In that release, MIT covered the software and CC BY 4.0 covered original educational content where rights applied. Earlier notices and licences remain in the corresponding revisions.
 
-For example, “Adapted from Rijlab contributors, https://github.com/fogletg/rijlab, CC BY 4.0, https://creativecommons.org/licenses/by/4.0/. Translated and shortened.”
+Traffic laws, official symbols, source material and third-party marks retain their own legal status. Some road views are AI-generated illustrations. Rights are granted only where they exist and can be licensed. The practice questions are independent of CBR. No rights to another publisher’s ad account are included.
