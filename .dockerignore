@@ -3,3 +3,12 @@
 !ads.txt
 !Caddyfile
 !Dockerfile
+!src/
+!src/*.js
+!src/*.css
+!src/index.html
+!headers.cjs
+!guides.cjs
+!test-guides.cjs
+!guides.css
+!build.cjs

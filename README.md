@@ -52,6 +52,14 @@ node test-mcp.cjs
 
 This regenerates the HTML, JSON data, disabled ads file and script hashes for Caddy. Running `node build.cjs` alone refreshes the JSON. Review the diff, test mobile and desktop layouts and check that every changed visual matches the question and its explanation. Automated checks cover structure and answer retrieval. A qualified instructor should review the driving content.
 
+## Study pages
+
+Try [English practice](https://freedrivingtheory.nl/english-driving-theory/), [road signs](https://freedrivingtheory.nl/dutch-road-signs/), [priority](https://freedrivingtheory.nl/dutch-priority-rules/) and the [mock exam](https://freedrivingtheory.nl/dutch-theory-mock-exam/). Each page includes a sample question and source links.
+
+After building the standalone file, run `node guides.cjs` to generate the linked version, sitemap, robots file and CSP in `site/`. Docker builds these automatically. For a fork, set the Docker build argument `PUBLIC_ORIGIN` to your own HTTPS origin without a trailing slash. The default is `https://freedrivingtheory.nl`. The top-level HTML remains the standalone edition.
+
+The guide build checks all 188 junction exercises against the vehicle positions and markings in their scene descriptions. This checks internal consistency. It cannot certify legal accuracy or the appearance of an illustration. The [CBR format](https://www.cbr.nl/nl/veelgestelde-vragen/hoe-gaat-het-theorie-examen-voor-de-auto) and [government traffic guide](https://www.government.nl/documents/2024/02/09/road-traffic-signs-and-regulations-in-the-netherlands) inform the scoring and examples. External practice sites and videos are supplementary comparisons only.
+
 ## Host a copy
 
 Run the customisation build first to remove the original publisher details. For a dedicated host with free ports 80 and 443, point a hostname at the server, set `SITE_DOMAIN` to that hostname and run `docker compose up -d --build`. Retain the TLS volume. On a shared host with an existing reverse proxy, use [the loopback configuration](compose.local.yaml) instead.
