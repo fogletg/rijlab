@@ -6,6 +6,16 @@ Independent study material for the Dutch category B car theory exam. Study 13 ch
 
 These are original study exercises. CBR does not supply or endorse them. Some road illustrations are AI generated. Check the linked sources for current rules and the [CBR website](https://www.cbr.nl/) for exam requirements. Please report unclear questions with the exact wording, the conflicting rule and a primary source.
 
+## Daily five and saved progress
+
+Guido van de Graaf built this beta with AI assistance. Errors are possible. Use the report link on an explanation to include the question number in your email. The current public contact inbox is shared with Smart Safari. Forks should replace it before deploying.
+
+Open [Daily five](https://freedrivingtheory.nl/#daily) for a 30-day calendar download, a prompt to paste into an AI assistant or a link to share with a study partner. The calendar uses local times and includes the questions and a link for each date. Import once and enable notifications in your calendar. These controls do not enrol you in a mailing list or send automatic messages.
+
+Progress includes the active session and the 100 most recent results. Use **Progress → Backup & restore** to transfer a private file between browsers. Importing replaces local progress after confirmation. The countdown on a timed exam keeps its original deadline. Only import backups you trust.
+
+After generating the site, run `node test-practice.cjs` to check daily sets, calendar structure, scoring and progress restoration.
+
 ## Run locally
 
 Download a reviewed copy and open the top-level `index.html` in a modern browser. No sign-in or package installation is required. Study history stays in the browser. Opening another copy or clearing site data can disconnect you from that history.

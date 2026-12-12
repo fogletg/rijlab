@@ -73,7 +73,7 @@ function explain(q){
  return `<aside class="feedback ${ok?'good':'correction'}" aria-live="polite"><b>${ok?'Correct':complete(q)?'Not quite':'Unanswered'}</b>
  ${ok?'':`<dl><dt>Your answer</dt><dd>${complete(q)?esc(format(q,a)):'Incomplete or unanswered'}</dd><dt>Correct answer</dt><dd>${esc(format(q,q.ans))}</dd></dl>`}
  ${!ok?'<strong>Why this answer?</strong>':''}<p>${esc(q.why)}</p>${hint?'<p class="cue">'+esc(hint)+'</p>':''}
- <div class="refs">${button('Study '+names[i],'studyInPlace('+i+')','text','book')}${link(q.src,'Check the source')}</div></aside>`
+ <div class="refs">${button('Study '+names[i],'studyInPlace('+i+')','text','book')}${link(q.src,'Check the source')} <a href="mailto:contact@thesmartsafari.com?subject=FreeDrivingTheory%20question%20${q.id+1}">Report a mistake · #${q.id+1}</a></div></aside>`
 }
 function recap(){
  const ids=s.ids.filter(id=>!s.trial.includes(id))
