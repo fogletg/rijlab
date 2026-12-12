@@ -16,6 +16,12 @@ Progress includes the active session and the 100 most recent results. Use **Prog
 
 After generating the site, run `node test-practice.cjs` to check daily sets, calendar structure, scoring and progress restoration.
 
+## Optional listmonk email series
+
+The [first 30 drafts](email-drafts-2026-12-13.json) contain the questions and the dated link for each practice day. To refresh them, run `node draft-emails.cjs YYYY-MM-DD` after building the study pages. Use a start date matching the local dates of your audience. It creates a JSON file for review. The script runs offline and has no access to subscribers. The JSON is editorial material, not an API submission.
+
+Use a separate list with confirmed opt-in and a dedicated sender identity verified in your sending region. Do not import contacts from other projects. In listmonk, use the subject and HTML body for each day, select only that practice list and leave tracking off. Use the HTML editor so the unsubscribe template expression remains intact. Preview with a test subscriber, check the question IDs and unsubscribe flow, then schedule only approved campaigns. Keep SMTP credentials, API tokens and subscriber data out of this project. Changing the question selection algorithm requires regenerating unsent drafts.
+
 ## Run locally
 
 Download a reviewed copy and open the top-level `index.html` in a modern browser. No sign-in or package installation is required. Study history stays in the browser. Opening another copy or clearing site data can disconnect you from that history.
