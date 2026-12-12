@@ -1,0 +1,27 @@
+{
+    admin off
+    persist_config off
+    http_port 8080
+    https_port 8443
+    servers {
+        protocols h1 h2
+    }
+}
+{$SITE_DOMAIN} {
+    root * /srv
+    encode gzip zstd
+    header {
+        -Server
+        X-Content-Type-Options nosniff
+        X-Frame-Options DENY
+        Referrer-Policy no-referrer
+        Permissions-Policy "camera=(), microphone=(), geolocation=(), payment=()"
+        Content-Security-Policy "default-src 'none'; script-src 'sha256-3+dUQCNGen/PvwaVTmYQ6rGwZ2GiqjMmsLfwMmPp/go=' 'sha256-wkmm9eL553375cTyxZ8O/kS25qR2mWqC7Gdw9qOfGds=' 'sha256-Gi/FNelvsVbMfIGnhu5prtv4+NTxmTyT53HN1Lo/rzk=' 'sha256-/h4WN8yrftZToKn/ezDXMQOc8rhsDRcJkopwJfEdVZ4=' 'sha256-esD8u29K5oGZEIO5RCMnEj9Opr7ar3MF8zedlPDxBTc=' 'sha256-fC1sZwbpUd5JBmCKarjIRBOzEyu+YujUSsjLqu9/9K0=' 'sha256-RSz9tixJVUzLUTGy28+aKLU9wTreGBaPEztZbALWovU=' 'sha256-sqSlMEF3po6AxqPWVIXIdVlin+2iijFcXlDs4tJrzVY=' 'sha256-dveq7jN5aTB+egKTxL8CiF+TVpDbsuf4A87sgoe/dek=' 'sha256-Es3a2TSYDUCUBSkCoXA7jXJuPAlejT32IUCGSxGtfEU=' 'sha256-m+HS9PfeckTcgshDAkmSaUlCih5q/UWfUWp3SLkz1KE=' 'sha256-3nTRkYoW3U31G2U49/hpIOX/X0I3N2HGErKcUtXYo14=' 'sha256-DTkiwA4c8SnDAhR2AqOko1z7SAn6RsZGgCLkA0z3+5g='; script-src-attr 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'none'; object-src 'none'; form-action 'none'; base-uri 'none'; frame-ancestors 'none'"
+        Cache-Control "no-cache"
+    }
+    @site path / /index.html /ads.txt
+    handle @site {
+        file_server
+    }
+    respond 404
+}

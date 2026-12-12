@@ -1,0 +1,22 @@
+services:
+  practice:
+    build: .
+    environment:
+      SITE_DOMAIN: ${SITE_DOMAIN:?Set SITE_DOMAIN to a hostname resolving to this server}
+    ports:
+      - "80:8080"
+      - "443:8443"
+    volumes:
+      - site_tls:/data
+    read_only: true
+    tmpfs:
+      - /config:uid=1000,gid=1000,mode=0700
+      - /tmp:uid=1000,gid=1000,mode=0700
+    cap_drop: [ALL]
+    security_opt: ["no-new-privileges:true"]
+    restart: unless-stopped
+    mem_limit: 192m
+    pids_limit: 80
+    cpus: 0.5
+volumes:
+  site_tls: {}
