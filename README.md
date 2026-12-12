@@ -16,7 +16,7 @@ Open [Daily five](https://freedrivingtheory.nl/#daily) for a 30-day calendar dow
 
 Progress includes the active session and the 100 most recent results. Use **Progress → Backup & restore** to transfer a private file between browsers. Importing replaces local progress after confirmation. The countdown on a timed exam keeps its original deadline. Only import backups you trust.
 
-After generating the site, run `node test-practice.cjs` to check daily sets, calendar structure, scoring and progress restoration.
+After generating the site, run `node test-course.cjs` for all examples and `node test-practice.cjs` to check daily sets, calendar structure, scoring and progress restoration.
 
 ## Optional listmonk email series
 
@@ -26,7 +26,7 @@ Use a separate list with confirmed opt-in and a dedicated sender identity verifi
 
 ## Run locally
 
-Download a reviewed copy and open the top-level `index.html` in a modern browser. No sign-in or package installation is required. Study history stays in the browser. Opening another copy or clearing site data can disconnect you from that history.
+Run `node build.cjs --site` in a reviewed checkout to regenerate the current standalone edition before opening `index.html` in a modern browser. The checked-in HTML is an older snapshot that supplies the embedded picture sheets. No sign-in or package installation is required. Study history stays in the browser. Opening another copy or clearing site data can disconnect you from that history.
 
 ## Practise with an AI assistant
 

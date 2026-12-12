@@ -80,13 +80,13 @@ for(const p of pages){
 <meta property="og:title" content="${p.title} | Free Driving Theory"><meta property="og:type" content="website"><meta property="og:url" content="${url}"><meta property="og:description" content="${p.description}">
 <style>${css}</style></head>
 <body><header><nav><a class="logo" href="/"><svg viewBox="0 0 32 32" width="32" height="32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#284fd9"/><path d="M5 26 12 6H20L27 26Z" fill="white"/><path d="M16 6V26" stroke="#284fd9" stroke-dasharray="4 4" stroke-width="2.6"/></svg>Free Driving Theory</a><a href="/about-us/">About us</a><a href="/">All practice ↗</a></nav></header>
-<main><div class="hero"><section><small>Netherlands &nbsp; / &nbsp; Car licence B</small><h1>${p.title}</h1><p>${p.intro}</p>${cta}<p class="note">Free · No account required</p><p style="font-size:14px;margin-top:14px"><b>Beta</b> · Created by Guido van de Graaf with AI assistance. Questions and pictures may contain mistakes. <a href="https://freedrivingtheory.nl/about-us/#contact">Report an error</a></p></section>
+<main><div class="hero"><section><small>Netherlands &nbsp; / &nbsp; Car licence B</small><h1>${p.title}</h1><p>${p.intro}</p>${cta}<p class="note">Free · No account required</p><p style="font-size:14px;margin-top:14px"><b>Beta</b> · Created by Guido van de Graaf with AI assistance. Questions and pictures may contain mistakes. <a href="/about-us/#contact">Report an error</a></p></section>
 <article><figure>${p.visual}<figcaption>${p.caption}</figcaption></figure>
 <fieldset><legend>${p.question}</legend><div class="choices">${quiz}</div><div aria-live="polite"><p class="explain"><b class="yes">Correct. </b><b class="no">Try again. </b>${p.why}</p></div></fieldset></article></div>
 <section class="study"><h2>${p.heading}</h2><div class="tips">${p.tips.map(([title,line],i)=>'<section><small>0'+(i+1)+'</small><h3>'+title+'</h3><p>'+line+'</p></section>').join('')}</div>
 <p class="more">${p.more}</p>${cta} ${p.go==='signs'?'<a class="extra" href="/#guide">Open the sign guide</a>':''}</section>
 <aside><h2>Check the sources</h2>${p.refs.map(([href,t])=>'<a rel="noreferrer" href="'+href+'">'+t+' ↗</a>').join('')}</aside>
-<footer><nav aria-label="Related practice"><a href="/about-us/">About us</a>${links(p)}</nav><p>Free Driving Theory is independent of CBR. Progress stays in this browser. <a href="https://freedrivingtheory.nl/about-us/#contact">Contact Free Driving Theory</a></p></footer></main></body></html>`
+<footer><nav aria-label="Related practice"><a href="/about-us/">About us</a>${links(p)}</nav><p>Free Driving Theory is independent of CBR. Progress stays in this browser. <a href="/about-us/#contact">Contact Free Driving Theory</a></p></footer></main></body></html>`
  fs.mkdirSync('site/'+p.slug,{recursive:true})
  write(p.slug+'/index.html',page)
 }

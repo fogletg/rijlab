@@ -65,7 +65,7 @@ function finishUnit(n){
  else chapter(i,-1)
 }
 function rememberUnit(n,open){
- if(!open||!document.querySelector)return
+ if(!open)return
  db.lastUnit=n;save()
 }
 function unitReader(i,selected){
