@@ -1,0 +1,1088 @@
+[
+ {
+  "id": 721,
+  "chapter": "Speed limits",
+  "type": "number",
+  "question": "You are driving a car on an autoweg outside a built-up area. No separate speed signs apply. What is the legal maximum?",
+  "scene": "",
+  "choices": [],
+  "unit": "km/h",
+  "answer": "100",
+  "explanation": "The default here is 100 km/h.",
+  "source": "https://wetten.overheid.nl/BWBR0004825/"
+ },
+ {
+  "id": 722,
+  "chapter": "Speed limits",
+  "type": "number",
+  "question": "You are driving a car towing a 1,200 kg caravan on an autoweg outside a built-up area. No separate speed signs apply. What is the legal maximum?",
+  "scene": "",
+  "choices": [],
+  "unit": "km/h",
+  "answer": "90",
+  "explanation": "The default here is 100 km/h. The 90 km/h trailer cap can only reduce it.",
+  "source": "https://wetten.overheid.nl/BWBR0004825/"
+ },
+ {
+  "id": 723,
+  "chapter": "Speed limits",
+  "type": "number",
+  "question": "You are driving a car with a bike rack on an autoweg outside a built-up area. No separate speed signs apply. What is the legal maximum?",
+  "scene": "",
+  "choices": [],
+  "unit": "km/h",
+  "answer": "100",
+  "explanation": "The default here is 100 km/h. A bike rack does not count as a trailer.",
+  "source": "https://wetten.overheid.nl/BWBR0004825/"
+ },
+ {
+  "id": 724,
+  "chapter": "Speed limits",
+  "type": "number",
+  "question": "You are driving a motorcycle on an autoweg outside a built-up area. No separate speed signs apply. What is the legal maximum?",
+  "scene": "",
+  "choices": [],
+  "unit": "km/h",
+  "answer": "100",
+  "explanation": "The default here is 100 km/h.",
+  "source": "https://wetten.overheid.nl/BWBR0004825/"
+ },
+ {
+  "id": 725,
+  "chapter": "Speed limits",
+  "type": "number",
+  "question": "You are driving a car in an erf (residential zone). No separate speed signs apply. What is the legal maximum?",
+  "scene": "",
+  "choices": [],
+  "unit": "km/h",
+  "answer": "15",
+  "explanation": "The default here is 15 km/h.",
+  "source": "https://wetten.overheid.nl/BWBR0004825/"
+ },
+ {
+  "id": 726,
+  "chapter": "Speed limits",
+  "type": "number",
+  "question": "You are driving a car towing a 1,200 kg caravan in an erf (residential zone). No separate speed signs apply. What is the legal maximum?",
+  "scene": "",
+  "choices": [],
+  "unit": "km/h",
+  "answer": "15",
+  "explanation": "The default here is 15 km/h. The 90 km/h trailer cap can only reduce it.",
+  "source": "https://wetten.overheid.nl/BWBR0004825/"
+ },
+ {
+  "id": 727,
+  "chapter": "Speed limits",
+  "type": "number",
+  "question": "You are driving a car with a bike rack in an erf (residential zone). No separate speed signs apply. What is the legal maximum?",
+  "scene": "",
+  "choices": [],
+  "unit": "km/h",
+  "answer": "15",
+  "explanation": "The default here is 15 km/h. A bike rack does not count as a trailer.",
+  "source": "https://wetten.overheid.nl/BWBR0004825/"
+ },
+ {
+  "id": 728,
+  "chapter": "Speed limits",
+  "type": "number",
+  "question": "You are driving a motorcycle in an erf (residential zone). No separate speed signs apply. What is the legal maximum?",
+  "scene": "",
+  "choices": [],
+  "unit": "km/h",
+  "answer": "15",
+  "explanation": "The default here is 15 km/h.",
+  "source": "https://wetten.overheid.nl/BWBR0004825/"
+ },
+ {
+  "id": 729,
+  "chapter": "Speed limits",
+  "type": "choice",
+  "question": "On this motorway, would driving at 100 km/h exceed your limit?",
+  "scene": "Car · 06:15 100 06–19 h 130 19–06 h",
+  "choices": [
+   "Yes",
+   "No"
+  ],
+  "unit": "",
+  "answer": "No",
+  "explanation": "At 06:15 the roadside limit is 100 km/h.",
+  "source": "https://www.rijksoverheid.nl/themas/verkeer-en-vervoer/verkeersveiligheid/vraag-en-antwoord/verkeersveiligheid/wat-is-de-maximumsnelheid-voor-auto-s-op-de-snelweg"
+ },
+ {
+  "id": 730,
+  "chapter": "Speed limits",
+  "type": "number",
+  "question": "What is your maximum legal speed on this motorway?",
+  "scene": "Car · 21:00 100 06–19 h 120 19–06 h",
+  "choices": [],
+  "unit": "km/h",
+  "answer": "120",
+  "explanation": "At 21:00 the roadside limit is 120 km/h.",
+  "source": "https://www.rijksoverheid.nl/themas/verkeer-en-vervoer/verkeersveiligheid/vraag-en-antwoord/verkeersveiligheid/wat-is-de-maximumsnelheid-voor-auto-s-op-de-snelweg"
+ },
+ {
+  "id": 731,
+  "chapter": "Speed limits",
+  "type": "number",
+  "question": "What is your maximum legal speed on this motorway?",
+  "scene": "Car · 18:45 100 06–19 h 130 19–06 h 70 Overhead",
+  "choices": [],
+  "unit": "km/h",
+  "answer": "70",
+  "explanation": "At 18:45 the roadside limit is 100 km/h. The overhead limit of 70 km/h applies now.",
+  "source": "https://www.rijksoverheid.nl/themas/verkeer-en-vervoer/verkeersveiligheid/vraag-en-antwoord/verkeersveiligheid/wat-is-de-maximumsnelheid-voor-auto-s-op-de-snelweg"
+ },
+ {
+  "id": 732,
+  "chapter": "Speed limits",
+  "type": "choice",
+  "question": "On this motorway, would driving at 110 km/h exceed your limit?",
+  "scene": "Car · 23:30 100 All day 90 Overhead",
+  "choices": [
+   "Yes",
+   "No"
+  ],
+  "unit": "",
+  "answer": "Yes",
+  "explanation": "At 23:30 the roadside limit is 100 km/h. The overhead limit of 90 km/h applies now.",
+  "source": "https://www.rijksoverheid.nl/themas/verkeer-en-vervoer/verkeersveiligheid/vraag-en-antwoord/verkeersveiligheid/wat-is-de-maximumsnelheid-voor-auto-s-op-de-snelweg"
+ },
+ {
+  "id": 733,
+  "chapter": "Speed limits",
+  "type": "number",
+  "question": "What is your maximum legal speed on this motorway?",
+  "scene": "Car · 05:50 100 06–19 h 120 19–06 h",
+  "choices": [],
+  "unit": "km/h",
+  "answer": "120",
+  "explanation": "At 05:50 the roadside limit is 120 km/h.",
+  "source": "https://www.rijksoverheid.nl/themas/verkeer-en-vervoer/verkeersveiligheid/vraag-en-antwoord/verkeersveiligheid/wat-is-de-maximumsnelheid-voor-auto-s-op-de-snelweg"
+ },
+ {
+  "id": 734,
+  "chapter": "Speed limits",
+  "type": "number",
+  "question": "What is your maximum legal speed on this motorway?",
+  "scene": "Car · 19:15 100 06–19 h 130 19–06 h",
+  "choices": [],
+  "unit": "km/h",
+  "answer": "130",
+  "explanation": "At 19:15 the roadside limit is 130 km/h.",
+  "source": "https://www.rijksoverheid.nl/themas/verkeer-en-vervoer/verkeersveiligheid/vraag-en-antwoord/verkeersveiligheid/wat-is-de-maximumsnelheid-voor-auto-s-op-de-snelweg"
+ },
+ {
+  "id": 735,
+  "chapter": "Speed limits",
+  "type": "choice",
+  "question": "On this motorway, would driving at 60 km/h exceed your limit?",
+  "scene": "Car · 11:00 100 06–19 h 130 19–06 h 50 Overhead",
+  "choices": [
+   "Yes",
+   "No"
+  ],
+  "unit": "",
+  "answer": "Yes",
+  "explanation": "At 11:00 the roadside limit is 100 km/h. The overhead limit of 50 km/h applies now.",
+  "source": "https://www.rijksoverheid.nl/themas/verkeer-en-vervoer/verkeersveiligheid/vraag-en-antwoord/verkeersveiligheid/wat-is-de-maximumsnelheid-voor-auto-s-op-de-snelweg"
+ },
+ {
+  "id": 736,
+  "chapter": "Speed limits",
+  "type": "number",
+  "question": "What is your maximum legal speed on this motorway?",
+  "scene": "Car · 13:00 100 06–19 h 120 19–06 h",
+  "choices": [],
+  "unit": "km/h",
+  "answer": "100",
+  "explanation": "At 13:00 the roadside limit is 100 km/h.",
+  "source": "https://www.rijksoverheid.nl/themas/verkeer-en-vervoer/verkeersveiligheid/vraag-en-antwoord/verkeersveiligheid/wat-is-de-maximumsnelheid-voor-auto-s-op-de-snelweg"
+ },
+ {
+  "id": 737,
+  "chapter": "Speed limits",
+  "type": "number",
+  "question": "What is your maximum legal speed on this motorway?",
+  "scene": "Car · 22:20 100 06–19 h 130 19–06 h 100 Overhead",
+  "choices": [],
+  "unit": "km/h",
+  "answer": "100",
+  "explanation": "At 22:20 the roadside limit is 130 km/h. The overhead limit of 100 km/h applies now.",
+  "source": "https://www.rijksoverheid.nl/themas/verkeer-en-vervoer/verkeersveiligheid/vraag-en-antwoord/verkeersveiligheid/wat-is-de-maximumsnelheid-voor-auto-s-op-de-snelweg"
+ },
+ {
+  "id": 738,
+  "chapter": "Speed limits",
+  "type": "choice",
+  "question": "On this motorway, would driving at 90 km/h exceed your limit?",
+  "scene": "Car · 14:20 80 All day",
+  "choices": [
+   "Yes",
+   "No"
+  ],
+  "unit": "",
+  "answer": "Yes",
+  "explanation": "At 14:20 the roadside limit is 80 km/h.",
+  "source": "https://www.rijksoverheid.nl/themas/verkeer-en-vervoer/verkeersveiligheid/vraag-en-antwoord/verkeersveiligheid/wat-is-de-maximumsnelheid-voor-auto-s-op-de-snelweg"
+ },
+ {
+  "id": 739,
+  "chapter": "Speed limits",
+  "type": "number",
+  "question": "What is your maximum legal speed on this motorway?",
+  "scene": "Car · 12:10 130 All day",
+  "choices": [],
+  "unit": "km/h",
+  "answer": "130",
+  "explanation": "At 12:10 the roadside limit is 130 km/h.",
+  "source": "https://www.rijksoverheid.nl/themas/verkeer-en-vervoer/verkeersveiligheid/vraag-en-antwoord/verkeersveiligheid/wat-is-de-maximumsnelheid-voor-auto-s-op-de-snelweg"
+ },
+ {
+  "id": 740,
+  "chapter": "Speed limits",
+  "type": "number",
+  "question": "What is your maximum legal speed on this motorway?",
+  "scene": "Car · 20:30 100 All day 70 Overhead",
+  "choices": [],
+  "unit": "km/h",
+  "answer": "70",
+  "explanation": "At 20:30 the roadside limit is 100 km/h. The overhead limit of 70 km/h applies now.",
+  "source": "https://www.rijksoverheid.nl/themas/verkeer-en-vervoer/verkeersveiligheid/vraag-en-antwoord/verkeersveiligheid/wat-is-de-maximumsnelheid-voor-auto-s-op-de-snelweg"
+ },
+ {
+  "id": 741,
+  "chapter": "Speed limits",
+  "type": "choice",
+  "question": "On this motorway, would driving at 100 km/h exceed your limit?",
+  "scene": "Car + bike rack · 06:15 100 06–19 h 130 19–06 h",
+  "choices": [
+   "Yes",
+   "No"
+  ],
+  "unit": "",
+  "answer": "No",
+  "explanation": "At 06:15 the roadside limit is 100 km/h. A bike rack does not change the limit.",
+  "source": "https://www.rijksoverheid.nl/themas/verkeer-en-vervoer/verkeersveiligheid/vraag-en-antwoord/verkeersveiligheid/wat-is-de-maximumsnelheid-voor-auto-s-op-de-snelweg"
+ },
+ {
+  "id": 742,
+  "chapter": "Speed limits",
+  "type": "number",
+  "question": "What is your maximum legal speed on this motorway?",
+  "scene": "Car + bike rack · 21:00 100 06–19 h 120 19–06 h",
+  "choices": [],
+  "unit": "km/h",
+  "answer": "120",
+  "explanation": "At 21:00 the roadside limit is 120 km/h. A bike rack does not change the limit.",
+  "source": "https://www.rijksoverheid.nl/themas/verkeer-en-vervoer/verkeersveiligheid/vraag-en-antwoord/verkeersveiligheid/wat-is-de-maximumsnelheid-voor-auto-s-op-de-snelweg"
+ },
+ {
+  "id": 743,
+  "chapter": "Speed limits",
+  "type": "number",
+  "question": "What is your maximum legal speed on this motorway?",
+  "scene": "Car + bike rack · 18:45 100 06–19 h 130 19–06 h 70 Overhead",
+  "choices": [],
+  "unit": "km/h",
+  "answer": "70",
+  "explanation": "At 18:45 the roadside limit is 100 km/h. The overhead limit of 70 km/h applies now. A bike rack does not change the limit.",
+  "source": "https://www.rijksoverheid.nl/themas/verkeer-en-vervoer/verkeersveiligheid/vraag-en-antwoord/verkeersveiligheid/wat-is-de-maximumsnelheid-voor-auto-s-op-de-snelweg"
+ },
+ {
+  "id": 744,
+  "chapter": "Speed limits",
+  "type": "choice",
+  "question": "On this motorway, would driving at 110 km/h exceed your limit?",
+  "scene": "Car + bike rack · 23:30 100 All day 90 Overhead",
+  "choices": [
+   "Yes",
+   "No"
+  ],
+  "unit": "",
+  "answer": "Yes",
+  "explanation": "At 23:30 the roadside limit is 100 km/h. The overhead limit of 90 km/h applies now. A bike rack does not change the limit.",
+  "source": "https://www.rijksoverheid.nl/themas/verkeer-en-vervoer/verkeersveiligheid/vraag-en-antwoord/verkeersveiligheid/wat-is-de-maximumsnelheid-voor-auto-s-op-de-snelweg"
+ },
+ {
+  "id": 745,
+  "chapter": "Speed limits",
+  "type": "number",
+  "question": "What is your maximum legal speed on this motorway?",
+  "scene": "Car + bike rack · 05:50 100 06–19 h 120 19–06 h",
+  "choices": [],
+  "unit": "km/h",
+  "answer": "120",
+  "explanation": "At 05:50 the roadside limit is 120 km/h. A bike rack does not change the limit.",
+  "source": "https://www.rijksoverheid.nl/themas/verkeer-en-vervoer/verkeersveiligheid/vraag-en-antwoord/verkeersveiligheid/wat-is-de-maximumsnelheid-voor-auto-s-op-de-snelweg"
+ },
+ {
+  "id": 746,
+  "chapter": "Speed limits",
+  "type": "number",
+  "question": "What is your maximum legal speed on this motorway?",
+  "scene": "Car + bike rack · 19:15 100 06–19 h 130 19–06 h",
+  "choices": [],
+  "unit": "km/h",
+  "answer": "130",
+  "explanation": "At 19:15 the roadside limit is 130 km/h. A bike rack does not change the limit.",
+  "source": "https://www.rijksoverheid.nl/themas/verkeer-en-vervoer/verkeersveiligheid/vraag-en-antwoord/verkeersveiligheid/wat-is-de-maximumsnelheid-voor-auto-s-op-de-snelweg"
+ },
+ {
+  "id": 747,
+  "chapter": "Speed limits",
+  "type": "choice",
+  "question": "On this motorway, would driving at 60 km/h exceed your limit?",
+  "scene": "Car + bike rack · 11:00 100 06–19 h 130 19–06 h 50 Overhead",
+  "choices": [
+   "Yes",
+   "No"
+  ],
+  "unit": "",
+  "answer": "Yes",
+  "explanation": "At 11:00 the roadside limit is 100 km/h. The overhead limit of 50 km/h applies now. A bike rack does not change the limit.",
+  "source": "https://www.rijksoverheid.nl/themas/verkeer-en-vervoer/verkeersveiligheid/vraag-en-antwoord/verkeersveiligheid/wat-is-de-maximumsnelheid-voor-auto-s-op-de-snelweg"
+ },
+ {
+  "id": 748,
+  "chapter": "Speed limits",
+  "type": "number",
+  "question": "What is your maximum legal speed on this motorway?",
+  "scene": "Car + bike rack · 13:00 100 06–19 h 120 19–06 h",
+  "choices": [],
+  "unit": "km/h",
+  "answer": "100",
+  "explanation": "At 13:00 the roadside limit is 100 km/h. A bike rack does not change the limit.",
+  "source": "https://www.rijksoverheid.nl/themas/verkeer-en-vervoer/verkeersveiligheid/vraag-en-antwoord/verkeersveiligheid/wat-is-de-maximumsnelheid-voor-auto-s-op-de-snelweg"
+ },
+ {
+  "id": 749,
+  "chapter": "Speed limits",
+  "type": "number",
+  "question": "What is your maximum legal speed on this motorway?",
+  "scene": "Car + bike rack · 22:20 100 06–19 h 130 19–06 h 100 Overhead",
+  "choices": [],
+  "unit": "km/h",
+  "answer": "100",
+  "explanation": "At 22:20 the roadside limit is 130 km/h. The overhead limit of 100 km/h applies now. A bike rack does not change the limit.",
+  "source": "https://www.rijksoverheid.nl/themas/verkeer-en-vervoer/verkeersveiligheid/vraag-en-antwoord/verkeersveiligheid/wat-is-de-maximumsnelheid-voor-auto-s-op-de-snelweg"
+ },
+ {
+  "id": 750,
+  "chapter": "Speed limits",
+  "type": "choice",
+  "question": "On this motorway, would driving at 90 km/h exceed your limit?",
+  "scene": "Car + bike rack · 14:20 80 All day",
+  "choices": [
+   "Yes",
+   "No"
+  ],
+  "unit": "",
+  "answer": "Yes",
+  "explanation": "At 14:20 the roadside limit is 80 km/h. A bike rack does not change the limit.",
+  "source": "https://www.rijksoverheid.nl/themas/verkeer-en-vervoer/verkeersveiligheid/vraag-en-antwoord/verkeersveiligheid/wat-is-de-maximumsnelheid-voor-auto-s-op-de-snelweg"
+ },
+ {
+  "id": 751,
+  "chapter": "Speed limits",
+  "type": "number",
+  "question": "What is your maximum legal speed on this motorway?",
+  "scene": "Car + bike rack · 12:10 130 All day",
+  "choices": [],
+  "unit": "km/h",
+  "answer": "130",
+  "explanation": "At 12:10 the roadside limit is 130 km/h. A bike rack does not change the limit.",
+  "source": "https://www.rijksoverheid.nl/themas/verkeer-en-vervoer/verkeersveiligheid/vraag-en-antwoord/verkeersveiligheid/wat-is-de-maximumsnelheid-voor-auto-s-op-de-snelweg"
+ },
+ {
+  "id": 752,
+  "chapter": "Speed limits",
+  "type": "number",
+  "question": "What is your maximum legal speed on this motorway?",
+  "scene": "Car + bike rack · 20:30 100 All day 70 Overhead",
+  "choices": [],
+  "unit": "km/h",
+  "answer": "70",
+  "explanation": "At 20:30 the roadside limit is 100 km/h. The overhead limit of 70 km/h applies now. A bike rack does not change the limit.",
+  "source": "https://www.rijksoverheid.nl/themas/verkeer-en-vervoer/verkeersveiligheid/vraag-en-antwoord/verkeersveiligheid/wat-is-de-maximumsnelheid-voor-auto-s-op-de-snelweg"
+ },
+ {
+  "id": 753,
+  "chapter": "Speed limits",
+  "type": "choice",
+  "question": "On this motorway, would driving at 100 km/h exceed your limit?",
+  "scene": "Car + 750 kg trailer · 06:15 100 06–19 h 130 19–06 h",
+  "choices": [
+   "Yes",
+   "No"
+  ],
+  "unit": "",
+  "answer": "Yes",
+  "explanation": "At 06:15 the roadside limit is 100 km/h. The towing limit of 90 km/h also applies. Use the lowest applicable limit.",
+  "source": "https://www.rijksoverheid.nl/themas/verkeer-en-vervoer/verkeersveiligheid/vraag-en-antwoord/verkeersveiligheid/wat-is-de-maximumsnelheid-voor-auto-s-op-de-snelweg"
+ },
+ {
+  "id": 754,
+  "chapter": "Speed limits",
+  "type": "number",
+  "question": "What is your maximum legal speed on this motorway?",
+  "scene": "Car + 750 kg trailer · 21:00 100 06–19 h 120 19–06 h",
+  "choices": [],
+  "unit": "km/h",
+  "answer": "90",
+  "explanation": "At 21:00 the roadside limit is 120 km/h. The towing limit of 90 km/h also applies. Use the lowest applicable limit.",
+  "source": "https://www.rijksoverheid.nl/themas/verkeer-en-vervoer/verkeersveiligheid/vraag-en-antwoord/verkeersveiligheid/wat-is-de-maximumsnelheid-voor-auto-s-op-de-snelweg"
+ },
+ {
+  "id": 755,
+  "chapter": "Speed limits",
+  "type": "number",
+  "question": "What is your maximum legal speed on this motorway?",
+  "scene": "Car + 750 kg trailer · 18:45 100 06–19 h 130 19–06 h 70 Overhead",
+  "choices": [],
+  "unit": "km/h",
+  "answer": "70",
+  "explanation": "At 18:45 the roadside limit is 100 km/h. The overhead limit of 70 km/h applies now. The towing limit of 90 km/h also applies. Use the lowest applicable limit.",
+  "source": "https://www.rijksoverheid.nl/themas/verkeer-en-vervoer/verkeersveiligheid/vraag-en-antwoord/verkeersveiligheid/wat-is-de-maximumsnelheid-voor-auto-s-op-de-snelweg"
+ },
+ {
+  "id": 756,
+  "chapter": "Speed limits",
+  "type": "choice",
+  "question": "On this motorway, would driving at 110 km/h exceed your limit?",
+  "scene": "Car + 750 kg trailer · 23:30 100 All day 90 Overhead",
+  "choices": [
+   "Yes",
+   "No"
+  ],
+  "unit": "",
+  "answer": "Yes",
+  "explanation": "At 23:30 the roadside limit is 100 km/h. The overhead limit of 90 km/h applies now. The towing limit of 90 km/h also applies. Use the lowest applicable limit.",
+  "source": "https://www.rijksoverheid.nl/themas/verkeer-en-vervoer/verkeersveiligheid/vraag-en-antwoord/verkeersveiligheid/wat-is-de-maximumsnelheid-voor-auto-s-op-de-snelweg"
+ },
+ {
+  "id": 757,
+  "chapter": "Speed limits",
+  "type": "number",
+  "question": "What is your maximum legal speed on this motorway?",
+  "scene": "Car + 750 kg trailer · 05:50 100 06–19 h 120 19–06 h",
+  "choices": [],
+  "unit": "km/h",
+  "answer": "90",
+  "explanation": "At 05:50 the roadside limit is 120 km/h. The towing limit of 90 km/h also applies. Use the lowest applicable limit.",
+  "source": "https://www.rijksoverheid.nl/themas/verkeer-en-vervoer/verkeersveiligheid/vraag-en-antwoord/verkeersveiligheid/wat-is-de-maximumsnelheid-voor-auto-s-op-de-snelweg"
+ },
+ {
+  "id": 758,
+  "chapter": "Speed limits",
+  "type": "number",
+  "question": "What is your maximum legal speed on this motorway?",
+  "scene": "Car + 750 kg trailer · 19:15 100 06–19 h 130 19–06 h",
+  "choices": [],
+  "unit": "km/h",
+  "answer": "90",
+  "explanation": "At 19:15 the roadside limit is 130 km/h. The towing limit of 90 km/h also applies. Use the lowest applicable limit.",
+  "source": "https://www.rijksoverheid.nl/themas/verkeer-en-vervoer/verkeersveiligheid/vraag-en-antwoord/verkeersveiligheid/wat-is-de-maximumsnelheid-voor-auto-s-op-de-snelweg"
+ },
+ {
+  "id": 759,
+  "chapter": "Speed limits",
+  "type": "choice",
+  "question": "On this motorway, would driving at 60 km/h exceed your limit?",
+  "scene": "Car + 750 kg trailer · 11:00 100 06–19 h 130 19–06 h 50 Overhead",
+  "choices": [
+   "Yes",
+   "No"
+  ],
+  "unit": "",
+  "answer": "Yes",
+  "explanation": "At 11:00 the roadside limit is 100 km/h. The overhead limit of 50 km/h applies now. The towing limit of 90 km/h also applies. Use the lowest applicable limit.",
+  "source": "https://www.rijksoverheid.nl/themas/verkeer-en-vervoer/verkeersveiligheid/vraag-en-antwoord/verkeersveiligheid/wat-is-de-maximumsnelheid-voor-auto-s-op-de-snelweg"
+ },
+ {
+  "id": 760,
+  "chapter": "Speed limits",
+  "type": "number",
+  "question": "What is your maximum legal speed on this motorway?",
+  "scene": "Car + 750 kg trailer · 13:00 100 06–19 h 120 19–06 h",
+  "choices": [],
+  "unit": "km/h",
+  "answer": "90",
+  "explanation": "At 13:00 the roadside limit is 100 km/h. The towing limit of 90 km/h also applies. Use the lowest applicable limit.",
+  "source": "https://www.rijksoverheid.nl/themas/verkeer-en-vervoer/verkeersveiligheid/vraag-en-antwoord/verkeersveiligheid/wat-is-de-maximumsnelheid-voor-auto-s-op-de-snelweg"
+ },
+ {
+  "id": 761,
+  "chapter": "Speed limits",
+  "type": "number",
+  "question": "What is your maximum legal speed on this motorway?",
+  "scene": "Car + 750 kg trailer · 22:20 100 06–19 h 130 19–06 h 100 Overhead",
+  "choices": [],
+  "unit": "km/h",
+  "answer": "90",
+  "explanation": "At 22:20 the roadside limit is 130 km/h. The overhead limit of 100 km/h applies now. The towing limit of 90 km/h also applies. Use the lowest applicable limit.",
+  "source": "https://www.rijksoverheid.nl/themas/verkeer-en-vervoer/verkeersveiligheid/vraag-en-antwoord/verkeersveiligheid/wat-is-de-maximumsnelheid-voor-auto-s-op-de-snelweg"
+ },
+ {
+  "id": 762,
+  "chapter": "Speed limits",
+  "type": "choice",
+  "question": "On this motorway, would driving at 90 km/h exceed your limit?",
+  "scene": "Car + 750 kg trailer · 14:20 80 All day",
+  "choices": [
+   "Yes",
+   "No"
+  ],
+  "unit": "",
+  "answer": "Yes",
+  "explanation": "At 14:20 the roadside limit is 80 km/h. The towing limit of 90 km/h also applies. Use the lowest applicable limit.",
+  "source": "https://www.rijksoverheid.nl/themas/verkeer-en-vervoer/verkeersveiligheid/vraag-en-antwoord/verkeersveiligheid/wat-is-de-maximumsnelheid-voor-auto-s-op-de-snelweg"
+ },
+ {
+  "id": 763,
+  "chapter": "Speed limits",
+  "type": "number",
+  "question": "What is your maximum legal speed on this motorway?",
+  "scene": "Car + 750 kg trailer · 12:10 130 All day",
+  "choices": [],
+  "unit": "km/h",
+  "answer": "90",
+  "explanation": "At 12:10 the roadside limit is 130 km/h. The towing limit of 90 km/h also applies. Use the lowest applicable limit.",
+  "source": "https://www.rijksoverheid.nl/themas/verkeer-en-vervoer/verkeersveiligheid/vraag-en-antwoord/verkeersveiligheid/wat-is-de-maximumsnelheid-voor-auto-s-op-de-snelweg"
+ },
+ {
+  "id": 764,
+  "chapter": "Speed limits",
+  "type": "number",
+  "question": "What is your maximum legal speed on this motorway?",
+  "scene": "Car + 750 kg trailer · 20:30 100 All day 70 Overhead",
+  "choices": [],
+  "unit": "km/h",
+  "answer": "70",
+  "explanation": "At 20:30 the roadside limit is 100 km/h. The overhead limit of 70 km/h applies now. The towing limit of 90 km/h also applies. Use the lowest applicable limit.",
+  "source": "https://www.rijksoverheid.nl/themas/verkeer-en-vervoer/verkeersveiligheid/vraag-en-antwoord/verkeersveiligheid/wat-is-de-maximumsnelheid-voor-auto-s-op-de-snelweg"
+ },
+ {
+  "id": 765,
+  "chapter": "Speed limits",
+  "type": "choice",
+  "question": "On this motorway, would driving at 100 km/h exceed your limit?",
+  "scene": "Car + 1,400 kg caravan · 06:15 100 06–19 h 130 19–06 h",
+  "choices": [
+   "Yes",
+   "No"
+  ],
+  "unit": "",
+  "answer": "Yes",
+  "explanation": "At 06:15 the roadside limit is 100 km/h. The towing limit of 90 km/h also applies. Use the lowest applicable limit.",
+  "source": "https://www.rijksoverheid.nl/themas/verkeer-en-vervoer/verkeersveiligheid/vraag-en-antwoord/verkeersveiligheid/wat-is-de-maximumsnelheid-voor-auto-s-op-de-snelweg"
+ },
+ {
+  "id": 766,
+  "chapter": "Speed limits",
+  "type": "number",
+  "question": "What is your maximum legal speed on this motorway?",
+  "scene": "Car + 1,400 kg caravan · 21:00 100 06–19 h 120 19–06 h",
+  "choices": [],
+  "unit": "km/h",
+  "answer": "90",
+  "explanation": "At 21:00 the roadside limit is 120 km/h. The towing limit of 90 km/h also applies. Use the lowest applicable limit.",
+  "source": "https://www.rijksoverheid.nl/themas/verkeer-en-vervoer/verkeersveiligheid/vraag-en-antwoord/verkeersveiligheid/wat-is-de-maximumsnelheid-voor-auto-s-op-de-snelweg"
+ },
+ {
+  "id": 767,
+  "chapter": "Speed limits",
+  "type": "number",
+  "question": "What is your maximum legal speed on this motorway?",
+  "scene": "Car + 1,400 kg caravan · 18:45 100 06–19 h 130 19–06 h 70 Overhead",
+  "choices": [],
+  "unit": "km/h",
+  "answer": "70",
+  "explanation": "At 18:45 the roadside limit is 100 km/h. The overhead limit of 70 km/h applies now. The towing limit of 90 km/h also applies. Use the lowest applicable limit.",
+  "source": "https://www.rijksoverheid.nl/themas/verkeer-en-vervoer/verkeersveiligheid/vraag-en-antwoord/verkeersveiligheid/wat-is-de-maximumsnelheid-voor-auto-s-op-de-snelweg"
+ },
+ {
+  "id": 768,
+  "chapter": "Speed limits",
+  "type": "choice",
+  "question": "On this motorway, would driving at 110 km/h exceed your limit?",
+  "scene": "Car + 1,400 kg caravan · 23:30 100 All day 90 Overhead",
+  "choices": [
+   "Yes",
+   "No"
+  ],
+  "unit": "",
+  "answer": "Yes",
+  "explanation": "At 23:30 the roadside limit is 100 km/h. The overhead limit of 90 km/h applies now. The towing limit of 90 km/h also applies. Use the lowest applicable limit.",
+  "source": "https://www.rijksoverheid.nl/themas/verkeer-en-vervoer/verkeersveiligheid/vraag-en-antwoord/verkeersveiligheid/wat-is-de-maximumsnelheid-voor-auto-s-op-de-snelweg"
+ },
+ {
+  "id": 769,
+  "chapter": "Speed limits",
+  "type": "number",
+  "question": "What is your maximum legal speed on this motorway?",
+  "scene": "Car + 1,400 kg caravan · 05:50 100 06–19 h 120 19–06 h",
+  "choices": [],
+  "unit": "km/h",
+  "answer": "90",
+  "explanation": "At 05:50 the roadside limit is 120 km/h. The towing limit of 90 km/h also applies. Use the lowest applicable limit.",
+  "source": "https://www.rijksoverheid.nl/themas/verkeer-en-vervoer/verkeersveiligheid/vraag-en-antwoord/verkeersveiligheid/wat-is-de-maximumsnelheid-voor-auto-s-op-de-snelweg"
+ },
+ {
+  "id": 770,
+  "chapter": "Speed limits",
+  "type": "number",
+  "question": "What is your maximum legal speed on this motorway?",
+  "scene": "Car + 1,400 kg caravan · 19:15 100 06–19 h 130 19–06 h",
+  "choices": [],
+  "unit": "km/h",
+  "answer": "90",
+  "explanation": "At 19:15 the roadside limit is 130 km/h. The towing limit of 90 km/h also applies. Use the lowest applicable limit.",
+  "source": "https://www.rijksoverheid.nl/themas/verkeer-en-vervoer/verkeersveiligheid/vraag-en-antwoord/verkeersveiligheid/wat-is-de-maximumsnelheid-voor-auto-s-op-de-snelweg"
+ },
+ {
+  "id": 771,
+  "chapter": "Speed limits",
+  "type": "choice",
+  "question": "On this motorway, would driving at 60 km/h exceed your limit?",
+  "scene": "Car + 1,400 kg caravan · 11:00 100 06–19 h 130 19–06 h 50 Overhead",
+  "choices": [
+   "Yes",
+   "No"
+  ],
+  "unit": "",
+  "answer": "Yes",
+  "explanation": "At 11:00 the roadside limit is 100 km/h. The overhead limit of 50 km/h applies now. The towing limit of 90 km/h also applies. Use the lowest applicable limit.",
+  "source": "https://www.rijksoverheid.nl/themas/verkeer-en-vervoer/verkeersveiligheid/vraag-en-antwoord/verkeersveiligheid/wat-is-de-maximumsnelheid-voor-auto-s-op-de-snelweg"
+ },
+ {
+  "id": 772,
+  "chapter": "Speed limits",
+  "type": "number",
+  "question": "What is your maximum legal speed on this motorway?",
+  "scene": "Car + 1,400 kg caravan · 13:00 100 06–19 h 120 19–06 h",
+  "choices": [],
+  "unit": "km/h",
+  "answer": "90",
+  "explanation": "At 13:00 the roadside limit is 100 km/h. The towing limit of 90 km/h also applies. Use the lowest applicable limit.",
+  "source": "https://www.rijksoverheid.nl/themas/verkeer-en-vervoer/verkeersveiligheid/vraag-en-antwoord/verkeersveiligheid/wat-is-de-maximumsnelheid-voor-auto-s-op-de-snelweg"
+ },
+ {
+  "id": 773,
+  "chapter": "Speed limits",
+  "type": "number",
+  "question": "What is your maximum legal speed on this motorway?",
+  "scene": "Car + 1,400 kg caravan · 22:20 100 06–19 h 130 19–06 h 100 Overhead",
+  "choices": [],
+  "unit": "km/h",
+  "answer": "90",
+  "explanation": "At 22:20 the roadside limit is 130 km/h. The overhead limit of 100 km/h applies now. The towing limit of 90 km/h also applies. Use the lowest applicable limit.",
+  "source": "https://www.rijksoverheid.nl/themas/verkeer-en-vervoer/verkeersveiligheid/vraag-en-antwoord/verkeersveiligheid/wat-is-de-maximumsnelheid-voor-auto-s-op-de-snelweg"
+ },
+ {
+  "id": 774,
+  "chapter": "Speed limits",
+  "type": "choice",
+  "question": "On this motorway, would driving at 90 km/h exceed your limit?",
+  "scene": "Car + 1,400 kg caravan · 14:20 80 All day",
+  "choices": [
+   "Yes",
+   "No"
+  ],
+  "unit": "",
+  "answer": "Yes",
+  "explanation": "At 14:20 the roadside limit is 80 km/h. The towing limit of 90 km/h also applies. Use the lowest applicable limit.",
+  "source": "https://www.rijksoverheid.nl/themas/verkeer-en-vervoer/verkeersveiligheid/vraag-en-antwoord/verkeersveiligheid/wat-is-de-maximumsnelheid-voor-auto-s-op-de-snelweg"
+ },
+ {
+  "id": 775,
+  "chapter": "Speed limits",
+  "type": "number",
+  "question": "What is your maximum legal speed on this motorway?",
+  "scene": "Car + 1,400 kg caravan · 12:10 130 All day",
+  "choices": [],
+  "unit": "km/h",
+  "answer": "90",
+  "explanation": "At 12:10 the roadside limit is 130 km/h. The towing limit of 90 km/h also applies. Use the lowest applicable limit.",
+  "source": "https://www.rijksoverheid.nl/themas/verkeer-en-vervoer/verkeersveiligheid/vraag-en-antwoord/verkeersveiligheid/wat-is-de-maximumsnelheid-voor-auto-s-op-de-snelweg"
+ },
+ {
+  "id": 776,
+  "chapter": "Speed limits",
+  "type": "number",
+  "question": "What is your maximum legal speed on this motorway?",
+  "scene": "Car + 1,400 kg caravan · 20:30 100 All day 70 Overhead",
+  "choices": [],
+  "unit": "km/h",
+  "answer": "70",
+  "explanation": "At 20:30 the roadside limit is 100 km/h. The overhead limit of 70 km/h applies now. The towing limit of 90 km/h also applies. Use the lowest applicable limit.",
+  "source": "https://www.rijksoverheid.nl/themas/verkeer-en-vervoer/verkeersveiligheid/vraag-en-antwoord/verkeersveiligheid/wat-is-de-maximumsnelheid-voor-auto-s-op-de-snelweg"
+ },
+ {
+  "id": 777,
+  "chapter": "Speed limits",
+  "type": "choice",
+  "question": "A motor vehicle can and may drive at most 45 km/h. Does it meet the speed requirement to enter an autoweg?",
+  "scene": "",
+  "choices": [
+   "Yes",
+   "No"
+  ],
+  "unit": "",
+  "answer": "No",
+  "explanation": "The access threshold is 50 km/h. It concerns capability and legal permission, not a compulsory driving speed.",
+  "source": "https://www.rijksoverheid.nl/themas/verkeer-en-vervoer/wegen/vraag-en-antwoord/wegen/wat-is-de-minimumsnelheid-voor-het-wegverkeer"
+ },
+ {
+  "id": 778,
+  "chapter": "Speed limits",
+  "type": "choice",
+  "question": "A motor vehicle can and may drive at most 49 km/h. Does it meet the speed requirement to enter an autoweg?",
+  "scene": "",
+  "choices": [
+   "Yes",
+   "No"
+  ],
+  "unit": "",
+  "answer": "No",
+  "explanation": "The access threshold is 50 km/h. It concerns capability and legal permission, not a compulsory driving speed.",
+  "source": "https://www.rijksoverheid.nl/themas/verkeer-en-vervoer/wegen/vraag-en-antwoord/wegen/wat-is-de-minimumsnelheid-voor-het-wegverkeer"
+ },
+ {
+  "id": 779,
+  "chapter": "Speed limits",
+  "type": "choice",
+  "question": "A motor vehicle can and may drive at most 50 km/h. Does it meet the speed requirement to enter an autoweg?",
+  "scene": "",
+  "choices": [
+   "Yes",
+   "No"
+  ],
+  "unit": "",
+  "answer": "Yes",
+  "explanation": "The access threshold is 50 km/h. It concerns capability and legal permission, not a compulsory driving speed.",
+  "source": "https://www.rijksoverheid.nl/themas/verkeer-en-vervoer/wegen/vraag-en-antwoord/wegen/wat-is-de-minimumsnelheid-voor-het-wegverkeer"
+ },
+ {
+  "id": 780,
+  "chapter": "Speed limits",
+  "type": "choice",
+  "question": "A motor vehicle can and may drive at most 55 km/h. Does it meet the speed requirement to enter an autoweg?",
+  "scene": "",
+  "choices": [
+   "Yes",
+   "No"
+  ],
+  "unit": "",
+  "answer": "Yes",
+  "explanation": "The access threshold is 50 km/h. It concerns capability and legal permission, not a compulsory driving speed.",
+  "source": "https://www.rijksoverheid.nl/themas/verkeer-en-vervoer/wegen/vraag-en-antwoord/wegen/wat-is-de-minimumsnelheid-voor-het-wegverkeer"
+ },
+ {
+  "id": 781,
+  "chapter": "Speed limits",
+  "type": "choice",
+  "question": "A motor vehicle can and may drive at most 59 km/h. Does it meet the speed requirement to enter an autoweg?",
+  "scene": "",
+  "choices": [
+   "Yes",
+   "No"
+  ],
+  "unit": "",
+  "answer": "Yes",
+  "explanation": "The access threshold is 50 km/h. It concerns capability and legal permission, not a compulsory driving speed.",
+  "source": "https://www.rijksoverheid.nl/themas/verkeer-en-vervoer/wegen/vraag-en-antwoord/wegen/wat-is-de-minimumsnelheid-voor-het-wegverkeer"
+ },
+ {
+  "id": 782,
+  "chapter": "Speed limits",
+  "type": "choice",
+  "question": "A motor vehicle can and may drive at most 60 km/h. Does it meet the speed requirement to enter an autoweg?",
+  "scene": "",
+  "choices": [
+   "Yes",
+   "No"
+  ],
+  "unit": "",
+  "answer": "Yes",
+  "explanation": "The access threshold is 50 km/h. It concerns capability and legal permission, not a compulsory driving speed.",
+  "source": "https://www.rijksoverheid.nl/themas/verkeer-en-vervoer/wegen/vraag-en-antwoord/wegen/wat-is-de-minimumsnelheid-voor-het-wegverkeer"
+ },
+ {
+  "id": 783,
+  "chapter": "Speed limits",
+  "type": "choice",
+  "question": "A motor vehicle can and may drive at most 65 km/h. Does it meet the speed requirement to enter an autoweg?",
+  "scene": "",
+  "choices": [
+   "Yes",
+   "No"
+  ],
+  "unit": "",
+  "answer": "Yes",
+  "explanation": "The access threshold is 50 km/h. It concerns capability and legal permission, not a compulsory driving speed.",
+  "source": "https://www.rijksoverheid.nl/themas/verkeer-en-vervoer/wegen/vraag-en-antwoord/wegen/wat-is-de-minimumsnelheid-voor-het-wegverkeer"
+ },
+ {
+  "id": 784,
+  "chapter": "Speed limits",
+  "type": "choice",
+  "question": "A motor vehicle can and may drive at most 45 km/h. Does it meet the speed requirement to enter an autosnelweg (motorway)?",
+  "scene": "",
+  "choices": [
+   "Yes",
+   "No"
+  ],
+  "unit": "",
+  "answer": "No",
+  "explanation": "The access threshold is 60 km/h. It concerns capability and legal permission, not a compulsory driving speed.",
+  "source": "https://www.rijksoverheid.nl/themas/verkeer-en-vervoer/wegen/vraag-en-antwoord/wegen/wat-is-de-minimumsnelheid-voor-het-wegverkeer"
+ },
+ {
+  "id": 785,
+  "chapter": "Speed limits",
+  "type": "choice",
+  "question": "A motor vehicle can and may drive at most 49 km/h. Does it meet the speed requirement to enter an autosnelweg (motorway)?",
+  "scene": "",
+  "choices": [
+   "Yes",
+   "No"
+  ],
+  "unit": "",
+  "answer": "No",
+  "explanation": "The access threshold is 60 km/h. It concerns capability and legal permission, not a compulsory driving speed.",
+  "source": "https://www.rijksoverheid.nl/themas/verkeer-en-vervoer/wegen/vraag-en-antwoord/wegen/wat-is-de-minimumsnelheid-voor-het-wegverkeer"
+ },
+ {
+  "id": 786,
+  "chapter": "Speed limits",
+  "type": "choice",
+  "question": "A motor vehicle can and may drive at most 50 km/h. Does it meet the speed requirement to enter an autosnelweg (motorway)?",
+  "scene": "",
+  "choices": [
+   "Yes",
+   "No"
+  ],
+  "unit": "",
+  "answer": "No",
+  "explanation": "The access threshold is 60 km/h. It concerns capability and legal permission, not a compulsory driving speed.",
+  "source": "https://www.rijksoverheid.nl/themas/verkeer-en-vervoer/wegen/vraag-en-antwoord/wegen/wat-is-de-minimumsnelheid-voor-het-wegverkeer"
+ },
+ {
+  "id": 787,
+  "chapter": "Speed limits",
+  "type": "choice",
+  "question": "A motor vehicle can and may drive at most 55 km/h. Does it meet the speed requirement to enter an autosnelweg (motorway)?",
+  "scene": "",
+  "choices": [
+   "Yes",
+   "No"
+  ],
+  "unit": "",
+  "answer": "No",
+  "explanation": "The access threshold is 60 km/h. It concerns capability and legal permission, not a compulsory driving speed.",
+  "source": "https://www.rijksoverheid.nl/themas/verkeer-en-vervoer/wegen/vraag-en-antwoord/wegen/wat-is-de-minimumsnelheid-voor-het-wegverkeer"
+ },
+ {
+  "id": 788,
+  "chapter": "Speed limits",
+  "type": "choice",
+  "question": "A motor vehicle can and may drive at most 59 km/h. Does it meet the speed requirement to enter an autosnelweg (motorway)?",
+  "scene": "",
+  "choices": [
+   "Yes",
+   "No"
+  ],
+  "unit": "",
+  "answer": "No",
+  "explanation": "The access threshold is 60 km/h. It concerns capability and legal permission, not a compulsory driving speed.",
+  "source": "https://www.rijksoverheid.nl/themas/verkeer-en-vervoer/wegen/vraag-en-antwoord/wegen/wat-is-de-minimumsnelheid-voor-het-wegverkeer"
+ },
+ {
+  "id": 789,
+  "chapter": "Speed limits",
+  "type": "choice",
+  "question": "A motor vehicle can and may drive at most 60 km/h. Does it meet the speed requirement to enter an autosnelweg (motorway)?",
+  "scene": "",
+  "choices": [
+   "Yes",
+   "No"
+  ],
+  "unit": "",
+  "answer": "Yes",
+  "explanation": "The access threshold is 60 km/h. It concerns capability and legal permission, not a compulsory driving speed.",
+  "source": "https://www.rijksoverheid.nl/themas/verkeer-en-vervoer/wegen/vraag-en-antwoord/wegen/wat-is-de-minimumsnelheid-voor-het-wegverkeer"
+ },
+ {
+  "id": 790,
+  "chapter": "Speed limits",
+  "type": "choice",
+  "question": "A motor vehicle can and may drive at most 65 km/h. Does it meet the speed requirement to enter an autosnelweg (motorway)?",
+  "scene": "",
+  "choices": [
+   "Yes",
+   "No"
+  ],
+  "unit": "",
+  "answer": "Yes",
+  "explanation": "The access threshold is 60 km/h. It concerns capability and legal permission, not a compulsory driving speed.",
+  "source": "https://www.rijksoverheid.nl/themas/verkeer-en-vervoer/wegen/vraag-en-antwoord/wegen/wat-is-de-minimumsnelheid-voor-het-wegverkeer"
+ },
+ {
+  "id": 791,
+  "chapter": "Licence & load",
+  "type": "choice",
+  "question": "These are permitted maximum masses. Which is the lowest sufficient licence for this combination? Assume towing capacity is adequate.",
+  "scene": "Car 1600 kg Trailer 750 kg",
+  "choices": [
+   "B",
+   "B with code 96",
+   "BE"
+  ],
+  "unit": "",
+  "answer": "B",
+  "explanation": "The permitted maximum masses add up to 2350 kg. A trailer of up to 750 kg is allowed with B even if the combination exceeds 3,500 kg.",
+  "source": "https://www.rijksoverheid.nl/themas/verkeer-en-vervoer/rijbewijs/vraag-en-antwoord/rijbewijs/met-welk-rijbewijs-mag-ik-een-motorvoertuig-met-aanhangwagen-besturen"
+ },
+ {
+  "id": 792,
+  "chapter": "Licence & load",
+  "type": "choice",
+  "question": "These are permitted maximum masses. Which is the lowest sufficient licence for this combination? Assume towing capacity is adequate.",
+  "scene": "Car 1600 kg Trailer 1900 kg",
+  "choices": [
+   "B",
+   "B with code 96",
+   "BE"
+  ],
+  "unit": "",
+  "answer": "B",
+  "explanation": "The permitted maximum masses add up to 3500 kg. Above 750 kg for the trailer, B allows a combined 3,500 kg and B with code 96 allows 4,250 kg.",
+  "source": "https://www.rijksoverheid.nl/themas/verkeer-en-vervoer/rijbewijs/vraag-en-antwoord/rijbewijs/met-welk-rijbewijs-mag-ik-een-motorvoertuig-met-aanhangwagen-besturen"
+ },
+ {
+  "id": 793,
+  "chapter": "Licence & load",
+  "type": "choice",
+  "question": "These are permitted maximum masses. Which is the lowest sufficient licence for this combination? Assume towing capacity is adequate.",
+  "scene": "Car 1600 kg Trailer 2000 kg",
+  "choices": [
+   "B",
+   "B with code 96",
+   "BE"
+  ],
+  "unit": "",
+  "answer": "B with code 96",
+  "explanation": "The permitted maximum masses add up to 3600 kg. Above 750 kg for the trailer, B allows a combined 3,500 kg and B with code 96 allows 4,250 kg.",
+  "source": "https://www.rijksoverheid.nl/themas/verkeer-en-vervoer/rijbewijs/vraag-en-antwoord/rijbewijs/met-welk-rijbewijs-mag-ik-een-motorvoertuig-met-aanhangwagen-besturen"
+ },
+ {
+  "id": 794,
+  "chapter": "Licence & load",
+  "type": "choice",
+  "question": "These are permitted maximum masses. Which is the lowest sufficient licence for this combination? Assume towing capacity is adequate.",
+  "scene": "Car 1600 kg Trailer 2650 kg",
+  "choices": [
+   "B",
+   "B with code 96",
+   "BE"
+  ],
+  "unit": "",
+  "answer": "B with code 96",
+  "explanation": "The permitted maximum masses add up to 4250 kg. Above 750 kg for the trailer, B allows a combined 3,500 kg and B with code 96 allows 4,250 kg.",
+  "source": "https://www.rijksoverheid.nl/themas/verkeer-en-vervoer/rijbewijs/vraag-en-antwoord/rijbewijs/met-welk-rijbewijs-mag-ik-een-motorvoertuig-met-aanhangwagen-besturen"
+ },
+ {
+  "id": 795,
+  "chapter": "Licence & load",
+  "type": "choice",
+  "question": "These are permitted maximum masses. Which is the lowest sufficient licence for this combination? Assume towing capacity is adequate.",
+  "scene": "Car 1600 kg Trailer 2750 kg",
+  "choices": [
+   "B",
+   "B with code 96",
+   "BE"
+  ],
+  "unit": "",
+  "answer": "BE",
+  "explanation": "The permitted maximum masses add up to 4350 kg. Above 750 kg for the trailer, B allows a combined 3,500 kg and B with code 96 allows 4,250 kg.",
+  "source": "https://www.rijksoverheid.nl/themas/verkeer-en-vervoer/rijbewijs/vraag-en-antwoord/rijbewijs/met-welk-rijbewijs-mag-ik-een-motorvoertuig-met-aanhangwagen-besturen"
+ },
+ {
+  "id": 796,
+  "chapter": "Licence & load",
+  "type": "choice",
+  "question": "These are permitted maximum masses. Which is the lowest sufficient licence for this combination? Assume towing capacity is adequate.",
+  "scene": "Car 1600 kg Trailer 1250 kg",
+  "choices": [
+   "B",
+   "B with code 96",
+   "BE"
+  ],
+  "unit": "",
+  "answer": "B",
+  "explanation": "The permitted maximum masses add up to 2850 kg. Above 750 kg for the trailer, B allows a combined 3,500 kg and B with code 96 allows 4,250 kg.",
+  "source": "https://www.rijksoverheid.nl/themas/verkeer-en-vervoer/rijbewijs/vraag-en-antwoord/rijbewijs/met-welk-rijbewijs-mag-ik-een-motorvoertuig-met-aanhangwagen-besturen"
+ },
+ {
+  "id": 797,
+  "chapter": "Licence & load",
+  "type": "choice",
+  "question": "These are permitted maximum masses. Does an ordinary B licence cover this combination? Assume adequate towing capacity.",
+  "scene": "Car 1850 kg Trailer 750 kg",
+  "choices": [
+   "Yes",
+   "No"
+  ],
+  "unit": "",
+  "answer": "Yes",
+  "explanation": "The permitted maximum masses add up to 2600 kg. A trailer of up to 750 kg is allowed with B even if the combination exceeds 3,500 kg.",
+  "source": "https://www.rijksoverheid.nl/themas/verkeer-en-vervoer/rijbewijs/vraag-en-antwoord/rijbewijs/met-welk-rijbewijs-mag-ik-een-motorvoertuig-met-aanhangwagen-besturen"
+ },
+ {
+  "id": 798,
+  "chapter": "Licence & load",
+  "type": "choice",
+  "question": "These are permitted maximum masses. Does an ordinary B licence cover this combination? Assume adequate towing capacity.",
+  "scene": "Car 1850 kg Trailer 1650 kg",
+  "choices": [
+   "Yes",
+   "No"
+  ],
+  "unit": "",
+  "answer": "Yes",
+  "explanation": "The permitted maximum masses add up to 3500 kg. Above 750 kg for the trailer, B allows a combined 3,500 kg and B with code 96 allows 4,250 kg.",
+  "source": "https://www.rijksoverheid.nl/themas/verkeer-en-vervoer/rijbewijs/vraag-en-antwoord/rijbewijs/met-welk-rijbewijs-mag-ik-een-motorvoertuig-met-aanhangwagen-besturen"
+ },
+ {
+  "id": 799,
+  "chapter": "Licence & load",
+  "type": "choice",
+  "question": "These are permitted maximum masses. Does an ordinary B licence cover this combination? Assume adequate towing capacity.",
+  "scene": "Car 1850 kg Trailer 1750 kg",
+  "choices": [
+   "Yes",
+   "No"
+  ],
+  "unit": "",
+  "answer": "No",
+  "explanation": "The permitted maximum masses add up to 3600 kg. Above 750 kg for the trailer, B allows a combined 3,500 kg and B with code 96 allows 4,250 kg.",
+  "source": "https://www.rijksoverheid.nl/themas/verkeer-en-vervoer/rijbewijs/vraag-en-antwoord/rijbewijs/met-welk-rijbewijs-mag-ik-een-motorvoertuig-met-aanhangwagen-besturen"
+ },
+ {
+  "id": 800,
+  "chapter": "Licence & load",
+  "type": "choice",
+  "question": "These are permitted maximum masses. Does an ordinary B licence cover this combination? Assume adequate towing capacity.",
+  "scene": "Car 1850 kg Trailer 2400 kg",
+  "choices": [
+   "Yes",
+   "No"
+  ],
+  "unit": "",
+  "answer": "No",
+  "explanation": "The permitted maximum masses add up to 4250 kg. Above 750 kg for the trailer, B allows a combined 3,500 kg and B with code 96 allows 4,250 kg.",
+  "source": "https://www.rijksoverheid.nl/themas/verkeer-en-vervoer/rijbewijs/vraag-en-antwoord/rijbewijs/met-welk-rijbewijs-mag-ik-een-motorvoertuig-met-aanhangwagen-besturen"
+ }
+]

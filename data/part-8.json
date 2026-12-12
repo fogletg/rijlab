@@ -1,0 +1,1280 @@
+[
+ {
+  "id": 561,
+  "chapter": "Priority",
+  "type": "choice",
+  "question": "Look at the triangular road markings. Who has priority?",
+  "scene": "A car from below going straight, B cyclist from the right going straight. Triangular yield markings on upper and lower approaches.",
+  "choices": [
+   "A · car",
+   "B · cyclist"
+  ],
+  "unit": "",
+  "answer": "B · cyclist",
+  "explanation": "Drivers facing shark teeth must give priority to drivers on the intersecting road. B · cyclist goes first.",
+  "source": "https://wetten.overheid.nl/BWBR0004825/"
+ },
+ {
+  "id": 562,
+  "chapter": "Priority",
+  "type": "choice",
+  "question": "Look at the triangular road markings. Must A (motorcyclist) give way to the other driver?",
+  "scene": "B cyclist from below going straight, A motorcyclist from the right going straight. Triangular yield markings on upper and lower approaches.",
+  "choices": [
+   "Yes",
+   "No"
+  ],
+  "unit": "",
+  "answer": "No",
+  "explanation": "Drivers facing shark teeth must give priority to drivers on the intersecting road. A · motorcyclist goes first.",
+  "source": "https://wetten.overheid.nl/BWBR0004825/"
+ },
+ {
+  "id": 563,
+  "chapter": "Priority",
+  "type": "order",
+  "question": "Look at the triangular road markings. Put the two road users in crossing order.",
+  "scene": "A motorcyclist from below going straight, B van from the right going straight. Triangular yield markings on upper and lower approaches.",
+  "choices": [
+   "A · motorcyclist",
+   "B · van"
+  ],
+  "unit": "",
+  "answer": [
+   "B · van",
+   "A · motorcyclist"
+  ],
+  "explanation": "Drivers facing shark teeth must give priority to drivers on the intersecting road. B · van goes first.",
+  "source": "https://wetten.overheid.nl/BWBR0004825/"
+ },
+ {
+  "id": 564,
+  "chapter": "Priority",
+  "type": "choice",
+  "question": "Look at the triangular road markings. Who has priority?",
+  "scene": "A van from below going straight, B lorry from the right going straight. Triangular yield markings on upper and lower approaches.",
+  "choices": [
+   "A · van",
+   "B · lorry"
+  ],
+  "unit": "",
+  "answer": "B · lorry",
+  "explanation": "Drivers facing shark teeth must give priority to drivers on the intersecting road. B · lorry goes first.",
+  "source": "https://wetten.overheid.nl/BWBR0004825/"
+ },
+ {
+  "id": 565,
+  "chapter": "Priority",
+  "type": "choice",
+  "question": "Look at the triangular road markings. Must B (lorry) give way to the other driver?",
+  "scene": "B lorry from below going straight, A bus from the right going straight. Triangular yield markings on upper and lower approaches.",
+  "choices": [
+   "Yes",
+   "No"
+  ],
+  "unit": "",
+  "answer": "Yes",
+  "explanation": "Drivers facing shark teeth must give priority to drivers on the intersecting road. A · bus goes first.",
+  "source": "https://wetten.overheid.nl/BWBR0004825/"
+ },
+ {
+  "id": 566,
+  "chapter": "Priority",
+  "type": "order",
+  "question": "Look at the triangular road markings. Put the two road users in crossing order.",
+  "scene": "A bus from below going straight, B car from the right going straight. Triangular yield markings on upper and lower approaches.",
+  "choices": [
+   "A · bus",
+   "B · car"
+  ],
+  "unit": "",
+  "answer": [
+   "B · car",
+   "A · bus"
+  ],
+  "explanation": "Drivers facing shark teeth must give priority to drivers on the intersecting road. B · car goes first.",
+  "source": "https://wetten.overheid.nl/BWBR0004825/"
+ },
+ {
+  "id": 567,
+  "chapter": "Priority",
+  "type": "choice",
+  "question": "Look at the triangular road markings. Who has priority?",
+  "scene": "A car from below going straight, B van from the right going straight. Triangular yield markings on upper and lower approaches.",
+  "choices": [
+   "A · car",
+   "B · van"
+  ],
+  "unit": "",
+  "answer": "B · van",
+  "explanation": "Drivers facing shark teeth must give priority to drivers on the intersecting road. B · van goes first.",
+  "source": "https://wetten.overheid.nl/BWBR0004825/"
+ },
+ {
+  "id": 568,
+  "chapter": "Priority",
+  "type": "choice",
+  "question": "Look at the triangular road markings. Must B (cyclist) give way to the other driver?",
+  "scene": "B cyclist from below going straight, A lorry from the right going straight. Triangular yield markings on upper and lower approaches.",
+  "choices": [
+   "Yes",
+   "No"
+  ],
+  "unit": "",
+  "answer": "Yes",
+  "explanation": "Drivers facing shark teeth must give priority to drivers on the intersecting road. A · lorry goes first.",
+  "source": "https://wetten.overheid.nl/BWBR0004825/"
+ },
+ {
+  "id": 569,
+  "chapter": "Priority",
+  "type": "order",
+  "question": "Look at the triangular road markings. Put the two road users in crossing order.",
+  "scene": "A motorcyclist from below going straight, B bus from the right going straight. Triangular yield markings on upper and lower approaches.",
+  "choices": [
+   "A · motorcyclist",
+   "B · bus"
+  ],
+  "unit": "",
+  "answer": [
+   "B · bus",
+   "A · motorcyclist"
+  ],
+  "explanation": "Drivers facing shark teeth must give priority to drivers on the intersecting road. B · bus goes first.",
+  "source": "https://wetten.overheid.nl/BWBR0004825/"
+ },
+ {
+  "id": 570,
+  "chapter": "Priority",
+  "type": "choice",
+  "question": "Look at the triangular road markings. Who has priority?",
+  "scene": "A van from below going straight, B car from the right going straight. Triangular yield markings on upper and lower approaches.",
+  "choices": [
+   "A · van",
+   "B · car"
+  ],
+  "unit": "",
+  "answer": "B · car",
+  "explanation": "Drivers facing shark teeth must give priority to drivers on the intersecting road. B · car goes first.",
+  "source": "https://wetten.overheid.nl/BWBR0004825/"
+ },
+ {
+  "id": 571,
+  "chapter": "Priority",
+  "type": "choice",
+  "question": "Look at the triangular road markings. Must A (cyclist) give way to the other driver?",
+  "scene": "B lorry from below going straight, A cyclist from the right going straight. Triangular yield markings on upper and lower approaches.",
+  "choices": [
+   "Yes",
+   "No"
+  ],
+  "unit": "",
+  "answer": "No",
+  "explanation": "Drivers facing shark teeth must give priority to drivers on the intersecting road. A · cyclist goes first.",
+  "source": "https://wetten.overheid.nl/BWBR0004825/"
+ },
+ {
+  "id": 572,
+  "chapter": "Priority",
+  "type": "order",
+  "question": "Look at the triangular road markings. Put the two road users in crossing order.",
+  "scene": "A bus from below going straight, B motorcyclist from the right going straight. Triangular yield markings on upper and lower approaches.",
+  "choices": [
+   "A · bus",
+   "B · motorcyclist"
+  ],
+  "unit": "",
+  "answer": [
+   "B · motorcyclist",
+   "A · bus"
+  ],
+  "explanation": "Drivers facing shark teeth must give priority to drivers on the intersecting road. B · motorcyclist goes first.",
+  "source": "https://wetten.overheid.nl/BWBR0004825/"
+ },
+ {
+  "id": 573,
+  "chapter": "Priority",
+  "type": "choice",
+  "question": "Look at the triangular road markings. Who has priority?",
+  "scene": "B car from below going straight, A cyclist from the left going straight. Triangular yield markings on upper and lower approaches.",
+  "choices": [
+   "A · cyclist",
+   "B · car"
+  ],
+  "unit": "",
+  "answer": "A · cyclist",
+  "explanation": "Drivers facing shark teeth must give priority to drivers on the intersecting road. A · cyclist goes first.",
+  "source": "https://wetten.overheid.nl/BWBR0004825/"
+ },
+ {
+  "id": 574,
+  "chapter": "Priority",
+  "type": "choice",
+  "question": "Look at the triangular road markings. Must B (motorcyclist) give way to the other driver?",
+  "scene": "A cyclist from below going straight, B motorcyclist from the left going straight. Triangular yield markings on upper and lower approaches.",
+  "choices": [
+   "Yes",
+   "No"
+  ],
+  "unit": "",
+  "answer": "No",
+  "explanation": "Drivers facing shark teeth must give priority to drivers on the intersecting road. B · motorcyclist goes first.",
+  "source": "https://wetten.overheid.nl/BWBR0004825/"
+ },
+ {
+  "id": 575,
+  "chapter": "Priority",
+  "type": "order",
+  "question": "Look at the triangular road markings. Put the two road users in crossing order.",
+  "scene": "B motorcyclist from below going straight, A van from the left going straight. Triangular yield markings on upper and lower approaches.",
+  "choices": [
+   "A · van",
+   "B · motorcyclist"
+  ],
+  "unit": "",
+  "answer": [
+   "A · van",
+   "B · motorcyclist"
+  ],
+  "explanation": "Drivers facing shark teeth must give priority to drivers on the intersecting road. A · van goes first.",
+  "source": "https://wetten.overheid.nl/BWBR0004825/"
+ },
+ {
+  "id": 576,
+  "chapter": "Priority",
+  "type": "choice",
+  "question": "Look at the triangular road markings. Who has priority?",
+  "scene": "B van from below going straight, A lorry from the left going straight. Triangular yield markings on upper and lower approaches.",
+  "choices": [
+   "A · lorry",
+   "B · van"
+  ],
+  "unit": "",
+  "answer": "A · lorry",
+  "explanation": "Drivers facing shark teeth must give priority to drivers on the intersecting road. A · lorry goes first.",
+  "source": "https://wetten.overheid.nl/BWBR0004825/"
+ },
+ {
+  "id": 577,
+  "chapter": "Priority",
+  "type": "choice",
+  "question": "Look at the triangular road markings. Must A (lorry) give way to the other driver?",
+  "scene": "A lorry from below going straight, B bus from the left going straight. Triangular yield markings on upper and lower approaches.",
+  "choices": [
+   "Yes",
+   "No"
+  ],
+  "unit": "",
+  "answer": "Yes",
+  "explanation": "Drivers facing shark teeth must give priority to drivers on the intersecting road. B · bus goes first.",
+  "source": "https://wetten.overheid.nl/BWBR0004825/"
+ },
+ {
+  "id": 578,
+  "chapter": "Priority",
+  "type": "order",
+  "question": "Look at the triangular road markings. Put the two road users in crossing order.",
+  "scene": "B bus from below going straight, A car from the left going straight. Triangular yield markings on upper and lower approaches.",
+  "choices": [
+   "A · car",
+   "B · bus"
+  ],
+  "unit": "",
+  "answer": [
+   "A · car",
+   "B · bus"
+  ],
+  "explanation": "Drivers facing shark teeth must give priority to drivers on the intersecting road. A · car goes first.",
+  "source": "https://wetten.overheid.nl/BWBR0004825/"
+ },
+ {
+  "id": 579,
+  "chapter": "Priority",
+  "type": "choice",
+  "question": "Look at the triangular road markings. Who has priority?",
+  "scene": "B car from below going straight, A van from the left going straight. Triangular yield markings on upper and lower approaches.",
+  "choices": [
+   "A · van",
+   "B · car"
+  ],
+  "unit": "",
+  "answer": "A · van",
+  "explanation": "Drivers facing shark teeth must give priority to drivers on the intersecting road. A · van goes first.",
+  "source": "https://wetten.overheid.nl/BWBR0004825/"
+ },
+ {
+  "id": 580,
+  "chapter": "Priority",
+  "type": "choice",
+  "question": "Look at the triangular road markings. Must A (cyclist) give way to the other driver?",
+  "scene": "A cyclist from below going straight, B lorry from the left going straight. Triangular yield markings on upper and lower approaches.",
+  "choices": [
+   "Yes",
+   "No"
+  ],
+  "unit": "",
+  "answer": "Yes",
+  "explanation": "Drivers facing shark teeth must give priority to drivers on the intersecting road. B · lorry goes first.",
+  "source": "https://wetten.overheid.nl/BWBR0004825/"
+ },
+ {
+  "id": 581,
+  "chapter": "Priority",
+  "type": "order",
+  "question": "Look at the triangular road markings. Put the two road users in crossing order.",
+  "scene": "B motorcyclist from below going straight, A bus from the left going straight. Triangular yield markings on upper and lower approaches.",
+  "choices": [
+   "A · bus",
+   "B · motorcyclist"
+  ],
+  "unit": "",
+  "answer": [
+   "A · bus",
+   "B · motorcyclist"
+  ],
+  "explanation": "Drivers facing shark teeth must give priority to drivers on the intersecting road. A · bus goes first.",
+  "source": "https://wetten.overheid.nl/BWBR0004825/"
+ },
+ {
+  "id": 582,
+  "chapter": "Priority",
+  "type": "choice",
+  "question": "Look at the triangular road markings. Who has priority?",
+  "scene": "B van from below going straight, A car from the left going straight. Triangular yield markings on upper and lower approaches.",
+  "choices": [
+   "A · car",
+   "B · van"
+  ],
+  "unit": "",
+  "answer": "A · car",
+  "explanation": "Drivers facing shark teeth must give priority to drivers on the intersecting road. A · car goes first.",
+  "source": "https://wetten.overheid.nl/BWBR0004825/"
+ },
+ {
+  "id": 583,
+  "chapter": "Priority",
+  "type": "choice",
+  "question": "Look at the triangular road markings. Must B (cyclist) give way to the other driver?",
+  "scene": "A lorry from below going straight, B cyclist from the left going straight. Triangular yield markings on upper and lower approaches.",
+  "choices": [
+   "Yes",
+   "No"
+  ],
+  "unit": "",
+  "answer": "No",
+  "explanation": "Drivers facing shark teeth must give priority to drivers on the intersecting road. B · cyclist goes first.",
+  "source": "https://wetten.overheid.nl/BWBR0004825/"
+ },
+ {
+  "id": 584,
+  "chapter": "Priority",
+  "type": "order",
+  "question": "Look at the triangular road markings. Put the two road users in crossing order.",
+  "scene": "B bus from below going straight, A motorcyclist from the left going straight. Triangular yield markings on upper and lower approaches.",
+  "choices": [
+   "A · motorcyclist",
+   "B · bus"
+  ],
+  "unit": "",
+  "answer": [
+   "A · motorcyclist",
+   "B · bus"
+  ],
+  "explanation": "Drivers facing shark teeth must give priority to drivers on the intersecting road. A · motorcyclist goes first.",
+  "source": "https://wetten.overheid.nl/BWBR0004825/"
+ },
+ {
+  "id": 585,
+  "chapter": "Priority",
+  "type": "choice",
+  "question": "Look at the triangular road markings. Who has priority?",
+  "scene": "A car from below going straight, B cyclist from the right going straight. Triangular yield markings on left and right approaches.",
+  "choices": [
+   "A · car",
+   "B · cyclist"
+  ],
+  "unit": "",
+  "answer": "A · car",
+  "explanation": "The triangles on the approach point towards the driver who must give way. A · car goes first.",
+  "source": "https://wetten.overheid.nl/BWBR0004825/"
+ },
+ {
+  "id": 586,
+  "chapter": "Priority",
+  "type": "choice",
+  "question": "Look at the triangular road markings. Must A (motorcyclist) give way to the other driver?",
+  "scene": "B cyclist from below going straight, A motorcyclist from the right going straight. Triangular yield markings on left and right approaches.",
+  "choices": [
+   "Yes",
+   "No"
+  ],
+  "unit": "",
+  "answer": "Yes",
+  "explanation": "The triangles on the approach point towards the driver who must give way. B · cyclist goes first.",
+  "source": "https://wetten.overheid.nl/BWBR0004825/"
+ },
+ {
+  "id": 587,
+  "chapter": "Priority",
+  "type": "order",
+  "question": "Look at the triangular road markings. Put the two road users in crossing order.",
+  "scene": "A motorcyclist from below going straight, B van from the right going straight. Triangular yield markings on left and right approaches.",
+  "choices": [
+   "A · motorcyclist",
+   "B · van"
+  ],
+  "unit": "",
+  "answer": [
+   "A · motorcyclist",
+   "B · van"
+  ],
+  "explanation": "The triangles on the approach point towards the driver who must give way. A · motorcyclist goes first.",
+  "source": "https://wetten.overheid.nl/BWBR0004825/"
+ },
+ {
+  "id": 588,
+  "chapter": "Priority",
+  "type": "choice",
+  "question": "Look at the triangular road markings. Who has priority?",
+  "scene": "A van from below going straight, B lorry from the right going straight. Triangular yield markings on left and right approaches.",
+  "choices": [
+   "A · van",
+   "B · lorry"
+  ],
+  "unit": "",
+  "answer": "A · van",
+  "explanation": "The triangles on the approach point towards the driver who must give way. A · van goes first.",
+  "source": "https://wetten.overheid.nl/BWBR0004825/"
+ },
+ {
+  "id": 589,
+  "chapter": "Priority",
+  "type": "choice",
+  "question": "Look at the triangular road markings. Must B (lorry) give way to the other driver?",
+  "scene": "B lorry from below going straight, A bus from the right going straight. Triangular yield markings on left and right approaches.",
+  "choices": [
+   "Yes",
+   "No"
+  ],
+  "unit": "",
+  "answer": "No",
+  "explanation": "The triangles on the approach point towards the driver who must give way. B · lorry goes first.",
+  "source": "https://wetten.overheid.nl/BWBR0004825/"
+ },
+ {
+  "id": 590,
+  "chapter": "Priority",
+  "type": "order",
+  "question": "Look at the triangular road markings. Put the two road users in crossing order.",
+  "scene": "A bus from below going straight, B car from the right going straight. Triangular yield markings on left and right approaches.",
+  "choices": [
+   "A · bus",
+   "B · car"
+  ],
+  "unit": "",
+  "answer": [
+   "A · bus",
+   "B · car"
+  ],
+  "explanation": "The triangles on the approach point towards the driver who must give way. A · bus goes first.",
+  "source": "https://wetten.overheid.nl/BWBR0004825/"
+ },
+ {
+  "id": 591,
+  "chapter": "Priority",
+  "type": "choice",
+  "question": "Look at the triangular road markings. Who has priority?",
+  "scene": "A car from below going straight, B van from the right going straight. Triangular yield markings on left and right approaches.",
+  "choices": [
+   "A · car",
+   "B · van"
+  ],
+  "unit": "",
+  "answer": "A · car",
+  "explanation": "The triangles on the approach point towards the driver who must give way. A · car goes first.",
+  "source": "https://wetten.overheid.nl/BWBR0004825/"
+ },
+ {
+  "id": 592,
+  "chapter": "Priority",
+  "type": "choice",
+  "question": "Look at the triangular road markings. Must B (cyclist) give way to the other driver?",
+  "scene": "B cyclist from below going straight, A lorry from the right going straight. Triangular yield markings on left and right approaches.",
+  "choices": [
+   "Yes",
+   "No"
+  ],
+  "unit": "",
+  "answer": "No",
+  "explanation": "The triangles on the approach point towards the driver who must give way. B · cyclist goes first.",
+  "source": "https://wetten.overheid.nl/BWBR0004825/"
+ },
+ {
+  "id": 593,
+  "chapter": "Priority",
+  "type": "order",
+  "question": "Look at the triangular road markings. Put the two road users in crossing order.",
+  "scene": "A motorcyclist from below going straight, B bus from the right going straight. Triangular yield markings on left and right approaches.",
+  "choices": [
+   "A · motorcyclist",
+   "B · bus"
+  ],
+  "unit": "",
+  "answer": [
+   "A · motorcyclist",
+   "B · bus"
+  ],
+  "explanation": "The triangles on the approach point towards the driver who must give way. A · motorcyclist goes first.",
+  "source": "https://wetten.overheid.nl/BWBR0004825/"
+ },
+ {
+  "id": 594,
+  "chapter": "Priority",
+  "type": "choice",
+  "question": "Look at the triangular road markings. Who has priority?",
+  "scene": "A van from below going straight, B car from the right going straight. Triangular yield markings on left and right approaches.",
+  "choices": [
+   "A · van",
+   "B · car"
+  ],
+  "unit": "",
+  "answer": "A · van",
+  "explanation": "The triangles on the approach point towards the driver who must give way. A · van goes first.",
+  "source": "https://wetten.overheid.nl/BWBR0004825/"
+ },
+ {
+  "id": 595,
+  "chapter": "Priority",
+  "type": "choice",
+  "question": "Look at the triangular road markings. Must A (cyclist) give way to the other driver?",
+  "scene": "B lorry from below going straight, A cyclist from the right going straight. Triangular yield markings on left and right approaches.",
+  "choices": [
+   "Yes",
+   "No"
+  ],
+  "unit": "",
+  "answer": "Yes",
+  "explanation": "The triangles on the approach point towards the driver who must give way. B · lorry goes first.",
+  "source": "https://wetten.overheid.nl/BWBR0004825/"
+ },
+ {
+  "id": 596,
+  "chapter": "Priority",
+  "type": "order",
+  "question": "Look at the triangular road markings. Put the two road users in crossing order.",
+  "scene": "A bus from below going straight, B motorcyclist from the right going straight. Triangular yield markings on left and right approaches.",
+  "choices": [
+   "A · bus",
+   "B · motorcyclist"
+  ],
+  "unit": "",
+  "answer": [
+   "A · bus",
+   "B · motorcyclist"
+  ],
+  "explanation": "The triangles on the approach point towards the driver who must give way. A · bus goes first.",
+  "source": "https://wetten.overheid.nl/BWBR0004825/"
+ },
+ {
+  "id": 597,
+  "chapter": "Priority",
+  "type": "choice",
+  "question": "Look at the triangular road markings. Who has priority?",
+  "scene": "B car from below going straight, A cyclist from the left going straight. Triangular yield markings on left and right approaches.",
+  "choices": [
+   "A · cyclist",
+   "B · car"
+  ],
+  "unit": "",
+  "answer": "B · car",
+  "explanation": "The triangles on the approach point towards the driver who must give way. B · car goes first.",
+  "source": "https://wetten.overheid.nl/BWBR0004825/"
+ },
+ {
+  "id": 598,
+  "chapter": "Priority",
+  "type": "choice",
+  "question": "Look at the triangular road markings. Must B (motorcyclist) give way to the other driver?",
+  "scene": "A cyclist from below going straight, B motorcyclist from the left going straight. Triangular yield markings on left and right approaches.",
+  "choices": [
+   "Yes",
+   "No"
+  ],
+  "unit": "",
+  "answer": "Yes",
+  "explanation": "The triangles on the approach point towards the driver who must give way. A · cyclist goes first.",
+  "source": "https://wetten.overheid.nl/BWBR0004825/"
+ },
+ {
+  "id": 599,
+  "chapter": "Priority",
+  "type": "order",
+  "question": "Look at the triangular road markings. Put the two road users in crossing order.",
+  "scene": "B motorcyclist from below going straight, A van from the left going straight. Triangular yield markings on left and right approaches.",
+  "choices": [
+   "A · van",
+   "B · motorcyclist"
+  ],
+  "unit": "",
+  "answer": [
+   "B · motorcyclist",
+   "A · van"
+  ],
+  "explanation": "The triangles on the approach point towards the driver who must give way. B · motorcyclist goes first.",
+  "source": "https://wetten.overheid.nl/BWBR0004825/"
+ },
+ {
+  "id": 600,
+  "chapter": "Priority",
+  "type": "choice",
+  "question": "Look at the triangular road markings. Who has priority?",
+  "scene": "B van from below going straight, A lorry from the left going straight. Triangular yield markings on left and right approaches.",
+  "choices": [
+   "A · lorry",
+   "B · van"
+  ],
+  "unit": "",
+  "answer": "B · van",
+  "explanation": "The triangles on the approach point towards the driver who must give way. B · van goes first.",
+  "source": "https://wetten.overheid.nl/BWBR0004825/"
+ },
+ {
+  "id": 601,
+  "chapter": "Priority",
+  "type": "choice",
+  "question": "Look at the triangular road markings. Must A (lorry) give way to the other driver?",
+  "scene": "A lorry from below going straight, B bus from the left going straight. Triangular yield markings on left and right approaches.",
+  "choices": [
+   "Yes",
+   "No"
+  ],
+  "unit": "",
+  "answer": "No",
+  "explanation": "The triangles on the approach point towards the driver who must give way. A · lorry goes first.",
+  "source": "https://wetten.overheid.nl/BWBR0004825/"
+ },
+ {
+  "id": 602,
+  "chapter": "Priority",
+  "type": "order",
+  "question": "Look at the triangular road markings. Put the two road users in crossing order.",
+  "scene": "B bus from below going straight, A car from the left going straight. Triangular yield markings on left and right approaches.",
+  "choices": [
+   "A · car",
+   "B · bus"
+  ],
+  "unit": "",
+  "answer": [
+   "B · bus",
+   "A · car"
+  ],
+  "explanation": "The triangles on the approach point towards the driver who must give way. B · bus goes first.",
+  "source": "https://wetten.overheid.nl/BWBR0004825/"
+ },
+ {
+  "id": 603,
+  "chapter": "Priority",
+  "type": "choice",
+  "question": "Look at the triangular road markings. Who has priority?",
+  "scene": "B car from below going straight, A van from the left going straight. Triangular yield markings on left and right approaches.",
+  "choices": [
+   "A · van",
+   "B · car"
+  ],
+  "unit": "",
+  "answer": "B · car",
+  "explanation": "The triangles on the approach point towards the driver who must give way. B · car goes first.",
+  "source": "https://wetten.overheid.nl/BWBR0004825/"
+ },
+ {
+  "id": 604,
+  "chapter": "Priority",
+  "type": "choice",
+  "question": "Look at the triangular road markings. Must A (cyclist) give way to the other driver?",
+  "scene": "A cyclist from below going straight, B lorry from the left going straight. Triangular yield markings on left and right approaches.",
+  "choices": [
+   "Yes",
+   "No"
+  ],
+  "unit": "",
+  "answer": "No",
+  "explanation": "The triangles on the approach point towards the driver who must give way. A · cyclist goes first.",
+  "source": "https://wetten.overheid.nl/BWBR0004825/"
+ },
+ {
+  "id": 605,
+  "chapter": "Priority",
+  "type": "order",
+  "question": "Look at the triangular road markings. Put the two road users in crossing order.",
+  "scene": "B motorcyclist from below going straight, A bus from the left going straight. Triangular yield markings on left and right approaches.",
+  "choices": [
+   "A · bus",
+   "B · motorcyclist"
+  ],
+  "unit": "",
+  "answer": [
+   "B · motorcyclist",
+   "A · bus"
+  ],
+  "explanation": "The triangles on the approach point towards the driver who must give way. B · motorcyclist goes first.",
+  "source": "https://wetten.overheid.nl/BWBR0004825/"
+ },
+ {
+  "id": 606,
+  "chapter": "Priority",
+  "type": "choice",
+  "question": "Look at the triangular road markings. Who has priority?",
+  "scene": "B van from below going straight, A car from the left going straight. Triangular yield markings on left and right approaches.",
+  "choices": [
+   "A · car",
+   "B · van"
+  ],
+  "unit": "",
+  "answer": "B · van",
+  "explanation": "The triangles on the approach point towards the driver who must give way. B · van goes first.",
+  "source": "https://wetten.overheid.nl/BWBR0004825/"
+ },
+ {
+  "id": 607,
+  "chapter": "Priority",
+  "type": "choice",
+  "question": "Look at the triangular road markings. Must B (cyclist) give way to the other driver?",
+  "scene": "A lorry from below going straight, B cyclist from the left going straight. Triangular yield markings on left and right approaches.",
+  "choices": [
+   "Yes",
+   "No"
+  ],
+  "unit": "",
+  "answer": "Yes",
+  "explanation": "The triangles on the approach point towards the driver who must give way. A · lorry goes first.",
+  "source": "https://wetten.overheid.nl/BWBR0004825/"
+ },
+ {
+  "id": 608,
+  "chapter": "Priority",
+  "type": "order",
+  "question": "Look at the triangular road markings. Put the two road users in crossing order.",
+  "scene": "B bus from below going straight, A motorcyclist from the left going straight. Triangular yield markings on left and right approaches.",
+  "choices": [
+   "A · motorcyclist",
+   "B · bus"
+  ],
+  "unit": "",
+  "answer": [
+   "B · bus",
+   "A · motorcyclist"
+  ],
+  "explanation": "The triangles on the approach point towards the driver who must give way. B · bus goes first.",
+  "source": "https://wetten.overheid.nl/BWBR0004825/"
+ },
+ {
+  "id": 609,
+  "chapter": "Priority",
+  "type": "choice",
+  "question": "The north–south road is unpaved. Who has priority?",
+  "scene": "A car from below going straight, B cyclist from the right going straight. Vertical road unpaved.",
+  "choices": [
+   "A · car",
+   "B · cyclist"
+  ],
+  "unit": "",
+  "answer": "B · cyclist",
+  "explanation": "Drivers on an unpaved road must give way to drivers on a paved road, even those coming from the left. B · cyclist goes first.",
+  "source": "https://wetten.overheid.nl/BWBR0004825/"
+ },
+ {
+  "id": 610,
+  "chapter": "Priority",
+  "type": "choice",
+  "question": "The north–south road is unpaved. Must A (motorcyclist) give way to the other driver?",
+  "scene": "B cyclist from below going straight, A motorcyclist from the right going straight. Vertical road unpaved.",
+  "choices": [
+   "Yes",
+   "No"
+  ],
+  "unit": "",
+  "answer": "No",
+  "explanation": "Drivers on an unpaved road must give way to drivers on a paved road, even those coming from the left. A · motorcyclist goes first.",
+  "source": "https://wetten.overheid.nl/BWBR0004825/"
+ },
+ {
+  "id": 611,
+  "chapter": "Priority",
+  "type": "order",
+  "question": "The north–south road is unpaved. Put the two road users in crossing order.",
+  "scene": "A motorcyclist from below going straight, B van from the right going straight. Vertical road unpaved.",
+  "choices": [
+   "A · motorcyclist",
+   "B · van"
+  ],
+  "unit": "",
+  "answer": [
+   "B · van",
+   "A · motorcyclist"
+  ],
+  "explanation": "Drivers on an unpaved road must give way to drivers on a paved road, even those coming from the left. B · van goes first.",
+  "source": "https://wetten.overheid.nl/BWBR0004825/"
+ },
+ {
+  "id": 612,
+  "chapter": "Priority",
+  "type": "choice",
+  "question": "The north–south road is unpaved. Who has priority?",
+  "scene": "A van from below going straight, B lorry from the right going straight. Vertical road unpaved.",
+  "choices": [
+   "A · van",
+   "B · lorry"
+  ],
+  "unit": "",
+  "answer": "B · lorry",
+  "explanation": "Drivers on an unpaved road must give way to drivers on a paved road, even those coming from the left. B · lorry goes first.",
+  "source": "https://wetten.overheid.nl/BWBR0004825/"
+ },
+ {
+  "id": 613,
+  "chapter": "Priority",
+  "type": "choice",
+  "question": "The north–south road is unpaved. Must B (lorry) give way to the other driver?",
+  "scene": "B lorry from below going straight, A bus from the right going straight. Vertical road unpaved.",
+  "choices": [
+   "Yes",
+   "No"
+  ],
+  "unit": "",
+  "answer": "Yes",
+  "explanation": "Drivers on an unpaved road must give way to drivers on a paved road, even those coming from the left. A · bus goes first.",
+  "source": "https://wetten.overheid.nl/BWBR0004825/"
+ },
+ {
+  "id": 614,
+  "chapter": "Priority",
+  "type": "order",
+  "question": "The north–south road is unpaved. Put the two road users in crossing order.",
+  "scene": "A bus from below going straight, B car from the right going straight. Vertical road unpaved.",
+  "choices": [
+   "A · bus",
+   "B · car"
+  ],
+  "unit": "",
+  "answer": [
+   "B · car",
+   "A · bus"
+  ],
+  "explanation": "Drivers on an unpaved road must give way to drivers on a paved road, even those coming from the left. B · car goes first.",
+  "source": "https://wetten.overheid.nl/BWBR0004825/"
+ },
+ {
+  "id": 615,
+  "chapter": "Priority",
+  "type": "choice",
+  "question": "The north–south road is unpaved. Who has priority?",
+  "scene": "A car from below going straight, B van from the right going straight. Vertical road unpaved.",
+  "choices": [
+   "A · car",
+   "B · van"
+  ],
+  "unit": "",
+  "answer": "B · van",
+  "explanation": "Drivers on an unpaved road must give way to drivers on a paved road, even those coming from the left. B · van goes first.",
+  "source": "https://wetten.overheid.nl/BWBR0004825/"
+ },
+ {
+  "id": 616,
+  "chapter": "Priority",
+  "type": "choice",
+  "question": "The north–south road is unpaved. Must B (cyclist) give way to the other driver?",
+  "scene": "B cyclist from below going straight, A lorry from the right going straight. Vertical road unpaved.",
+  "choices": [
+   "Yes",
+   "No"
+  ],
+  "unit": "",
+  "answer": "Yes",
+  "explanation": "Drivers on an unpaved road must give way to drivers on a paved road, even those coming from the left. A · lorry goes first.",
+  "source": "https://wetten.overheid.nl/BWBR0004825/"
+ },
+ {
+  "id": 617,
+  "chapter": "Priority",
+  "type": "order",
+  "question": "The north–south road is unpaved. Put the two road users in crossing order.",
+  "scene": "A motorcyclist from below going straight, B bus from the right going straight. Vertical road unpaved.",
+  "choices": [
+   "A · motorcyclist",
+   "B · bus"
+  ],
+  "unit": "",
+  "answer": [
+   "B · bus",
+   "A · motorcyclist"
+  ],
+  "explanation": "Drivers on an unpaved road must give way to drivers on a paved road, even those coming from the left. B · bus goes first.",
+  "source": "https://wetten.overheid.nl/BWBR0004825/"
+ },
+ {
+  "id": 618,
+  "chapter": "Priority",
+  "type": "choice",
+  "question": "The north–south road is unpaved. Who has priority?",
+  "scene": "A van from below going straight, B car from the right going straight. Vertical road unpaved.",
+  "choices": [
+   "A · van",
+   "B · car"
+  ],
+  "unit": "",
+  "answer": "B · car",
+  "explanation": "Drivers on an unpaved road must give way to drivers on a paved road, even those coming from the left. B · car goes first.",
+  "source": "https://wetten.overheid.nl/BWBR0004825/"
+ },
+ {
+  "id": 619,
+  "chapter": "Priority",
+  "type": "choice",
+  "question": "The north–south road is unpaved. Must A (cyclist) give way to the other driver?",
+  "scene": "B lorry from below going straight, A cyclist from the right going straight. Vertical road unpaved.",
+  "choices": [
+   "Yes",
+   "No"
+  ],
+  "unit": "",
+  "answer": "No",
+  "explanation": "Drivers on an unpaved road must give way to drivers on a paved road, even those coming from the left. A · cyclist goes first.",
+  "source": "https://wetten.overheid.nl/BWBR0004825/"
+ },
+ {
+  "id": 620,
+  "chapter": "Priority",
+  "type": "order",
+  "question": "The north–south road is unpaved. Put the two road users in crossing order.",
+  "scene": "A bus from below going straight, B motorcyclist from the right going straight. Vertical road unpaved.",
+  "choices": [
+   "A · bus",
+   "B · motorcyclist"
+  ],
+  "unit": "",
+  "answer": [
+   "B · motorcyclist",
+   "A · bus"
+  ],
+  "explanation": "Drivers on an unpaved road must give way to drivers on a paved road, even those coming from the left. B · motorcyclist goes first.",
+  "source": "https://wetten.overheid.nl/BWBR0004825/"
+ },
+ {
+  "id": 621,
+  "chapter": "Priority",
+  "type": "choice",
+  "question": "The north–south road is unpaved. Who has priority?",
+  "scene": "B car from below going straight, A cyclist from the left going straight. Vertical road unpaved.",
+  "choices": [
+   "A · cyclist",
+   "B · car"
+  ],
+  "unit": "",
+  "answer": "A · cyclist",
+  "explanation": "Drivers on an unpaved road must give way to drivers on a paved road, even those coming from the left. A · cyclist goes first.",
+  "source": "https://wetten.overheid.nl/BWBR0004825/"
+ },
+ {
+  "id": 622,
+  "chapter": "Priority",
+  "type": "choice",
+  "question": "The north–south road is unpaved. Must B (motorcyclist) give way to the other driver?",
+  "scene": "A cyclist from below going straight, B motorcyclist from the left going straight. Vertical road unpaved.",
+  "choices": [
+   "Yes",
+   "No"
+  ],
+  "unit": "",
+  "answer": "No",
+  "explanation": "Drivers on an unpaved road must give way to drivers on a paved road, even those coming from the left. B · motorcyclist goes first.",
+  "source": "https://wetten.overheid.nl/BWBR0004825/"
+ },
+ {
+  "id": 623,
+  "chapter": "Priority",
+  "type": "order",
+  "question": "The north–south road is unpaved. Put the two road users in crossing order.",
+  "scene": "B motorcyclist from below going straight, A van from the left going straight. Vertical road unpaved.",
+  "choices": [
+   "A · van",
+   "B · motorcyclist"
+  ],
+  "unit": "",
+  "answer": [
+   "A · van",
+   "B · motorcyclist"
+  ],
+  "explanation": "Drivers on an unpaved road must give way to drivers on a paved road, even those coming from the left. A · van goes first.",
+  "source": "https://wetten.overheid.nl/BWBR0004825/"
+ },
+ {
+  "id": 624,
+  "chapter": "Priority",
+  "type": "choice",
+  "question": "The north–south road is unpaved. Who has priority?",
+  "scene": "B van from below going straight, A lorry from the left going straight. Vertical road unpaved.",
+  "choices": [
+   "A · lorry",
+   "B · van"
+  ],
+  "unit": "",
+  "answer": "A · lorry",
+  "explanation": "Drivers on an unpaved road must give way to drivers on a paved road, even those coming from the left. A · lorry goes first.",
+  "source": "https://wetten.overheid.nl/BWBR0004825/"
+ },
+ {
+  "id": 625,
+  "chapter": "Priority",
+  "type": "choice",
+  "question": "The north–south road is unpaved. Must A (lorry) give way to the other driver?",
+  "scene": "A lorry from below going straight, B bus from the left going straight. Vertical road unpaved.",
+  "choices": [
+   "Yes",
+   "No"
+  ],
+  "unit": "",
+  "answer": "Yes",
+  "explanation": "Drivers on an unpaved road must give way to drivers on a paved road, even those coming from the left. B · bus goes first.",
+  "source": "https://wetten.overheid.nl/BWBR0004825/"
+ },
+ {
+  "id": 626,
+  "chapter": "Priority",
+  "type": "order",
+  "question": "The north–south road is unpaved. Put the two road users in crossing order.",
+  "scene": "B bus from below going straight, A car from the left going straight. Vertical road unpaved.",
+  "choices": [
+   "A · car",
+   "B · bus"
+  ],
+  "unit": "",
+  "answer": [
+   "A · car",
+   "B · bus"
+  ],
+  "explanation": "Drivers on an unpaved road must give way to drivers on a paved road, even those coming from the left. A · car goes first.",
+  "source": "https://wetten.overheid.nl/BWBR0004825/"
+ },
+ {
+  "id": 627,
+  "chapter": "Priority",
+  "type": "choice",
+  "question": "The north–south road is unpaved. Who has priority?",
+  "scene": "B car from below going straight, A van from the left going straight. Vertical road unpaved.",
+  "choices": [
+   "A · van",
+   "B · car"
+  ],
+  "unit": "",
+  "answer": "A · van",
+  "explanation": "Drivers on an unpaved road must give way to drivers on a paved road, even those coming from the left. A · van goes first.",
+  "source": "https://wetten.overheid.nl/BWBR0004825/"
+ },
+ {
+  "id": 628,
+  "chapter": "Priority",
+  "type": "choice",
+  "question": "The north–south road is unpaved. Must A (cyclist) give way to the other driver?",
+  "scene": "A cyclist from below going straight, B lorry from the left going straight. Vertical road unpaved.",
+  "choices": [
+   "Yes",
+   "No"
+  ],
+  "unit": "",
+  "answer": "Yes",
+  "explanation": "Drivers on an unpaved road must give way to drivers on a paved road, even those coming from the left. B · lorry goes first.",
+  "source": "https://wetten.overheid.nl/BWBR0004825/"
+ },
+ {
+  "id": 629,
+  "chapter": "Priority",
+  "type": "order",
+  "question": "The north–south road is unpaved. Put the two road users in crossing order.",
+  "scene": "B motorcyclist from below going straight, A bus from the left going straight. Vertical road unpaved.",
+  "choices": [
+   "A · bus",
+   "B · motorcyclist"
+  ],
+  "unit": "",
+  "answer": [
+   "A · bus",
+   "B · motorcyclist"
+  ],
+  "explanation": "Drivers on an unpaved road must give way to drivers on a paved road, even those coming from the left. A · bus goes first.",
+  "source": "https://wetten.overheid.nl/BWBR0004825/"
+ },
+ {
+  "id": 630,
+  "chapter": "Priority",
+  "type": "choice",
+  "question": "The north–south road is unpaved. Who has priority?",
+  "scene": "B van from below going straight, A car from the left going straight. Vertical road unpaved.",
+  "choices": [
+   "A · car",
+   "B · van"
+  ],
+  "unit": "",
+  "answer": "A · car",
+  "explanation": "Drivers on an unpaved road must give way to drivers on a paved road, even those coming from the left. A · car goes first.",
+  "source": "https://wetten.overheid.nl/BWBR0004825/"
+ },
+ {
+  "id": 631,
+  "chapter": "Priority",
+  "type": "choice",
+  "question": "The north–south road is unpaved. Must B (cyclist) give way to the other driver?",
+  "scene": "A lorry from below going straight, B cyclist from the left going straight. Vertical road unpaved.",
+  "choices": [
+   "Yes",
+   "No"
+  ],
+  "unit": "",
+  "answer": "No",
+  "explanation": "Drivers on an unpaved road must give way to drivers on a paved road, even those coming from the left. B · cyclist goes first.",
+  "source": "https://wetten.overheid.nl/BWBR0004825/"
+ },
+ {
+  "id": 632,
+  "chapter": "Priority",
+  "type": "order",
+  "question": "The north–south road is unpaved. Put the two road users in crossing order.",
+  "scene": "B bus from below going straight, A motorcyclist from the left going straight. Vertical road unpaved.",
+  "choices": [
+   "A · motorcyclist",
+   "B · bus"
+  ],
+  "unit": "",
+  "answer": [
+   "A · motorcyclist",
+   "B · bus"
+  ],
+  "explanation": "Drivers on an unpaved road must give way to drivers on a paved road, even those coming from the left. A · motorcyclist goes first.",
+  "source": "https://wetten.overheid.nl/BWBR0004825/"
+ },
+ {
+  "id": 633,
+  "chapter": "Priority",
+  "type": "choice",
+  "question": "The east–west road is unpaved. Who has priority?",
+  "scene": "A car from below going straight, B cyclist from the right going straight. Horizontal road unpaved.",
+  "choices": [
+   "A · car",
+   "B · cyclist"
+  ],
+  "unit": "",
+  "answer": "A · car",
+  "explanation": "Traffic on the unpaved road gives way to drivers on the paved road. A · car goes first.",
+  "source": "https://wetten.overheid.nl/BWBR0004825/"
+ },
+ {
+  "id": 634,
+  "chapter": "Priority",
+  "type": "choice",
+  "question": "The east–west road is unpaved. Must A (motorcyclist) give way to the other driver?",
+  "scene": "B cyclist from below going straight, A motorcyclist from the right going straight. Horizontal road unpaved.",
+  "choices": [
+   "Yes",
+   "No"
+  ],
+  "unit": "",
+  "answer": "Yes",
+  "explanation": "Traffic on the unpaved road gives way to drivers on the paved road. B · cyclist goes first.",
+  "source": "https://wetten.overheid.nl/BWBR0004825/"
+ },
+ {
+  "id": 635,
+  "chapter": "Priority",
+  "type": "order",
+  "question": "The east–west road is unpaved. Put the two road users in crossing order.",
+  "scene": "A motorcyclist from below going straight, B van from the right going straight. Horizontal road unpaved.",
+  "choices": [
+   "A · motorcyclist",
+   "B · van"
+  ],
+  "unit": "",
+  "answer": [
+   "A · motorcyclist",
+   "B · van"
+  ],
+  "explanation": "Traffic on the unpaved road gives way to drivers on the paved road. A · motorcyclist goes first.",
+  "source": "https://wetten.overheid.nl/BWBR0004825/"
+ },
+ {
+  "id": 636,
+  "chapter": "Priority",
+  "type": "choice",
+  "question": "The east–west road is unpaved. Who has priority?",
+  "scene": "A van from below going straight, B lorry from the right going straight. Horizontal road unpaved.",
+  "choices": [
+   "A · van",
+   "B · lorry"
+  ],
+  "unit": "",
+  "answer": "A · van",
+  "explanation": "Traffic on the unpaved road gives way to drivers on the paved road. A · van goes first.",
+  "source": "https://wetten.overheid.nl/BWBR0004825/"
+ },
+ {
+  "id": 637,
+  "chapter": "Priority",
+  "type": "choice",
+  "question": "The east–west road is unpaved. Must B (lorry) give way to the other driver?",
+  "scene": "B lorry from below going straight, A bus from the right going straight. Horizontal road unpaved.",
+  "choices": [
+   "Yes",
+   "No"
+  ],
+  "unit": "",
+  "answer": "No",
+  "explanation": "Traffic on the unpaved road gives way to drivers on the paved road. B · lorry goes first.",
+  "source": "https://wetten.overheid.nl/BWBR0004825/"
+ },
+ {
+  "id": 638,
+  "chapter": "Priority",
+  "type": "order",
+  "question": "The east–west road is unpaved. Put the two road users in crossing order.",
+  "scene": "A bus from below going straight, B car from the right going straight. Horizontal road unpaved.",
+  "choices": [
+   "A · bus",
+   "B · car"
+  ],
+  "unit": "",
+  "answer": [
+   "A · bus",
+   "B · car"
+  ],
+  "explanation": "Traffic on the unpaved road gives way to drivers on the paved road. A · bus goes first.",
+  "source": "https://wetten.overheid.nl/BWBR0004825/"
+ },
+ {
+  "id": 639,
+  "chapter": "Priority",
+  "type": "choice",
+  "question": "The east–west road is unpaved. Who has priority?",
+  "scene": "A car from below going straight, B van from the right going straight. Horizontal road unpaved.",
+  "choices": [
+   "A · car",
+   "B · van"
+  ],
+  "unit": "",
+  "answer": "A · car",
+  "explanation": "Traffic on the unpaved road gives way to drivers on the paved road. A · car goes first.",
+  "source": "https://wetten.overheid.nl/BWBR0004825/"
+ },
+ {
+  "id": 640,
+  "chapter": "Priority",
+  "type": "choice",
+  "question": "The east–west road is unpaved. Must B (cyclist) give way to the other driver?",
+  "scene": "B cyclist from below going straight, A lorry from the right going straight. Horizontal road unpaved.",
+  "choices": [
+   "Yes",
+   "No"
+  ],
+  "unit": "",
+  "answer": "No",
+  "explanation": "Traffic on the unpaved road gives way to drivers on the paved road. B · cyclist goes first.",
+  "source": "https://wetten.overheid.nl/BWBR0004825/"
+ }
+]

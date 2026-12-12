@@ -1,0 +1,1187 @@
+[
+ {
+  "id": 881,
+  "chapter": "Stopping & parking",
+  "type": "choice",
+  "question": "You are 14 m past a bus stop sign without any block markings. May you park here? Assume a safe location with no other restrictions.",
+  "scene": "Distance 14 m Position After",
+  "choices": [
+   "Yes",
+   "No"
+  ],
+  "unit": "",
+  "answer": "Yes",
+  "explanation": "The exclusion distance for this action is 12 metres on either side.",
+  "source": "https://wetten.overheid.nl/BWBR0004825/"
+ },
+ {
+  "id": 882,
+  "chapter": "Stopping & parking",
+  "type": "choice",
+  "question": "You are 17 m before a bus stop sign without any block markings. May you park here? Assume a safe location with no other restrictions.",
+  "scene": "Distance 17 m Position Before",
+  "choices": [
+   "Yes",
+   "No"
+  ],
+  "unit": "",
+  "answer": "Yes",
+  "explanation": "The exclusion distance for this action is 12 metres on either side.",
+  "source": "https://wetten.overheid.nl/BWBR0004825/"
+ },
+ {
+  "id": 883,
+  "chapter": "Stopping & parking",
+  "type": "choice",
+  "question": "You are 1 m before a zebra crossing. May you park here? Assume a safe location with no other restrictions.",
+  "scene": "Distance 1 m Position Before",
+  "choices": [
+   "Yes",
+   "No"
+  ],
+  "unit": "",
+  "answer": "No",
+  "explanation": "The exclusion distance for this action is 5 metres on either side.",
+  "source": "https://wetten.overheid.nl/BWBR0004825/"
+ },
+ {
+  "id": 884,
+  "chapter": "Stopping & parking",
+  "type": "choice",
+  "question": "You are 3 m before a zebra crossing. May you park here? Assume a safe location with no other restrictions.",
+  "scene": "Distance 3 m Position Before",
+  "choices": [
+   "Yes",
+   "No"
+  ],
+  "unit": "",
+  "answer": "No",
+  "explanation": "The exclusion distance for this action is 5 metres on either side.",
+  "source": "https://wetten.overheid.nl/BWBR0004825/"
+ },
+ {
+  "id": 885,
+  "chapter": "Stopping & parking",
+  "type": "choice",
+  "question": "You are 4 m past a zebra crossing. May you park here? Assume a safe location with no other restrictions.",
+  "scene": "Distance 4 m Position After",
+  "choices": [
+   "Yes",
+   "No"
+  ],
+  "unit": "",
+  "answer": "No",
+  "explanation": "The exclusion distance for this action is 5 metres on either side.",
+  "source": "https://wetten.overheid.nl/BWBR0004825/"
+ },
+ {
+  "id": 886,
+  "chapter": "Stopping & parking",
+  "type": "choice",
+  "question": "You are 6 m past a zebra crossing. May you park here? Assume a safe location with no other restrictions.",
+  "scene": "Distance 6 m Position After",
+  "choices": [
+   "Yes",
+   "No"
+  ],
+  "unit": "",
+  "answer": "Yes",
+  "explanation": "The exclusion distance for this action is 5 metres on either side.",
+  "source": "https://wetten.overheid.nl/BWBR0004825/"
+ },
+ {
+  "id": 887,
+  "chapter": "Stopping & parking",
+  "type": "choice",
+  "question": "You are 7 m before a zebra crossing. May you park here? Assume a safe location with no other restrictions.",
+  "scene": "Distance 7 m Position Before",
+  "choices": [
+   "Yes",
+   "No"
+  ],
+  "unit": "",
+  "answer": "Yes",
+  "explanation": "The exclusion distance for this action is 5 metres on either side.",
+  "source": "https://wetten.overheid.nl/BWBR0004825/"
+ },
+ {
+  "id": 888,
+  "chapter": "Stopping & parking",
+  "type": "choice",
+  "question": "You are 10 m past a zebra crossing. May you park here? Assume a safe location with no other restrictions.",
+  "scene": "Distance 10 m Position After",
+  "choices": [
+   "Yes",
+   "No"
+  ],
+  "unit": "",
+  "answer": "Yes",
+  "explanation": "The exclusion distance for this action is 5 metres on either side.",
+  "source": "https://wetten.overheid.nl/BWBR0004825/"
+ },
+ {
+  "id": 889,
+  "chapter": "Stopping & parking",
+  "type": "choice",
+  "question": "You are 8 m past a bus stop sign without any block markings. May you stop just long enough for a passenger to board immediately here? Assume a safe location with no other restrictions.",
+  "scene": "Distance 8 m Position After",
+  "choices": [
+   "Yes",
+   "No"
+  ],
+  "unit": "",
+  "answer": "Yes",
+  "explanation": "The bus-stop rule allows an immediate pick-up or drop-off. Do not wait there.",
+  "source": "https://wetten.overheid.nl/BWBR0004825/"
+ },
+ {
+  "id": 890,
+  "chapter": "Stopping & parking",
+  "type": "choice",
+  "question": "You are 10 m past a bus stop sign without any block markings. May you stop just long enough for a passenger to board immediately here? Assume a safe location with no other restrictions.",
+  "scene": "Distance 10 m Position After",
+  "choices": [
+   "Yes",
+   "No"
+  ],
+  "unit": "",
+  "answer": "Yes",
+  "explanation": "The bus-stop rule allows an immediate pick-up or drop-off. Do not wait there.",
+  "source": "https://wetten.overheid.nl/BWBR0004825/"
+ },
+ {
+  "id": 891,
+  "chapter": "Stopping & parking",
+  "type": "choice",
+  "question": "You are 11 m before a bus stop sign without any block markings. May you stop just long enough for a passenger to board immediately here? Assume a safe location with no other restrictions.",
+  "scene": "Distance 11 m Position Before",
+  "choices": [
+   "Yes",
+   "No"
+  ],
+  "unit": "",
+  "answer": "Yes",
+  "explanation": "The bus-stop rule allows an immediate pick-up or drop-off. Do not wait there.",
+  "source": "https://wetten.overheid.nl/BWBR0004825/"
+ },
+ {
+  "id": 892,
+  "chapter": "Stopping & parking",
+  "type": "choice",
+  "question": "You are 13 m before a bus stop sign without any block markings. May you stop just long enough for a passenger to board immediately here? Assume a safe location with no other restrictions.",
+  "scene": "Distance 13 m Position Before",
+  "choices": [
+   "Yes",
+   "No"
+  ],
+  "unit": "",
+  "answer": "Yes",
+  "explanation": "The bus-stop rule allows an immediate pick-up or drop-off. Do not wait there.",
+  "source": "https://wetten.overheid.nl/BWBR0004825/"
+ },
+ {
+  "id": 893,
+  "chapter": "Stopping & parking",
+  "type": "choice",
+  "question": "You are 14 m past a bus stop sign without any block markings. May you stop just long enough for a passenger to board immediately here? Assume a safe location with no other restrictions.",
+  "scene": "Distance 14 m Position After",
+  "choices": [
+   "Yes",
+   "No"
+  ],
+  "unit": "",
+  "answer": "Yes",
+  "explanation": "The bus-stop rule allows an immediate pick-up or drop-off. Do not wait there.",
+  "source": "https://wetten.overheid.nl/BWBR0004825/"
+ },
+ {
+  "id": 894,
+  "chapter": "Stopping & parking",
+  "type": "choice",
+  "question": "You are 17 m before a bus stop sign without any block markings. May you stop just long enough for a passenger to board immediately here? Assume a safe location with no other restrictions.",
+  "scene": "Distance 17 m Position Before",
+  "choices": [
+   "Yes",
+   "No"
+  ],
+  "unit": "",
+  "answer": "Yes",
+  "explanation": "The bus-stop rule allows an immediate pick-up or drop-off. Do not wait there.",
+  "source": "https://wetten.overheid.nl/BWBR0004825/"
+ },
+ {
+  "id": 895,
+  "chapter": "Stopping & parking",
+  "type": "choice",
+  "question": "In this active blue zone you park by a blue line. What arrival time may you display if you round up?",
+  "scene": "Arrival 08:01 Blue zone 1 h",
+  "choices": [
+   "08:30",
+   "08:00",
+   "09:00"
+  ],
+  "unit": "",
+  "answer": "08:30",
+  "explanation": "Arrival at 08:01 can be rounded up to 08:30. The 1 h period then ends at 09:30.",
+  "source": "https://wetten.overheid.nl/BWBR0004825/"
+ },
+ {
+  "id": 896,
+  "chapter": "Stopping & parking",
+  "type": "choice",
+  "question": "Your disc is rounded up to the next half hour. When does your parking time expire?",
+  "scene": "Arrival 08:17 Blue zone 2 h",
+  "choices": [
+   "10:30",
+   "10:00",
+   "11:00"
+  ],
+  "unit": "",
+  "answer": "10:30",
+  "explanation": "Arrival at 08:17 can be rounded up to 08:30. The 2 h period then ends at 10:30.",
+  "source": "https://wetten.overheid.nl/BWBR0004825/"
+ },
+ {
+  "id": 897,
+  "chapter": "Stopping & parking",
+  "type": "choice",
+  "question": "In this active blue zone you park by a blue line. What arrival time may you display if you round up?",
+  "scene": "Arrival 08:29 Blue zone 3 h",
+  "choices": [
+   "08:30",
+   "08:00",
+   "09:00"
+  ],
+  "unit": "",
+  "answer": "08:30",
+  "explanation": "Arrival at 08:29 can be rounded up to 08:30. The 3 h period then ends at 11:30.",
+  "source": "https://wetten.overheid.nl/BWBR0004825/"
+ },
+ {
+  "id": 898,
+  "chapter": "Stopping & parking",
+  "type": "choice",
+  "question": "Your disc is rounded up to the next half hour. When does your parking time expire?",
+  "scene": "Arrival 08:35 Blue zone 1 h",
+  "choices": [
+   "10:00",
+   "09:30",
+   "10:30"
+  ],
+  "unit": "",
+  "answer": "10:00",
+  "explanation": "Arrival at 08:35 can be rounded up to 09:00. The 1 h period then ends at 10:00.",
+  "source": "https://wetten.overheid.nl/BWBR0004825/"
+ },
+ {
+  "id": 899,
+  "chapter": "Stopping & parking",
+  "type": "choice",
+  "question": "In this active blue zone you park by a blue line. What arrival time may you display if you round up?",
+  "scene": "Arrival 08:59 Blue zone 2 h",
+  "choices": [
+   "09:00",
+   "08:30",
+   "09:30"
+  ],
+  "unit": "",
+  "answer": "09:00",
+  "explanation": "Arrival at 08:59 can be rounded up to 09:00. The 2 h period then ends at 11:00.",
+  "source": "https://wetten.overheid.nl/BWBR0004825/"
+ },
+ {
+  "id": 900,
+  "chapter": "Stopping & parking",
+  "type": "choice",
+  "question": "Your disc is rounded up to the next half hour. When does your parking time expire?",
+  "scene": "Arrival 09:12 Blue zone 3 h",
+  "choices": [
+   "12:30",
+   "12:00",
+   "13:00"
+  ],
+  "unit": "",
+  "answer": "12:30",
+  "explanation": "Arrival at 09:12 can be rounded up to 09:30. The 3 h period then ends at 12:30.",
+  "source": "https://wetten.overheid.nl/BWBR0004825/"
+ },
+ {
+  "id": 901,
+  "chapter": "Stopping & parking",
+  "type": "choice",
+  "question": "In this active blue zone you park by a blue line. What arrival time may you display if you round up?",
+  "scene": "Arrival 09:20 Blue zone 1 h",
+  "choices": [
+   "09:30",
+   "09:00",
+   "10:00"
+  ],
+  "unit": "",
+  "answer": "09:30",
+  "explanation": "Arrival at 09:20 can be rounded up to 09:30. The 1 h period then ends at 10:30.",
+  "source": "https://wetten.overheid.nl/BWBR0004825/"
+ },
+ {
+  "id": 902,
+  "chapter": "Stopping & parking",
+  "type": "choice",
+  "question": "Your disc is rounded up to the next half hour. When does your parking time expire?",
+  "scene": "Arrival 09:44 Blue zone 2 h",
+  "choices": [
+   "12:00",
+   "11:30",
+   "12:30"
+  ],
+  "unit": "",
+  "answer": "12:00",
+  "explanation": "Arrival at 09:44 can be rounded up to 10:00. The 2 h period then ends at 12:00.",
+  "source": "https://wetten.overheid.nl/BWBR0004825/"
+ },
+ {
+  "id": 903,
+  "chapter": "Stopping & parking",
+  "type": "choice",
+  "question": "In this active blue zone you park by a blue line. What arrival time may you display if you round up?",
+  "scene": "Arrival 10:02 Blue zone 3 h",
+  "choices": [
+   "10:30",
+   "10:00",
+   "11:00"
+  ],
+  "unit": "",
+  "answer": "10:30",
+  "explanation": "Arrival at 10:02 can be rounded up to 10:30. The 3 h period then ends at 13:30.",
+  "source": "https://wetten.overheid.nl/BWBR0004825/"
+ },
+ {
+  "id": 904,
+  "chapter": "Stopping & parking",
+  "type": "choice",
+  "question": "Your disc is rounded up to the next half hour. When does your parking time expire?",
+  "scene": "Arrival 10:29 Blue zone 1 h",
+  "choices": [
+   "11:30",
+   "11:00",
+   "12:00"
+  ],
+  "unit": "",
+  "answer": "11:30",
+  "explanation": "Arrival at 10:29 can be rounded up to 10:30. The 1 h period then ends at 11:30.",
+  "source": "https://wetten.overheid.nl/BWBR0004825/"
+ },
+ {
+  "id": 905,
+  "chapter": "Stopping & parking",
+  "type": "choice",
+  "question": "In this active blue zone you park by a blue line. What arrival time may you display if you round up?",
+  "scene": "Arrival 10:34 Blue zone 2 h",
+  "choices": [
+   "11:00",
+   "10:30",
+   "11:30"
+  ],
+  "unit": "",
+  "answer": "11:00",
+  "explanation": "Arrival at 10:34 can be rounded up to 11:00. The 2 h period then ends at 13:00.",
+  "source": "https://wetten.overheid.nl/BWBR0004825/"
+ },
+ {
+  "id": 906,
+  "chapter": "Stopping & parking",
+  "type": "choice",
+  "question": "Your disc is rounded up to the next half hour. When does your parking time expire?",
+  "scene": "Arrival 10:59 Blue zone 3 h",
+  "choices": [
+   "14:00",
+   "13:30",
+   "14:30"
+  ],
+  "unit": "",
+  "answer": "14:00",
+  "explanation": "Arrival at 10:59 can be rounded up to 11:00. The 3 h period then ends at 14:00.",
+  "source": "https://wetten.overheid.nl/BWBR0004825/"
+ },
+ {
+  "id": 907,
+  "chapter": "Stopping & parking",
+  "type": "choice",
+  "question": "In this active blue zone you park by a blue line. What arrival time may you display if you round up?",
+  "scene": "Arrival 11:18 Blue zone 1 h",
+  "choices": [
+   "11:30",
+   "11:00",
+   "12:00"
+  ],
+  "unit": "",
+  "answer": "11:30",
+  "explanation": "Arrival at 11:18 can be rounded up to 11:30. The 1 h period then ends at 12:30.",
+  "source": "https://wetten.overheid.nl/BWBR0004825/"
+ },
+ {
+  "id": 908,
+  "chapter": "Stopping & parking",
+  "type": "choice",
+  "question": "Your disc is rounded up to the next half hour. When does your parking time expire?",
+  "scene": "Arrival 11:43 Blue zone 2 h",
+  "choices": [
+   "14:00",
+   "13:30",
+   "14:30"
+  ],
+  "unit": "",
+  "answer": "14:00",
+  "explanation": "Arrival at 11:43 can be rounded up to 12:00. The 2 h period then ends at 14:00.",
+  "source": "https://wetten.overheid.nl/BWBR0004825/"
+ },
+ {
+  "id": 909,
+  "chapter": "Stopping & parking",
+  "type": "choice",
+  "question": "In this active blue zone you park by a blue line. What arrival time may you display if you round up?",
+  "scene": "Arrival 12:08 Blue zone 3 h",
+  "choices": [
+   "12:30",
+   "12:00",
+   "13:00"
+  ],
+  "unit": "",
+  "answer": "12:30",
+  "explanation": "Arrival at 12:08 can be rounded up to 12:30. The 3 h period then ends at 15:30.",
+  "source": "https://wetten.overheid.nl/BWBR0004825/"
+ },
+ {
+  "id": 910,
+  "chapter": "Stopping & parking",
+  "type": "choice",
+  "question": "Your disc is rounded up to the next half hour. When does your parking time expire?",
+  "scene": "Arrival 12:26 Blue zone 1 h",
+  "choices": [
+   "13:30",
+   "13:00",
+   "14:00"
+  ],
+  "unit": "",
+  "answer": "13:30",
+  "explanation": "Arrival at 12:26 can be rounded up to 12:30. The 1 h period then ends at 13:30.",
+  "source": "https://wetten.overheid.nl/BWBR0004825/"
+ },
+ {
+  "id": 911,
+  "chapter": "Stopping & parking",
+  "type": "choice",
+  "question": "In this active blue zone you park by a blue line. What arrival time may you display if you round up?",
+  "scene": "Arrival 12:41 Blue zone 2 h",
+  "choices": [
+   "13:00",
+   "12:30",
+   "13:30"
+  ],
+  "unit": "",
+  "answer": "13:00",
+  "explanation": "Arrival at 12:41 can be rounded up to 13:00. The 2 h period then ends at 15:00.",
+  "source": "https://wetten.overheid.nl/BWBR0004825/"
+ },
+ {
+  "id": 912,
+  "chapter": "Stopping & parking",
+  "type": "choice",
+  "question": "Your disc is rounded up to the next half hour. When does your parking time expire?",
+  "scene": "Arrival 13:06 Blue zone 3 h",
+  "choices": [
+   "16:30",
+   "16:00",
+   "17:00"
+  ],
+  "unit": "",
+  "answer": "16:30",
+  "explanation": "Arrival at 13:06 can be rounded up to 13:30. The 3 h period then ends at 16:30.",
+  "source": "https://wetten.overheid.nl/BWBR0004825/"
+ },
+ {
+  "id": 913,
+  "chapter": "Stopping & parking",
+  "type": "choice",
+  "question": "In this active blue zone you park by a blue line. What arrival time may you display if you round up?",
+  "scene": "Arrival 13:21 Blue zone 1 h",
+  "choices": [
+   "13:30",
+   "13:00",
+   "14:00"
+  ],
+  "unit": "",
+  "answer": "13:30",
+  "explanation": "Arrival at 13:21 can be rounded up to 13:30. The 1 h period then ends at 14:30.",
+  "source": "https://wetten.overheid.nl/BWBR0004825/"
+ },
+ {
+  "id": 914,
+  "chapter": "Stopping & parking",
+  "type": "choice",
+  "question": "Your disc is rounded up to the next half hour. When does your parking time expire?",
+  "scene": "Arrival 13:52 Blue zone 2 h",
+  "choices": [
+   "16:00",
+   "15:30",
+   "16:30"
+  ],
+  "unit": "",
+  "answer": "16:00",
+  "explanation": "Arrival at 13:52 can be rounded up to 14:00. The 2 h period then ends at 16:00.",
+  "source": "https://wetten.overheid.nl/BWBR0004825/"
+ },
+ {
+  "id": 915,
+  "chapter": "Stopping & parking",
+  "type": "choice",
+  "question": "In this active blue zone you park by a blue line. What arrival time may you display if you round up?",
+  "scene": "Arrival 14:03 Blue zone 3 h",
+  "choices": [
+   "14:30",
+   "14:00",
+   "15:00"
+  ],
+  "unit": "",
+  "answer": "14:30",
+  "explanation": "Arrival at 14:03 can be rounded up to 14:30. The 3 h period then ends at 17:30.",
+  "source": "https://wetten.overheid.nl/BWBR0004825/"
+ },
+ {
+  "id": 916,
+  "chapter": "Stopping & parking",
+  "type": "choice",
+  "question": "Your disc is rounded up to the next half hour. When does your parking time expire?",
+  "scene": "Arrival 14:21 Blue zone 1 h",
+  "choices": [
+   "15:30",
+   "15:00",
+   "16:00"
+  ],
+  "unit": "",
+  "answer": "15:30",
+  "explanation": "Arrival at 14:21 can be rounded up to 14:30. The 1 h period then ends at 15:30.",
+  "source": "https://wetten.overheid.nl/BWBR0004825/"
+ },
+ {
+  "id": 917,
+  "chapter": "Stopping & parking",
+  "type": "choice",
+  "question": "In this active blue zone you park by a blue line. What arrival time may you display if you round up?",
+  "scene": "Arrival 14:47 Blue zone 2 h",
+  "choices": [
+   "15:00",
+   "14:30",
+   "15:30"
+  ],
+  "unit": "",
+  "answer": "15:00",
+  "explanation": "Arrival at 14:47 can be rounded up to 15:00. The 2 h period then ends at 17:00.",
+  "source": "https://wetten.overheid.nl/BWBR0004825/"
+ },
+ {
+  "id": 918,
+  "chapter": "Stopping & parking",
+  "type": "choice",
+  "question": "Your disc is rounded up to the next half hour. When does your parking time expire?",
+  "scene": "Arrival 15:12 Blue zone 3 h",
+  "choices": [
+   "18:30",
+   "18:00",
+   "19:00"
+  ],
+  "unit": "",
+  "answer": "18:30",
+  "explanation": "Arrival at 15:12 can be rounded up to 15:30. The 3 h period then ends at 18:30.",
+  "source": "https://wetten.overheid.nl/BWBR0004825/"
+ },
+ {
+  "id": 919,
+  "chapter": "Lights & signals",
+  "type": "choice",
+  "question": "May you use your rear fog light in these conditions?",
+  "scene": "Weather Fog Visibility 20 m",
+  "choices": [
+   "Yes",
+   "No"
+  ],
+  "unit": "",
+  "answer": "Yes",
+  "explanation": "Rear fog lights are permitted only in fog or snowfall with visibility below 50 metres. Rain alone never qualifies.",
+  "source": "https://www.rijksoverheid.nl/themas/verkeer-en-vervoer/verkeersveiligheid/vraag-en-antwoord/verkeersveiligheid/wanneer-moet-ik-mijn-autoverlichting-gebruiken"
+ },
+ {
+  "id": 920,
+  "chapter": "Lights & signals",
+  "type": "choice",
+  "question": "May you use your rear fog light in these conditions?",
+  "scene": "Weather Fog Visibility 35 m",
+  "choices": [
+   "Yes",
+   "No"
+  ],
+  "unit": "",
+  "answer": "Yes",
+  "explanation": "Rear fog lights are permitted only in fog or snowfall with visibility below 50 metres. Rain alone never qualifies.",
+  "source": "https://www.rijksoverheid.nl/themas/verkeer-en-vervoer/verkeersveiligheid/vraag-en-antwoord/verkeersveiligheid/wanneer-moet-ik-mijn-autoverlichting-gebruiken"
+ },
+ {
+  "id": 921,
+  "chapter": "Lights & signals",
+  "type": "choice",
+  "question": "May you use your rear fog light in these conditions?",
+  "scene": "Weather Fog Visibility 45 m",
+  "choices": [
+   "Yes",
+   "No"
+  ],
+  "unit": "",
+  "answer": "Yes",
+  "explanation": "Rear fog lights are permitted only in fog or snowfall with visibility below 50 metres. Rain alone never qualifies.",
+  "source": "https://www.rijksoverheid.nl/themas/verkeer-en-vervoer/verkeersveiligheid/vraag-en-antwoord/verkeersveiligheid/wanneer-moet-ik-mijn-autoverlichting-gebruiken"
+ },
+ {
+  "id": 922,
+  "chapter": "Lights & signals",
+  "type": "choice",
+  "question": "May you use your rear fog light in these conditions?",
+  "scene": "Weather Fog Visibility 49 m",
+  "choices": [
+   "Yes",
+   "No"
+  ],
+  "unit": "",
+  "answer": "Yes",
+  "explanation": "Rear fog lights are permitted only in fog or snowfall with visibility below 50 metres. Rain alone never qualifies.",
+  "source": "https://www.rijksoverheid.nl/themas/verkeer-en-vervoer/verkeersveiligheid/vraag-en-antwoord/verkeersveiligheid/wanneer-moet-ik-mijn-autoverlichting-gebruiken"
+ },
+ {
+  "id": 923,
+  "chapter": "Lights & signals",
+  "type": "choice",
+  "question": "May you use your rear fog light in these conditions?",
+  "scene": "Weather Fog Visibility 50 m",
+  "choices": [
+   "Yes",
+   "No"
+  ],
+  "unit": "",
+  "answer": "No",
+  "explanation": "Rear fog lights are permitted only in fog or snowfall with visibility below 50 metres. Rain alone never qualifies.",
+  "source": "https://www.rijksoverheid.nl/themas/verkeer-en-vervoer/verkeersveiligheid/vraag-en-antwoord/verkeersveiligheid/wanneer-moet-ik-mijn-autoverlichting-gebruiken"
+ },
+ {
+  "id": 924,
+  "chapter": "Lights & signals",
+  "type": "choice",
+  "question": "May you use your rear fog light in these conditions?",
+  "scene": "Weather Fog Visibility 55 m",
+  "choices": [
+   "Yes",
+   "No"
+  ],
+  "unit": "",
+  "answer": "No",
+  "explanation": "Rear fog lights are permitted only in fog or snowfall with visibility below 50 metres. Rain alone never qualifies.",
+  "source": "https://www.rijksoverheid.nl/themas/verkeer-en-vervoer/verkeersveiligheid/vraag-en-antwoord/verkeersveiligheid/wanneer-moet-ik-mijn-autoverlichting-gebruiken"
+ },
+ {
+  "id": 925,
+  "chapter": "Lights & signals",
+  "type": "choice",
+  "question": "May you use your rear fog light in these conditions?",
+  "scene": "Weather Fog Visibility 80 m",
+  "choices": [
+   "Yes",
+   "No"
+  ],
+  "unit": "",
+  "answer": "No",
+  "explanation": "Rear fog lights are permitted only in fog or snowfall with visibility below 50 metres. Rain alone never qualifies.",
+  "source": "https://www.rijksoverheid.nl/themas/verkeer-en-vervoer/verkeersveiligheid/vraag-en-antwoord/verkeersveiligheid/wanneer-moet-ik-mijn-autoverlichting-gebruiken"
+ },
+ {
+  "id": 926,
+  "chapter": "Lights & signals",
+  "type": "choice",
+  "question": "May you use your rear fog light in these conditions?",
+  "scene": "Weather Snowfall Visibility 20 m",
+  "choices": [
+   "Yes",
+   "No"
+  ],
+  "unit": "",
+  "answer": "Yes",
+  "explanation": "Rear fog lights are permitted only in fog or snowfall with visibility below 50 metres. Rain alone never qualifies.",
+  "source": "https://www.rijksoverheid.nl/themas/verkeer-en-vervoer/verkeersveiligheid/vraag-en-antwoord/verkeersveiligheid/wanneer-moet-ik-mijn-autoverlichting-gebruiken"
+ },
+ {
+  "id": 927,
+  "chapter": "Lights & signals",
+  "type": "choice",
+  "question": "May you use your rear fog light in these conditions?",
+  "scene": "Weather Snowfall Visibility 35 m",
+  "choices": [
+   "Yes",
+   "No"
+  ],
+  "unit": "",
+  "answer": "Yes",
+  "explanation": "Rear fog lights are permitted only in fog or snowfall with visibility below 50 metres. Rain alone never qualifies.",
+  "source": "https://www.rijksoverheid.nl/themas/verkeer-en-vervoer/verkeersveiligheid/vraag-en-antwoord/verkeersveiligheid/wanneer-moet-ik-mijn-autoverlichting-gebruiken"
+ },
+ {
+  "id": 928,
+  "chapter": "Lights & signals",
+  "type": "choice",
+  "question": "May you use your rear fog light in these conditions?",
+  "scene": "Weather Snowfall Visibility 45 m",
+  "choices": [
+   "Yes",
+   "No"
+  ],
+  "unit": "",
+  "answer": "Yes",
+  "explanation": "Rear fog lights are permitted only in fog or snowfall with visibility below 50 metres. Rain alone never qualifies.",
+  "source": "https://www.rijksoverheid.nl/themas/verkeer-en-vervoer/verkeersveiligheid/vraag-en-antwoord/verkeersveiligheid/wanneer-moet-ik-mijn-autoverlichting-gebruiken"
+ },
+ {
+  "id": 929,
+  "chapter": "Lights & signals",
+  "type": "choice",
+  "question": "May you use your rear fog light in these conditions?",
+  "scene": "Weather Snowfall Visibility 49 m",
+  "choices": [
+   "Yes",
+   "No"
+  ],
+  "unit": "",
+  "answer": "Yes",
+  "explanation": "Rear fog lights are permitted only in fog or snowfall with visibility below 50 metres. Rain alone never qualifies.",
+  "source": "https://www.rijksoverheid.nl/themas/verkeer-en-vervoer/verkeersveiligheid/vraag-en-antwoord/verkeersveiligheid/wanneer-moet-ik-mijn-autoverlichting-gebruiken"
+ },
+ {
+  "id": 930,
+  "chapter": "Lights & signals",
+  "type": "choice",
+  "question": "May you use your rear fog light in these conditions?",
+  "scene": "Weather Snowfall Visibility 50 m",
+  "choices": [
+   "Yes",
+   "No"
+  ],
+  "unit": "",
+  "answer": "No",
+  "explanation": "Rear fog lights are permitted only in fog or snowfall with visibility below 50 metres. Rain alone never qualifies.",
+  "source": "https://www.rijksoverheid.nl/themas/verkeer-en-vervoer/verkeersveiligheid/vraag-en-antwoord/verkeersveiligheid/wanneer-moet-ik-mijn-autoverlichting-gebruiken"
+ },
+ {
+  "id": 931,
+  "chapter": "Lights & signals",
+  "type": "choice",
+  "question": "May you use your rear fog light in these conditions?",
+  "scene": "Weather Snowfall Visibility 55 m",
+  "choices": [
+   "Yes",
+   "No"
+  ],
+  "unit": "",
+  "answer": "No",
+  "explanation": "Rear fog lights are permitted only in fog or snowfall with visibility below 50 metres. Rain alone never qualifies.",
+  "source": "https://www.rijksoverheid.nl/themas/verkeer-en-vervoer/verkeersveiligheid/vraag-en-antwoord/verkeersveiligheid/wanneer-moet-ik-mijn-autoverlichting-gebruiken"
+ },
+ {
+  "id": 932,
+  "chapter": "Lights & signals",
+  "type": "choice",
+  "question": "May you use your rear fog light in these conditions?",
+  "scene": "Weather Snowfall Visibility 80 m",
+  "choices": [
+   "Yes",
+   "No"
+  ],
+  "unit": "",
+  "answer": "No",
+  "explanation": "Rear fog lights are permitted only in fog or snowfall with visibility below 50 metres. Rain alone never qualifies.",
+  "source": "https://www.rijksoverheid.nl/themas/verkeer-en-vervoer/verkeersveiligheid/vraag-en-antwoord/verkeersveiligheid/wanneer-moet-ik-mijn-autoverlichting-gebruiken"
+ },
+ {
+  "id": 933,
+  "chapter": "Lights & signals",
+  "type": "choice",
+  "question": "May you use your rear fog light in these conditions?",
+  "scene": "Weather Heavy rain Visibility 20 m",
+  "choices": [
+   "Yes",
+   "No"
+  ],
+  "unit": "",
+  "answer": "No",
+  "explanation": "Rear fog lights are permitted only in fog or snowfall with visibility below 50 metres. Rain alone never qualifies.",
+  "source": "https://www.rijksoverheid.nl/themas/verkeer-en-vervoer/verkeersveiligheid/vraag-en-antwoord/verkeersveiligheid/wanneer-moet-ik-mijn-autoverlichting-gebruiken"
+ },
+ {
+  "id": 934,
+  "chapter": "Lights & signals",
+  "type": "choice",
+  "question": "May you use your rear fog light in these conditions?",
+  "scene": "Weather Heavy rain Visibility 35 m",
+  "choices": [
+   "Yes",
+   "No"
+  ],
+  "unit": "",
+  "answer": "No",
+  "explanation": "Rear fog lights are permitted only in fog or snowfall with visibility below 50 metres. Rain alone never qualifies.",
+  "source": "https://www.rijksoverheid.nl/themas/verkeer-en-vervoer/verkeersveiligheid/vraag-en-antwoord/verkeersveiligheid/wanneer-moet-ik-mijn-autoverlichting-gebruiken"
+ },
+ {
+  "id": 935,
+  "chapter": "Lights & signals",
+  "type": "choice",
+  "question": "May you use your rear fog light in these conditions?",
+  "scene": "Weather Heavy rain Visibility 45 m",
+  "choices": [
+   "Yes",
+   "No"
+  ],
+  "unit": "",
+  "answer": "No",
+  "explanation": "Rear fog lights are permitted only in fog or snowfall with visibility below 50 metres. Rain alone never qualifies.",
+  "source": "https://www.rijksoverheid.nl/themas/verkeer-en-vervoer/verkeersveiligheid/vraag-en-antwoord/verkeersveiligheid/wanneer-moet-ik-mijn-autoverlichting-gebruiken"
+ },
+ {
+  "id": 936,
+  "chapter": "Lights & signals",
+  "type": "choice",
+  "question": "May you use your rear fog light in these conditions?",
+  "scene": "Weather Heavy rain Visibility 49 m",
+  "choices": [
+   "Yes",
+   "No"
+  ],
+  "unit": "",
+  "answer": "No",
+  "explanation": "Rear fog lights are permitted only in fog or snowfall with visibility below 50 metres. Rain alone never qualifies.",
+  "source": "https://www.rijksoverheid.nl/themas/verkeer-en-vervoer/verkeersveiligheid/vraag-en-antwoord/verkeersveiligheid/wanneer-moet-ik-mijn-autoverlichting-gebruiken"
+ },
+ {
+  "id": 937,
+  "chapter": "Lights & signals",
+  "type": "choice",
+  "question": "May you use your rear fog light in these conditions?",
+  "scene": "Weather Heavy rain Visibility 50 m",
+  "choices": [
+   "Yes",
+   "No"
+  ],
+  "unit": "",
+  "answer": "No",
+  "explanation": "Rear fog lights are permitted only in fog or snowfall with visibility below 50 metres. Rain alone never qualifies.",
+  "source": "https://www.rijksoverheid.nl/themas/verkeer-en-vervoer/verkeersveiligheid/vraag-en-antwoord/verkeersveiligheid/wanneer-moet-ik-mijn-autoverlichting-gebruiken"
+ },
+ {
+  "id": 938,
+  "chapter": "Lights & signals",
+  "type": "choice",
+  "question": "May you use your rear fog light in these conditions?",
+  "scene": "Weather Heavy rain Visibility 55 m",
+  "choices": [
+   "Yes",
+   "No"
+  ],
+  "unit": "",
+  "answer": "No",
+  "explanation": "Rear fog lights are permitted only in fog or snowfall with visibility below 50 metres. Rain alone never qualifies.",
+  "source": "https://www.rijksoverheid.nl/themas/verkeer-en-vervoer/verkeersveiligheid/vraag-en-antwoord/verkeersveiligheid/wanneer-moet-ik-mijn-autoverlichting-gebruiken"
+ },
+ {
+  "id": 939,
+  "chapter": "Lights & signals",
+  "type": "choice",
+  "question": "May you use your rear fog light in these conditions?",
+  "scene": "Weather Heavy rain Visibility 80 m",
+  "choices": [
+   "Yes",
+   "No"
+  ],
+  "unit": "",
+  "answer": "No",
+  "explanation": "Rear fog lights are permitted only in fog or snowfall with visibility below 50 metres. Rain alone never qualifies.",
+  "source": "https://www.rijksoverheid.nl/themas/verkeer-en-vervoer/verkeersveiligheid/vraag-en-antwoord/verkeersveiligheid/wanneer-moet-ik-mijn-autoverlichting-gebruiken"
+ },
+ {
+  "id": 940,
+  "chapter": "Safe distance",
+  "type": "number",
+  "question": "At a constant speed, how far do you travel during this reaction time? Round to the nearest metre.",
+  "scene": "Speed 30 km/h Reaction 1 s",
+  "choices": [],
+  "unit": "m",
+  "answer": "8",
+  "explanation": "30 ÷ 3.6 × 1 ≈ 8 metres. This is distance travelled, excluding any braking calculation.",
+  "source": "https://www.anwb.nl/auto/rijden/bumperkleven"
+ },
+ {
+  "id": 941,
+  "chapter": "Safe distance",
+  "type": "number",
+  "question": "How many metres correspond to this time gap at constant speed? Round to the nearest metre.",
+  "scene": "Speed 30 km/h Time gap 2 s",
+  "choices": [],
+  "unit": "m",
+  "answer": "17",
+  "explanation": "30 ÷ 3.6 × 2 ≈ 17 metres. This is distance travelled, excluding any braking calculation.",
+  "source": "https://www.anwb.nl/auto/rijden/bumperkleven"
+ },
+ {
+  "id": 942,
+  "chapter": "Safe distance",
+  "type": "number",
+  "question": "How many metres correspond to this time gap at constant speed? Round to the nearest metre.",
+  "scene": "Speed 30 km/h Time gap 3 s",
+  "choices": [],
+  "unit": "m",
+  "answer": "25",
+  "explanation": "30 ÷ 3.6 × 3 ≈ 25 metres. This is distance travelled, excluding any braking calculation.",
+  "source": "https://www.anwb.nl/auto/rijden/bumperkleven"
+ },
+ {
+  "id": 943,
+  "chapter": "Safe distance",
+  "type": "choice",
+  "question": "Does this gap meet the two-second guideline at a steady speed in good conditions?",
+  "scene": "Speed 30 km/h Distance 11 m",
+  "choices": [
+   "Yes",
+   "No"
+  ],
+  "unit": "",
+  "answer": "No",
+  "explanation": "Two seconds here is about 17 m. This is a rule of thumb. Allow more space in poor conditions.",
+  "source": "https://www.anwb.nl/auto/rijden/bumperkleven"
+ },
+ {
+  "id": 944,
+  "chapter": "Safe distance",
+  "type": "choice",
+  "question": "Does this gap meet the two-second guideline at a steady speed in good conditions?",
+  "scene": "Speed 30 km/h Distance 21 m",
+  "choices": [
+   "Yes",
+   "No"
+  ],
+  "unit": "",
+  "answer": "Yes",
+  "explanation": "Two seconds here is about 17 m. This is a rule of thumb. Allow more space in poor conditions.",
+  "source": "https://www.anwb.nl/auto/rijden/bumperkleven"
+ },
+ {
+  "id": 945,
+  "chapter": "Safe distance",
+  "type": "number",
+  "question": "At a constant speed, how far do you travel during this reaction time? Round to the nearest metre.",
+  "scene": "Speed 40 km/h Reaction 1 s",
+  "choices": [],
+  "unit": "m",
+  "answer": "11",
+  "explanation": "40 ÷ 3.6 × 1 ≈ 11 metres. This is distance travelled, excluding any braking calculation.",
+  "source": "https://www.anwb.nl/auto/rijden/bumperkleven"
+ },
+ {
+  "id": 946,
+  "chapter": "Safe distance",
+  "type": "number",
+  "question": "How many metres correspond to this time gap at constant speed? Round to the nearest metre.",
+  "scene": "Speed 40 km/h Time gap 2 s",
+  "choices": [],
+  "unit": "m",
+  "answer": "22",
+  "explanation": "40 ÷ 3.6 × 2 ≈ 22 metres. This is distance travelled, excluding any braking calculation.",
+  "source": "https://www.anwb.nl/auto/rijden/bumperkleven"
+ },
+ {
+  "id": 947,
+  "chapter": "Safe distance",
+  "type": "number",
+  "question": "How many metres correspond to this time gap at constant speed? Round to the nearest metre.",
+  "scene": "Speed 40 km/h Time gap 3 s",
+  "choices": [],
+  "unit": "m",
+  "answer": "33",
+  "explanation": "40 ÷ 3.6 × 3 ≈ 33 metres. This is distance travelled, excluding any braking calculation.",
+  "source": "https://www.anwb.nl/auto/rijden/bumperkleven"
+ },
+ {
+  "id": 948,
+  "chapter": "Safe distance",
+  "type": "choice",
+  "question": "Does this gap meet the two-second guideline at a steady speed in good conditions?",
+  "scene": "Speed 40 km/h Distance 16 m",
+  "choices": [
+   "Yes",
+   "No"
+  ],
+  "unit": "",
+  "answer": "No",
+  "explanation": "Two seconds here is about 22 m. This is a rule of thumb. Allow more space in poor conditions.",
+  "source": "https://www.anwb.nl/auto/rijden/bumperkleven"
+ },
+ {
+  "id": 949,
+  "chapter": "Safe distance",
+  "type": "choice",
+  "question": "Does this gap meet the two-second guideline at a steady speed in good conditions?",
+  "scene": "Speed 40 km/h Distance 26 m",
+  "choices": [
+   "Yes",
+   "No"
+  ],
+  "unit": "",
+  "answer": "Yes",
+  "explanation": "Two seconds here is about 22 m. This is a rule of thumb. Allow more space in poor conditions.",
+  "source": "https://www.anwb.nl/auto/rijden/bumperkleven"
+ },
+ {
+  "id": 950,
+  "chapter": "Safe distance",
+  "type": "number",
+  "question": "At a constant speed, how far do you travel during this reaction time? Round to the nearest metre.",
+  "scene": "Speed 50 km/h Reaction 1 s",
+  "choices": [],
+  "unit": "m",
+  "answer": "14",
+  "explanation": "50 ÷ 3.6 × 1 ≈ 14 metres. This is distance travelled, excluding any braking calculation.",
+  "source": "https://www.anwb.nl/auto/rijden/bumperkleven"
+ },
+ {
+  "id": 951,
+  "chapter": "Safe distance",
+  "type": "number",
+  "question": "How many metres correspond to this time gap at constant speed? Round to the nearest metre.",
+  "scene": "Speed 50 km/h Time gap 2 s",
+  "choices": [],
+  "unit": "m",
+  "answer": "28",
+  "explanation": "50 ÷ 3.6 × 2 ≈ 28 metres. This is distance travelled, excluding any braking calculation.",
+  "source": "https://www.anwb.nl/auto/rijden/bumperkleven"
+ },
+ {
+  "id": 952,
+  "chapter": "Safe distance",
+  "type": "number",
+  "question": "How many metres correspond to this time gap at constant speed? Round to the nearest metre.",
+  "scene": "Speed 50 km/h Time gap 3 s",
+  "choices": [],
+  "unit": "m",
+  "answer": "42",
+  "explanation": "50 ÷ 3.6 × 3 ≈ 42 metres. This is distance travelled, excluding any braking calculation.",
+  "source": "https://www.anwb.nl/auto/rijden/bumperkleven"
+ },
+ {
+  "id": 953,
+  "chapter": "Safe distance",
+  "type": "choice",
+  "question": "Does this gap meet the two-second guideline at a steady speed in good conditions?",
+  "scene": "Speed 50 km/h Distance 22 m",
+  "choices": [
+   "Yes",
+   "No"
+  ],
+  "unit": "",
+  "answer": "No",
+  "explanation": "Two seconds here is about 28 m. This is a rule of thumb. Allow more space in poor conditions.",
+  "source": "https://www.anwb.nl/auto/rijden/bumperkleven"
+ },
+ {
+  "id": 954,
+  "chapter": "Safe distance",
+  "type": "choice",
+  "question": "Does this gap meet the two-second guideline at a steady speed in good conditions?",
+  "scene": "Speed 50 km/h Distance 32 m",
+  "choices": [
+   "Yes",
+   "No"
+  ],
+  "unit": "",
+  "answer": "Yes",
+  "explanation": "Two seconds here is about 28 m. This is a rule of thumb. Allow more space in poor conditions.",
+  "source": "https://www.anwb.nl/auto/rijden/bumperkleven"
+ },
+ {
+  "id": 955,
+  "chapter": "Safe distance",
+  "type": "number",
+  "question": "At a constant speed, how far do you travel during this reaction time? Round to the nearest metre.",
+  "scene": "Speed 60 km/h Reaction 1 s",
+  "choices": [],
+  "unit": "m",
+  "answer": "17",
+  "explanation": "60 ÷ 3.6 × 1 ≈ 17 metres. This is distance travelled, excluding any braking calculation.",
+  "source": "https://www.anwb.nl/auto/rijden/bumperkleven"
+ },
+ {
+  "id": 956,
+  "chapter": "Safe distance",
+  "type": "number",
+  "question": "How many metres correspond to this time gap at constant speed? Round to the nearest metre.",
+  "scene": "Speed 60 km/h Time gap 2 s",
+  "choices": [],
+  "unit": "m",
+  "answer": "33",
+  "explanation": "60 ÷ 3.6 × 2 ≈ 33 metres. This is distance travelled, excluding any braking calculation.",
+  "source": "https://www.anwb.nl/auto/rijden/bumperkleven"
+ },
+ {
+  "id": 957,
+  "chapter": "Safe distance",
+  "type": "number",
+  "question": "How many metres correspond to this time gap at constant speed? Round to the nearest metre.",
+  "scene": "Speed 60 km/h Time gap 3 s",
+  "choices": [],
+  "unit": "m",
+  "answer": "50",
+  "explanation": "60 ÷ 3.6 × 3 ≈ 50 metres. This is distance travelled, excluding any braking calculation.",
+  "source": "https://www.anwb.nl/auto/rijden/bumperkleven"
+ },
+ {
+  "id": 958,
+  "chapter": "Safe distance",
+  "type": "choice",
+  "question": "Does this gap meet the two-second guideline at a steady speed in good conditions?",
+  "scene": "Speed 60 km/h Distance 27 m",
+  "choices": [
+   "Yes",
+   "No"
+  ],
+  "unit": "",
+  "answer": "No",
+  "explanation": "Two seconds here is about 33 m. This is a rule of thumb. Allow more space in poor conditions.",
+  "source": "https://www.anwb.nl/auto/rijden/bumperkleven"
+ },
+ {
+  "id": 959,
+  "chapter": "Safe distance",
+  "type": "choice",
+  "question": "Does this gap meet the two-second guideline at a steady speed in good conditions?",
+  "scene": "Speed 60 km/h Distance 37 m",
+  "choices": [
+   "Yes",
+   "No"
+  ],
+  "unit": "",
+  "answer": "Yes",
+  "explanation": "Two seconds here is about 33 m. This is a rule of thumb. Allow more space in poor conditions.",
+  "source": "https://www.anwb.nl/auto/rijden/bumperkleven"
+ },
+ {
+  "id": 960,
+  "chapter": "Safe distance",
+  "type": "number",
+  "question": "At a constant speed, how far do you travel during this reaction time? Round to the nearest metre.",
+  "scene": "Speed 70 km/h Reaction 1 s",
+  "choices": [],
+  "unit": "m",
+  "answer": "19",
+  "explanation": "70 ÷ 3.6 × 1 ≈ 19 metres. This is distance travelled, excluding any braking calculation.",
+  "source": "https://www.anwb.nl/auto/rijden/bumperkleven"
+ }
+]

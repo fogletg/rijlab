@@ -1,0 +1,1256 @@
+[
+ {
+  "id": 161,
+  "chapter": "Driver fitness",
+  "type": "choice",
+  "question": "Which method makes your liver break down alcohol faster?",
+  "scene": "",
+  "choices": [
+   "Neither of these",
+   "Drinking strong coffee",
+   "Taking a cold shower"
+  ],
+  "unit": "",
+  "answer": "Neither of these",
+  "explanation": "Feeling more awake does not mean your blood alcohol level has fallen faster. Only time removes the alcohol.",
+  "source": "https://www.alcoholinfo.nl/alcohol-en-autorijden/rijden-met-een-kater-s-avonds-drinken-s-ochtends-rijden-kan-dat/"
+ },
+ {
+  "id": 162,
+  "chapter": "Driver fitness",
+  "type": "choice",
+  "question": "Your blood alcohol has returned to zero but you feel dizzy and exhausted. Should you drive?",
+  "scene": "",
+  "choices": [
+   "No",
+   "Yes"
+  ],
+  "unit": "",
+  "answer": "No",
+  "explanation": "A hangover can still affect your concentration. Arrange other transport until you are fit.",
+  "source": "https://www.alcoholinfo.nl/alcohol-en-autorijden/rijden-met-een-kater-s-avonds-drinken-s-ochtends-rijden-kan-dat/"
+ },
+ {
+  "id": 163,
+  "chapter": "Driver fitness",
+  "type": "choice",
+  "question": "You used cannabis and then drank a small beer. Can you rely on the usual alcohol limit to decide whether to drive?",
+  "scene": "",
+  "choices": [
+   "No",
+   "Yes"
+  ],
+  "unit": "",
+  "answer": "No",
+  "explanation": "Dutch rules for combining drugs and alcohol are stricter. Do not drive after combining them.",
+  "source": "https://www.rijksoverheid.nl/documenten/vraag-en-antwoord/verkeersveiligheid/drugs-in-het-verkeer"
+ },
+ {
+  "id": 164,
+  "chapter": "Driver fitness",
+  "type": "choice",
+  "question": "Two recreational drugs were taken together in small amounts. May the driver apply the separate limits for each drug?",
+  "scene": "",
+  "choices": [
+   "No",
+   "Yes"
+  ],
+  "unit": "",
+  "answer": "No",
+  "explanation": "The individual limits do not apply to combined drug use. Do not drive.",
+  "source": "https://www.rijksoverheid.nl/documenten/vraag-en-antwoord/verkeersveiligheid/drugs-in-het-verkeer"
+ },
+ {
+  "id": 165,
+  "chapter": "Driver fitness",
+  "type": "choice",
+  "question": "Which roadside test can police use to screen for drug use?",
+  "scene": "",
+  "choices": [
+   "A saliva test",
+   "A standard alcohol breath test",
+   "A hearing test"
+  ],
+  "unit": "",
+  "answer": "A saliva test",
+  "explanation": "Saliva can indicate drug use. A blood test can then establish the concentration.",
+  "source": "https://www.rijksoverheid.nl/documenten/vraag-en-antwoord/verkeersveiligheid/drugs-in-het-verkeer"
+ },
+ {
+  "id": 166,
+  "chapter": "Driver fitness",
+  "type": "choice",
+  "question": "A prescribed painkiller makes your vision blurry. What should you do about the journey?",
+  "scene": "",
+  "choices": [
+   "Arrange another way to travel",
+   "Drive only in daylight",
+   "Drive with the windows open"
+  ],
+  "unit": "",
+  "answer": "Arrange another way to travel",
+  "explanation": "Blurred vision is a sign that the medicine affects driving. Seek advice before driving again.",
+  "source": "https://www.rijksoverheid.nl/themas/verkeer-en-vervoer/auto/vraag-en-antwoord/verkeersveiligheid/medicijnen-in-het-verkeer"
+ },
+ {
+  "id": 167,
+  "chapter": "Driver fitness",
+  "type": "choice",
+  "question": "Can medicine slow your reactions even if you do not feel sleepy?",
+  "scene": "",
+  "choices": [
+   "Yes",
+   "No"
+  ],
+  "unit": "",
+  "answer": "Yes",
+  "explanation": "Some effects on judgement, movement and reaction time are difficult to notice yourself.",
+  "source": "https://www.rijksoverheid.nl/themas/verkeer-en-vervoer/auto/vraag-en-antwoord/verkeersveiligheid/medicijnen-in-het-verkeer"
+ },
+ {
+  "id": 168,
+  "chapter": "Driver fitness",
+  "type": "choice",
+  "question": "You take two medicines that can cause drowsiness. What can happen when they are combined?",
+  "scene": "",
+  "choices": [
+   "The effects can reinforce each other",
+   "The effects always cancel out",
+   "Only the last dose has an effect"
+  ],
+  "unit": "",
+  "answer": "The effects can reinforce each other",
+  "explanation": "Check with your pharmacist or doctor because the combination can affect you more strongly.",
+  "source": "https://www.rijksoverheid.nl/themas/verkeer-en-vervoer/auto/vraag-en-antwoord/verkeersveiligheid/medicijnen-in-het-verkeer"
+ },
+ {
+  "id": 169,
+  "chapter": "Driver fitness",
+  "type": "choice",
+  "question": "You are about to take a new hay fever tablet before a long trip. What is the safest check?",
+  "scene": "",
+  "choices": [
+   "Check the driving advice for that medicine",
+   "Check only whether it needs a prescription",
+   "Check only how long the trip takes"
+  ],
+  "unit": "",
+  "answer": "Check the driving advice for that medicine",
+  "explanation": "Some allergy medicines cause drowsiness. Read the leaflet and ask a pharmacist if unsure.",
+  "source": "https://www.rijksoverheid.nl/themas/verkeer-en-vervoer/auto/vraag-en-antwoord/verkeersveiligheid/medicijnen-in-het-verkeer"
+ },
+ {
+  "id": 170,
+  "chapter": "Driver fitness",
+  "type": "choice",
+  "question": "Does a doctor's prescription automatically make it lawful to drive while impaired by that medicine?",
+  "scene": "",
+  "choices": [
+   "No",
+   "Yes"
+  ],
+  "unit": "",
+  "answer": "No",
+  "explanation": "A prescription does not remove your duty to be fit to drive. Follow the driving restrictions for the medicine.",
+  "source": "https://www.rijksoverheid.nl/themas/verkeer-en-vervoer/auto/vraag-en-antwoord/verkeersveiligheid/medicijnen-in-het-verkeer"
+ },
+ {
+  "id": 171,
+  "chapter": "Driver fitness",
+  "type": "choice",
+  "question": "You hold a phone only to follow a map while the car is moving. Is that allowed?",
+  "scene": "",
+  "choices": [
+   "No",
+   "Yes"
+  ],
+  "unit": "",
+  "answer": "No",
+  "explanation": "The ban covers holding a mobile electronic device while driving, even for navigation.",
+  "source": "https://www.rijksoverheid.nl/themas/verkeer-en-vervoer/verkeersveiligheid/vraag-en-antwoord/voertuigen-op-de-weg/mag-ik-appen-bellen-en-naar-muziek-luisteren-als-ik-op-de-weg-rijd"
+ },
+ {
+  "id": 172,
+  "chapter": "Driver fitness",
+  "type": "choice",
+  "question": "May you hold a small music player to change tracks while driving?",
+  "scene": "",
+  "choices": [
+   "No",
+   "Yes"
+  ],
+  "unit": "",
+  "answer": "No",
+  "explanation": "The rule also covers portable music players and tablets.",
+  "source": "https://www.rijksoverheid.nl/themas/verkeer-en-vervoer/verkeersveiligheid/vraag-en-antwoord/voertuigen-op-de-weg/mag-ik-appen-bellen-en-naar-muziek-luisteren-als-ik-op-de-weg-rijd"
+ },
+ {
+  "id": 173,
+  "chapter": "Driver fitness",
+  "type": "choice",
+  "question": "Your car is fully stationary at a red light. Does the specific ban on holding a phone apply at that moment?",
+  "scene": "",
+  "choices": [
+   "No",
+   "Yes"
+  ],
+  "unit": "",
+  "answer": "No",
+  "explanation": "The ban applies while moving. Put the device away before moving off and keep watching the traffic.",
+  "source": "https://www.rijksoverheid.nl/themas/verkeer-en-vervoer/verkeersveiligheid/vraag-en-antwoord/voertuigen-op-de-weg/mag-ik-appen-bellen-en-naar-muziek-luisteren-als-ik-op-de-weg-rijd"
+ },
+ {
+  "id": 174,
+  "chapter": "Driver fitness",
+  "type": "choice",
+  "question": "Traffic is crawling at walking pace. May you pick up your phone to read a message?",
+  "scene": "",
+  "choices": [
+   "No",
+   "Yes"
+  ],
+  "unit": "",
+  "answer": "No",
+  "explanation": "Even a very slow moving car is still moving. Let the message wait.",
+  "source": "https://www.rijksoverheid.nl/themas/verkeer-en-vervoer/verkeersveiligheid/vraag-en-antwoord/voertuigen-op-de-weg/mag-ik-appen-bellen-en-naar-muziek-luisteren-als-ik-op-de-weg-rijd"
+ },
+ {
+  "id": 175,
+  "chapter": "Driver fitness",
+  "type": "choice",
+  "question": "Which way of taking a call is permitted while driving, provided you stay in control?",
+  "scene": "",
+  "choices": [
+   "Using a hands-free system",
+   "Wedging the phone between ear and shoulder",
+   "Holding the phone on speaker mode"
+  ],
+  "unit": "",
+  "answer": "Using a hands-free system",
+  "explanation": "Use hands-free controls. A speaker setting does not excuse holding the phone.",
+  "source": "https://www.rijksoverheid.nl/themas/verkeer-en-vervoer/verkeersveiligheid/vraag-en-antwoord/voertuigen-op-de-weg/mag-ik-appen-bellen-en-naar-muziek-luisteren-als-ik-op-de-weg-rijd"
+ },
+ {
+  "id": 176,
+  "chapter": "Driver fitness",
+  "type": "choice",
+  "question": "May you follow directions on a phone secured in a dashboard holder?",
+  "scene": "",
+  "choices": [
+   "Yes",
+   "No"
+  ],
+  "unit": "",
+  "answer": "Yes",
+  "explanation": "A mounted device may provide navigation. Set the route before driving and avoid distraction.",
+  "source": "https://www.rijksoverheid.nl/themas/verkeer-en-vervoer/verkeersveiligheid/vraag-en-antwoord/voertuigen-op-de-weg/mag-ik-appen-bellen-en-naar-muziek-luisteren-als-ik-op-de-weg-rijd"
+ },
+ {
+  "id": 177,
+  "chapter": "Driver fitness",
+  "type": "choice",
+  "question": "What is sensible when listening to music through earphones in the car?",
+  "scene": "",
+  "choices": [
+   "Keep surrounding traffic audible",
+   "Block both ears to improve focus",
+   "Turn up the volume near junctions"
+  ],
+  "unit": "",
+  "answer": "Keep surrounding traffic audible",
+  "explanation": "Low volume helps you hear emergency vehicles and other warnings.",
+  "source": "https://www.rijksoverheid.nl/themas/verkeer-en-vervoer/verkeersveiligheid/vraag-en-antwoord/voertuigen-op-de-weg/mag-ik-appen-bellen-en-naar-muziek-luisteren-als-ik-op-de-weg-rijd"
+ },
+ {
+  "id": 178,
+  "chapter": "Driver fitness",
+  "type": "choice",
+  "question": "You keep yawning and drifting towards the lane marking. What is the best response?",
+  "scene": "",
+  "choices": [
+   "Stop at a safe place and rest",
+   "Switch on cruise control and continue",
+   "Follow a lorry closely to stay focused"
+  ],
+  "unit": "",
+  "answer": "Stop at a safe place and rest",
+  "explanation": "Repeated yawning and poor lane control are fatigue warnings. Take a proper break before continuing.",
+  "source": "https://www.anwb.nl/auto/rijden/moe-achter-het-stuur"
+ },
+ {
+  "id": 179,
+  "chapter": "Driver fitness",
+  "type": "choice",
+  "question": "Which change is a likely effect of fatigue at the wheel?",
+  "scene": "",
+  "choices": [
+   "Slower reactions to brake lights",
+   "Better speed control",
+   "Sharper peripheral vision"
+  ],
+  "unit": "",
+  "answer": "Slower reactions to brake lights",
+  "explanation": "Fatigue delays your response and makes steady steering more difficult.",
+  "source": "https://www.anwb.nl/auto/rijden/moe-achter-het-stuur"
+ },
+ {
+  "id": 180,
+  "chapter": "Driver fitness",
+  "type": "choice",
+  "question": "You are planning a long private car trip. What rest schedule does ANWB recommend as a guide?",
+  "scene": "",
+  "choices": [
+   "About 15 minutes every two hours",
+   "Five minutes every four hours",
+   "One stop after six hours"
+  ],
+  "unit": "",
+  "answer": "About 15 minutes every two hours",
+  "explanation": "Plan regular breaks and stop sooner if tired. This is advice for private drivers.",
+  "source": "https://www.anwb.nl/auto/rijden/moe-achter-het-stuur"
+ },
+ {
+  "id": 181,
+  "chapter": "Driver fitness",
+  "type": "choice",
+  "question": "Which is usually more effective when you are struggling to stay awake?",
+  "scene": "",
+  "choices": [
+   "A short nap in a safe parking place",
+   "Louder music",
+   "Driving faster to finish sooner"
+  ],
+  "unit": "",
+  "answer": "A short nap in a safe parking place",
+  "explanation": "A nap of around 20 minutes can help. Resume only once you are alert.",
+  "source": "https://www.anwb.nl/auto/rijden/moe-achter-het-stuur"
+ },
+ {
+  "id": 182,
+  "chapter": "Driver fitness",
+  "type": "choice",
+  "question": "You have only ten minutes left to drive and your eyelids are closing. Does the short distance make it safe to continue?",
+  "scene": "",
+  "choices": [
+   "No",
+   "Yes"
+  ],
+  "unit": "",
+  "answer": "No",
+  "explanation": "Microsleep can happen on a short journey too. Stop somewhere safe as soon as possible.",
+  "source": "https://www.anwb.nl/auto/rijden/moe-achter-het-stuur"
+ },
+ {
+  "id": 183,
+  "chapter": "Driver fitness",
+  "type": "choice",
+  "question": "When planning a long trip, why avoid driving through the night if possible?",
+  "scene": "",
+  "choices": [
+   "Natural alertness is lower",
+   "Headlights make lane markings invisible",
+   "Night driving makes the brakes less effective"
+  ],
+  "unit": "",
+  "answer": "Natural alertness is lower",
+  "explanation": "Your body is normally ready for sleep at night. Start well rested and share the driving if possible.",
+  "source": "https://www.anwb.nl/auto/rijden/moe-achter-het-stuur"
+ },
+ {
+  "id": 184,
+  "chapter": "Safety",
+  "type": "choice",
+  "question": "Your engine loses power on a motorway. You can still safely reach a refuge bay ahead. What should you do?",
+  "scene": "",
+  "choices": [
+   "Use the refuge bay",
+   "Stop immediately in your lane",
+   "Continue past the bay to test the engine"
+  ],
+  "unit": "",
+  "answer": "Use the refuge bay",
+  "explanation": "If it is safe, get clear of moving traffic in a refuge bay, car park or service area.",
+  "source": "https://www.rijkswaterstaat.nl/wegen/ongeval-en-pech/pech-op-de-snelweg"
+ },
+ {
+  "id": 185,
+  "chapter": "Safety",
+  "type": "choice",
+  "question": "You must stop beside the right-hand motorway barrier. How should you position the car?",
+  "scene": "",
+  "choices": [
+   "Close to the barrier with space to get out",
+   "Partly in the traffic lane",
+   "Across the hard shoulder at right angles"
+  ],
+  "unit": "",
+  "answer": "Close to the barrier with space to get out",
+  "explanation": "Keep as far from traffic as you can while leaving room to exit on the safe side. Use your hazard lights.",
+  "source": "https://www.rijkswaterstaat.nl/wegen/ongeval-en-pech/pech-op-de-snelweg"
+ },
+ {
+  "id": 186,
+  "chapter": "Safety",
+  "type": "choice",
+  "question": "Your car has broken down beside the right-hand crash barrier. Which way should the front wheels point?",
+  "scene": "",
+  "choices": [
+   "Towards the barrier",
+   "Towards the live lane",
+   "Parallel to the nearest lane marking"
+  ],
+  "unit": "",
+  "answer": "Towards the barrier",
+  "explanation": "Rijkswaterstaat advises turning the wheels towards the barrier to reduce the risk of rolling into traffic.",
+  "source": "https://www.rijkswaterstaat.nl/wegen/ongeval-en-pech/pech-op-de-snelweg"
+ },
+ {
+  "id": 187,
+  "chapter": "Safety",
+  "type": "choice",
+  "question": "Your car has stopped on the right shoulder of a busy motorway. Which exit is preferable if clear?",
+  "scene": "",
+  "choices": [
+   "A door on the right",
+   "The driver's door facing traffic",
+   "Whichever door is closest to the driver"
+  ],
+  "unit": "",
+  "answer": "A door on the right",
+  "explanation": "Use the side away from moving vehicles whenever possible. Check carefully before opening any door.",
+  "source": "https://www.rijkswaterstaat.nl/wegen/ongeval-en-pech/pech-op-de-snelweg"
+ },
+ {
+  "id": 188,
+  "chapter": "Safety",
+  "type": "choice",
+  "question": "Where should passengers wait after a breakdown on a motorway with an accessible barrier?",
+  "scene": "",
+  "choices": [
+   "Well behind the barrier",
+   "Between the car and the barrier",
+   "Beside the driver's door"
+  ],
+  "unit": "",
+  "answer": "Well behind the barrier",
+  "explanation": "Get everyone clear of the vehicle and traffic. Wear a high-visibility vest if possible.",
+  "source": "https://www.rijkswaterstaat.nl/wegen/ongeval-en-pech/pech-op-de-snelweg"
+ },
+ {
+  "id": 189,
+  "chapter": "Safety",
+  "type": "choice",
+  "question": "You are stranded on a rush-hour lane that is open to traffic. Which number should you call as soon as safely possible?",
+  "scene": "",
+  "choices": [
+   "112",
+   "0800 8002",
+   "0900 8844"
+  ],
+  "unit": "",
+  "answer": "112",
+  "explanation": "A stationary vehicle in an open lane presents immediate danger. Call 112.",
+  "source": "https://www.rijkswaterstaat.nl/wegen/ongeval-en-pech/pech-op-de-snelweg"
+ },
+ {
+  "id": 190,
+  "chapter": "Safety",
+  "type": "choice",
+  "question": "Your motorway breakdown is causing an unsafe situation without immediate danger. Which number reaches Rijkswaterstaat?",
+  "scene": "",
+  "choices": [
+   "0800 8002",
+   "112",
+   "0900 8844"
+  ],
+  "unit": "",
+  "answer": "0800 8002",
+  "explanation": "Use the national road authority line for a non-acute road hazard. Call 112 if there is immediate danger.",
+  "source": "https://www.rijkswaterstaat.nl/wegen/ongeval-en-pech/pech-op-de-snelweg"
+ },
+ {
+  "id": 191,
+  "chapter": "Safety",
+  "type": "choice",
+  "question": "A green roadside marker reads A27, Re, 57.5. What should you tell the dispatcher?",
+  "scene": "",
+  "choices": [
+   "All three details",
+   "Only the nearest town",
+   "Only the number 57.5"
+  ],
+  "unit": "",
+  "answer": "All three details",
+  "explanation": "Road number, carriageway and hectometre position identify the location. Include any extra letter shown.",
+  "source": "https://www.rijkswaterstaat.nl/wegen/ongeval-en-pech/pech-op-de-snelweg"
+ },
+ {
+  "id": 192,
+  "chapter": "Safety",
+  "type": "choice",
+  "question": "You are safely off the motorway at a service area with a flat battery. There is no danger. Who should you normally call for help starting the car?",
+  "scene": "",
+  "choices": [
+   "Your breakdown service",
+   "The emergency services on 112",
+   "The police control room"
+  ],
+  "unit": "",
+  "answer": "Your breakdown service",
+  "explanation": "Roadside assistance deals with ordinary breakdowns. Keep 112 free for emergencies.",
+  "source": "https://www.rijkswaterstaat.nl/wegen/ongeval-en-pech/pech-op-de-snelweg"
+ },
+ {
+  "id": 193,
+  "chapter": "Safety",
+  "type": "choice",
+  "question": "Traffic suddenly queues inside a tunnel. What should you do as you approach the tail of the queue?",
+  "scene": "",
+  "choices": [
+   "Keep a gap and switch on hazard lights",
+   "Close the gap as much as possible",
+   "Reverse towards the entrance"
+  ],
+  "unit": "",
+  "answer": "Keep a gap and switch on hazard lights",
+  "explanation": "A queue can signal an incident. Warn approaching traffic and watch for instructions.",
+  "source": "https://www.rijkswaterstaat.nl/wegen/ongeval-en-pech/pech-file-ongeval-of-brand-in-een-tunnel"
+ },
+ {
+  "id": 194,
+  "chapter": "Safety",
+  "type": "choice",
+  "question": "During a tunnel queue, which radio setting can help you hear messages from the tunnel operator?",
+  "scene": "",
+  "choices": [
+   "A commonly used FM frequency",
+   "A downloaded playlist",
+   "A paused podcast"
+  ],
+  "unit": "",
+  "answer": "A commonly used FM frequency",
+  "explanation": "Many Dutch tunnels can broadcast incident instructions through FM radio. Also watch the signs and listen for announcements.",
+  "source": "https://www.rijkswaterstaat.nl/wegen/ongeval-en-pech/pech-file-ongeval-of-brand-in-een-tunnel"
+ },
+ {
+  "id": 195,
+  "chapter": "Safety",
+  "type": "choice",
+  "question": "You are stationary in a tunnel queue without smoke or fire. What is useful to locate before an evacuation is ordered?",
+  "scene": "",
+  "choices": [
+   "The nearest emergency exit",
+   "The first place to make a U-turn",
+   "A lane to reverse through"
+  ],
+  "unit": "",
+  "answer": "The nearest emergency exit",
+  "explanation": "Know your escape route and be ready to leave if instructed.",
+  "source": "https://www.rijkswaterstaat.nl/wegen/ongeval-en-pech/pech-file-ongeval-of-brand-in-een-tunnel"
+ },
+ {
+  "id": 196,
+  "chapter": "Safety",
+  "type": "choice",
+  "question": "Your car develops a fault in a tunnel. You can safely drive the short distance to the exit. Where should you stop?",
+  "scene": "",
+  "choices": [
+   "In a safe place beyond the tunnel",
+   "Beside the next tunnel phone",
+   "In the middle of the tunnel"
+  ],
+  "unit": "",
+  "answer": "In a safe place beyond the tunnel",
+  "explanation": "If the vehicle can safely leave, use a refuge or shoulder outside the tunnel.",
+  "source": "https://www.rijkswaterstaat.nl/wegen/ongeval-en-pech/pech-file-ongeval-of-brand-in-een-tunnel"
+ },
+ {
+  "id": 197,
+  "chapter": "Safety",
+  "type": "choice",
+  "question": "You cannot get your broken-down car out of a tunnel. Where should you stop?",
+  "scene": "",
+  "choices": [
+   "Near the tunnel wall with hazards on",
+   "Across two lanes with headlights on",
+   "In the middle of the lane with lights off"
+  ],
+  "unit": "",
+  "answer": "Near the tunnel wall with hazards on",
+  "explanation": "Make the car visible and keep it as far out of the traffic path as possible.",
+  "source": "https://www.rijkswaterstaat.nl/wegen/ongeval-en-pech/pech-file-ongeval-of-brand-in-een-tunnel"
+ },
+ {
+  "id": 198,
+  "chapter": "Safety",
+  "type": "choice",
+  "question": "You must leave a broken-down car in a tunnel. What should you do with a conventional ignition key?",
+  "scene": "",
+  "choices": [
+   "Switch off and leave it in the ignition",
+   "Leave the engine running",
+   "Take it away and lock the steering"
+  ],
+  "unit": "",
+  "answer": "Switch off and leave it in the ignition",
+  "explanation": "Emergency crews may need to move the car. Follow the tunnel operator's instructions.",
+  "source": "https://www.rijkswaterstaat.nl/wegen/ongeval-en-pech/pech-file-ongeval-of-brand-in-een-tunnel"
+ },
+ {
+  "id": 199,
+  "chapter": "Safety",
+  "type": "choice",
+  "question": "Your car has broken down in a tunnel without fire. An emergency phone is directly across the traffic lanes. Should you walk across to it?",
+  "scene": "",
+  "choices": [
+   "No",
+   "Yes"
+  ],
+  "unit": "",
+  "answer": "No",
+  "explanation": "Stay beside the wall and walk in the direction of traffic to an emergency post on your side.",
+  "source": "https://www.rijkswaterstaat.nl/wegen/ongeval-en-pech/pech-file-ongeval-of-brand-in-een-tunnel"
+ },
+ {
+  "id": 200,
+  "chapter": "Safety",
+  "type": "choice",
+  "question": "Which device in a tunnel emergency cabinet connects you with traffic control?",
+  "scene": "",
+  "choices": [
+   "The emergency telephone",
+   "The fire extinguisher",
+   "The vehicle's hazard switch"
+  ],
+  "unit": "",
+  "answer": "The emergency telephone",
+  "explanation": "The operator can take traffic measures and give instructions specific to the incident.",
+  "source": "https://www.rijkswaterstaat.nl/wegen/ongeval-en-pech/pech-file-ongeval-of-brand-in-een-tunnel"
+ },
+ {
+  "id": 201,
+  "chapter": "Safety",
+  "type": "choice",
+  "question": "After a breakdown in a tunnel without smoke or fire, where does Rijkswaterstaat advise passengers to wait?",
+  "scene": "",
+  "choices": [
+   "By the wall about 50 m beyond the car",
+   "Directly behind the car",
+   "Between the vehicle and moving traffic"
+  ],
+  "unit": "",
+  "answer": "By the wall about 50 m beyond the car",
+  "explanation": "Move forward along the wall away from the crash risk at the stopped car. Follow any instructions.",
+  "source": "https://www.rijkswaterstaat.nl/wegen/ongeval-en-pech/pech-file-ongeval-of-brand-in-een-tunnel"
+ },
+ {
+  "id": 202,
+  "chapter": "Safety",
+  "type": "choice",
+  "question": "Another vehicle is burning ahead in a tunnel. May you turn around or reverse to the entrance?",
+  "scene": "",
+  "choices": [
+   "No",
+   "Yes"
+  ],
+  "unit": "",
+  "answer": "No",
+  "explanation": "Keep well back, use hazard lights, stop safely and evacuate away from the fire via an emergency exit.",
+  "source": "https://www.rijkswaterstaat.nl/wegen/ongeval-en-pech/pech-file-ongeval-of-brand-in-een-tunnel"
+ },
+ {
+  "id": 203,
+  "chapter": "Safety",
+  "type": "choice",
+  "question": "Smoke is spreading from a burning vehicle in the tunnel. What should everyone do once you have stopped safely?",
+  "scene": "",
+  "choices": [
+   "Leave together via a safe emergency exit",
+   "Wait in the car with the vents closed",
+   "Walk towards the smoke for a better view"
+  ],
+  "unit": "",
+  "answer": "Leave together via a safe emergency exit",
+  "explanation": "Smoke spreads rapidly. Follow instructions and walk along the wall away from the fire to the nearest safe exit.",
+  "source": "https://www.rijkswaterstaat.nl/wegen/ongeval-en-pech/pech-file-ongeval-of-brand-in-een-tunnel"
+ },
+ {
+  "id": 204,
+  "chapter": "Safety",
+  "type": "choice",
+  "question": "A cyclist is injured in a collision. What is the priority after making sure it is safe to help?",
+  "scene": "",
+  "choices": [
+   "Call 112 and provide help as directed",
+   "Complete the insurance form",
+   "Photograph the bicycle first"
+  ],
+  "unit": "",
+  "answer": "Call 112 and provide help as directed",
+  "explanation": "Request emergency help for injuries. Follow the dispatcher's instructions.",
+  "source": "https://www.politie.nl/informatie/ik-ben-betrokken-bij-een-verkeersongeval.-wat-moet-ik-doen.html"
+ },
+ {
+  "id": 205,
+  "chapter": "Safety",
+  "type": "choice",
+  "question": "An injured driver is in a safe position and breathing normally. Should you move them just to clear the road?",
+  "scene": "",
+  "choices": [
+   "No",
+   "Yes"
+  ],
+  "unit": "",
+  "answer": "No",
+  "explanation": "Avoid unnecessary movement. Call 112, keep the casualty warm and follow emergency advice.",
+  "source": "https://www.politie.nl/informatie/ik-ben-betrokken-bij-een-verkeersongeval.-wat-moet-ik-doen.html"
+ },
+ {
+  "id": 206,
+  "chapter": "Safety",
+  "type": "choice",
+  "question": "Two cars have minor damage after a collision. Nobody is hurt and both cars can move safely. What should you normally do?",
+  "scene": "",
+  "choices": [
+   "Move to safety and exchange details",
+   "Wait in the traffic lane for the insurers",
+   "Separate without giving any information"
+  ],
+  "unit": "",
+  "answer": "Move to safety and exchange details",
+  "explanation": "Move out of danger promptly. If safe, document the scene and complete a collision report.",
+  "source": "https://www.politie.nl/informatie/ik-ben-betrokken-bij-een-verkeersongeval.-wat-moet-ik-doen.html"
+ },
+ {
+  "id": 207,
+  "chapter": "Safety",
+  "type": "choice",
+  "question": "Which document can both drivers use to record a minor collision for their insurers?",
+  "scene": "",
+  "choices": [
+   "A European accident statement",
+   "The vehicle inspection certificate",
+   "The registration transfer code"
+  ],
+  "unit": "",
+  "answer": "A European accident statement",
+  "explanation": "A European accident statement records who was involved and what happened. Digital reporting is also possible.",
+  "source": "https://www.politie.nl/informatie/ik-ben-betrokken-bij-een-verkeersongeval.-wat-moet-ik-doen.html"
+ },
+ {
+  "id": 208,
+  "chapter": "Safety",
+  "type": "choice",
+  "question": "You want photographs of minor crash damage. When is it appropriate to take them?",
+  "scene": "",
+  "choices": [
+   "Only when it is safe to do so",
+   "Before helping an injured passenger",
+   "While standing in an open traffic lane"
+  ],
+  "unit": "",
+  "answer": "Only when it is safe to do so",
+  "explanation": "Photographs may help the claim. Safety and urgent assistance take priority.",
+  "source": "https://www.politie.nl/informatie/ik-ben-betrokken-bij-een-verkeersongeval.-wat-moet-ik-doen.html"
+ },
+ {
+  "id": 209,
+  "chapter": "Safety",
+  "type": "choice",
+  "question": "You think the other driver caused a collision with damage. May you leave without giving them a chance to establish your identity?",
+  "scene": "",
+  "choices": [
+   "No",
+   "Yes"
+  ],
+  "unit": "",
+  "answer": "No",
+  "explanation": "The duty to identify yourself and your vehicle applies regardless of who caused the collision.",
+  "source": "https://www.politie.nl/informatie/doorrijden-na-een-verkeersongeval-is-strafbaar.html"
+ },
+ {
+  "id": 210,
+  "chapter": "Safety",
+  "type": "choice",
+  "question": "You are travelling in the back seat of an ordinary car with seat belts. Must you buckle up?",
+  "scene": "",
+  "choices": [
+   "Yes",
+   "No"
+  ],
+  "unit": "",
+  "answer": "Yes",
+  "explanation": "The seat belt requirement applies to passengers in the rear as well as in front.",
+  "source": "https://www.rijksoverheid.nl/documenten/vraag-en-antwoord/verkeersveiligheid/wanneer-moet-ik-de-autogordel-gebruiken"
+ },
+ {
+  "id": 211,
+  "chapter": "Safety",
+  "type": "choice",
+  "question": "A car has five seats, each with its own belt. May the driver take five adult passengers?",
+  "scene": "",
+  "choices": [
+   "No",
+   "Yes"
+  ],
+  "unit": "",
+  "answer": "No",
+  "explanation": "One seat and belt are for the driver. Each of the four passengers needs a separate belt.",
+  "source": "https://www.rijksoverheid.nl/documenten/vraag-en-antwoord/verkeersveiligheid/wanneer-moet-ik-de-autogordel-gebruiken"
+ },
+ {
+  "id": 212,
+  "chapter": "Safety",
+  "type": "choice",
+  "question": "Two children are each 1.45 m tall. May they share one rear seat belt?",
+  "scene": "",
+  "choices": [
+   "No",
+   "Yes"
+  ],
+  "unit": "",
+  "answer": "No",
+  "explanation": "A seat belt is for one person only, regardless of height.",
+  "source": "https://www.rijksoverheid.nl/documenten/vraag-en-antwoord/verkeersveiligheid/wanneer-moet-ik-de-autogordel-gebruiken"
+ },
+ {
+  "id": 213,
+  "chapter": "Safety",
+  "type": "choice",
+  "question": "An adult passenger is 1.32 m tall. Does the Dutch child restraint rule apply to this adult?",
+  "scene": "",
+  "choices": [
+   "No",
+   "Yes"
+  ],
+  "unit": "",
+  "answer": "No",
+  "explanation": "The child restraint rule applies to people under 18. An adult uses the available seat belt.",
+  "source": "https://www.rijksoverheid.nl/documenten/vraag-en-antwoord/verkeersveiligheid/wanneer-moet-ik-de-autogordel-gebruiken"
+ },
+ {
+  "id": 214,
+  "chapter": "Safety",
+  "type": "choice",
+  "question": "You drive your 8-year-old child without the required restraint. Who can receive the fine?",
+  "scene": "",
+  "choices": [
+   "The driver",
+   "The child",
+   "Only the registered owner"
+  ],
+  "unit": "",
+  "answer": "The driver",
+  "explanation": "The driver is responsible for properly restraining children under 12.",
+  "source": "https://www.rijksoverheid.nl/documenten/vraag-en-antwoord/verkeersveiligheid/wanneer-moet-ik-de-autogordel-gebruiken"
+ },
+ {
+  "id": 215,
+  "chapter": "Safety",
+  "type": "choice",
+  "question": "Below which height does a child normally need an approved child restraint in a Dutch family car?",
+  "scene": "",
+  "choices": [
+   "1.35 m",
+   "1.50 m",
+   "1.20 m"
+  ],
+  "unit": "",
+  "answer": "1.35 m",
+  "explanation": "The usual Dutch threshold is 1.35 m. Use a suitable approved seat or booster.",
+  "source": "https://www.rijksoverheid.nl/themas/verkeer-en-vervoer/verkeersveiligheid/vraag-en-antwoord/verkeersveiligheid/moet-ik-mijn-kind-in-de-auto-in-een-kinderzitje-vervoeren"
+ },
+ {
+  "id": 216,
+  "chapter": "Safety",
+  "type": "choice",
+  "question": "Your child is 1.29 m tall and travels in the rear of your car every day. Is an ordinary belt alone enough?",
+  "scene": "",
+  "choices": [
+   "No",
+   "Yes"
+  ],
+  "unit": "",
+  "answer": "No",
+  "explanation": "The normal child restraint rule applies in the back as well as the front.",
+  "source": "https://www.rijksoverheid.nl/themas/verkeer-en-vervoer/verkeersveiligheid/vraag-en-antwoord/verkeersveiligheid/moet-ik-mijn-kind-in-de-auto-in-een-kinderzitje-vervoeren"
+ },
+ {
+  "id": 217,
+  "chapter": "Safety",
+  "type": "choice",
+  "question": "Can you fit a rear-facing baby seat on the front passenger seat with the frontal airbag active?",
+  "scene": "",
+  "choices": [
+   "No",
+   "Yes"
+  ],
+  "unit": "",
+  "answer": "No",
+  "explanation": "An expanding airbag can strike the seat. The passenger airbag must be deactivated for a rear-facing seat there.",
+  "source": "https://www.rijksoverheid.nl/themas/verkeer-en-vervoer/verkeersveiligheid/vraag-en-antwoord/verkeersveiligheid/moet-ik-mijn-kind-in-de-auto-in-een-kinderzitje-vervoeren"
+ },
+ {
+  "id": 218,
+  "chapter": "Safety",
+  "type": "choice",
+  "question": "What should guide the choice of a child seat in addition to approval?",
+  "scene": "",
+  "choices": [
+   "The child's height and weight",
+   "The child's age alone",
+   "The length of the trip"
+  ],
+  "unit": "",
+  "answer": "The child's height and weight",
+  "explanation": "Use a restraint suited to the child's size and follow the manufacturer's fitting instructions.",
+  "source": "https://www.rijksoverheid.nl/themas/verkeer-en-vervoer/verkeersveiligheid/vraag-en-antwoord/verkeersveiligheid/moet-ik-mijn-kind-in-de-auto-in-een-kinderzitje-vervoeren"
+ },
+ {
+  "id": 219,
+  "chapter": "Safety",
+  "type": "choice",
+  "question": "A used child seat looks intact but was involved in a crash. Is its appearance enough to establish that it is safe?",
+  "scene": "",
+  "choices": [
+   "No",
+   "Yes"
+  ],
+  "unit": "",
+  "answer": "No",
+  "explanation": "Damage may be hidden. Choose a complete, undamaged seat with a known accident-free history.",
+  "source": "https://www.rijksoverheid.nl/themas/verkeer-en-vervoer/verkeersveiligheid/vraag-en-antwoord/verkeersveiligheid/moet-ik-mijn-kind-in-de-auto-in-een-kinderzitje-vervoeren"
+ },
+ {
+  "id": 220,
+  "chapter": "Safety",
+  "type": "choice",
+  "question": "Which approval should you look for when buying a newly marketed child car seat in the Netherlands?",
+  "scene": "",
+  "choices": [
+   "UN R129",
+   "Euro 6",
+   "A vehicle APK mark"
+  ],
+  "unit": "",
+  "answer": "UN R129",
+  "explanation": "UN R129 is the current approval standard for new child seats. It includes i-Size seats.",
+  "source": "https://www.rijksoverheid.nl/themas/verkeer-en-vervoer/verkeersveiligheid/vraag-en-antwoord/verkeersveiligheid/moet-ik-mijn-kind-in-de-auto-in-een-kinderzitje-vervoeren"
+ },
+ {
+  "id": 221,
+  "chapter": "Safety",
+  "type": "choice",
+  "question": "On standing water your steering suddenly feels very light. What can cause this?",
+  "scene": "",
+  "choices": [
+   "A film of water separating tyres from the road",
+   "A sudden increase in tyre grip",
+   "The engine cooling too quickly"
+  ],
+  "unit": "",
+  "answer": "A film of water separating tyres from the road",
+  "explanation": "In aquaplaning the tread cannot clear water fast enough. The tyres temporarily lose contact with the road.",
+  "source": "https://www.anwb.nl/auto/rijden/rijden-bij-wateroverlast-en-aquaplaning"
+ },
+ {
+  "id": 222,
+  "chapter": "Safety",
+  "type": "choice",
+  "question": "How can you most directly reduce the risk of aquaplaning as heavy rain begins?",
+  "scene": "",
+  "choices": [
+   "Reduce speed early",
+   "Drive faster through puddles",
+   "Lower the tyre pressures"
+  ],
+  "unit": "",
+  "answer": "Reduce speed early",
+  "explanation": "Lower speed gives tyres more time to displace water. Correct pressure and adequate tread also help.",
+  "source": "https://www.anwb.nl/auto/rijden/rijden-bij-wateroverlast-en-aquaplaning"
+ },
+ {
+  "id": 223,
+  "chapter": "Safety",
+  "type": "choice",
+  "question": "Your automatic car starts aquaplaning on a straight road. What should you do?",
+  "scene": "",
+  "choices": [
+   "Ease off the accelerator smoothly",
+   "Brake sharply and turn hard",
+   "Accelerate to clear the water"
+  ],
+  "unit": "",
+  "answer": "Ease off the accelerator smoothly",
+  "explanation": "Avoid abrupt inputs. Keep the steering steady and allow the tyres to regain contact.",
+  "source": "https://www.anwb.nl/auto/rijden/rijden-bij-wateroverlast-en-aquaplaning"
+ },
+ {
+  "id": 224,
+  "chapter": "Safety",
+  "type": "choice",
+  "question": "Why should you avoid deep wheel ruts in heavy rain when it is safe to do so?",
+  "scene": "",
+  "choices": [
+   "Water collects in the ruts",
+   "The ruts drain faster than the rest of the road",
+   "The ruts keep the wheels aligned safely"
+  ],
+  "unit": "",
+  "answer": "Water collects in the ruts",
+  "explanation": "Standing water in ruts increases the risk of losing grip.",
+  "source": "https://www.anwb.nl/auto/rijden/rijden-bij-wateroverlast-en-aquaplaning"
+ },
+ {
+  "id": 225,
+  "chapter": "Safety",
+  "type": "choice",
+  "question": "A flooded underpass is ahead and you cannot judge the water depth. Which choice is safest?",
+  "scene": "",
+  "choices": [
+   "Find another route",
+   "Follow a tall van through",
+   "Drive in quickly to form a bow wave"
+  ],
+  "unit": "",
+  "answer": "Find another route",
+  "explanation": "Deep water can hide hazards and enter the engine intake. Do not risk an unknown depth.",
+  "source": "https://www.anwb.nl/auto/rijden/rijden-bij-wateroverlast-en-aquaplaning"
+ },
+ {
+  "id": 226,
+  "chapter": "Safety",
+  "type": "choice",
+  "question": "The road is icy. How should you adapt your normal following distance?",
+  "scene": "",
+  "choices": [
+   "Increase it and slow down",
+   "Reduce it to follow the tyre tracks",
+   "Keep the same gap and speed"
+  ],
+  "unit": "",
+  "answer": "Increase it and slow down",
+  "explanation": "Reduced grip increases braking distance. Leave more space to react.",
+  "source": "https://www.anwb.nl/auto/rijden/rijden-bij-gladheid"
+ },
+ {
+  "id": 227,
+  "chapter": "Safety",
+  "type": "choice",
+  "question": "You are setting off on packed snow in a manual car. Which technique reduces wheelspin?",
+  "scene": "",
+  "choices": [
+   "Use little throttle and engage the clutch gently",
+   "Use high revs and release the clutch quickly",
+   "Turn the wheels sharply as you start"
+  ],
+  "unit": "",
+  "answer": "Use little throttle and engage the clutch gently",
+  "explanation": "Smooth inputs make best use of limited grip.",
+  "source": "https://www.anwb.nl/auto/rijden/rijden-bij-gladheid"
+ },
+ {
+  "id": 228,
+  "chapter": "Safety",
+  "type": "choice",
+  "question": "An emergency stop is needed in a car with working ABS. How should you use the brake pedal?",
+  "scene": "",
+  "choices": [
+   "Press hard and maintain pressure",
+   "Pump it rapidly",
+   "Release it as soon as it vibrates"
+  ],
+  "unit": "",
+  "answer": "Press hard and maintain pressure",
+  "explanation": "ABS controls wheel locking. Pedal vibration is normal during activation. Keep braking firmly.",
+  "source": "https://www.anwb.nl/auto/rijden/rijden-bij-gladheid"
+ },
+ {
+  "id": 229,
+  "chapter": "Safety",
+  "type": "choice",
+  "question": "What is the main advantage of ABS during hard braking?",
+  "scene": "",
+  "choices": [
+   "It helps you retain steering control",
+   "It prevents all skids",
+   "It guarantees a shorter stop on every surface"
+  ],
+  "unit": "",
+  "answer": "It helps you retain steering control",
+  "explanation": "ABS limits wheel lock so you can still steer within the available grip.",
+  "source": "https://www.anwb.nl/auto/rijden/rijden-bij-gladheid"
+ },
+ {
+  "id": 230,
+  "chapter": "Safety",
+  "type": "choice",
+  "question": "Should you reduce tyre pressure below the recommended value for extra grip on ice?",
+  "scene": "",
+  "choices": [
+   "No",
+   "Yes"
+  ],
+  "unit": "",
+  "answer": "No",
+  "explanation": "Underinflation reduces stability. Use the specified pressure even in winter.",
+  "source": "https://www.anwb.nl/auto/rijden/rijden-bij-gladheid"
+ },
+ {
+  "id": 231,
+  "chapter": "Safety",
+  "type": "choice",
+  "question": "You have winter tyres fitted. Can you rely on dry-road stopping distances on snow?",
+  "scene": "",
+  "choices": [
+   "No",
+   "Yes"
+  ],
+  "unit": "",
+  "answer": "No",
+  "explanation": "Winter tyres can improve grip in cold conditions, but snow and ice still demand more stopping space.",
+  "source": "https://www.anwb.nl/auto/rijden/rijden-bij-gladheid"
+ },
+ {
+  "id": 232,
+  "chapter": "Safety",
+  "type": "choice",
+  "question": "Which vehicle is likely to be most affected by a strong side wind?",
+  "scene": "",
+  "choices": [
+   "A car towing a tall caravan",
+   "A low sports car alone",
+   "A compact hatchback alone"
+  ],
+  "unit": "",
+  "answer": "A car towing a tall caravan",
+  "explanation": "A tall, broad side catches more wind. A caravan can move sideways suddenly.",
+  "source": "https://www.anwb.nl/verkeer/veiligheid/rijden-bij-storm"
+ },
+ {
+  "id": 233,
+  "chapter": "Safety",
+  "type": "choice",
+  "question": "You approach an exposed bridge in gusty weather. What should you do before crossing?",
+  "scene": "",
+  "choices": [
+   "Reduce speed and prepare for sideways gusts",
+   "Accelerate to minimise exposure",
+   "Drive close to a large van for shelter"
+  ],
+  "unit": "",
+  "answer": "Reduce speed and prepare for sideways gusts",
+  "explanation": "A lower speed makes sudden sideways forces easier to manage. Leave room for other vehicles too.",
+  "source": "https://www.anwb.nl/verkeer/veiligheid/rijden-bij-storm"
+ },
+ {
+  "id": 234,
+  "chapter": "Vehicle",
+  "type": "choice",
+  "question": "What is the Dutch legal minimum tread depth for ordinary car tyres?",
+  "scene": "",
+  "choices": [
+   "1.6 mm",
+   "2.5 mm",
+   "4.0 mm"
+  ],
+  "unit": "",
+  "answer": "1.6 mm",
+  "explanation": "The minimum is 1.6 mm in the main grooves. Replacing tyres earlier can improve wet-weather safety.",
+  "source": "https://www.anwb.nl/auto/banden/profieldiepte"
+ },
+ {
+  "id": 235,
+  "chapter": "Vehicle",
+  "type": "choice",
+  "question": "Your winter tyres have 3 mm of tread. Are they below the Dutch legal minimum solely because they are winter tyres?",
+  "scene": "",
+  "choices": [
+   "No",
+   "Yes"
+  ],
+  "unit": "",
+  "answer": "No",
+  "explanation": "The Dutch legal minimum is 1.6 mm for both types. The recommended winter replacement depth can be higher.",
+  "source": "https://www.anwb.nl/auto/banden/profieldiepte"
+ },
+ {
+  "id": 236,
+  "chapter": "Vehicle",
+  "type": "choice",
+  "question": "Where do you place a tread depth gauge on a car tyre?",
+  "scene": "",
+  "choices": [
+   "In the main tread grooves",
+   "Against the sidewall letters",
+   "On top of the wear indicator"
+  ],
+  "unit": "",
+  "answer": "In the main tread grooves",
+  "explanation": "Measure in the main grooves at several points. Avoid the raised wear bars themselves.",
+  "source": "https://www.anwb.nl/auto/banden/profieldiepte"
+ },
+ {
+  "id": 237,
+  "chapter": "Vehicle",
+  "type": "choice",
+  "question": "A tyre has plenty of tread at the centre. Why check other parts of the tread as well?",
+  "scene": "",
+  "choices": [
+   "Tyres can wear unevenly",
+   "The centre never touches the road",
+   "Only the outer edges determine pressure"
+  ],
+  "unit": "",
+  "answer": "Tyres can wear unevenly",
+  "explanation": "A single reading can conceal worn sections. Check several places on each tyre.",
+  "source": "https://www.anwb.nl/auto/banden/profieldiepte"
+ },
+ {
+  "id": 238,
+  "chapter": "Vehicle",
+  "type": "choice",
+  "question": "Where can you find the recommended tyre pressure for your particular car?",
+  "scene": "",
+  "choices": [
+   "In its handbook or on its pressure label",
+   "On the fuel receipt",
+   "On the driving licence"
+  ],
+  "unit": "",
+  "answer": "In its handbook or on its pressure label",
+  "explanation": "The manufacturer lists appropriate pressures, often inside a door frame or fuel flap.",
+  "source": "https://www.anwb.nl/auto/banden/banden-oppompen"
+ },
+ {
+  "id": 239,
+  "chapter": "Vehicle",
+  "type": "choice",
+  "question": "Must the recommended tyre pressure be identical at the front and rear?",
+  "scene": "",
+  "choices": [
+   "No",
+   "Yes"
+  ],
+  "unit": "",
+  "answer": "No",
+  "explanation": "Manufacturers may specify different pressures for the two axles. Check the vehicle's table.",
+  "source": "https://www.anwb.nl/auto/banden/banden-oppompen"
+ },
+ {
+  "id": 240,
+  "chapter": "Vehicle",
+  "type": "choice",
+  "question": "The car is full of passengers and luggage. Which tyre pressure setting should you choose?",
+  "scene": "",
+  "choices": [
+   "The manufacturer's setting for a full load",
+   "The normal setting minus 0.5 bar",
+   "The maximum marked on any tyre"
+  ],
+  "unit": "",
+  "answer": "The manufacturer's setting for a full load",
+  "explanation": "A heavy load can require a different pressure. Use the vehicle-specific values.",
+  "source": "https://www.anwb.nl/auto/banden/banden-oppompen"
+ }
+]

@@ -1,0 +1,1245 @@
+[
+ {
+  "id": 81,
+  "chapter": "Lights & signals",
+  "type": "choice",
+  "question": "The priority-road sign is in your favour but your working traffic light is red. What must you do?",
+  "scene": "",
+  "choices": [
+   "Stop",
+   "Proceed as the priority road user",
+   "Proceed if no traffic approaches"
+  ],
+  "unit": "",
+  "answer": "Stop",
+  "explanation": "Traffic lights take precedence over signs regulating priority. (RVV 64)",
+  "source": "https://openwet.nl/nl/BWBR0004825/2026-07-01.html"
+ },
+ {
+  "id": 82,
+  "chapter": "Lights & signals",
+  "type": "choice",
+  "question": "A uniformed police officer directs you to stop while your light is green. Which instruction must you follow?",
+  "scene": "",
+  "choices": [
+   "Stop as directed",
+   "Continue on green",
+   "Follow the car in front"
+  ],
+  "unit": "",
+  "answer": "Stop as directed",
+  "explanation": "An authorised traffic direction takes precedence over lights, signs and ordinary traffic rules. (RVV 84)",
+  "source": "https://openwet.nl/nl/BWBR0004825/2026-07-01.html"
+ },
+ {
+  "id": 83,
+  "chapter": "Lights & signals",
+  "type": "choice",
+  "question": "At roadworks, a clearly identifiable authorised traffic controller directs you to wait. Is the direction binding even though the person is not a police officer?",
+  "scene": "",
+  "choices": [
+   "Yes",
+   "No"
+  ],
+  "unit": "",
+  "answer": "Yes",
+  "explanation": "Authorised, recognisable traffic controllers can give binding instructions. (RVV 82)",
+  "source": "https://openwet.nl/nl/BWBR0004825/2026-07-01.html"
+ },
+ {
+  "id": 84,
+  "chapter": "Lights & signals",
+  "type": "choice",
+  "question": "A Rijkswaterstaat road inspector’s vehicle displays an illuminated red STOP directed at you. Must you stop?",
+  "scene": "",
+  "choices": [
+   "Yes",
+   "No"
+  ],
+  "unit": "",
+  "answer": "Yes",
+  "explanation": "The specified illuminated stop instruction from a national road inspector is binding. Stop safely as directed. (RVV 83)",
+  "source": "https://openwet.nl/nl/BWBR0004825/2026-07-01.html"
+ },
+ {
+  "id": 85,
+  "chapter": "Lights & signals",
+  "type": "choice",
+  "question": "A restriction has a plate reading “uitgezonderd” followed by a bicycle symbol. Which of these road users is exempt under that plate?",
+  "scene": "",
+  "choices": [
+   "Cyclists",
+   "All drivers except cyclists",
+   "Drivers carrying bicycles on a rack"
+  ],
+  "unit": "",
+  "answer": "Cyclists",
+  "explanation": "“Uitgezonderd” means “except”. The symbol identifies the exempt road user. (RVV 67)",
+  "source": "https://openwet.nl/nl/BWBR0004825/2026-07-01.html"
+ },
+ {
+  "id": 86,
+  "chapter": "Lights & signals",
+  "type": "choice",
+  "question": "You turn down a side street inside a signed restriction zone with no separate area map. There is no end-of-zone sign. Does the zone still apply?",
+  "scene": "",
+  "choices": [
+   "Yes",
+   "No"
+  ],
+  "unit": "",
+  "answer": "Yes",
+  "explanation": "A zone restriction normally continues throughout the signed area until an end-of-zone sign. A turn alone does not end it. (RVV 66)",
+  "source": "https://openwet.nl/nl/BWBR0004825/2026-07-01.html"
+ },
+ {
+  "id": 87,
+  "chapter": "Stopping & parking",
+  "type": "choice",
+  "question": "You stop by the kerb, keep the engine running and wait for a friend who is still inside a shop. Does that count as parking?",
+  "scene": "",
+  "choices": [
+   "Yes",
+   "No"
+  ],
+  "unit": "",
+  "answer": "Yes",
+  "explanation": "Waiting is parking. Leaving the engine running or remaining behind the wheel does not change it. (RVV 1)",
+  "source": "https://openwet.nl/nl/BWBR0004825/2026-07-01.html"
+ },
+ {
+  "id": 88,
+  "chapter": "Stopping & parking",
+  "type": "choice",
+  "question": "A passenger is already waiting at the kerb. You stop only long enough for them to get in. Is that parking under the traffic rules?",
+  "scene": "",
+  "choices": [
+   "No",
+   "Yes"
+  ],
+  "unit": "",
+  "answer": "No",
+  "explanation": "The time actually needed for immediate boarding or alighting is excluded from parking. Stopping must still be lawful. (RVV 1)",
+  "source": "https://openwet.nl/nl/BWBR0004825/2026-07-01.html"
+ },
+ {
+  "id": 89,
+  "chapter": "Stopping & parking",
+  "type": "choice",
+  "question": "You stop just long enough to carry a heavy washing machine directly from the van into the adjoining shop. Are you parking while actively unloading it?",
+  "scene": "",
+  "choices": [
+   "No",
+   "Yes"
+  ],
+  "unit": "",
+  "answer": "No",
+  "explanation": "Immediate unloading of goods is excluded from parking. The exception ends when the unloading activity ends. (RVV 1)",
+  "source": "https://openwet.nl/nl/BWBR0004825/2026-07-01.html"
+ },
+ {
+  "id": 90,
+  "chapter": "Stopping & parking",
+  "type": "choice",
+  "question": "Your passenger wants to get out alongside a continuous yellow kerb line. What should you do?",
+  "scene": "",
+  "choices": [
+   "Find a legal stopping place farther on",
+   "Stop here if the passenger is ready",
+   "Stop here with hazard lights on"
+  ],
+  "unit": "",
+  "answer": "Find a legal stopping place farther on",
+  "explanation": "A continuous yellow line prohibits voluntary stopping, even for an immediate drop-off. (RVV 23)",
+  "source": "https://openwet.nl/nl/BWBR0004825/2026-07-01.html"
+ },
+ {
+  "id": 91,
+  "chapter": "Stopping & parking",
+  "type": "choice",
+  "question": "A broken yellow line runs along the kerb. No other restrictions apply. What does it prohibit?",
+  "scene": "",
+  "choices": [
+   "Parking",
+   "Every voluntary stop",
+   "Only overnight parking"
+  ],
+  "unit": "",
+  "answer": "Parking",
+  "explanation": "A broken yellow line prohibits parking. A continuous yellow line prohibits stopping. (RVV 24)",
+  "source": "https://openwet.nl/nl/BWBR0004825/2026-07-01.html"
+ },
+ {
+  "id": 92,
+  "chapter": "Stopping & parking",
+  "type": "choice",
+  "question": "At a broken yellow kerb line, your passenger is ready to get out immediately. You can stop safely and no other restrictions apply. May you do so?",
+  "scene": "",
+  "choices": [
+   "Yes",
+   "No"
+  ],
+  "unit": "",
+  "answer": "Yes",
+  "explanation": "An immediate drop-off is not parking. The broken yellow line alone does not forbid it. (RVV 24)",
+  "source": "https://openwet.nl/nl/BWBR0004825/2026-07-01.html"
+ },
+ {
+  "id": 93,
+  "chapter": "Stopping & parking",
+  "type": "choice",
+  "question": "On an otherwise unrestricted road, which location is outside the stopping ban around a zebra crossing?",
+  "scene": "",
+  "choices": [
+   "Six metres beyond the crossing",
+   "Four metres beyond the crossing",
+   "Three metres before the crossing"
+  ],
+  "unit": "",
+  "answer": "Six metres beyond the crossing",
+  "explanation": "The stopping ban extends to both sides of the crossing within five metres. (RVV 23)",
+  "source": "https://openwet.nl/nl/BWBR0004825/2026-07-01.html"
+ },
+ {
+  "id": 94,
+  "chapter": "Stopping & parking",
+  "type": "choice",
+  "question": "A cycle lane has a broken boundary and painted bicycle symbols. May you stop in it to collect a parcel?",
+  "scene": "",
+  "choices": [
+   "No",
+   "Yes"
+  ],
+  "unit": "",
+  "answer": "No",
+  "explanation": "Stopping on a cycle lane is prohibited even where its boundary is broken. (RVV 23)",
+  "source": "https://openwet.nl/nl/BWBR0004825/2026-07-01.html"
+ },
+ {
+  "id": 95,
+  "chapter": "Stopping & parking",
+  "type": "choice",
+  "question": "On a street with a marked cycle lane, which areas are covered by the cycle-lane stopping ban?",
+  "scene": "",
+  "choices": [
+   "The lane and the carriageway immediately alongside it",
+   "The cycle lane alone",
+   "Only the solid-bordered parts"
+  ],
+  "unit": "",
+  "answer": "The lane and the carriageway immediately alongside it",
+  "explanation": "The ban covers both the cycle lane and the carriageway directly alongside it. (RVV 23)",
+  "source": "https://openwet.nl/nl/BWBR0004825/2026-07-01.html"
+ },
+ {
+  "id": 96,
+  "chapter": "Stopping & parking",
+  "type": "choice",
+  "question": "A marked bus lane runs along the kerb. Which restriction applies to the carriageway directly alongside it?",
+  "scene": "",
+  "choices": [
+   "No voluntary stopping",
+   "No parking, but passenger drop-offs are allowed",
+   "Stopping allowed whenever no bus is coming"
+  ],
+  "unit": "",
+  "answer": "No voluntary stopping",
+  "explanation": "Keeping the bus lane itself clear is insufficient. Voluntary stopping on the carriageway alongside it is prohibited. (RVV 23)",
+  "source": "https://openwet.nl/nl/BWBR0004825/2026-07-01.html"
+ },
+ {
+  "id": 97,
+  "chapter": "Stopping & parking",
+  "type": "choice",
+  "question": "You need to consult a map while driving through a road tunnel. Where should you make this planned stop?",
+  "scene": "",
+  "choices": [
+   "At a legal stopping place beyond the tunnel",
+   "On the carriageway inside the tunnel",
+   "In an emergency bay inside the tunnel"
+  ],
+  "unit": "",
+  "answer": "At a legal stopping place beyond the tunnel",
+  "explanation": "A tunnel is a no-stopping location. Find a legal stopping place beyond it. (RVV 23)",
+  "source": "https://openwet.nl/nl/BWBR0004825/2026-07-01.html"
+ },
+ {
+  "id": 98,
+  "chapter": "Stopping & parking",
+  "type": "choice",
+  "question": "At an empty junction you want to stop on the junction itself to hand a parcel to someone. Is that permitted?",
+  "scene": "",
+  "choices": [
+   "No",
+   "Yes"
+  ],
+  "unit": "",
+  "answer": "No",
+  "explanation": "A voluntary stop on a junction or railway crossing is forbidden, even briefly. (RVV 23)",
+  "source": "https://openwet.nl/nl/BWBR0004825/2026-07-01.html"
+ },
+ {
+  "id": 99,
+  "chapter": "Stopping & parking",
+  "type": "choice",
+  "question": "A bus stop has no block markings. How far from its sign does the specific stopping prohibition extend on either side, apart from immediate passenger transfers?",
+  "scene": "",
+  "choices": [
+   "Less than 12 metres",
+   "Less than 5 metres",
+   "Less than 15 metres"
+  ],
+  "unit": "",
+  "answer": "Less than 12 metres",
+  "explanation": "Where the block marking is absent, measure from the bus stop sign in both directions. (RVV 23)",
+  "source": "https://openwet.nl/nl/BWBR0004825/2026-07-01.html"
+ },
+ {
+  "id": 100,
+  "chapter": "Stopping & parking",
+  "type": "choice",
+  "question": "A bus stop has a clearly marked block pattern along the kerb. What determines the length of its specific stopping restriction?",
+  "scene": "",
+  "choices": [
+   "The full length of that marking",
+   "Always 12 metres from the sign",
+   "Only the length of a bus"
+  ],
+  "unit": "",
+  "answer": "The full length of that marking",
+  "explanation": "The 12-metre rule is used only when there is no block marking. (RVV 23)",
+  "source": "https://openwet.nl/nl/BWBR0004825/2026-07-01.html"
+ },
+ {
+  "id": 101,
+  "chapter": "Stopping & parking",
+  "type": "choice",
+  "question": "At a bus stop, a passenger is ready to board your car immediately. No bus is being obstructed and there is no other restriction. Is this brief stop allowed?",
+  "scene": "",
+  "choices": [
+   "Yes",
+   "No"
+  ],
+  "unit": "",
+  "answer": "Yes",
+  "explanation": "There is a specific exception for immediately letting passengers in or out. It does not cover waiting. (RVV 23)",
+  "source": "https://openwet.nl/nl/BWBR0004825/2026-07-01.html"
+ },
+ {
+  "id": 102,
+  "chapter": "Stopping & parking",
+  "type": "choice",
+  "question": "At a marked bus stop, which activity has a specific exception to the usual stopping prohibition if safe and otherwise lawful?",
+  "scene": "",
+  "choices": [
+   "Immediately letting a passenger out",
+   "Unloading a heavy box",
+   "Waiting for a passenger to arrive"
+  ],
+  "unit": "",
+  "answer": "Immediately letting a passenger out",
+  "explanation": "The bus-stop exception covers immediate passenger transfers, not loading goods. (RVV 23)",
+  "source": "https://openwet.nl/nl/BWBR0004825/2026-07-01.html"
+ },
+ {
+  "id": 103,
+  "chapter": "Stopping & parking",
+  "type": "choice",
+  "question": "You find a parking spot four metres from a junction, with no signs nearby. May you park there?",
+  "scene": "",
+  "choices": [
+   "No",
+   "Yes"
+  ],
+  "unit": "",
+  "answer": "No",
+  "explanation": "Parking less than five metres from a junction is prohibited even without a sign. (RVV 24)",
+  "source": "https://openwet.nl/nl/BWBR0004825/2026-07-01.html"
+ },
+ {
+  "id": 104,
+  "chapter": "Stopping & parking",
+  "type": "choice",
+  "question": "Your car is entirely six metres from the nearest junction. There is no crossing or other restriction and it is safe. May you park here?",
+  "scene": "",
+  "choices": [
+   "Yes",
+   "No"
+  ],
+  "unit": "",
+  "answer": "Yes",
+  "explanation": "The junction restriction concerns parking less than five metres away. Check for other local restrictions as well. (RVV 24)",
+  "source": "https://openwet.nl/nl/BWBR0004825/2026-07-01.html"
+ },
+ {
+  "id": 105,
+  "chapter": "Stopping & parking",
+  "type": "choice",
+  "question": "You own the driveway. May you park across its entrance on the public road?",
+  "scene": "",
+  "choices": [
+   "No",
+   "Yes"
+  ],
+  "unit": "",
+  "answer": "No",
+  "explanation": "The prohibition on parking in front of an entrance or exit also covers your own driveway. (RVV 24)",
+  "source": "https://openwet.nl/nl/BWBR0004825/2026-07-01.html"
+ },
+ {
+  "id": 106,
+  "chapter": "Stopping & parking",
+  "type": "choice",
+  "question": "Outside a built-up area, which rule applies on the carriageway of a priority road?",
+  "scene": "",
+  "choices": [
+   "You may not park on it",
+   "You may park there during daylight only",
+   "You may park there if the road is wide enough"
+  ],
+  "unit": "",
+  "answer": "You may not park on it",
+  "explanation": "Outside built-up areas, parking on the carriageway of a priority road is forbidden. (RVV 24)",
+  "source": "https://openwet.nl/nl/BWBR0004825/2026-07-01.html"
+ },
+ {
+  "id": 107,
+  "chapter": "Stopping & parking",
+  "type": "choice",
+  "question": "A bay is reserved for immediate loading and unloading. Which activity matches that purpose?",
+  "scene": "",
+  "choices": [
+   "Moving a heavy crate directly from a van into the shop",
+   "Waiting for a shop to open",
+   "Going inside to pay for a future delivery"
+  ],
+  "unit": "",
+  "answer": "Moving a heavy crate directly from a van into the shop",
+  "explanation": "Shopping is parking. It is not immediate loading or unloading of goods. (RVV 24)",
+  "source": "https://openwet.nl/nl/BWBR0004825/2026-07-01.html"
+ },
+ {
+  "id": 108,
+  "chapter": "Stopping & parking",
+  "type": "choice",
+  "question": "The bays of a signed car park are full. Where may you park within this car park?",
+  "scene": "",
+  "choices": [
+   "In a marked bay once it is free",
+   "In the aisle if cars can still pass",
+   "Beside another car with hazard lights on"
+  ],
+  "unit": "",
+  "answer": "In a marked bay once it is free",
+  "explanation": "Where a signed car park has marked parking spaces, use those spaces. (RVV 24)",
+  "source": "https://openwet.nl/nl/BWBR0004825/2026-07-01.html"
+ },
+ {
+  "id": 109,
+  "chapter": "Stopping & parking",
+  "type": "choice",
+  "question": "What do you need to use a permit-only space during restricted hours?",
+  "scene": "",
+  "choices": [
+   "A valid permit covering your vehicle and this location",
+   "A ticket from a nearby street meter",
+   "A disc set to your arrival time"
+  ],
+  "unit": "",
+  "answer": "A valid permit covering your vehicle and this location",
+  "explanation": "A parking ticket is not a permit for a permit-only space. (RVV 24)",
+  "source": "https://openwet.nl/nl/BWBR0004825/2026-07-01.html"
+ },
+ {
+  "id": 110,
+  "chapter": "Stopping & parking",
+  "type": "choice",
+  "question": "A bay is marked exclusively for charging electric vehicles. You have an electric car but will not charge it. May you park there?",
+  "scene": "",
+  "choices": [
+   "No",
+   "Yes"
+  ],
+  "unit": "",
+  "answer": "No",
+  "explanation": "A designated parking purpose must be observed. An electric car alone does not satisfy a charging-only condition. (RVV 24)",
+  "source": "https://openwet.nl/nl/BWBR0004825/2026-07-01.html"
+ },
+ {
+  "id": 111,
+  "chapter": "Stopping & parking",
+  "type": "choice",
+  "question": "You wait alongside a parked car while your passenger shops. Your hazard lights are flashing. Does this still count as illegal double parking?",
+  "scene": "",
+  "choices": [
+   "Yes",
+   "No"
+  ],
+  "unit": "",
+  "answer": "Yes",
+  "explanation": "Double parking is prohibited. Hazard lights do not grant an exemption. (RVV 24)",
+  "source": "https://openwet.nl/nl/BWBR0004825/2026-07-01.html"
+ },
+ {
+  "id": 112,
+  "chapter": "Stopping & parking",
+  "type": "choice",
+  "question": "A street is narrow and there are no signs allowing pavement parking. May you park with two wheels on the pavement to leave more room?",
+  "scene": "",
+  "choices": [
+   "No",
+   "Yes"
+  ],
+  "unit": "",
+  "answer": "No",
+  "explanation": "The pavement is not an ordinary parking space for cars. Find a designated or otherwise lawful place. (RVV 10)",
+  "source": "https://openwet.nl/nl/BWBR0004825/2026-07-01.html"
+ },
+ {
+  "id": 113,
+  "chapter": "Stopping & parking",
+  "type": "choice",
+  "question": "An ordinary no-parking sign stands on the right, outside any zone. Which side of the road does that sign restrict?",
+  "scene": "",
+  "choices": [
+   "Only the right side",
+   "Both sides",
+   "Only the opposite side"
+  ],
+  "unit": "",
+  "answer": "Only the right side",
+  "explanation": "The ordinary no-parking and no-stopping signs apply on the side where they are placed. (RVV 65)",
+  "source": "https://openwet.nl/nl/BWBR0004825/2026-07-01.html"
+ },
+ {
+  "id": 114,
+  "chapter": "Stopping & parking",
+  "type": "choice",
+  "question": "Inside a signed erf, where may you normally park a car?",
+  "scene": "",
+  "choices": [
+   "Only in places designated for parking",
+   "At any clear kerb",
+   "Anywhere beyond five metres from a house"
+  ],
+  "unit": "",
+  "answer": "Only in places designated for parking",
+  "explanation": "Within an erf, use designated parking places. An empty stretch of road is insufficient. (RVV 46)",
+  "source": "https://openwet.nl/nl/BWBR0004825/2026-07-01.html"
+ },
+ {
+  "id": 115,
+  "chapter": "Stopping & parking",
+  "type": "choice",
+  "question": "You arrive at 10:08 in a blue-lined bay while the disc requirement applies. To what time may you round your arrival on the disc?",
+  "scene": "",
+  "choices": [
+   "10:30",
+   "11:00",
+   "10:45"
+  ],
+  "unit": "",
+  "answer": "10:30",
+  "explanation": "You may round up to the next half-hour or full hour, whichever comes first. (RVV 25)",
+  "source": "https://openwet.nl/nl/BWBR0004825/2026-07-01.html"
+ },
+ {
+  "id": 116,
+  "chapter": "Stopping & parking",
+  "type": "choice",
+  "question": "Your disc shows 14:30 and the sign allows 90 minutes. By what time must you leave if the restriction continues all afternoon?",
+  "scene": "",
+  "choices": [
+   "16:00",
+   "15:30",
+   "16:30"
+  ],
+  "unit": "",
+  "answer": "16:00",
+  "explanation": "Add the permitted 90 minutes to the correctly set disc time. (RVV 25)",
+  "source": "https://openwet.nl/nl/BWBR0004825/2026-07-01.html"
+ },
+ {
+  "id": 117,
+  "chapter": "Stopping & parking",
+  "type": "choice",
+  "question": "Your car has a windscreen. Where should the parking disc be displayed in a blue-lined bay during controlled hours?",
+  "scene": "",
+  "choices": [
+   "Clearly visible behind the windscreen",
+   "On the rear parcel shelf",
+   "Inside the glovebox"
+  ],
+  "unit": "",
+  "answer": "Clearly visible behind the windscreen",
+  "explanation": "The disc must be clearly visible and placed behind the windscreen where one is fitted. (RVV 25)",
+  "source": "https://openwet.nl/nl/BWBR0004825/2026-07-01.html"
+ },
+ {
+  "id": 118,
+  "chapter": "Stopping & parking",
+  "type": "choice",
+  "question": "A device automatically moves the disc’s displayed arrival time forward while your car stays parked. Is this allowed?",
+  "scene": "",
+  "choices": [
+   "No",
+   "Yes"
+  ],
+  "unit": "",
+  "answer": "No",
+  "explanation": "The arrival time must remain fixed. A mechanism that keeps shifting it during the stay is forbidden. (RVV 25)",
+  "source": "https://openwet.nl/nl/BWBR0004825/2026-07-01.html"
+ },
+ {
+  "id": 119,
+  "chapter": "Stopping & parking",
+  "type": "choice",
+  "question": "A blue-zone plate states “ma t/m vr 09.00–18.00”. Which arrival falls inside the disc requirement?",
+  "scene": "",
+  "choices": [
+   "Friday at 17:00",
+   "Saturday at 12:00",
+   "Monday at 08:00 for a ten-minute stay"
+  ],
+  "unit": "",
+  "answer": "Friday at 17:00",
+  "explanation": "The listed days mean Monday through Friday. Other parking rules can still apply on Saturday. (RVV 25)",
+  "source": "https://openwet.nl/nl/BWBR0004825/2026-07-01.html"
+ },
+ {
+  "id": 120,
+  "chapter": "Stopping & parking",
+  "type": "choice",
+  "question": "In a blue zone you display a correctly set disc. Where may you park if no other restrictions apply?",
+  "scene": "",
+  "choices": [
+   "In a designated space or beside a blue line",
+   "Beside any unmarked kerb",
+   "Only in a bay with a parking meter"
+  ],
+  "unit": "",
+  "answer": "In a designated space or beside a blue line",
+  "explanation": "Inside a disc zone, use designated parking places or places with a blue line. A disc alone does not create a parking spot. (RVV 25)",
+  "source": "https://openwet.nl/nl/BWBR0004825/2026-07-01.html"
+ },
+ {
+  "id": 121,
+  "chapter": "Stopping & parking",
+  "type": "choice",
+  "question": "Your passenger left their disabled parking card in the car. Today’s journey has no connection to transporting them. May you use the card for a disabled bay?",
+  "scene": "",
+  "choices": [
+   "No",
+   "Yes"
+  ],
+  "unit": "",
+  "answer": "No",
+  "explanation": "Use must directly relate to transporting the person for whom the card was issued. (RVV 26)",
+  "source": "https://openwet.nl/nl/BWBR0004825/2026-07-01.html"
+ },
+ {
+  "id": 122,
+  "chapter": "Stopping & parking",
+  "type": "choice",
+  "question": "A disabled bay is reserved for one registration number. Which vehicle may park there?",
+  "scene": "",
+  "choices": [
+   "The vehicle with that registration number",
+   "Any car displaying a disabled parking card",
+   "Any car taking someone to hospital"
+  ],
+  "unit": "",
+  "answer": "The vehicle with that registration number",
+  "explanation": "An individually reserved bay is for the specified vehicle. (RVV 26)",
+  "source": "https://openwet.nl/nl/BWBR0004825/2026-07-01.html"
+ },
+ {
+  "id": 123,
+  "chapter": "Stopping & parking",
+  "type": "choice",
+  "question": "A disabled parking bay has a signed maximum stay but no blue line. You qualify to use the bay. Must you also display a parking disc?",
+  "scene": "",
+  "choices": [
+   "Yes",
+   "No"
+  ],
+  "unit": "",
+  "answer": "Yes",
+  "explanation": "A signed maximum stay at a disabled bay requires a parking disc even without blue paint.",
+  "source": "https://www.rijksoverheid.nl/documenten/vraag-en-antwoord/verkeersveiligheid/waar-mag-ik-parkeren-met-een-parkeerschijf"
+ },
+ {
+  "id": 124,
+  "chapter": "Stopping & parking",
+  "type": "choice",
+  "question": "You transport a valid disabled parking card holder and display the card and disc correctly. At a standard E1 no-parking sign with no other restrictions, how long is the parking exemption?",
+  "scene": "",
+  "choices": [
+   "Up to three hours",
+   "Up to one hour",
+   "All day"
+  ],
+  "unit": "",
+  "answer": "Up to three hours",
+  "explanation": "For an eligible trip, the E1 exemption is limited to three hours. It does not permit dangerous or obstructive parking. (RVV 85)",
+  "source": "https://openwet.nl/nl/BWBR0004825/2026-07-01.html"
+ },
+ {
+  "id": 125,
+  "chapter": "Other road users",
+  "type": "choice",
+  "question": "Someone is walking alongside a bicycle and pushing it across the street. Which rules apply to that person?",
+  "scene": "",
+  "choices": [
+   "Pedestrian rules",
+   "Cyclist rules",
+   "Moped rules"
+  ],
+  "unit": "",
+  "answer": "Pedestrian rules",
+  "explanation": "A person walking with a bicycle, moped or motorcycle in hand follows pedestrian rules. (RVV 2)",
+  "source": "https://openwet.nl/nl/BWBR0004825/2026-07-01.html"
+ },
+ {
+  "id": 126,
+  "chapter": "Other road users",
+  "type": "choice",
+  "question": "You see someone riding a horse on the road. Is the rider classed as a driver under Dutch traffic rules?",
+  "scene": "",
+  "choices": [
+   "Yes",
+   "No"
+  ],
+  "unit": "",
+  "answer": "Yes",
+  "explanation": "Drivers include road users other than pedestrians. The term is wider than people driving motor vehicles. (RVV 1)",
+  "source": "https://openwet.nl/nl/BWBR0004825/2026-07-01.html"
+ },
+ {
+  "id": 127,
+  "chapter": "Other road users",
+  "type": "choice",
+  "question": "A mobility scooter designed as a disabled vehicle crosses from one pavement to the other. Which rules apply to its user during that crossing?",
+  "scene": "",
+  "choices": [
+   "Pedestrian rules",
+   "Car rules",
+   "Motorcycle rules"
+  ],
+  "unit": "",
+  "answer": "Pedestrian rules",
+  "explanation": "When crossing between pavements or footpaths, users of disabled vehicles follow pedestrian rules. (RVV 2)",
+  "source": "https://openwet.nl/nl/BWBR0004825/2026-07-01.html"
+ },
+ {
+  "id": 128,
+  "chapter": "Other road users",
+  "type": "choice",
+  "question": "Two ordinary cyclists ride alongside one another. Is this allowed in principle?",
+  "scene": "",
+  "choices": [
+   "Yes",
+   "No"
+  ],
+  "unit": "",
+  "answer": "Yes",
+  "explanation": "Cyclists may ride two abreast. Leave room and wait for a safe opportunity to pass. (RVV 3)",
+  "source": "https://openwet.nl/nl/BWBR0004825/2026-07-01.html"
+ },
+ {
+  "id": 129,
+  "chapter": "Other road users",
+  "type": "choice",
+  "question": "Two riders on blue-plate light mopeds are riding side by side. Do they have the same permission to ride abreast as two cyclists?",
+  "scene": "",
+  "choices": [
+   "No",
+   "Yes"
+  ],
+  "unit": "",
+  "answer": "No",
+  "explanation": "The two-abreast exception for cyclists expressly excludes light moped riders. (RVV 3)",
+  "source": "https://openwet.nl/nl/BWBR0004825/2026-07-01.html"
+ },
+ {
+  "id": 130,
+  "chapter": "Other road users",
+  "type": "choice",
+  "question": "There is no pavement or footpath but there is a cycle path. Where should you expect a pedestrian walking along the road?",
+  "scene": "",
+  "choices": [
+   "On the cycle path",
+   "Always in the car lane",
+   "Only on the grass verge"
+  ],
+  "unit": "",
+  "answer": "On the cycle path",
+  "explanation": "Pedestrians use the cycle path or cycle/moped path when no pavement or footpath is available. (RVV 4)",
+  "source": "https://openwet.nl/nl/BWBR0004825/2026-07-01.html"
+ },
+ {
+  "id": 131,
+  "chapter": "Other road users",
+  "type": "choice",
+  "question": "A country road has no pavement, footpath or cycle path. Where may pedestrians walk?",
+  "scene": "",
+  "choices": [
+   "On the verge or at the very edge of the carriageway",
+   "Only down the centre line",
+   "Only on private land"
+  ],
+  "unit": "",
+  "answer": "On the verge or at the very edge of the carriageway",
+  "explanation": "With no suitable path, walkers may use the verge or extreme edge of the road. Allow them room. (RVV 4)",
+  "source": "https://openwet.nl/nl/BWBR0004825/2026-07-01.html"
+ },
+ {
+  "id": 132,
+  "chapter": "Other road users",
+  "type": "choice",
+  "question": "A three-wheeled cargo cycle is 90 cm wide including its load. There is a compulsory cycle path. What may its rider use?",
+  "scene": "",
+  "choices": [
+   "The carriageway or the cycle path",
+   "Only the compulsory cycle path",
+   "Only the pavement"
+  ],
+  "unit": "",
+  "answer": "The carriageway or the cycle path",
+  "explanation": "A cycle with more than two wheels and a width exceeding 75 cm including its load may use the carriageway. (RVV 5)",
+  "source": "https://openwet.nl/nl/BWBR0004825/2026-07-01.html"
+ },
+ {
+  "id": 133,
+  "chapter": "Other road users",
+  "type": "choice",
+  "question": "There is only an optional cycle path next to a normal street. May a cyclist choose to ride on the carriageway instead?",
+  "scene": "",
+  "choices": [
+   "Yes",
+   "No"
+  ],
+  "unit": "",
+  "answer": "Yes",
+  "explanation": "An optional cycle path may be used, but its presence alone does not force cyclists off the carriageway. (RVV 5)",
+  "source": "https://openwet.nl/nl/BWBR0004825/2026-07-01.html"
+ },
+ {
+  "id": 134,
+  "chapter": "Other road users",
+  "type": "choice",
+  "question": "A standard yellow-plate two-wheel moped is riding along a street with a bicycle-only path and no shared cycle/moped path. Where should you expect it?",
+  "scene": "",
+  "choices": [
+   "On the carriageway",
+   "On the bicycle-only path",
+   "On the pavement"
+  ],
+  "unit": "",
+  "answer": "On the carriageway",
+  "explanation": "A regular moped uses a shared cycle/moped path where provided and otherwise the carriageway. (RVV 6)",
+  "source": "https://openwet.nl/nl/BWBR0004825/2026-07-01.html"
+ },
+ {
+  "id": 135,
+  "chapter": "Other road users",
+  "type": "choice",
+  "question": "A mobility scooter classed as a disabled vehicle is using the cycle path. Is this type of vehicle allowed there in principle?",
+  "scene": "",
+  "choices": [
+   "Yes",
+   "No"
+  ],
+  "unit": "",
+  "answer": "Yes",
+  "explanation": "Users of disabled vehicles can use pavements, footpaths, cycle paths, shared cycle/moped paths and the carriageway. (RVV 7)",
+  "source": "https://openwet.nl/nl/BWBR0004825/2026-07-01.html"
+ },
+ {
+  "id": 136,
+  "chapter": "Other road users",
+  "type": "choice",
+  "question": "There is no bridle path on a rural road. Where are horse riders permitted to travel?",
+  "scene": "",
+  "choices": [
+   "On the verge or carriageway",
+   "Only on the pavement",
+   "Only on a cycle path"
+  ],
+  "unit": "",
+  "answer": "On the verge or carriageway",
+  "explanation": "Horse riders use a bridle path when available. Otherwise, they may use the verge or road. (RVV 8)",
+  "source": "https://openwet.nl/nl/BWBR0004825/2026-07-01.html"
+ },
+ {
+  "id": 137,
+  "chapter": "Other road users",
+  "type": "choice",
+  "question": "Your car is moving slowly near the kerb. May a cyclist overtake your car on the right if safe?",
+  "scene": "",
+  "choices": [
+   "Yes",
+   "No"
+  ],
+  "unit": "",
+  "answer": "Yes",
+  "explanation": "Cyclists may pass other drivers on the right, except when overtaking another cyclist. Check before turning. (RVV 11)",
+  "source": "https://openwet.nl/nl/BWBR0004825/2026-07-01.html"
+ },
+ {
+  "id": 138,
+  "chapter": "Other road users",
+  "type": "choice",
+  "question": "One cyclist catches up with another cyclist on a normal straight cycle path. Which side is used to overtake?",
+  "scene": "",
+  "choices": [
+   "Left",
+   "Right",
+   "Either side as a general rule"
+  ],
+  "unit": "",
+  "answer": "Left",
+  "explanation": "Cyclists must normally pass one another on the left. The right-side exception for passing cars is different. (RVV 11)",
+  "source": "https://openwet.nl/nl/BWBR0004825/2026-07-01.html"
+ },
+ {
+  "id": 139,
+  "chapter": "Other road users",
+  "type": "choice",
+  "question": "On entering an erf, where can you expect pedestrians to be walking lawfully?",
+  "scene": "",
+  "choices": [
+   "Anywhere across the road’s width",
+   "Only at the far left edge",
+   "Only in designated crossing areas"
+  ],
+  "unit": "",
+  "answer": "Anywhere across the road’s width",
+  "explanation": "Pedestrians may use the full width of a road in an erf. Be ready to slow or wait. (RVV 44)",
+  "source": "https://openwet.nl/nl/BWBR0004825/2026-07-01.html"
+ },
+ {
+  "id": 140,
+  "chapter": "Other road users",
+  "type": "choice",
+  "question": "A person with a white cane with red rings wants to cross where there is no zebra. What must you do?",
+  "scene": "",
+  "choices": [
+   "Let the person cross first",
+   "Continue because there is no crossing",
+   "Sound your horn and maintain speed"
+  ],
+  "unit": "",
+  "answer": "Let the person cross first",
+  "explanation": "The duty to let a blind person with the recognised cane go first is not limited to zebra crossings. (RVV 49)",
+  "source": "https://openwet.nl/nl/BWBR0004825/2026-07-01.html"
+ },
+ {
+  "id": 141,
+  "chapter": "Other road users",
+  "type": "choice",
+  "question": "A person who clearly has difficulty walking is trying to cross an ordinary road away from a zebra. Must you let them go first?",
+  "scene": "",
+  "choices": [
+   "Yes",
+   "No"
+  ],
+  "unit": "",
+  "answer": "Yes",
+  "explanation": "The special protection also applies to people who visibly have difficulty moving, even without a white cane. (RVV 49)",
+  "source": "https://openwet.nl/nl/BWBR0004825/2026-07-01.html"
+ },
+ {
+  "id": 142,
+  "chapter": "Other road users",
+  "type": "choice",
+  "question": "A pedestrian at an unsignalled zebra is clearly about to step onto it. When does your duty to let them cross begin?",
+  "scene": "",
+  "choices": [
+   "Already, before they step onto it",
+   "Only after both feet are on the stripes",
+   "Only once they reach your lane"
+  ],
+  "unit": "",
+  "answer": "Already, before they step onto it",
+  "explanation": "At an unsignalled zebra, the rule includes pedestrians who are plainly about to cross. (RVV 49)",
+  "source": "https://openwet.nl/nl/BWBR0004825/2026-07-01.html"
+ },
+ {
+  "id": 143,
+  "chapter": "Other road users",
+  "type": "choice",
+  "question": "At an unsignalled zebra, a cyclist dismounts and pushes the bicycle to cross. Must an ordinary car driver let them cross?",
+  "scene": "",
+  "choices": [
+   "Yes",
+   "No"
+  ],
+  "unit": "",
+  "answer": "Yes",
+  "explanation": "Someone walking a bicycle is a pedestrian. The normal zebra-crossing protection applies. (RVV 49)",
+  "source": "https://openwet.nl/nl/BWBR0004825/2026-07-01.html"
+ },
+ {
+  "id": 144,
+  "chapter": "Other road users",
+  "type": "choice",
+  "question": "A cyclist stays mounted and rides across an unsignalled zebra. Do the zebra stripes alone give the rider the same right as a pedestrian?",
+  "scene": "",
+  "choices": [
+   "No",
+   "Yes"
+  ],
+  "unit": "",
+  "answer": "No",
+  "explanation": "The mounted cyclist is a driver. The stripes alone do not give them pedestrian rights. Always avoid a collision and check any other priority rules. (RVV 49)",
+  "source": "https://openwet.nl/nl/BWBR0004825/2026-07-01.html"
+ },
+ {
+  "id": 145,
+  "chapter": "Other road users",
+  "type": "choice",
+  "question": "A person in a powered wheelchair is about to cross at an unsignalled zebra. Must you give them the opportunity to cross?",
+  "scene": "",
+  "choices": [
+   "Yes",
+   "No"
+  ],
+  "unit": "",
+  "answer": "Yes",
+  "explanation": "The zebra rule expressly protects users of disabled vehicles too. (RVV 49)",
+  "source": "https://openwet.nl/nl/BWBR0004825/2026-07-01.html"
+ },
+ {
+  "id": 146,
+  "chapter": "Other road users",
+  "type": "choice",
+  "question": "A tram stops and passengers must cross your lane to reach it. How should you pass on the door side?",
+  "scene": "",
+  "choices": [
+   "Wait and allow passengers to board or leave",
+   "Drive between passengers if you sound the horn",
+   "Pass before the doors close to save time"
+  ],
+  "unit": "",
+  "answer": "Wait and allow passengers to board or leave",
+  "explanation": "When passing a stationary tram on its boarding side you must allow passengers to get on and off. (RVV 52)",
+  "source": "https://openwet.nl/nl/BWBR0004825/2026-07-01.html"
+ },
+ {
+  "id": 147,
+  "chapter": "Other road users",
+  "type": "choice",
+  "question": "A stopped bus has passengers stepping down across the side where you want to pass. Does your duty to allow them to get off depend on there being a zebra crossing?",
+  "scene": "",
+  "choices": [
+   "No",
+   "Yes"
+  ],
+  "unit": "",
+  "answer": "No",
+  "explanation": "The boarding and alighting rule applies at a stationary bus or tram independently of a zebra. (RVV 52)",
+  "source": "https://openwet.nl/nl/BWBR0004825/2026-07-01.html"
+ },
+ {
+  "id": 148,
+  "chapter": "Other road users",
+  "type": "choice",
+  "question": "In a built-up area, a bus at a bus stop signals to pull out. You can slow down safely. What must you do?",
+  "scene": "",
+  "choices": [
+   "Allow the bus to move off",
+   "Accelerate to pass before it moves",
+   "Only wait if the driver waves"
+  ],
+  "unit": "",
+  "answer": "Allow the bus to move off",
+  "explanation": "Inside a built-up area, ordinary drivers must give a bus the opportunity to leave a stop once it signals. (RVV 56)",
+  "source": "https://openwet.nl/nl/BWBR0004825/2026-07-01.html"
+ },
+ {
+  "id": 149,
+  "chapter": "Other road users",
+  "type": "choice",
+  "question": "Outside a built-up area, a bus signals to leave a stop. Does the special rule requiring ordinary drivers to let the bus pull out apply here?",
+  "scene": "",
+  "choices": [
+   "No",
+   "Yes"
+  ],
+  "unit": "",
+  "answer": "No",
+  "explanation": "That special bus-stop rule applies inside built-up areas. Stay alert and leave room if needed for safety. (RVV 56)",
+  "source": "https://openwet.nl/nl/BWBR0004825/2026-07-01.html"
+ },
+ {
+  "id": 150,
+  "chapter": "Other road users",
+  "type": "choice",
+  "question": "A Dutch ambulance using flashing blue lights and a two-tone siren is approaching. What is required?",
+  "scene": "",
+  "choices": [
+   "Make room safely and let it pass",
+   "Maintain position because you have priority",
+   "Follow it closely to clear the queue"
+  ],
+  "unit": "",
+  "answer": "Make room safely and let it pass",
+  "explanation": "Let a priority vehicle pass. Avoid sudden dangerous moves. (RVV 50)",
+  "source": "https://openwet.nl/nl/BWBR0004825/2026-07-01.html"
+ },
+ {
+  "id": 151,
+  "chapter": "Other road users",
+  "type": "choice",
+  "question": "A roadside maintenance vehicle shows only an amber beacon. Does that light alone make it a priority vehicle?",
+  "scene": "",
+  "choices": [
+   "No",
+   "Yes"
+  ],
+  "unit": "",
+  "answer": "No",
+  "explanation": "An amber beacon warns of work or danger. It does not give the status of an emergency vehicle on an urgent call. (RVV 29)",
+  "source": "https://openwet.nl/nl/BWBR0004825/2026-07-01.html"
+ },
+ {
+  "id": 152,
+  "chapter": "Other road users",
+  "type": "choice",
+  "question": "At an uncontrolled junction of equal roads, a clearly marked motor funeral procession is already passing. May you slip between two of its vehicles?",
+  "scene": "",
+  "choices": [
+   "No",
+   "Yes"
+  ],
+  "unit": "",
+  "answer": "No",
+  "explanation": "Do not break up a qualifying funeral procession. This concerns the procession already under way. (RVV 16)",
+  "source": "https://openwet.nl/nl/BWBR0004825/2026-07-01.html"
+ },
+ {
+  "id": 153,
+  "chapter": "Other road users",
+  "type": "choice",
+  "question": "The first vehicle in a legally recognised military convoy crossed on green. Your light is now green but the convoy is still passing. May the rest of that convoy continue?",
+  "scene": "",
+  "choices": [
+   "Yes",
+   "No"
+  ],
+  "unit": "",
+  "answer": "Yes",
+  "explanation": "A qualifying military convoy that began passing on green may continue after the light changes. Let it clear. (RVV 68)",
+  "source": "https://openwet.nl/nl/BWBR0004825/2026-07-01.html"
+ },
+ {
+  "id": 154,
+  "chapter": "Other road users",
+  "type": "choice",
+  "question": "A pedestrian signal flashes green while you wait at a junction. What does that mean for pedestrians?",
+  "scene": "",
+  "choices": [
+   "They may start crossing but red will appear soon",
+   "They must wait for steady green",
+   "They may cross only after all cars have passed"
+  ],
+  "unit": "",
+  "answer": "They may start crossing but red will appear soon",
+  "explanation": "Flashing green still permits crossing and warns that red will appear soon. (RVV 74)",
+  "source": "https://openwet.nl/nl/BWBR0004825/2026-07-01.html"
+ },
+ {
+  "id": 155,
+  "chapter": "Other road users",
+  "type": "choice",
+  "question": "The pedestrian signal turns red while someone is halfway across. What should you expect?",
+  "scene": "",
+  "choices": [
+   "They should finish crossing promptly",
+   "They must remain in the lane until green",
+   "They must turn around immediately"
+  ],
+  "unit": "",
+  "answer": "They should finish crossing promptly",
+  "explanation": "Pedestrians already crossing should continue promptly. Never move into their path. (RVV 74)",
+  "source": "https://openwet.nl/nl/BWBR0004825/2026-07-01.html"
+ },
+ {
+  "id": 156,
+  "chapter": "Other road users",
+  "type": "choice",
+  "question": "A clearly identifiable authorised school crossing patrol gives the official stop signal. Are you required to stop?",
+  "scene": "",
+  "choices": [
+   "Yes",
+   "No"
+  ],
+  "unit": "",
+  "answer": "Yes",
+  "explanation": "Drivers must obey the prescribed stop signal of an authorised and recognisable crossing patrol. (RVV 82)",
+  "source": "https://openwet.nl/nl/BWBR0004825/2026-07-01.html"
+ },
+ {
+  "id": 157,
+  "chapter": "Driver fitness",
+  "type": "choice",
+  "question": "What is the Dutch blood alcohol limit for a novice car driver?",
+  "scene": "",
+  "choices": [
+   "0.2‰",
+   "0.5‰",
+   "0.8‰"
+  ],
+  "unit": "",
+  "answer": "0.2‰",
+  "explanation": "The novice limit is 0.2 per mille. The safest choice is to drink no alcohol before driving.",
+  "source": "https://www.rijksoverheid.nl/themas/familie-zorg-en-gezondheid/alcohol/vraag-en-antwoord/verkeersveiligheid/mag-ik-met-alcohol-op-deelnemen-aan-het-verkeer"
+ },
+ {
+  "id": 158,
+  "chapter": "Driver fitness",
+  "type": "choice",
+  "question": "An experienced driver has a blood alcohol level of 0.6‰. Is this over the Dutch limit?",
+  "scene": "",
+  "choices": [
+   "Yes",
+   "No"
+  ],
+  "unit": "",
+  "answer": "Yes",
+  "explanation": "The limit for experienced drivers is 0.5 per mille.",
+  "source": "https://www.rijksoverheid.nl/themas/familie-zorg-en-gezondheid/alcohol/vraag-en-antwoord/verkeersveiligheid/mag-ik-met-alcohol-op-deelnemen-aan-het-verkeer"
+ },
+ {
+  "id": 159,
+  "chapter": "Driver fitness",
+  "type": "choice",
+  "question": "You passed your first driving test at 42 last year. Which blood alcohol limit applies to you now?",
+  "scene": "",
+  "choices": [
+   "0.2‰",
+   "0.5‰",
+   "0.8‰"
+  ],
+  "unit": "",
+  "answer": "0.2‰",
+  "explanation": "A new driver can be a novice at any age. Age alone does not raise the limit.",
+  "source": "https://www.rijksoverheid.nl/themas/familie-zorg-en-gezondheid/alcohol/vraag-en-antwoord/verkeersveiligheid/mag-ik-met-alcohol-op-deelnemen-aan-het-verkeer"
+ },
+ {
+  "id": 160,
+  "chapter": "Driver fitness",
+  "type": "choice",
+  "question": "You had several drinks late last night. Does a full night's sleep guarantee that you are below the limit?",
+  "scene": "",
+  "choices": [
+   "No",
+   "Yes"
+  ],
+  "unit": "",
+  "answer": "No",
+  "explanation": "Alcohol may remain in your blood the next morning. Do not drive if there is any doubt.",
+  "source": "https://www.alcoholinfo.nl/alcohol-en-autorijden/rijden-met-een-kater-s-avonds-drinken-s-ochtends-rijden-kan-dat/"
+ }
+]

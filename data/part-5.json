@@ -1,0 +1,1282 @@
+[
+ {
+  "id": 321,
+  "chapter": "Road signs",
+  "type": "choice",
+  "question": "What does this sign mean?",
+  "scene": "Dutch road sign B3",
+  "choices": [
+   "Priority at the next crossroads",
+   "End of priority road",
+   "Priority at the next junction with a side road on the left"
+  ],
+  "unit": "",
+  "answer": "Priority at the next crossroads",
+  "explanation": "B3 · The thick line is your road. Drivers on the indicated side roads must give way at this junction.",
+  "source": "https://www.government.nl/documents/2024/02/09/road-traffic-signs-and-regulations-in-the-netherlands"
+ },
+ {
+  "id": 322,
+  "chapter": "Road signs",
+  "type": "image",
+  "question": "Select the sign that means “Priority at the next crossroads”.",
+  "scene": "",
+  "choices": [
+   "B3",
+   "B2",
+   "B4"
+  ],
+  "unit": "",
+  "answer": "B3",
+  "explanation": "B3 · The thick line is your road. Drivers on the indicated side roads must give way at this junction.",
+  "source": "https://www.government.nl/documents/2024/02/09/road-traffic-signs-and-regulations-in-the-netherlands"
+ },
+ {
+  "id": 323,
+  "chapter": "Road signs",
+  "type": "choice",
+  "question": "What does this sign mean?",
+  "scene": "Dutch road sign B4",
+  "choices": [
+   "Priority at the next junction with a side road on the left",
+   "Priority at the next crossroads",
+   "Priority at the next junction with a side road on the right"
+  ],
+  "unit": "",
+  "answer": "Priority at the next junction with a side road on the left",
+  "explanation": "B4 · The thick line is your road. Drivers on the indicated side road must give way at this junction.",
+  "source": "https://www.government.nl/documents/2024/02/09/road-traffic-signs-and-regulations-in-the-netherlands"
+ },
+ {
+  "id": 324,
+  "chapter": "Road signs",
+  "type": "image",
+  "question": "Select the sign that means “Priority at the next junction with a side road on the left”.",
+  "scene": "",
+  "choices": [
+   "B4",
+   "B3",
+   "B5"
+  ],
+  "unit": "",
+  "answer": "B4",
+  "explanation": "B4 · The thick line is your road. Drivers on the indicated side road must give way at this junction.",
+  "source": "https://www.government.nl/documents/2024/02/09/road-traffic-signs-and-regulations-in-the-netherlands"
+ },
+ {
+  "id": 325,
+  "chapter": "Road signs",
+  "type": "choice",
+  "question": "What does this sign mean?",
+  "scene": "Dutch road sign B5",
+  "choices": [
+   "Priority at the next junction with a side road on the right",
+   "Priority at the next junction with a side road on the left",
+   "Give way to drivers on the crossing road"
+  ],
+  "unit": "",
+  "answer": "Priority at the next junction with a side road on the right",
+  "explanation": "B5 · The thick line is your road. Drivers on the indicated side road must give way at this junction.",
+  "source": "https://www.government.nl/documents/2024/02/09/road-traffic-signs-and-regulations-in-the-netherlands"
+ },
+ {
+  "id": 326,
+  "chapter": "Road signs",
+  "type": "image",
+  "question": "Select the sign that means “Priority at the next junction with a side road on the right”.",
+  "scene": "",
+  "choices": [
+   "B5",
+   "B4",
+   "B6"
+  ],
+  "unit": "",
+  "answer": "B5",
+  "explanation": "B5 · The thick line is your road. Drivers on the indicated side road must give way at this junction.",
+  "source": "https://www.government.nl/documents/2024/02/09/road-traffic-signs-and-regulations-in-the-netherlands"
+ },
+ {
+  "id": 327,
+  "chapter": "Road signs",
+  "type": "choice",
+  "question": "What does this sign mean?",
+  "scene": "Dutch road sign B6",
+  "choices": [
+   "Give way to drivers on the crossing road",
+   "Priority at the next junction with a side road on the right",
+   "Stop and give way to crossing drivers"
+  ],
+  "unit": "",
+  "answer": "Give way to drivers on the crossing road",
+  "explanation": "B6 · Slow down and give priority, including to cyclists on the crossing road. Stop if necessary.",
+  "source": "https://www.government.nl/documents/2024/02/09/road-traffic-signs-and-regulations-in-the-netherlands"
+ },
+ {
+  "id": 328,
+  "chapter": "Road signs",
+  "type": "image",
+  "question": "Select the sign that means “Give way to drivers on the crossing road”.",
+  "scene": "",
+  "choices": [
+   "B6",
+   "B5",
+   "B7"
+  ],
+  "unit": "",
+  "answer": "B6",
+  "explanation": "B6 · Slow down and give priority, including to cyclists on the crossing road. Stop if necessary.",
+  "source": "https://www.government.nl/documents/2024/02/09/road-traffic-signs-and-regulations-in-the-netherlands"
+ },
+ {
+  "id": 329,
+  "chapter": "Road signs",
+  "type": "choice",
+  "question": "What does this sign mean?",
+  "scene": "Dutch road sign B7",
+  "choices": [
+   "Stop and give way to crossing drivers",
+   "Give way to drivers on the crossing road",
+   "Priority road"
+  ],
+  "unit": "",
+  "answer": "Stop and give way to crossing drivers",
+  "explanation": "B7 · Come to a complete stop even when the crossing road looks empty. Stop at the stop line if there is one.",
+  "source": "https://www.government.nl/documents/2024/02/09/road-traffic-signs-and-regulations-in-the-netherlands"
+ },
+ {
+  "id": 330,
+  "chapter": "Road signs",
+  "type": "image",
+  "question": "Select the sign that means “Stop and give way to crossing drivers”.",
+  "scene": "",
+  "choices": [
+   "B7",
+   "B6",
+   "B1"
+  ],
+  "unit": "",
+  "answer": "B7",
+  "explanation": "B7 · Come to a complete stop even when the crossing road looks empty. Stop at the stop line if there is one.",
+  "source": "https://www.government.nl/documents/2024/02/09/road-traffic-signs-and-regulations-in-the-netherlands"
+ },
+ {
+  "id": 331,
+  "chapter": "Road signs",
+  "type": "choice",
+  "question": "What does this sign mean?",
+  "scene": "Dutch road sign C1",
+  "choices": [
+   "Closed to vehicles and riders in both directions",
+   "No bicycles, mopeds or disabled vehicles",
+   "No pedestrians"
+  ],
+  "unit": "",
+  "answer": "Closed to vehicles and riders in both directions",
+  "explanation": "C1 · Do not drive in. The closure also covers riders and people leading riding animals, draught animals or livestock.",
+  "source": "https://www.government.nl/documents/2024/02/09/road-traffic-signs-and-regulations-in-the-netherlands"
+ },
+ {
+  "id": 332,
+  "chapter": "Road signs",
+  "type": "image",
+  "question": "Select the sign that means “Closed to vehicles and riders in both directions”.",
+  "scene": "",
+  "choices": [
+   "C1",
+   "C15",
+   "C16"
+  ],
+  "unit": "",
+  "answer": "C1",
+  "explanation": "C1 · Do not drive in. The closure also covers riders and people leading riding animals, draught animals or livestock.",
+  "source": "https://www.government.nl/documents/2024/02/09/road-traffic-signs-and-regulations-in-the-netherlands"
+ },
+ {
+  "id": 333,
+  "chapter": "Road signs",
+  "type": "choice",
+  "question": "What does this sign mean?",
+  "scene": "Dutch road sign C2",
+  "choices": [
+   "No entry from this end of a one-way road",
+   "No pedestrians",
+   "Maximum overall length of 10 metres"
+  ],
+  "unit": "",
+  "answer": "No entry from this end of a one-way road",
+  "explanation": "C2 · Do not enter from this direction. Check any exception plate.",
+  "source": "https://www.government.nl/documents/2024/02/09/road-traffic-signs-and-regulations-in-the-netherlands"
+ },
+ {
+  "id": 334,
+  "chapter": "Road signs",
+  "type": "image",
+  "question": "Select the sign that means “No entry from this end of a one-way road”.",
+  "scene": "",
+  "choices": [
+   "C2",
+   "C16",
+   "C17"
+  ],
+  "unit": "",
+  "answer": "C2",
+  "explanation": "C2 · Do not enter from this direction. Check any exception plate.",
+  "source": "https://www.government.nl/documents/2024/02/09/road-traffic-signs-and-regulations-in-the-netherlands"
+ },
+ {
+  "id": 335,
+  "chapter": "Road signs",
+  "type": "choice",
+  "question": "What does this sign mean?",
+  "scene": "Dutch road sign C3",
+  "choices": [
+   "One-way street ahead",
+   "Maximum overall length of 10 metres",
+   "Maximum width of 2.3 metres"
+  ],
+  "unit": "",
+  "answer": "One-way street ahead",
+  "explanation": "C3 · Motor traffic follows the arrow. Look for exceptions for cyclists.",
+  "source": "https://www.government.nl/documents/2024/02/09/road-traffic-signs-and-regulations-in-the-netherlands"
+ },
+ {
+  "id": 336,
+  "chapter": "Road signs",
+  "type": "image",
+  "question": "Select the sign that means “One-way street ahead”.",
+  "scene": "",
+  "choices": [
+   "C3",
+   "C17",
+   "C18"
+  ],
+  "unit": "",
+  "answer": "C3",
+  "explanation": "C3 · Motor traffic follows the arrow. Look for exceptions for cyclists.",
+  "source": "https://www.government.nl/documents/2024/02/09/road-traffic-signs-and-regulations-in-the-netherlands"
+ },
+ {
+  "id": 337,
+  "chapter": "Road signs",
+  "type": "choice",
+  "question": "What does this sign mean?",
+  "scene": "Dutch road sign C4",
+  "choices": [
+   "One-way street running to the right",
+   "Maximum width of 2.3 metres",
+   "Maximum height of 3.1 metres"
+  ],
+  "unit": "",
+  "answer": "One-way street running to the right",
+  "explanation": "C4 · The arrow gives the permitted direction along this street. Check for exceptions.",
+  "source": "https://www.government.nl/documents/2024/02/09/road-traffic-signs-and-regulations-in-the-netherlands"
+ },
+ {
+  "id": 338,
+  "chapter": "Road signs",
+  "type": "image",
+  "question": "Select the sign that means “One-way street running to the right”.",
+  "scene": "",
+  "choices": [
+   "C4",
+   "C18",
+   "C19"
+  ],
+  "unit": "",
+  "answer": "C4",
+  "explanation": "C4 · The arrow gives the permitted direction along this street. Check for exceptions.",
+  "source": "https://www.government.nl/documents/2024/02/09/road-traffic-signs-and-regulations-in-the-netherlands"
+ },
+ {
+  "id": 339,
+  "chapter": "Road signs",
+  "type": "choice",
+  "question": "What does this sign mean?",
+  "scene": "Dutch road sign C6",
+  "choices": [
+   "No motor vehicles with more than two wheels",
+   "Maximum height of 3.1 metres",
+   "Maximum axle load of 4.8 tonnes"
+  ],
+  "unit": "",
+  "answer": "No motor vehicles with more than two wheels",
+  "explanation": "C6 · An ordinary passenger car is excluded. A two-wheeled motorcycle is outside this restriction.",
+  "source": "https://www.government.nl/documents/2024/02/09/road-traffic-signs-and-regulations-in-the-netherlands"
+ },
+ {
+  "id": 340,
+  "chapter": "Road signs",
+  "type": "image",
+  "question": "Select the sign that means “No motor vehicles with more than two wheels”.",
+  "scene": "",
+  "choices": [
+   "C6",
+   "C19",
+   "C20"
+  ],
+  "unit": "",
+  "answer": "C6",
+  "explanation": "C6 · An ordinary passenger car is excluded. A two-wheeled motorcycle is outside this restriction.",
+  "source": "https://www.government.nl/documents/2024/02/09/road-traffic-signs-and-regulations-in-the-netherlands"
+ },
+ {
+  "id": 341,
+  "chapter": "Road signs",
+  "type": "choice",
+  "question": "What does this sign mean?",
+  "scene": "Dutch road sign C7",
+  "choices": [
+   "No lorries",
+   "Maximum axle load of 4.8 tonnes",
+   "Maximum total mass of 5.4 tonnes"
+  ],
+  "unit": "",
+  "answer": "No lorries",
+  "explanation": "C7 · This closure targets lorries. An ordinary passenger car is outside its scope.",
+  "source": "https://www.government.nl/documents/2024/02/09/road-traffic-signs-and-regulations-in-the-netherlands"
+ },
+ {
+  "id": 342,
+  "chapter": "Road signs",
+  "type": "image",
+  "question": "Select the sign that means “No lorries”.",
+  "scene": "",
+  "choices": [
+   "C7",
+   "C20",
+   "C21"
+  ],
+  "unit": "",
+  "answer": "C7",
+  "explanation": "C7 · This closure targets lorries. An ordinary passenger car is outside its scope.",
+  "source": "https://www.government.nl/documents/2024/02/09/road-traffic-signs-and-regulations-in-the-netherlands"
+ },
+ {
+  "id": 343,
+  "chapter": "Road signs",
+  "type": "choice",
+  "question": "What does this sign mean?",
+  "scene": "Dutch road sign C7a",
+  "choices": [
+   "No buses",
+   "Maximum total mass of 5.4 tonnes",
+   "Restriction on carrying certain dangerous goods"
+  ],
+  "unit": "",
+  "answer": "No buses",
+  "explanation": "C7a · This sign excludes buses, including coaches.",
+  "source": "https://www.government.nl/documents/2024/02/09/road-traffic-signs-and-regulations-in-the-netherlands"
+ },
+ {
+  "id": 344,
+  "chapter": "Road signs",
+  "type": "image",
+  "question": "Select the sign that means “No buses”.",
+  "scene": "",
+  "choices": [
+   "C7a",
+   "C21",
+   "C22"
+  ],
+  "unit": "",
+  "answer": "C7a",
+  "explanation": "C7a · This sign excludes buses, including coaches.",
+  "source": "https://www.government.nl/documents/2024/02/09/road-traffic-signs-and-regulations-in-the-netherlands"
+ },
+ {
+  "id": 345,
+  "chapter": "Road signs",
+  "type": "choice",
+  "question": "What does this sign mean?",
+  "scene": "Dutch road sign C7b",
+  "choices": [
+   "No buses or lorries",
+   "Restriction on carrying certain dangerous goods",
+   "Closed to vehicles and riders in both directions"
+  ],
+  "unit": "",
+  "answer": "No buses or lorries",
+  "explanation": "C7b · Both pictured vehicle categories are excluded.",
+  "source": "https://www.government.nl/documents/2024/02/09/road-traffic-signs-and-regulations-in-the-netherlands"
+ },
+ {
+  "id": 346,
+  "chapter": "Road signs",
+  "type": "image",
+  "question": "Select the sign that means “No buses or lorries”.",
+  "scene": "",
+  "choices": [
+   "C7b",
+   "C22",
+   "C1"
+  ],
+  "unit": "",
+  "answer": "C7b",
+  "explanation": "C7b · Both pictured vehicle categories are excluded.",
+  "source": "https://www.government.nl/documents/2024/02/09/road-traffic-signs-and-regulations-in-the-netherlands"
+ },
+ {
+  "id": 347,
+  "chapter": "Road signs",
+  "type": "choice",
+  "question": "What does this sign mean?",
+  "scene": "Dutch road sign C10",
+  "choices": [
+   "No motor vehicles towing a trailer",
+   "Closed to vehicles and riders in both directions",
+   "No entry from this end of a one-way road"
+  ],
+  "unit": "",
+  "answer": "No motor vehicles towing a trailer",
+  "explanation": "C10 · A car towing a caravan is covered too.",
+  "source": "https://www.government.nl/documents/2024/02/09/road-traffic-signs-and-regulations-in-the-netherlands"
+ },
+ {
+  "id": 348,
+  "chapter": "Road signs",
+  "type": "image",
+  "question": "Select the sign that means “No motor vehicles towing a trailer”.",
+  "scene": "",
+  "choices": [
+   "C10",
+   "C1",
+   "C2"
+  ],
+  "unit": "",
+  "answer": "C10",
+  "explanation": "C10 · A car towing a caravan is covered too.",
+  "source": "https://www.government.nl/documents/2024/02/09/road-traffic-signs-and-regulations-in-the-netherlands"
+ },
+ {
+  "id": 349,
+  "chapter": "Road signs",
+  "type": "choice",
+  "question": "What does this sign mean?",
+  "scene": "Dutch road sign C11",
+  "choices": [
+   "No motorcycles",
+   "No entry from this end of a one-way road",
+   "One-way street ahead"
+  ],
+  "unit": "",
+  "answer": "No motorcycles",
+  "explanation": "C11 · The pictured restriction applies to motorcycles.",
+  "source": "https://www.government.nl/documents/2024/02/09/road-traffic-signs-and-regulations-in-the-netherlands"
+ },
+ {
+  "id": 350,
+  "chapter": "Road signs",
+  "type": "image",
+  "question": "Select the sign that means “No motorcycles”.",
+  "scene": "",
+  "choices": [
+   "C11",
+   "C2",
+   "C3"
+  ],
+  "unit": "",
+  "answer": "C11",
+  "explanation": "C11 · The pictured restriction applies to motorcycles.",
+  "source": "https://www.government.nl/documents/2024/02/09/road-traffic-signs-and-regulations-in-the-netherlands"
+ },
+ {
+  "id": 351,
+  "chapter": "Road signs",
+  "type": "choice",
+  "question": "What does this sign mean?",
+  "scene": "Dutch road sign C12",
+  "choices": [
+   "No motor vehicles",
+   "One-way street ahead",
+   "One-way street running to the right"
+  ],
+  "unit": "",
+  "answer": "No motor vehicles",
+  "explanation": "C12 · Both cars and motorcycles are excluded. The Dutch legal term motor vehicle has specific exceptions, including mopeds.",
+  "source": "https://www.government.nl/documents/2024/02/09/road-traffic-signs-and-regulations-in-the-netherlands"
+ },
+ {
+  "id": 352,
+  "chapter": "Road signs",
+  "type": "image",
+  "question": "Select the sign that means “No motor vehicles”.",
+  "scene": "",
+  "choices": [
+   "C12",
+   "C3",
+   "C4"
+  ],
+  "unit": "",
+  "answer": "C12",
+  "explanation": "C12 · Both cars and motorcycles are excluded. The Dutch legal term motor vehicle has specific exceptions, including mopeds.",
+  "source": "https://www.government.nl/documents/2024/02/09/road-traffic-signs-and-regulations-in-the-netherlands"
+ },
+ {
+  "id": 353,
+  "chapter": "Road signs",
+  "type": "choice",
+  "question": "What does this sign mean?",
+  "scene": "Dutch road sign C13",
+  "choices": [
+   "No powered mopeds or powered disabled vehicles",
+   "One-way street running to the right",
+   "No motor vehicles with more than two wheels"
+  ],
+  "unit": "",
+  "answer": "No powered mopeds or powered disabled vehicles",
+  "explanation": "C13 · This also covers light mopeds with the motor running.",
+  "source": "https://www.government.nl/documents/2024/02/09/road-traffic-signs-and-regulations-in-the-netherlands"
+ },
+ {
+  "id": 354,
+  "chapter": "Road signs",
+  "type": "image",
+  "question": "Select the sign that means “No powered mopeds or powered disabled vehicles”.",
+  "scene": "",
+  "choices": [
+   "C13",
+   "C4",
+   "C6"
+  ],
+  "unit": "",
+  "answer": "C13",
+  "explanation": "C13 · This also covers light mopeds with the motor running.",
+  "source": "https://www.government.nl/documents/2024/02/09/road-traffic-signs-and-regulations-in-the-netherlands"
+ },
+ {
+  "id": 355,
+  "chapter": "Road signs",
+  "type": "choice",
+  "question": "What does this sign mean?",
+  "scene": "Dutch road sign C14",
+  "choices": [
+   "No bicycles or non-motorised disabled vehicles",
+   "No motor vehicles with more than two wheels",
+   "No lorries"
+  ],
+  "unit": "",
+  "answer": "No bicycles or non-motorised disabled vehicles",
+  "explanation": "C14 · A person riding a conventional bicycle may not enter.",
+  "source": "https://www.government.nl/documents/2024/02/09/road-traffic-signs-and-regulations-in-the-netherlands"
+ },
+ {
+  "id": 356,
+  "chapter": "Road signs",
+  "type": "image",
+  "question": "Select the sign that means “No bicycles or non-motorised disabled vehicles”.",
+  "scene": "",
+  "choices": [
+   "C14",
+   "C6",
+   "C7"
+  ],
+  "unit": "",
+  "answer": "C14",
+  "explanation": "C14 · A person riding a conventional bicycle may not enter.",
+  "source": "https://www.government.nl/documents/2024/02/09/road-traffic-signs-and-regulations-in-the-netherlands"
+ },
+ {
+  "id": 357,
+  "chapter": "Road signs",
+  "type": "choice",
+  "question": "What does this sign mean?",
+  "scene": "Dutch road sign C15",
+  "choices": [
+   "No bicycles, mopeds or disabled vehicles",
+   "No lorries",
+   "No buses"
+  ],
+  "unit": "",
+  "answer": "No bicycles, mopeds or disabled vehicles",
+  "explanation": "C15 · Both pictured categories and disabled vehicles are excluded.",
+  "source": "https://www.government.nl/documents/2024/02/09/road-traffic-signs-and-regulations-in-the-netherlands"
+ },
+ {
+  "id": 358,
+  "chapter": "Road signs",
+  "type": "image",
+  "question": "Select the sign that means “No bicycles, mopeds or disabled vehicles”.",
+  "scene": "",
+  "choices": [
+   "C15",
+   "C7",
+   "C7a"
+  ],
+  "unit": "",
+  "answer": "C15",
+  "explanation": "C15 · Both pictured categories and disabled vehicles are excluded.",
+  "source": "https://www.government.nl/documents/2024/02/09/road-traffic-signs-and-regulations-in-the-netherlands"
+ },
+ {
+  "id": 359,
+  "chapter": "Road signs",
+  "type": "choice",
+  "question": "What does this sign mean?",
+  "scene": "Dutch road sign C16",
+  "choices": [
+   "No pedestrians",
+   "No buses",
+   "No buses or lorries"
+  ],
+  "unit": "",
+  "answer": "No pedestrians",
+  "explanation": "C16 · People travelling on foot must find another route.",
+  "source": "https://www.government.nl/documents/2024/02/09/road-traffic-signs-and-regulations-in-the-netherlands"
+ },
+ {
+  "id": 360,
+  "chapter": "Road signs",
+  "type": "image",
+  "question": "Select the sign that means “No pedestrians”.",
+  "scene": "",
+  "choices": [
+   "C16",
+   "C7a",
+   "C7b"
+  ],
+  "unit": "",
+  "answer": "C16",
+  "explanation": "C16 · People travelling on foot must find another route.",
+  "source": "https://www.government.nl/documents/2024/02/09/road-traffic-signs-and-regulations-in-the-netherlands"
+ },
+ {
+  "id": 361,
+  "chapter": "Road signs",
+  "type": "choice",
+  "question": "What does this sign mean?",
+  "scene": "Dutch road sign C17",
+  "choices": [
+   "Maximum overall length of 10 metres",
+   "No buses or lorries",
+   "No motor vehicles towing a trailer"
+  ],
+  "unit": "",
+  "answer": "Maximum overall length of 10 metres",
+  "explanation": "C17 · Measure the entire combination, including any projecting load.",
+  "source": "https://www.government.nl/documents/2024/02/09/road-traffic-signs-and-regulations-in-the-netherlands"
+ },
+ {
+  "id": 362,
+  "chapter": "Road signs",
+  "type": "image",
+  "question": "Select the sign that means “Maximum overall length of 10 metres”.",
+  "scene": "",
+  "choices": [
+   "C17",
+   "C7b",
+   "C10"
+  ],
+  "unit": "",
+  "answer": "C17",
+  "explanation": "C17 · Measure the entire combination, including any projecting load.",
+  "source": "https://www.government.nl/documents/2024/02/09/road-traffic-signs-and-regulations-in-the-netherlands"
+ },
+ {
+  "id": 363,
+  "chapter": "Road signs",
+  "type": "choice",
+  "question": "What does this sign mean?",
+  "scene": "Dutch road sign C18",
+  "choices": [
+   "Maximum width of 2.3 metres",
+   "No motor vehicles towing a trailer",
+   "No motorcycles"
+  ],
+  "unit": "",
+  "answer": "Maximum width of 2.3 metres",
+  "explanation": "C18 · Include the load when checking the total width.",
+  "source": "https://www.government.nl/documents/2024/02/09/road-traffic-signs-and-regulations-in-the-netherlands"
+ },
+ {
+  "id": 364,
+  "chapter": "Road signs",
+  "type": "image",
+  "question": "Select the sign that means “Maximum width of 2.3 metres”.",
+  "scene": "",
+  "choices": [
+   "C18",
+   "C10",
+   "C11"
+  ],
+  "unit": "",
+  "answer": "C18",
+  "explanation": "C18 · Include the load when checking the total width.",
+  "source": "https://www.government.nl/documents/2024/02/09/road-traffic-signs-and-regulations-in-the-netherlands"
+ },
+ {
+  "id": 365,
+  "chapter": "Road signs",
+  "type": "choice",
+  "question": "What does this sign mean?",
+  "scene": "Dutch road sign C19",
+  "choices": [
+   "Maximum height of 3.1 metres",
+   "No motorcycles",
+   "No motor vehicles"
+  ],
+  "unit": "",
+  "answer": "Maximum height of 3.1 metres",
+  "explanation": "C19 · Include roof boxes and anything else carried on the roof.",
+  "source": "https://www.government.nl/documents/2024/02/09/road-traffic-signs-and-regulations-in-the-netherlands"
+ },
+ {
+  "id": 366,
+  "chapter": "Road signs",
+  "type": "image",
+  "question": "Select the sign that means “Maximum height of 3.1 metres”.",
+  "scene": "",
+  "choices": [
+   "C19",
+   "C11",
+   "C12"
+  ],
+  "unit": "",
+  "answer": "C19",
+  "explanation": "C19 · Include roof boxes and anything else carried on the roof.",
+  "source": "https://www.government.nl/documents/2024/02/09/road-traffic-signs-and-regulations-in-the-netherlands"
+ },
+ {
+  "id": 367,
+  "chapter": "Road signs",
+  "type": "choice",
+  "question": "What does this sign mean?",
+  "scene": "Dutch road sign C20",
+  "choices": [
+   "Maximum axle load of 4.8 tonnes",
+   "No motor vehicles",
+   "No powered mopeds or powered disabled vehicles"
+  ],
+  "unit": "",
+  "answer": "Maximum axle load of 4.8 tonnes",
+  "explanation": "C20 · Check each axle individually. The axle symbol distinguishes this from a total mass limit.",
+  "source": "https://www.government.nl/documents/2024/02/09/road-traffic-signs-and-regulations-in-the-netherlands"
+ },
+ {
+  "id": 368,
+  "chapter": "Road signs",
+  "type": "image",
+  "question": "Select the sign that means “Maximum axle load of 4.8 tonnes”.",
+  "scene": "",
+  "choices": [
+   "C20",
+   "C12",
+   "C13"
+  ],
+  "unit": "",
+  "answer": "C20",
+  "explanation": "C20 · Check each axle individually. The axle symbol distinguishes this from a total mass limit.",
+  "source": "https://www.government.nl/documents/2024/02/09/road-traffic-signs-and-regulations-in-the-netherlands"
+ },
+ {
+  "id": 369,
+  "chapter": "Road signs",
+  "type": "choice",
+  "question": "What does this sign mean?",
+  "scene": "Dutch road sign C21",
+  "choices": [
+   "Maximum total mass of 5.4 tonnes",
+   "No powered mopeds or powered disabled vehicles",
+   "No bicycles or non-motorised disabled vehicles"
+  ],
+  "unit": "",
+  "answer": "Maximum total mass of 5.4 tonnes",
+  "explanation": "C21 · Compare the actual total mass of the vehicle or combination, including its load, with the sign.",
+  "source": "https://www.government.nl/documents/2024/02/09/road-traffic-signs-and-regulations-in-the-netherlands"
+ },
+ {
+  "id": 370,
+  "chapter": "Road signs",
+  "type": "image",
+  "question": "Select the sign that means “Maximum total mass of 5.4 tonnes”.",
+  "scene": "",
+  "choices": [
+   "C21",
+   "C13",
+   "C14"
+  ],
+  "unit": "",
+  "answer": "C21",
+  "explanation": "C21 · Compare the actual total mass of the vehicle or combination, including its load, with the sign.",
+  "source": "https://www.government.nl/documents/2024/02/09/road-traffic-signs-and-regulations-in-the-netherlands"
+ },
+ {
+  "id": 371,
+  "chapter": "Road signs",
+  "type": "choice",
+  "question": "What does this sign mean?",
+  "scene": "Dutch road sign C22",
+  "choices": [
+   "Restriction on carrying certain dangerous goods",
+   "No bicycles or non-motorised disabled vehicles",
+   "No bicycles, mopeds or disabled vehicles"
+  ],
+  "unit": "",
+  "answer": "Restriction on carrying certain dangerous goods",
+  "explanation": "C22 · The orange panel identifies a restriction concerning certain dangerous loads.",
+  "source": "https://www.government.nl/documents/2024/02/09/road-traffic-signs-and-regulations-in-the-netherlands"
+ },
+ {
+  "id": 372,
+  "chapter": "Road signs",
+  "type": "image",
+  "question": "Select the sign that means “Restriction on carrying certain dangerous goods”.",
+  "scene": "",
+  "choices": [
+   "C22",
+   "C14",
+   "C15"
+  ],
+  "unit": "",
+  "answer": "C22",
+  "explanation": "C22 · The orange panel identifies a restriction concerning certain dangerous loads.",
+  "source": "https://www.government.nl/documents/2024/02/09/road-traffic-signs-and-regulations-in-the-netherlands"
+ },
+ {
+  "id": 373,
+  "chapter": "Road signs",
+  "type": "choice",
+  "question": "What does this sign mean?",
+  "scene": "Dutch road sign D1",
+  "choices": [
+   "Follow the roundabout counterclockwise",
+   "Turn right only",
+   "Go straight on or turn right"
+  ],
+  "unit": "",
+  "answer": "Follow the roundabout counterclockwise",
+  "explanation": "D1 · Follow the arrows. Check priority signs and shark teeth to see who gives way.",
+  "source": "https://www.government.nl/documents/2024/02/09/road-traffic-signs-and-regulations-in-the-netherlands"
+ },
+ {
+  "id": 374,
+  "chapter": "Road signs",
+  "type": "image",
+  "question": "Select the sign that means “Follow the roundabout counterclockwise”.",
+  "scene": "",
+  "choices": [
+   "D1",
+   "D5",
+   "D6"
+  ],
+  "unit": "",
+  "answer": "D1",
+  "explanation": "D1 · Follow the arrows. Check priority signs and shark teeth to see who gives way.",
+  "source": "https://www.government.nl/documents/2024/02/09/road-traffic-signs-and-regulations-in-the-netherlands"
+ },
+ {
+  "id": 375,
+  "chapter": "Road signs",
+  "type": "choice",
+  "question": "What does this sign mean?",
+  "scene": "Dutch road sign D2",
+  "choices": [
+   "Pass this sign on the right",
+   "Go straight on or turn right",
+   "Turn left or right"
+  ],
+  "unit": "",
+  "answer": "Pass this sign on the right",
+  "explanation": "D2 · Keep to the side indicated by the downward arrow when passing the obstacle.",
+  "source": "https://www.government.nl/documents/2024/02/09/road-traffic-signs-and-regulations-in-the-netherlands"
+ },
+ {
+  "id": 376,
+  "chapter": "Road signs",
+  "type": "image",
+  "question": "Select the sign that means “Pass this sign on the right”.",
+  "scene": "",
+  "choices": [
+   "D2",
+   "D6",
+   "D7"
+  ],
+  "unit": "",
+  "answer": "D2",
+  "explanation": "D2 · Keep to the side indicated by the downward arrow when passing the obstacle.",
+  "source": "https://www.government.nl/documents/2024/02/09/road-traffic-signs-and-regulations-in-the-netherlands"
+ },
+ {
+  "id": 377,
+  "chapter": "Road signs",
+  "type": "choice",
+  "question": "What does this sign mean?",
+  "scene": "Dutch road sign D3",
+  "choices": [
+   "Pass this sign on either side",
+   "Turn left or right",
+   "Follow the roundabout counterclockwise"
+  ],
+  "unit": "",
+  "answer": "Pass this sign on either side",
+  "explanation": "D3 · Either indicated side is permitted. Choose a safe path and check traffic.",
+  "source": "https://www.government.nl/documents/2024/02/09/road-traffic-signs-and-regulations-in-the-netherlands"
+ },
+ {
+  "id": 378,
+  "chapter": "Road signs",
+  "type": "image",
+  "question": "Select the sign that means “Pass this sign on either side”.",
+  "scene": "",
+  "choices": [
+   "D3",
+   "D7",
+   "D1"
+  ],
+  "unit": "",
+  "answer": "D3",
+  "explanation": "D3 · Either indicated side is permitted. Choose a safe path and check traffic.",
+  "source": "https://www.government.nl/documents/2024/02/09/road-traffic-signs-and-regulations-in-the-netherlands"
+ },
+ {
+  "id": 379,
+  "chapter": "Road signs",
+  "type": "choice",
+  "question": "What does this sign mean?",
+  "scene": "Dutch road sign D4",
+  "choices": [
+   "Straight ahead only",
+   "Follow the roundabout counterclockwise",
+   "Pass this sign on the right"
+  ],
+  "unit": "",
+  "answer": "Straight ahead only",
+  "explanation": "D4 · The round blue sign requires you to follow the arrow.",
+  "source": "https://www.government.nl/documents/2024/02/09/road-traffic-signs-and-regulations-in-the-netherlands"
+ },
+ {
+  "id": 380,
+  "chapter": "Road signs",
+  "type": "image",
+  "question": "Select the sign that means “Straight ahead only”.",
+  "scene": "",
+  "choices": [
+   "D4",
+   "D1",
+   "D2"
+  ],
+  "unit": "",
+  "answer": "D4",
+  "explanation": "D4 · The round blue sign requires you to follow the arrow.",
+  "source": "https://www.government.nl/documents/2024/02/09/road-traffic-signs-and-regulations-in-the-netherlands"
+ },
+ {
+  "id": 381,
+  "chapter": "Road signs",
+  "type": "choice",
+  "question": "What does this sign mean?",
+  "scene": "Dutch road sign D5",
+  "choices": [
+   "Turn right only",
+   "Pass this sign on the right",
+   "Pass this sign on either side"
+  ],
+  "unit": "",
+  "answer": "Turn right only",
+  "explanation": "D5 · Follow the mandatory direction while respecting priority rules.",
+  "source": "https://www.government.nl/documents/2024/02/09/road-traffic-signs-and-regulations-in-the-netherlands"
+ },
+ {
+  "id": 382,
+  "chapter": "Road signs",
+  "type": "image",
+  "question": "Select the sign that means “Turn right only”.",
+  "scene": "",
+  "choices": [
+   "D5",
+   "D2",
+   "D3"
+  ],
+  "unit": "",
+  "answer": "D5",
+  "explanation": "D5 · Follow the mandatory direction while respecting priority rules.",
+  "source": "https://www.government.nl/documents/2024/02/09/road-traffic-signs-and-regulations-in-the-netherlands"
+ },
+ {
+  "id": 383,
+  "chapter": "Road signs",
+  "type": "choice",
+  "question": "What does this sign mean?",
+  "scene": "Dutch road sign D6",
+  "choices": [
+   "Go straight on or turn right",
+   "Pass this sign on either side",
+   "Straight ahead only"
+  ],
+  "unit": "",
+  "answer": "Go straight on or turn right",
+  "explanation": "D6 · Choose one of the two indicated directions. A left turn is excluded.",
+  "source": "https://www.government.nl/documents/2024/02/09/road-traffic-signs-and-regulations-in-the-netherlands"
+ },
+ {
+  "id": 384,
+  "chapter": "Road signs",
+  "type": "image",
+  "question": "Select the sign that means “Go straight on or turn right”.",
+  "scene": "",
+  "choices": [
+   "D6",
+   "D3",
+   "D4"
+  ],
+  "unit": "",
+  "answer": "D6",
+  "explanation": "D6 · Choose one of the two indicated directions. A left turn is excluded.",
+  "source": "https://www.government.nl/documents/2024/02/09/road-traffic-signs-and-regulations-in-the-netherlands"
+ },
+ {
+  "id": 385,
+  "chapter": "Road signs",
+  "type": "choice",
+  "question": "What does this sign mean?",
+  "scene": "Dutch road sign D7",
+  "choices": [
+   "Turn left or right",
+   "Straight ahead only",
+   "Turn right only"
+  ],
+  "unit": "",
+  "answer": "Turn left or right",
+  "explanation": "D7 · The two arrows exclude going straight ahead.",
+  "source": "https://www.government.nl/documents/2024/02/09/road-traffic-signs-and-regulations-in-the-netherlands"
+ },
+ {
+  "id": 386,
+  "chapter": "Road signs",
+  "type": "image",
+  "question": "Select the sign that means “Turn left or right”.",
+  "scene": "",
+  "choices": [
+   "D7",
+   "D4",
+   "D5"
+  ],
+  "unit": "",
+  "answer": "D7",
+  "explanation": "D7 · The two arrows exclude going straight ahead.",
+  "source": "https://www.government.nl/documents/2024/02/09/road-traffic-signs-and-regulations-in-the-netherlands"
+ },
+ {
+  "id": 387,
+  "chapter": "Road signs",
+  "type": "choice",
+  "question": "What does this sign mean?",
+  "scene": "Dutch road sign E1",
+  "choices": [
+   "No parking",
+   "Park and ride",
+   "Carpool parking"
+  ],
+  "unit": "",
+  "answer": "No parking",
+  "explanation": "E1 · On this side of the road, immediate boarding, alighting or loading may still be allowed if stopping is otherwise legal.",
+  "source": "https://www.government.nl/documents/2024/02/09/road-traffic-signs-and-regulations-in-the-netherlands"
+ },
+ {
+  "id": 388,
+  "chapter": "Road signs",
+  "type": "image",
+  "question": "Select the sign that means “No parking”.",
+  "scene": "",
+  "choices": [
+   "E1",
+   "E12",
+   "E13"
+  ],
+  "unit": "",
+  "answer": "E1",
+  "explanation": "E1 · On this side of the road, immediate boarding, alighting or loading may still be allowed if stopping is otherwise legal.",
+  "source": "https://www.government.nl/documents/2024/02/09/road-traffic-signs-and-regulations-in-the-netherlands"
+ },
+ {
+  "id": 389,
+  "chapter": "Road signs",
+  "type": "choice",
+  "question": "What does this sign mean?",
+  "scene": "Dutch road sign E2",
+  "choices": [
+   "No stopping",
+   "Carpool parking",
+   "No parking"
+  ],
+  "unit": "",
+  "answer": "No stopping",
+  "explanation": "E2 · Do not stop voluntarily on this side, even for a quick passenger pick-up.",
+  "source": "https://www.government.nl/documents/2024/02/09/road-traffic-signs-and-regulations-in-the-netherlands"
+ },
+ {
+  "id": 390,
+  "chapter": "Road signs",
+  "type": "image",
+  "question": "Select the sign that means “No stopping”.",
+  "scene": "",
+  "choices": [
+   "E2",
+   "E13",
+   "E1"
+  ],
+  "unit": "",
+  "answer": "E2",
+  "explanation": "E2 · Do not stop voluntarily on this side, even for a quick passenger pick-up.",
+  "source": "https://www.government.nl/documents/2024/02/09/road-traffic-signs-and-regulations-in-the-netherlands"
+ },
+ {
+  "id": 391,
+  "chapter": "Road signs",
+  "type": "choice",
+  "question": "What does this sign mean?",
+  "scene": "Dutch road sign E4",
+  "choices": [
+   "Parking area",
+   "No parking",
+   "No stopping"
+  ],
+  "unit": "",
+  "answer": "Parking area",
+  "explanation": "E4 · Check additional plates and markings for conditions or time limits.",
+  "source": "https://www.government.nl/documents/2024/02/09/road-traffic-signs-and-regulations-in-the-netherlands"
+ },
+ {
+  "id": 392,
+  "chapter": "Road signs",
+  "type": "image",
+  "question": "Select the sign that means “Parking area”.",
+  "scene": "",
+  "choices": [
+   "E4",
+   "E1",
+   "E2"
+  ],
+  "unit": "",
+  "answer": "E4",
+  "explanation": "E4 · Check additional plates and markings for conditions or time limits.",
+  "source": "https://www.government.nl/documents/2024/02/09/road-traffic-signs-and-regulations-in-the-netherlands"
+ },
+ {
+  "id": 393,
+  "chapter": "Road signs",
+  "type": "choice",
+  "question": "What does this sign mean?",
+  "scene": "Dutch road sign E5",
+  "choices": [
+   "Taxi rank",
+   "No stopping",
+   "Parking area"
+  ],
+  "unit": "",
+  "answer": "Taxi rank",
+  "explanation": "E5 · Keep the stand free for taxis.",
+  "source": "https://www.government.nl/documents/2024/02/09/road-traffic-signs-and-regulations-in-the-netherlands"
+ },
+ {
+  "id": 394,
+  "chapter": "Road signs",
+  "type": "image",
+  "question": "Select the sign that means “Taxi rank”.",
+  "scene": "",
+  "choices": [
+   "E5",
+   "E2",
+   "E4"
+  ],
+  "unit": "",
+  "answer": "E5",
+  "explanation": "E5 · Keep the stand free for taxis.",
+  "source": "https://www.government.nl/documents/2024/02/09/road-traffic-signs-and-regulations-in-the-netherlands"
+ },
+ {
+  "id": 395,
+  "chapter": "Road signs",
+  "type": "choice",
+  "question": "What does this sign mean?",
+  "scene": "Dutch road sign E6",
+  "choices": [
+   "Disabled parking space",
+   "Parking area",
+   "Taxi rank"
+  ],
+  "unit": "",
+  "answer": "Disabled parking space",
+  "explanation": "E6 · Check disabled parking entitlement and any vehicle-specific plate before using this space.",
+  "source": "https://www.government.nl/documents/2024/02/09/road-traffic-signs-and-regulations-in-the-netherlands"
+ },
+ {
+  "id": 396,
+  "chapter": "Road signs",
+  "type": "image",
+  "question": "Select the sign that means “Disabled parking space”.",
+  "scene": "",
+  "choices": [
+   "E6",
+   "E4",
+   "E5"
+  ],
+  "unit": "",
+  "answer": "E6",
+  "explanation": "E6 · Check disabled parking entitlement and any vehicle-specific plate before using this space.",
+  "source": "https://www.government.nl/documents/2024/02/09/road-traffic-signs-and-regulations-in-the-netherlands"
+ },
+ {
+  "id": 397,
+  "chapter": "Road signs",
+  "type": "choice",
+  "question": "What does this sign mean?",
+  "scene": "Dutch road sign E7",
+  "choices": [
+   "Loading and unloading goods",
+   "Taxi rank",
+   "Disabled parking space"
+  ],
+  "unit": "",
+  "answer": "Loading and unloading goods",
+  "explanation": "E7 · This space is for actively loading or unloading goods. Waiting for an order is parking.",
+  "source": "https://www.government.nl/documents/2024/02/09/road-traffic-signs-and-regulations-in-the-netherlands"
+ },
+ {
+  "id": 398,
+  "chapter": "Road signs",
+  "type": "image",
+  "question": "Select the sign that means “Loading and unloading goods”.",
+  "scene": "",
+  "choices": [
+   "E7",
+   "E5",
+   "E6"
+  ],
+  "unit": "",
+  "answer": "E7",
+  "explanation": "E7 · This space is for actively loading or unloading goods. Waiting for an order is parking.",
+  "source": "https://www.government.nl/documents/2024/02/09/road-traffic-signs-and-regulations-in-the-netherlands"
+ },
+ {
+  "id": 399,
+  "chapter": "Road signs",
+  "type": "choice",
+  "question": "What does this sign mean?",
+  "scene": "Dutch road sign E12",
+  "choices": [
+   "Park and ride",
+   "Disabled parking space",
+   "Loading and unloading goods"
+  ],
+  "unit": "",
+  "answer": "Park and ride",
+  "explanation": "E12 · This parking area is intended for travellers continuing by public transport.",
+  "source": "https://www.government.nl/documents/2024/02/09/road-traffic-signs-and-regulations-in-the-netherlands"
+ },
+ {
+  "id": 400,
+  "chapter": "Road signs",
+  "type": "image",
+  "question": "Select the sign that means “Park and ride”.",
+  "scene": "",
+  "choices": [
+   "E12",
+   "E6",
+   "E7"
+  ],
+  "unit": "",
+  "answer": "E12",
+  "explanation": "E12 · This parking area is intended for travellers continuing by public transport.",
+  "source": "https://www.government.nl/documents/2024/02/09/road-traffic-signs-and-regulations-in-the-netherlands"
+ }
+]

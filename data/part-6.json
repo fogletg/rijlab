@@ -1,0 +1,1282 @@
+[
+ {
+  "id": 401,
+  "chapter": "Road signs",
+  "type": "choice",
+  "question": "What does this sign mean?",
+  "scene": "Dutch road sign E13",
+  "choices": [
+   "Carpool parking",
+   "Loading and unloading goods",
+   "Park and ride"
+  ],
+  "unit": "",
+  "answer": "Carpool parking",
+  "explanation": "E13 · This area serves people who meet here to share a ride.",
+  "source": "https://www.government.nl/documents/2024/02/09/road-traffic-signs-and-regulations-in-the-netherlands"
+ },
+ {
+  "id": 402,
+  "chapter": "Road signs",
+  "type": "image",
+  "question": "Select the sign that means “Carpool parking”.",
+  "scene": "",
+  "choices": [
+   "E13",
+   "E7",
+   "E12"
+  ],
+  "unit": "",
+  "answer": "E13",
+  "explanation": "E13 · This area serves people who meet here to share a ride.",
+  "source": "https://www.government.nl/documents/2024/02/09/road-traffic-signs-and-regulations-in-the-netherlands"
+ },
+ {
+  "id": 403,
+  "chapter": "Road signs",
+  "type": "choice",
+  "question": "What does this sign mean?",
+  "scene": "Dutch road sign F1",
+  "choices": [
+   "Motor vehicles may not overtake each other",
+   "Wait for oncoming traffic",
+   "Oncoming drivers must let you pass"
+  ],
+  "unit": "",
+  "answer": "Motor vehicles may not overtake each other",
+  "explanation": "F1 · In a car, do not overtake another motor vehicle here.",
+  "source": "https://www.government.nl/documents/2024/02/09/road-traffic-signs-and-regulations-in-the-netherlands"
+ },
+ {
+  "id": 404,
+  "chapter": "Road signs",
+  "type": "image",
+  "question": "Select the sign that means “Motor vehicles may not overtake each other”.",
+  "scene": "",
+  "choices": [
+   "F1",
+   "F5",
+   "F6"
+  ],
+  "unit": "",
+  "answer": "F1",
+  "explanation": "F1 · In a car, do not overtake another motor vehicle here.",
+  "source": "https://www.government.nl/documents/2024/02/09/road-traffic-signs-and-regulations-in-the-netherlands"
+ },
+ {
+  "id": 405,
+  "chapter": "Road signs",
+  "type": "choice",
+  "question": "What does this sign mean?",
+  "scene": "Dutch road sign F2",
+  "choices": [
+   "End of the general motor vehicle overtaking ban",
+   "Oncoming drivers must let you pass",
+   "No U-turns"
+  ],
+  "unit": "",
+  "answer": "End of the general motor vehicle overtaking ban",
+  "explanation": "F2 · Check the road markings and visibility before deciding whether you may pass.",
+  "source": "https://www.government.nl/documents/2024/02/09/road-traffic-signs-and-regulations-in-the-netherlands"
+ },
+ {
+  "id": 406,
+  "chapter": "Road signs",
+  "type": "image",
+  "question": "Select the sign that means “End of the general motor vehicle overtaking ban”.",
+  "scene": "",
+  "choices": [
+   "F2",
+   "F6",
+   "F7"
+  ],
+  "unit": "",
+  "answer": "F2",
+  "explanation": "F2 · Check the road markings and visibility before deciding whether you may pass.",
+  "source": "https://www.government.nl/documents/2024/02/09/road-traffic-signs-and-regulations-in-the-netherlands"
+ },
+ {
+  "id": 407,
+  "chapter": "Road signs",
+  "type": "choice",
+  "question": "What does this sign mean?",
+  "scene": "Dutch road sign F3",
+  "choices": [
+   "Lorries may not overtake motor vehicles",
+   "No U-turns",
+   "End of prohibitions imposed by road signs"
+  ],
+  "unit": "",
+  "answer": "Lorries may not overtake motor vehicles",
+  "explanation": "F3 · The red lorry shows which drivers face the overtaking restriction.",
+  "source": "https://www.government.nl/documents/2024/02/09/road-traffic-signs-and-regulations-in-the-netherlands"
+ },
+ {
+  "id": 408,
+  "chapter": "Road signs",
+  "type": "image",
+  "question": "Select the sign that means “Lorries may not overtake motor vehicles”.",
+  "scene": "",
+  "choices": [
+   "F3",
+   "F7",
+   "F8"
+  ],
+  "unit": "",
+  "answer": "F3",
+  "explanation": "F3 · The red lorry shows which drivers face the overtaking restriction.",
+  "source": "https://www.government.nl/documents/2024/02/09/road-traffic-signs-and-regulations-in-the-netherlands"
+ },
+ {
+  "id": 409,
+  "chapter": "Road signs",
+  "type": "choice",
+  "question": "What does this sign mean?",
+  "scene": "Dutch road sign F4",
+  "choices": [
+   "End of the lorry overtaking ban",
+   "End of prohibitions imposed by road signs",
+   "End of prohibitions on electronic signals"
+  ],
+  "unit": "",
+  "answer": "End of the lorry overtaking ban",
+  "explanation": "F4 · This ends the restriction specifically on lorries overtaking motor vehicles.",
+  "source": "https://www.government.nl/documents/2024/02/09/road-traffic-signs-and-regulations-in-the-netherlands"
+ },
+ {
+  "id": 410,
+  "chapter": "Road signs",
+  "type": "image",
+  "question": "Select the sign that means “End of the lorry overtaking ban”.",
+  "scene": "",
+  "choices": [
+   "F4",
+   "F8",
+   "F9"
+  ],
+  "unit": "",
+  "answer": "F4",
+  "explanation": "F4 · This ends the restriction specifically on lorries overtaking motor vehicles.",
+  "source": "https://www.government.nl/documents/2024/02/09/road-traffic-signs-and-regulations-in-the-netherlands"
+ },
+ {
+  "id": 411,
+  "chapter": "Road signs",
+  "type": "choice",
+  "question": "What does this sign mean?",
+  "scene": "Dutch road sign F5",
+  "choices": [
+   "Wait for oncoming traffic",
+   "End of prohibitions on electronic signals",
+   "Stop for a control"
+  ],
+  "unit": "",
+  "answer": "Wait for oncoming traffic",
+  "explanation": "F5 · Do not continue into the narrow section when traffic approaches from the opposite direction.",
+  "source": "https://www.government.nl/documents/2024/02/09/road-traffic-signs-and-regulations-in-the-netherlands"
+ },
+ {
+  "id": 412,
+  "chapter": "Road signs",
+  "type": "image",
+  "question": "Select the sign that means “Wait for oncoming traffic”.",
+  "scene": "",
+  "choices": [
+   "F5",
+   "F9",
+   "F10"
+  ],
+  "unit": "",
+  "answer": "F5",
+  "explanation": "F5 · Do not continue into the narrow section when traffic approaches from the opposite direction.",
+  "source": "https://www.government.nl/documents/2024/02/09/road-traffic-signs-and-regulations-in-the-netherlands"
+ },
+ {
+  "id": 413,
+  "chapter": "Road signs",
+  "type": "choice",
+  "question": "What does this sign mean?",
+  "scene": "Dutch road sign F6",
+  "choices": [
+   "Oncoming drivers must let you pass",
+   "Stop for a control",
+   "Motor vehicles may not overtake each other"
+  ],
+  "unit": "",
+  "answer": "Oncoming drivers must let you pass",
+  "explanation": "F6 · The large white arrow is your direction. Make sure the way is clear before proceeding.",
+  "source": "https://www.government.nl/documents/2024/02/09/road-traffic-signs-and-regulations-in-the-netherlands"
+ },
+ {
+  "id": 414,
+  "chapter": "Road signs",
+  "type": "image",
+  "question": "Select the sign that means “Oncoming drivers must let you pass”.",
+  "scene": "",
+  "choices": [
+   "F6",
+   "F10",
+   "F1"
+  ],
+  "unit": "",
+  "answer": "F6",
+  "explanation": "F6 · The large white arrow is your direction. Make sure the way is clear before proceeding.",
+  "source": "https://www.government.nl/documents/2024/02/09/road-traffic-signs-and-regulations-in-the-netherlands"
+ },
+ {
+  "id": 415,
+  "chapter": "Road signs",
+  "type": "choice",
+  "question": "What does this sign mean?",
+  "scene": "Dutch road sign F7",
+  "choices": [
+   "No U-turns",
+   "Motor vehicles may not overtake each other",
+   "End of the general motor vehicle overtaking ban"
+  ],
+  "unit": "",
+  "answer": "No U-turns",
+  "explanation": "F7 · You may not turn around here. Other turns depend on the remaining signs and markings.",
+  "source": "https://www.government.nl/documents/2024/02/09/road-traffic-signs-and-regulations-in-the-netherlands"
+ },
+ {
+  "id": 416,
+  "chapter": "Road signs",
+  "type": "image",
+  "question": "Select the sign that means “No U-turns”.",
+  "scene": "",
+  "choices": [
+   "F7",
+   "F1",
+   "F2"
+  ],
+  "unit": "",
+  "answer": "F7",
+  "explanation": "F7 · You may not turn around here. Other turns depend on the remaining signs and markings.",
+  "source": "https://www.government.nl/documents/2024/02/09/road-traffic-signs-and-regulations-in-the-netherlands"
+ },
+ {
+  "id": 417,
+  "chapter": "Road signs",
+  "type": "choice",
+  "question": "What does this sign mean?",
+  "scene": "Dutch road sign F8",
+  "choices": [
+   "End of prohibitions imposed by road signs",
+   "End of the general motor vehicle overtaking ban",
+   "Lorries may not overtake motor vehicles"
+  ],
+  "unit": "",
+  "answer": "End of prohibitions imposed by road signs",
+  "explanation": "F8 · General traffic rules and applicable road markings still apply.",
+  "source": "https://www.government.nl/documents/2024/02/09/road-traffic-signs-and-regulations-in-the-netherlands"
+ },
+ {
+  "id": 418,
+  "chapter": "Road signs",
+  "type": "image",
+  "question": "Select the sign that means “End of prohibitions imposed by road signs”.",
+  "scene": "",
+  "choices": [
+   "F8",
+   "F2",
+   "F3"
+  ],
+  "unit": "",
+  "answer": "F8",
+  "explanation": "F8 · General traffic rules and applicable road markings still apply.",
+  "source": "https://www.government.nl/documents/2024/02/09/road-traffic-signs-and-regulations-in-the-netherlands"
+ },
+ {
+  "id": 419,
+  "chapter": "Road signs",
+  "type": "choice",
+  "question": "What does this sign mean?",
+  "scene": "Dutch road sign F9",
+  "choices": [
+   "End of prohibitions on electronic signals",
+   "Lorries may not overtake motor vehicles",
+   "End of the lorry overtaking ban"
+  ],
+  "unit": "",
+  "answer": "End of prohibitions on electronic signals",
+  "explanation": "F9 · Check permanent signs. This signal only cancels electronic prohibitions.",
+  "source": "https://www.government.nl/documents/2024/02/09/road-traffic-signs-and-regulations-in-the-netherlands"
+ },
+ {
+  "id": 420,
+  "chapter": "Road signs",
+  "type": "image",
+  "question": "Select the sign that means “End of prohibitions on electronic signals”.",
+  "scene": "",
+  "choices": [
+   "F9",
+   "F3",
+   "F4"
+  ],
+  "unit": "",
+  "answer": "F9",
+  "explanation": "F9 · Check permanent signs. This signal only cancels electronic prohibitions.",
+  "source": "https://www.government.nl/documents/2024/02/09/road-traffic-signs-and-regulations-in-the-netherlands"
+ },
+ {
+  "id": 421,
+  "chapter": "Road signs",
+  "type": "choice",
+  "question": "What does this sign mean?",
+  "scene": "Dutch road sign F10",
+  "choices": [
+   "Stop for a control",
+   "End of the lorry overtaking ban",
+   "Wait for oncoming traffic"
+  ],
+  "unit": "",
+  "answer": "Stop for a control",
+  "explanation": "F10 · Stop and follow the instructions of the authority shown.",
+  "source": "https://www.government.nl/documents/2024/02/09/road-traffic-signs-and-regulations-in-the-netherlands"
+ },
+ {
+  "id": 422,
+  "chapter": "Road signs",
+  "type": "image",
+  "question": "Select the sign that means “Stop for a control”.",
+  "scene": "",
+  "choices": [
+   "F10",
+   "F4",
+   "F5"
+  ],
+  "unit": "",
+  "answer": "F10",
+  "explanation": "F10 · Stop and follow the instructions of the authority shown.",
+  "source": "https://www.government.nl/documents/2024/02/09/road-traffic-signs-and-regulations-in-the-netherlands"
+ },
+ {
+  "id": 423,
+  "chapter": "Road signs",
+  "type": "choice",
+  "question": "What does this sign mean?",
+  "scene": "Dutch road sign G1",
+  "choices": [
+   "Motorway",
+   "End of footpath",
+   "Compulsory cycle path"
+  ],
+  "unit": "",
+  "answer": "Motorway",
+  "explanation": "G1 · Only motor vehicles permitted and able to reach at least 60 km/h may use a motorway.",
+  "source": "https://www.government.nl/documents/2024/02/09/road-traffic-signs-and-regulations-in-the-netherlands"
+ },
+ {
+  "id": 424,
+  "chapter": "Road signs",
+  "type": "image",
+  "question": "Select the sign that means “Motorway”.",
+  "scene": "",
+  "choices": [
+   "G1",
+   "G8",
+   "G11"
+  ],
+  "unit": "",
+  "answer": "G1",
+  "explanation": "G1 · Only motor vehicles permitted and able to reach at least 60 km/h may use a motorway.",
+  "source": "https://www.government.nl/documents/2024/02/09/road-traffic-signs-and-regulations-in-the-netherlands"
+ },
+ {
+  "id": 425,
+  "chapter": "Road signs",
+  "type": "choice",
+  "question": "What does this sign mean?",
+  "scene": "Dutch road sign G2",
+  "choices": [
+   "End of motorway",
+   "Compulsory cycle path",
+   "End of compulsory cycle path"
+  ],
+  "unit": "",
+  "answer": "End of motorway",
+  "explanation": "G2 · Check the next road type and its speed signs.",
+  "source": "https://www.government.nl/documents/2024/02/09/road-traffic-signs-and-regulations-in-the-netherlands"
+ },
+ {
+  "id": 426,
+  "chapter": "Road signs",
+  "type": "image",
+  "question": "Select the sign that means “End of motorway”.",
+  "scene": "",
+  "choices": [
+   "G2",
+   "G11",
+   "G12"
+  ],
+  "unit": "",
+  "answer": "G2",
+  "explanation": "G2 · Check the next road type and its speed signs.",
+  "source": "https://www.government.nl/documents/2024/02/09/road-traffic-signs-and-regulations-in-the-netherlands"
+ },
+ {
+  "id": 427,
+  "chapter": "Road signs",
+  "type": "choice",
+  "question": "What does this sign mean?",
+  "scene": "Dutch road sign G3",
+  "choices": [
+   "Autoweg (motor road)",
+   "End of compulsory cycle path",
+   "Cycle and moped path"
+  ],
+  "unit": "",
+  "answer": "Autoweg (motor road)",
+  "explanation": "G3 · Only motor vehicles permitted and able to reach at least 50 km/h may use an autoweg.",
+  "source": "https://www.government.nl/documents/2024/02/09/road-traffic-signs-and-regulations-in-the-netherlands"
+ },
+ {
+  "id": 428,
+  "chapter": "Road signs",
+  "type": "image",
+  "question": "Select the sign that means “Autoweg (motor road)”.",
+  "scene": "",
+  "choices": [
+   "G3",
+   "G12",
+   "G12a"
+  ],
+  "unit": "",
+  "answer": "G3",
+  "explanation": "G3 · Only motor vehicles permitted and able to reach at least 50 km/h may use an autoweg.",
+  "source": "https://www.government.nl/documents/2024/02/09/road-traffic-signs-and-regulations-in-the-netherlands"
+ },
+ {
+  "id": 429,
+  "chapter": "Road signs",
+  "type": "choice",
+  "question": "What does this sign mean?",
+  "scene": "Dutch road sign G4",
+  "choices": [
+   "End of autoweg (motor road)",
+   "Cycle and moped path",
+   "End of cycle and moped path"
+  ],
+  "unit": "",
+  "answer": "End of autoweg (motor road)",
+  "explanation": "G4 · Follow the rules of the road you enter next.",
+  "source": "https://www.government.nl/documents/2024/02/09/road-traffic-signs-and-regulations-in-the-netherlands"
+ },
+ {
+  "id": 430,
+  "chapter": "Road signs",
+  "type": "image",
+  "question": "Select the sign that means “End of autoweg (motor road)”.",
+  "scene": "",
+  "choices": [
+   "G4",
+   "G12a",
+   "G12b"
+  ],
+  "unit": "",
+  "answer": "G4",
+  "explanation": "G4 · Follow the rules of the road you enter next.",
+  "source": "https://www.government.nl/documents/2024/02/09/road-traffic-signs-and-regulations-in-the-netherlands"
+ },
+ {
+  "id": 431,
+  "chapter": "Road signs",
+  "type": "choice",
+  "question": "What does this sign mean?",
+  "scene": "Dutch road sign G5",
+  "choices": [
+   "Erf (shared residential area)",
+   "End of cycle and moped path",
+   "Optional cycle path"
+  ],
+  "unit": "",
+  "answer": "Erf (shared residential area)",
+  "explanation": "G5 · The maximum is 15 km/h. Pedestrians may use the full width of the road.",
+  "source": "https://www.government.nl/documents/2024/02/09/road-traffic-signs-and-regulations-in-the-netherlands"
+ },
+ {
+  "id": 432,
+  "chapter": "Road signs",
+  "type": "image",
+  "question": "Select the sign that means “Erf (shared residential area)”.",
+  "scene": "",
+  "choices": [
+   "G5",
+   "G12b",
+   "G13"
+  ],
+  "unit": "",
+  "answer": "G5",
+  "explanation": "G5 · The maximum is 15 km/h. Pedestrians may use the full width of the road.",
+  "source": "https://www.government.nl/documents/2024/02/09/road-traffic-signs-and-regulations-in-the-netherlands"
+ },
+ {
+  "id": 433,
+  "chapter": "Road signs",
+  "type": "choice",
+  "question": "What does this sign mean?",
+  "scene": "Dutch road sign G6",
+  "choices": [
+   "End of erf (shared residential area)",
+   "Optional cycle path",
+   "End of optional cycle path"
+  ],
+  "unit": "",
+  "answer": "End of erf (shared residential area)",
+  "explanation": "G6 · Check for signs showing the next speed limit.",
+  "source": "https://www.government.nl/documents/2024/02/09/road-traffic-signs-and-regulations-in-the-netherlands"
+ },
+ {
+  "id": 434,
+  "chapter": "Road signs",
+  "type": "image",
+  "question": "Select the sign that means “End of erf (shared residential area)”.",
+  "scene": "",
+  "choices": [
+   "G6",
+   "G13",
+   "G14"
+  ],
+  "unit": "",
+  "answer": "G6",
+  "explanation": "G6 · Check for signs showing the next speed limit.",
+  "source": "https://www.government.nl/documents/2024/02/09/road-traffic-signs-and-regulations-in-the-netherlands"
+ },
+ {
+  "id": 435,
+  "chapter": "Road signs",
+  "type": "choice",
+  "question": "What does this sign mean?",
+  "scene": "Dutch road sign G7",
+  "choices": [
+   "Footpath",
+   "End of optional cycle path",
+   "Motorway"
+  ],
+  "unit": "",
+  "answer": "Footpath",
+  "explanation": "G7 · This path is intended for pedestrians. A passenger car cannot use it as a through route.",
+  "source": "https://www.government.nl/documents/2024/02/09/road-traffic-signs-and-regulations-in-the-netherlands"
+ },
+ {
+  "id": 436,
+  "chapter": "Road signs",
+  "type": "image",
+  "question": "Select the sign that means “Footpath”.",
+  "scene": "",
+  "choices": [
+   "G7",
+   "G14",
+   "G1"
+  ],
+  "unit": "",
+  "answer": "G7",
+  "explanation": "G7 · This path is intended for pedestrians. A passenger car cannot use it as a through route.",
+  "source": "https://www.government.nl/documents/2024/02/09/road-traffic-signs-and-regulations-in-the-netherlands"
+ },
+ {
+  "id": 437,
+  "chapter": "Road signs",
+  "type": "choice",
+  "question": "What does this sign mean?",
+  "scene": "Dutch road sign G8",
+  "choices": [
+   "End of footpath",
+   "Motorway",
+   "End of motorway"
+  ],
+  "unit": "",
+  "answer": "End of footpath",
+  "explanation": "G8 · Look out for pedestrians entering or crossing the road.",
+  "source": "https://www.government.nl/documents/2024/02/09/road-traffic-signs-and-regulations-in-the-netherlands"
+ },
+ {
+  "id": 438,
+  "chapter": "Road signs",
+  "type": "image",
+  "question": "Select the sign that means “End of footpath”.",
+  "scene": "",
+  "choices": [
+   "G8",
+   "G1",
+   "G2"
+  ],
+  "unit": "",
+  "answer": "G8",
+  "explanation": "G8 · Look out for pedestrians entering or crossing the road.",
+  "source": "https://www.government.nl/documents/2024/02/09/road-traffic-signs-and-regulations-in-the-netherlands"
+ },
+ {
+  "id": 439,
+  "chapter": "Road signs",
+  "type": "choice",
+  "question": "What does this sign mean?",
+  "scene": "Dutch road sign G11",
+  "choices": [
+   "Compulsory cycle path",
+   "End of motorway",
+   "Autoweg (motor road)"
+  ],
+  "unit": "",
+  "answer": "Compulsory cycle path",
+  "explanation": "G11 · Cyclists must use this path where applicable. Keep your car out of it.",
+  "source": "https://www.government.nl/documents/2024/02/09/road-traffic-signs-and-regulations-in-the-netherlands"
+ },
+ {
+  "id": 440,
+  "chapter": "Road signs",
+  "type": "image",
+  "question": "Select the sign that means “Compulsory cycle path”.",
+  "scene": "",
+  "choices": [
+   "G11",
+   "G2",
+   "G3"
+  ],
+  "unit": "",
+  "answer": "G11",
+  "explanation": "G11 · Cyclists must use this path where applicable. Keep your car out of it.",
+  "source": "https://www.government.nl/documents/2024/02/09/road-traffic-signs-and-regulations-in-the-netherlands"
+ },
+ {
+  "id": 441,
+  "chapter": "Road signs",
+  "type": "choice",
+  "question": "What does this sign mean?",
+  "scene": "Dutch road sign G12",
+  "choices": [
+   "End of compulsory cycle path",
+   "Autoweg (motor road)",
+   "End of autoweg (motor road)"
+  ],
+  "unit": "",
+  "answer": "End of compulsory cycle path",
+  "explanation": "G12 · Watch for cyclists joining the carriageway.",
+  "source": "https://www.government.nl/documents/2024/02/09/road-traffic-signs-and-regulations-in-the-netherlands"
+ },
+ {
+  "id": 442,
+  "chapter": "Road signs",
+  "type": "image",
+  "question": "Select the sign that means “End of compulsory cycle path”.",
+  "scene": "",
+  "choices": [
+   "G12",
+   "G3",
+   "G4"
+  ],
+  "unit": "",
+  "answer": "G12",
+  "explanation": "G12 · Watch for cyclists joining the carriageway.",
+  "source": "https://www.government.nl/documents/2024/02/09/road-traffic-signs-and-regulations-in-the-netherlands"
+ },
+ {
+  "id": 443,
+  "chapter": "Road signs",
+  "type": "choice",
+  "question": "What does this sign mean?",
+  "scene": "Dutch road sign G12a",
+  "choices": [
+   "Cycle and moped path",
+   "End of autoweg (motor road)",
+   "Erf (shared residential area)"
+  ],
+  "unit": "",
+  "answer": "Cycle and moped path",
+  "explanation": "G12a · Expect both cyclists and moped riders on this path.",
+  "source": "https://www.government.nl/documents/2024/02/09/road-traffic-signs-and-regulations-in-the-netherlands"
+ },
+ {
+  "id": 444,
+  "chapter": "Road signs",
+  "type": "image",
+  "question": "Select the sign that means “Cycle and moped path”.",
+  "scene": "",
+  "choices": [
+   "G12a",
+   "G4",
+   "G5"
+  ],
+  "unit": "",
+  "answer": "G12a",
+  "explanation": "G12a · Expect both cyclists and moped riders on this path.",
+  "source": "https://www.government.nl/documents/2024/02/09/road-traffic-signs-and-regulations-in-the-netherlands"
+ },
+ {
+  "id": 445,
+  "chapter": "Road signs",
+  "type": "choice",
+  "question": "What does this sign mean?",
+  "scene": "Dutch road sign G12b",
+  "choices": [
+   "End of cycle and moped path",
+   "Erf (shared residential area)",
+   "End of erf (shared residential area)"
+  ],
+  "unit": "",
+  "answer": "End of cycle and moped path",
+  "explanation": "G12b · Look for cyclists and moped riders changing position.",
+  "source": "https://www.government.nl/documents/2024/02/09/road-traffic-signs-and-regulations-in-the-netherlands"
+ },
+ {
+  "id": 446,
+  "chapter": "Road signs",
+  "type": "image",
+  "question": "Select the sign that means “End of cycle and moped path”.",
+  "scene": "",
+  "choices": [
+   "G12b",
+   "G5",
+   "G6"
+  ],
+  "unit": "",
+  "answer": "G12b",
+  "explanation": "G12b · Look for cyclists and moped riders changing position.",
+  "source": "https://www.government.nl/documents/2024/02/09/road-traffic-signs-and-regulations-in-the-netherlands"
+ },
+ {
+  "id": 447,
+  "chapter": "Road signs",
+  "type": "choice",
+  "question": "What does this sign mean?",
+  "scene": "Dutch road sign G13",
+  "choices": [
+   "Optional cycle path",
+   "End of erf (shared residential area)",
+   "Footpath"
+  ],
+  "unit": "",
+  "answer": "Optional cycle path",
+  "explanation": "G13 · Cyclists may choose to use this path. Watch for cyclists on the road too.",
+  "source": "https://www.government.nl/documents/2024/02/09/road-traffic-signs-and-regulations-in-the-netherlands"
+ },
+ {
+  "id": 448,
+  "chapter": "Road signs",
+  "type": "image",
+  "question": "Select the sign that means “Optional cycle path”.",
+  "scene": "",
+  "choices": [
+   "G13",
+   "G6",
+   "G7"
+  ],
+  "unit": "",
+  "answer": "G13",
+  "explanation": "G13 · Cyclists may choose to use this path. Watch for cyclists on the road too.",
+  "source": "https://www.government.nl/documents/2024/02/09/road-traffic-signs-and-regulations-in-the-netherlands"
+ },
+ {
+  "id": 449,
+  "chapter": "Road signs",
+  "type": "choice",
+  "question": "What does this sign mean?",
+  "scene": "Dutch road sign G14",
+  "choices": [
+   "End of optional cycle path",
+   "Footpath",
+   "End of footpath"
+  ],
+  "unit": "",
+  "answer": "End of optional cycle path",
+  "explanation": "G14 · Look for cyclists rejoining the road.",
+  "source": "https://www.government.nl/documents/2024/02/09/road-traffic-signs-and-regulations-in-the-netherlands"
+ },
+ {
+  "id": 450,
+  "chapter": "Road signs",
+  "type": "image",
+  "question": "Select the sign that means “End of optional cycle path”.",
+  "scene": "",
+  "choices": [
+   "G14",
+   "G7",
+   "G8"
+  ],
+  "unit": "",
+  "answer": "G14",
+  "explanation": "G14 · Look for cyclists rejoining the road.",
+  "source": "https://www.government.nl/documents/2024/02/09/road-traffic-signs-and-regulations-in-the-netherlands"
+ },
+ {
+  "id": 451,
+  "chapter": "Road signs",
+  "type": "choice",
+  "question": "What does this sign mean?",
+  "scene": "Dutch road sign H1",
+  "choices": [
+   "Start of a built-up area",
+   "End of a built-up area",
+   "Uneven road surface"
+  ],
+  "unit": "",
+  "answer": "Start of a built-up area",
+  "explanation": "H1 · The default car speed limit inside a built-up area is 50 km/h. Check for local limits.",
+  "source": "https://www.government.nl/documents/2024/02/09/road-traffic-signs-and-regulations-in-the-netherlands"
+ },
+ {
+  "id": 452,
+  "chapter": "Road signs",
+  "type": "image",
+  "question": "Select the sign that means “Start of a built-up area”.",
+  "scene": "",
+  "choices": [
+   "H1",
+   "H2",
+   "J1"
+  ],
+  "unit": "",
+  "answer": "H1",
+  "explanation": "H1 · The default car speed limit inside a built-up area is 50 km/h. Check for local limits.",
+  "source": "https://www.government.nl/documents/2024/02/09/road-traffic-signs-and-regulations-in-the-netherlands"
+ },
+ {
+  "id": 453,
+  "chapter": "Road signs",
+  "type": "choice",
+  "question": "What does this sign mean?",
+  "scene": "Dutch road sign H2",
+  "choices": [
+   "End of a built-up area",
+   "Uneven road surface",
+   "Bend to the right"
+  ],
+  "unit": "",
+  "answer": "End of a built-up area",
+  "explanation": "H2 · The next limit depends on the road type and the signs. Do not accelerate automatically.",
+  "source": "https://www.government.nl/documents/2024/02/09/road-traffic-signs-and-regulations-in-the-netherlands"
+ },
+ {
+  "id": 454,
+  "chapter": "Road signs",
+  "type": "image",
+  "question": "Select the sign that means “End of a built-up area”.",
+  "scene": "",
+  "choices": [
+   "H2",
+   "J1",
+   "J2"
+  ],
+  "unit": "",
+  "answer": "H2",
+  "explanation": "H2 · The next limit depends on the road type and the signs. Do not accelerate automatically.",
+  "source": "https://www.government.nl/documents/2024/02/09/road-traffic-signs-and-regulations-in-the-netherlands"
+ },
+ {
+  "id": 455,
+  "chapter": "Road signs",
+  "type": "choice",
+  "question": "What does this sign mean?",
+  "scene": "Dutch road sign J1",
+  "choices": [
+   "Uneven road surface",
+   "Level crossing with multiple tracks",
+   "Tram crossing"
+  ],
+  "unit": "",
+  "answer": "Uneven road surface",
+  "explanation": "J1 · Slow down before the rough surface and allow room for other road users.",
+  "source": "https://www.government.nl/documents/2024/02/09/road-traffic-signs-and-regulations-in-the-netherlands"
+ },
+ {
+  "id": 456,
+  "chapter": "Road signs",
+  "type": "image",
+  "question": "Select the sign that means “Uneven road surface”.",
+  "scene": "",
+  "choices": [
+   "J1",
+   "J13",
+   "J14"
+  ],
+  "unit": "",
+  "answer": "J1",
+  "explanation": "J1 · Slow down before the rough surface and allow room for other road users.",
+  "source": "https://www.government.nl/documents/2024/02/09/road-traffic-signs-and-regulations-in-the-netherlands"
+ },
+ {
+  "id": 457,
+  "chapter": "Road signs",
+  "type": "choice",
+  "question": "What does this sign mean?",
+  "scene": "Dutch road sign J2",
+  "choices": [
+   "Bend to the right",
+   "Tram crossing",
+   "Opening bridge"
+  ],
+  "unit": "",
+  "answer": "Bend to the right",
+  "explanation": "J2 · Set your speed before entering the bend and stay on your side of the road.",
+  "source": "https://www.government.nl/documents/2024/02/09/road-traffic-signs-and-regulations-in-the-netherlands"
+ },
+ {
+  "id": 458,
+  "chapter": "Road signs",
+  "type": "image",
+  "question": "Select the sign that means “Bend to the right”.",
+  "scene": "",
+  "choices": [
+   "J2",
+   "J14",
+   "J15"
+  ],
+  "unit": "",
+  "answer": "J2",
+  "explanation": "J2 · Set your speed before entering the bend and stay on your side of the road.",
+  "source": "https://www.government.nl/documents/2024/02/09/road-traffic-signs-and-regulations-in-the-netherlands"
+ },
+ {
+  "id": 459,
+  "chapter": "Road signs",
+  "type": "choice",
+  "question": "What does this sign mean?",
+  "scene": "Dutch road sign J3",
+  "choices": [
+   "Bend to the left",
+   "Opening bridge",
+   "Roadworks"
+  ],
+  "unit": "",
+  "answer": "Bend to the left",
+  "explanation": "J3 · Set your speed before entering the bend and stay on your side of the road.",
+  "source": "https://www.government.nl/documents/2024/02/09/road-traffic-signs-and-regulations-in-the-netherlands"
+ },
+ {
+  "id": 460,
+  "chapter": "Road signs",
+  "type": "image",
+  "question": "Select the sign that means “Bend to the left”.",
+  "scene": "",
+  "choices": [
+   "J3",
+   "J15",
+   "J16"
+  ],
+  "unit": "",
+  "answer": "J3",
+  "explanation": "J3 · Set your speed before entering the bend and stay on your side of the road.",
+  "source": "https://www.government.nl/documents/2024/02/09/road-traffic-signs-and-regulations-in-the-netherlands"
+ },
+ {
+  "id": 461,
+  "chapter": "Road signs",
+  "type": "choice",
+  "question": "What does this sign mean?",
+  "scene": "Dutch road sign J4",
+  "choices": [
+   "Series of bends, first to the right",
+   "Roadworks",
+   "Road narrows on both sides"
+  ],
+  "unit": "",
+  "answer": "Series of bends, first to the right",
+  "explanation": "J4 · Set your speed before entering the bend and stay on your side of the road.",
+  "source": "https://www.government.nl/documents/2024/02/09/road-traffic-signs-and-regulations-in-the-netherlands"
+ },
+ {
+  "id": 462,
+  "chapter": "Road signs",
+  "type": "image",
+  "question": "Select the sign that means “Series of bends, first to the right”.",
+  "scene": "",
+  "choices": [
+   "J4",
+   "J16",
+   "J17"
+  ],
+  "unit": "",
+  "answer": "J4",
+  "explanation": "J4 · Set your speed before entering the bend and stay on your side of the road.",
+  "source": "https://www.government.nl/documents/2024/02/09/road-traffic-signs-and-regulations-in-the-netherlands"
+ },
+ {
+  "id": 463,
+  "chapter": "Road signs",
+  "type": "choice",
+  "question": "What does this sign mean?",
+  "scene": "Dutch road sign J5",
+  "choices": [
+   "Series of bends, first to the left",
+   "Road narrows on both sides",
+   "Road narrows on the right"
+  ],
+  "unit": "",
+  "answer": "Series of bends, first to the left",
+  "explanation": "J5 · Set your speed before entering the bend and stay on your side of the road.",
+  "source": "https://www.government.nl/documents/2024/02/09/road-traffic-signs-and-regulations-in-the-netherlands"
+ },
+ {
+  "id": 464,
+  "chapter": "Road signs",
+  "type": "image",
+  "question": "Select the sign that means “Series of bends, first to the left”.",
+  "scene": "",
+  "choices": [
+   "J5",
+   "J17",
+   "J18"
+  ],
+  "unit": "",
+  "answer": "J5",
+  "explanation": "J5 · Set your speed before entering the bend and stay on your side of the road.",
+  "source": "https://www.government.nl/documents/2024/02/09/road-traffic-signs-and-regulations-in-the-netherlands"
+ },
+ {
+  "id": 465,
+  "chapter": "Road signs",
+  "type": "choice",
+  "question": "What does this sign mean?",
+  "scene": "Dutch road sign J6",
+  "choices": [
+   "Steep uphill gradient",
+   "Road narrows on the right",
+   "Road narrows on the left"
+  ],
+  "unit": "",
+  "answer": "Steep uphill gradient",
+  "explanation": "J6 · Choose a suitable gear and watch for slow vehicles ahead.",
+  "source": "https://www.government.nl/documents/2024/02/09/road-traffic-signs-and-regulations-in-the-netherlands"
+ },
+ {
+  "id": 466,
+  "chapter": "Road signs",
+  "type": "image",
+  "question": "Select the sign that means “Steep uphill gradient”.",
+  "scene": "",
+  "choices": [
+   "J6",
+   "J18",
+   "J19"
+  ],
+  "unit": "",
+  "answer": "J6",
+  "explanation": "J6 · Choose a suitable gear and watch for slow vehicles ahead.",
+  "source": "https://www.government.nl/documents/2024/02/09/road-traffic-signs-and-regulations-in-the-netherlands"
+ },
+ {
+  "id": 467,
+  "chapter": "Road signs",
+  "type": "choice",
+  "question": "What does this sign mean?",
+  "scene": "Dutch road sign J7",
+  "choices": [
+   "Steep downhill gradient",
+   "Road narrows on the left",
+   "Slippery road"
+  ],
+  "unit": "",
+  "answer": "Steep downhill gradient",
+  "explanation": "J7 · Select a suitable lower gear before the descent to help control speed.",
+  "source": "https://www.government.nl/documents/2024/02/09/road-traffic-signs-and-regulations-in-the-netherlands"
+ },
+ {
+  "id": 468,
+  "chapter": "Road signs",
+  "type": "image",
+  "question": "Select the sign that means “Steep downhill gradient”.",
+  "scene": "",
+  "choices": [
+   "J7",
+   "J19",
+   "J20"
+  ],
+  "unit": "",
+  "answer": "J7",
+  "explanation": "J7 · Select a suitable lower gear before the descent to help control speed.",
+  "source": "https://www.government.nl/documents/2024/02/09/road-traffic-signs-and-regulations-in-the-netherlands"
+ },
+ {
+  "id": 469,
+  "chapter": "Road signs",
+  "type": "choice",
+  "question": "What does this sign mean?",
+  "scene": "Dutch road sign J8",
+  "choices": [
+   "Dangerous junction ahead",
+   "Slippery road",
+   "Children"
+  ],
+  "unit": "",
+  "answer": "Dangerous junction ahead",
+  "explanation": "J8 · Check both sides and determine priority from the actual junction rules.",
+  "source": "https://www.government.nl/documents/2024/02/09/road-traffic-signs-and-regulations-in-the-netherlands"
+ },
+ {
+  "id": 470,
+  "chapter": "Road signs",
+  "type": "image",
+  "question": "Select the sign that means “Dangerous junction ahead”.",
+  "scene": "",
+  "choices": [
+   "J8",
+   "J20",
+   "J21"
+  ],
+  "unit": "",
+  "answer": "J8",
+  "explanation": "J8 · Check both sides and determine priority from the actual junction rules.",
+  "source": "https://www.government.nl/documents/2024/02/09/road-traffic-signs-and-regulations-in-the-netherlands"
+ },
+ {
+  "id": 471,
+  "chapter": "Road signs",
+  "type": "choice",
+  "question": "What does this sign mean?",
+  "scene": "Dutch road sign J9",
+  "choices": [
+   "Roundabout ahead",
+   "Children",
+   "Pedestrian crossing ahead"
+  ],
+  "unit": "",
+  "answer": "Roundabout ahead",
+  "explanation": "J9 · Prepare to slow down and check the priority markings on approach.",
+  "source": "https://www.government.nl/documents/2024/02/09/road-traffic-signs-and-regulations-in-the-netherlands"
+ },
+ {
+  "id": 472,
+  "chapter": "Road signs",
+  "type": "image",
+  "question": "Select the sign that means “Roundabout ahead”.",
+  "scene": "",
+  "choices": [
+   "J9",
+   "J21",
+   "J22"
+  ],
+  "unit": "",
+  "answer": "J9",
+  "explanation": "J9 · Prepare to slow down and check the priority markings on approach.",
+  "source": "https://www.government.nl/documents/2024/02/09/road-traffic-signs-and-regulations-in-the-netherlands"
+ },
+ {
+  "id": 473,
+  "chapter": "Road signs",
+  "type": "choice",
+  "question": "What does this sign mean?",
+  "scene": "Dutch road sign J10",
+  "choices": [
+   "Level crossing with barriers",
+   "Pedestrian crossing ahead",
+   "Pedestrians ahead"
+  ],
+  "unit": "",
+  "answer": "Level crossing with barriers",
+  "explanation": "J10 · Stop at flashing red lights and wait until they are off, the barriers are raised and the crossing is clear.",
+  "source": "https://www.government.nl/documents/2024/02/09/road-traffic-signs-and-regulations-in-the-netherlands"
+ },
+ {
+  "id": 474,
+  "chapter": "Road signs",
+  "type": "image",
+  "question": "Select the sign that means “Level crossing with barriers”.",
+  "scene": "",
+  "choices": [
+   "J10",
+   "J22",
+   "J23"
+  ],
+  "unit": "",
+  "answer": "J10",
+  "explanation": "J10 · Stop at flashing red lights and wait until they are off, the barriers are raised and the crossing is clear.",
+  "source": "https://www.government.nl/documents/2024/02/09/road-traffic-signs-and-regulations-in-the-netherlands"
+ },
+ {
+  "id": 475,
+  "chapter": "Road signs",
+  "type": "choice",
+  "question": "What does this sign mean?",
+  "scene": "Dutch road sign J12",
+  "choices": [
+   "Single-track level crossing",
+   "Pedestrians ahead",
+   "Cyclists and moped riders ahead"
+  ],
+  "unit": "",
+  "answer": "Single-track level crossing",
+  "explanation": "J12 · Check both directions before crossing. Enter only if you can clear the tracks.",
+  "source": "https://www.government.nl/documents/2024/02/09/road-traffic-signs-and-regulations-in-the-netherlands"
+ },
+ {
+  "id": 476,
+  "chapter": "Road signs",
+  "type": "image",
+  "question": "Select the sign that means “Single-track level crossing”.",
+  "scene": "",
+  "choices": [
+   "J12",
+   "J23",
+   "J24"
+  ],
+  "unit": "",
+  "answer": "J12",
+  "explanation": "J12 · Check both directions before crossing. Enter only if you can clear the tracks.",
+  "source": "https://www.government.nl/documents/2024/02/09/road-traffic-signs-and-regulations-in-the-netherlands"
+ },
+ {
+  "id": 477,
+  "chapter": "Road signs",
+  "type": "choice",
+  "question": "What does this sign mean?",
+  "scene": "Dutch road sign J13",
+  "choices": [
+   "Level crossing with multiple tracks",
+   "Cyclists and moped riders ahead",
+   "Quayside or riverbank"
+  ],
+  "unit": "",
+  "answer": "Level crossing with multiple tracks",
+  "explanation": "J13 · Another train may follow on a different track. Wait until it is safe and permitted to cross.",
+  "source": "https://www.government.nl/documents/2024/02/09/road-traffic-signs-and-regulations-in-the-netherlands"
+ },
+ {
+  "id": 478,
+  "chapter": "Road signs",
+  "type": "image",
+  "question": "Select the sign that means “Level crossing with multiple tracks”.",
+  "scene": "",
+  "choices": [
+   "J13",
+   "J24",
+   "J26"
+  ],
+  "unit": "",
+  "answer": "J13",
+  "explanation": "J13 · Another train may follow on a different track. Wait until it is safe and permitted to cross.",
+  "source": "https://www.government.nl/documents/2024/02/09/road-traffic-signs-and-regulations-in-the-netherlands"
+ },
+ {
+  "id": 479,
+  "chapter": "Road signs",
+  "type": "choice",
+  "question": "What does this sign mean?",
+  "scene": "Dutch road sign J14",
+  "choices": [
+   "Tram crossing",
+   "Quayside or riverbank",
+   "Two-way traffic ahead"
+  ],
+  "unit": "",
+  "answer": "Tram crossing",
+  "explanation": "J14 · Check the tracks in both directions. Trams cannot steer around you.",
+  "source": "https://www.government.nl/documents/2024/02/09/road-traffic-signs-and-regulations-in-the-netherlands"
+ },
+ {
+  "id": 480,
+  "chapter": "Road signs",
+  "type": "image",
+  "question": "Select the sign that means “Tram crossing”.",
+  "scene": "",
+  "choices": [
+   "J14",
+   "J26",
+   "J29"
+  ],
+  "unit": "",
+  "answer": "J14",
+  "explanation": "J14 · Check the tracks in both directions. Trams cannot steer around you.",
+  "source": "https://www.government.nl/documents/2024/02/09/road-traffic-signs-and-regulations-in-the-netherlands"
+ }
+]

@@ -1,0 +1,1210 @@
+[
+ {
+  "id": 801,
+  "chapter": "Licence & load",
+  "type": "choice",
+  "question": "These are permitted maximum masses. Does an ordinary B licence cover this combination? Assume adequate towing capacity.",
+  "scene": "Car 1850 kg Trailer 2500 kg",
+  "choices": [
+   "Yes",
+   "No"
+  ],
+  "unit": "",
+  "answer": "No",
+  "explanation": "The permitted maximum masses add up to 4350 kg. Above 750 kg for the trailer, B allows a combined 3,500 kg and B with code 96 allows 4,250 kg.",
+  "source": "https://www.rijksoverheid.nl/themas/verkeer-en-vervoer/rijbewijs/vraag-en-antwoord/rijbewijs/met-welk-rijbewijs-mag-ik-een-motorvoertuig-met-aanhangwagen-besturen"
+ },
+ {
+  "id": 802,
+  "chapter": "Licence & load",
+  "type": "choice",
+  "question": "These are permitted maximum masses. Does an ordinary B licence cover this combination? Assume adequate towing capacity.",
+  "scene": "Car 1850 kg Trailer 1250 kg",
+  "choices": [
+   "Yes",
+   "No"
+  ],
+  "unit": "",
+  "answer": "Yes",
+  "explanation": "The permitted maximum masses add up to 3100 kg. Above 750 kg for the trailer, B allows a combined 3,500 kg and B with code 96 allows 4,250 kg.",
+  "source": "https://www.rijksoverheid.nl/themas/verkeer-en-vervoer/rijbewijs/vraag-en-antwoord/rijbewijs/met-welk-rijbewijs-mag-ik-een-motorvoertuig-met-aanhangwagen-besturen"
+ },
+ {
+  "id": 803,
+  "chapter": "Licence & load",
+  "type": "choice",
+  "question": "These are permitted maximum masses. Does B with code 96 cover this combination? Assume adequate towing capacity.",
+  "scene": "Car 2100 kg Trailer 750 kg",
+  "choices": [
+   "Yes",
+   "No"
+  ],
+  "unit": "",
+  "answer": "Yes",
+  "explanation": "The permitted maximum masses add up to 2850 kg. A trailer of up to 750 kg is allowed with B even if the combination exceeds 3,500 kg.",
+  "source": "https://www.rijksoverheid.nl/themas/verkeer-en-vervoer/rijbewijs/vraag-en-antwoord/rijbewijs/met-welk-rijbewijs-mag-ik-een-motorvoertuig-met-aanhangwagen-besturen"
+ },
+ {
+  "id": 804,
+  "chapter": "Licence & load",
+  "type": "choice",
+  "question": "These are permitted maximum masses. Does B with code 96 cover this combination? Assume adequate towing capacity.",
+  "scene": "Car 2100 kg Trailer 1400 kg",
+  "choices": [
+   "Yes",
+   "No"
+  ],
+  "unit": "",
+  "answer": "Yes",
+  "explanation": "The permitted maximum masses add up to 3500 kg. Above 750 kg for the trailer, B allows a combined 3,500 kg and B with code 96 allows 4,250 kg.",
+  "source": "https://www.rijksoverheid.nl/themas/verkeer-en-vervoer/rijbewijs/vraag-en-antwoord/rijbewijs/met-welk-rijbewijs-mag-ik-een-motorvoertuig-met-aanhangwagen-besturen"
+ },
+ {
+  "id": 805,
+  "chapter": "Licence & load",
+  "type": "choice",
+  "question": "These are permitted maximum masses. Does B with code 96 cover this combination? Assume adequate towing capacity.",
+  "scene": "Car 2100 kg Trailer 1500 kg",
+  "choices": [
+   "Yes",
+   "No"
+  ],
+  "unit": "",
+  "answer": "Yes",
+  "explanation": "The permitted maximum masses add up to 3600 kg. Above 750 kg for the trailer, B allows a combined 3,500 kg and B with code 96 allows 4,250 kg.",
+  "source": "https://www.rijksoverheid.nl/themas/verkeer-en-vervoer/rijbewijs/vraag-en-antwoord/rijbewijs/met-welk-rijbewijs-mag-ik-een-motorvoertuig-met-aanhangwagen-besturen"
+ },
+ {
+  "id": 806,
+  "chapter": "Licence & load",
+  "type": "choice",
+  "question": "These are permitted maximum masses. Does B with code 96 cover this combination? Assume adequate towing capacity.",
+  "scene": "Car 2100 kg Trailer 2150 kg",
+  "choices": [
+   "Yes",
+   "No"
+  ],
+  "unit": "",
+  "answer": "Yes",
+  "explanation": "The permitted maximum masses add up to 4250 kg. Above 750 kg for the trailer, B allows a combined 3,500 kg and B with code 96 allows 4,250 kg.",
+  "source": "https://www.rijksoverheid.nl/themas/verkeer-en-vervoer/rijbewijs/vraag-en-antwoord/rijbewijs/met-welk-rijbewijs-mag-ik-een-motorvoertuig-met-aanhangwagen-besturen"
+ },
+ {
+  "id": 807,
+  "chapter": "Licence & load",
+  "type": "choice",
+  "question": "These are permitted maximum masses. Does B with code 96 cover this combination? Assume adequate towing capacity.",
+  "scene": "Car 2100 kg Trailer 2250 kg",
+  "choices": [
+   "Yes",
+   "No"
+  ],
+  "unit": "",
+  "answer": "No",
+  "explanation": "The permitted maximum masses add up to 4350 kg. Above 750 kg for the trailer, B allows a combined 3,500 kg and B with code 96 allows 4,250 kg.",
+  "source": "https://www.rijksoverheid.nl/themas/verkeer-en-vervoer/rijbewijs/vraag-en-antwoord/rijbewijs/met-welk-rijbewijs-mag-ik-een-motorvoertuig-met-aanhangwagen-besturen"
+ },
+ {
+  "id": 808,
+  "chapter": "Licence & load",
+  "type": "choice",
+  "question": "These are permitted maximum masses. Does B with code 96 cover this combination? Assume adequate towing capacity.",
+  "scene": "Car 2100 kg Trailer 1250 kg",
+  "choices": [
+   "Yes",
+   "No"
+  ],
+  "unit": "",
+  "answer": "Yes",
+  "explanation": "The permitted maximum masses add up to 3350 kg. Above 750 kg for the trailer, B allows a combined 3,500 kg and B with code 96 allows 4,250 kg.",
+  "source": "https://www.rijksoverheid.nl/themas/verkeer-en-vervoer/rijbewijs/vraag-en-antwoord/rijbewijs/met-welk-rijbewijs-mag-ik-een-motorvoertuig-met-aanhangwagen-besturen"
+ },
+ {
+  "id": 809,
+  "chapter": "Licence & load",
+  "type": "choice",
+  "question": "These are permitted maximum masses. Which is the lowest sufficient licence for this combination? Assume towing capacity is adequate.",
+  "scene": "Car 2350 kg Trailer 750 kg",
+  "choices": [
+   "B",
+   "B with code 96",
+   "BE"
+  ],
+  "unit": "",
+  "answer": "B",
+  "explanation": "The permitted maximum masses add up to 3100 kg. A trailer of up to 750 kg is allowed with B even if the combination exceeds 3,500 kg.",
+  "source": "https://www.rijksoverheid.nl/themas/verkeer-en-vervoer/rijbewijs/vraag-en-antwoord/rijbewijs/met-welk-rijbewijs-mag-ik-een-motorvoertuig-met-aanhangwagen-besturen"
+ },
+ {
+  "id": 810,
+  "chapter": "Licence & load",
+  "type": "choice",
+  "question": "These are permitted maximum masses. Which is the lowest sufficient licence for this combination? Assume towing capacity is adequate.",
+  "scene": "Car 2350 kg Trailer 1150 kg",
+  "choices": [
+   "B",
+   "B with code 96",
+   "BE"
+  ],
+  "unit": "",
+  "answer": "B",
+  "explanation": "The permitted maximum masses add up to 3500 kg. Above 750 kg for the trailer, B allows a combined 3,500 kg and B with code 96 allows 4,250 kg.",
+  "source": "https://www.rijksoverheid.nl/themas/verkeer-en-vervoer/rijbewijs/vraag-en-antwoord/rijbewijs/met-welk-rijbewijs-mag-ik-een-motorvoertuig-met-aanhangwagen-besturen"
+ },
+ {
+  "id": 811,
+  "chapter": "Licence & load",
+  "type": "choice",
+  "question": "These are permitted maximum masses. Which is the lowest sufficient licence for this combination? Assume towing capacity is adequate.",
+  "scene": "Car 2350 kg Trailer 1900 kg",
+  "choices": [
+   "B",
+   "B with code 96",
+   "BE"
+  ],
+  "unit": "",
+  "answer": "B with code 96",
+  "explanation": "The permitted maximum masses add up to 4250 kg. Above 750 kg for the trailer, B allows a combined 3,500 kg and B with code 96 allows 4,250 kg.",
+  "source": "https://www.rijksoverheid.nl/themas/verkeer-en-vervoer/rijbewijs/vraag-en-antwoord/rijbewijs/met-welk-rijbewijs-mag-ik-een-motorvoertuig-met-aanhangwagen-besturen"
+ },
+ {
+  "id": 812,
+  "chapter": "Licence & load",
+  "type": "choice",
+  "question": "These are permitted maximum masses. Which is the lowest sufficient licence for this combination? Assume towing capacity is adequate.",
+  "scene": "Car 2350 kg Trailer 2000 kg",
+  "choices": [
+   "B",
+   "B with code 96",
+   "BE"
+  ],
+  "unit": "",
+  "answer": "BE",
+  "explanation": "The permitted maximum masses add up to 4350 kg. Above 750 kg for the trailer, B allows a combined 3,500 kg and B with code 96 allows 4,250 kg.",
+  "source": "https://www.rijksoverheid.nl/themas/verkeer-en-vervoer/rijbewijs/vraag-en-antwoord/rijbewijs/met-welk-rijbewijs-mag-ik-een-motorvoertuig-met-aanhangwagen-besturen"
+ },
+ {
+  "id": 813,
+  "chapter": "Licence & load",
+  "type": "choice",
+  "question": "These are permitted maximum masses. Does an ordinary B licence cover this combination? Assume adequate towing capacity.",
+  "scene": "Car 2600 kg Trailer 750 kg",
+  "choices": [
+   "Yes",
+   "No"
+  ],
+  "unit": "",
+  "answer": "Yes",
+  "explanation": "The permitted maximum masses add up to 3350 kg. A trailer of up to 750 kg is allowed with B even if the combination exceeds 3,500 kg.",
+  "source": "https://www.rijksoverheid.nl/themas/verkeer-en-vervoer/rijbewijs/vraag-en-antwoord/rijbewijs/met-welk-rijbewijs-mag-ik-een-motorvoertuig-met-aanhangwagen-besturen"
+ },
+ {
+  "id": 814,
+  "chapter": "Licence & load",
+  "type": "choice",
+  "question": "These are permitted maximum masses. Does an ordinary B licence cover this combination? Assume adequate towing capacity.",
+  "scene": "Car 2600 kg Trailer 900 kg",
+  "choices": [
+   "Yes",
+   "No"
+  ],
+  "unit": "",
+  "answer": "Yes",
+  "explanation": "The permitted maximum masses add up to 3500 kg. Above 750 kg for the trailer, B allows a combined 3,500 kg and B with code 96 allows 4,250 kg.",
+  "source": "https://www.rijksoverheid.nl/themas/verkeer-en-vervoer/rijbewijs/vraag-en-antwoord/rijbewijs/met-welk-rijbewijs-mag-ik-een-motorvoertuig-met-aanhangwagen-besturen"
+ },
+ {
+  "id": 815,
+  "chapter": "Licence & load",
+  "type": "choice",
+  "question": "These are permitted maximum masses. Does an ordinary B licence cover this combination? Assume adequate towing capacity.",
+  "scene": "Car 2600 kg Trailer 1000 kg",
+  "choices": [
+   "Yes",
+   "No"
+  ],
+  "unit": "",
+  "answer": "No",
+  "explanation": "The permitted maximum masses add up to 3600 kg. Above 750 kg for the trailer, B allows a combined 3,500 kg and B with code 96 allows 4,250 kg.",
+  "source": "https://www.rijksoverheid.nl/themas/verkeer-en-vervoer/rijbewijs/vraag-en-antwoord/rijbewijs/met-welk-rijbewijs-mag-ik-een-motorvoertuig-met-aanhangwagen-besturen"
+ },
+ {
+  "id": 816,
+  "chapter": "Licence & load",
+  "type": "choice",
+  "question": "These are permitted maximum masses. Does an ordinary B licence cover this combination? Assume adequate towing capacity.",
+  "scene": "Car 2600 kg Trailer 1650 kg",
+  "choices": [
+   "Yes",
+   "No"
+  ],
+  "unit": "",
+  "answer": "No",
+  "explanation": "The permitted maximum masses add up to 4250 kg. Above 750 kg for the trailer, B allows a combined 3,500 kg and B with code 96 allows 4,250 kg.",
+  "source": "https://www.rijksoverheid.nl/themas/verkeer-en-vervoer/rijbewijs/vraag-en-antwoord/rijbewijs/met-welk-rijbewijs-mag-ik-een-motorvoertuig-met-aanhangwagen-besturen"
+ },
+ {
+  "id": 817,
+  "chapter": "Licence & load",
+  "type": "choice",
+  "question": "These are permitted maximum masses. Does an ordinary B licence cover this combination? Assume adequate towing capacity.",
+  "scene": "Car 2600 kg Trailer 1750 kg",
+  "choices": [
+   "Yes",
+   "No"
+  ],
+  "unit": "",
+  "answer": "No",
+  "explanation": "The permitted maximum masses add up to 4350 kg. Above 750 kg for the trailer, B allows a combined 3,500 kg and B with code 96 allows 4,250 kg.",
+  "source": "https://www.rijksoverheid.nl/themas/verkeer-en-vervoer/rijbewijs/vraag-en-antwoord/rijbewijs/met-welk-rijbewijs-mag-ik-een-motorvoertuig-met-aanhangwagen-besturen"
+ },
+ {
+  "id": 818,
+  "chapter": "Licence & load",
+  "type": "choice",
+  "question": "These are permitted maximum masses. Does an ordinary B licence cover this combination? Assume adequate towing capacity.",
+  "scene": "Car 2600 kg Trailer 1250 kg",
+  "choices": [
+   "Yes",
+   "No"
+  ],
+  "unit": "",
+  "answer": "No",
+  "explanation": "The permitted maximum masses add up to 3850 kg. Above 750 kg for the trailer, B allows a combined 3,500 kg and B with code 96 allows 4,250 kg.",
+  "source": "https://www.rijksoverheid.nl/themas/verkeer-en-vervoer/rijbewijs/vraag-en-antwoord/rijbewijs/met-welk-rijbewijs-mag-ik-een-motorvoertuig-met-aanhangwagen-besturen"
+ },
+ {
+  "id": 819,
+  "chapter": "Licence & load",
+  "type": "choice",
+  "question": "These are permitted maximum masses. Does B with code 96 cover this combination? Assume adequate towing capacity.",
+  "scene": "Car 2850 kg Trailer 750 kg",
+  "choices": [
+   "Yes",
+   "No"
+  ],
+  "unit": "",
+  "answer": "Yes",
+  "explanation": "The permitted maximum masses add up to 3600 kg. A trailer of up to 750 kg is allowed with B even if the combination exceeds 3,500 kg.",
+  "source": "https://www.rijksoverheid.nl/themas/verkeer-en-vervoer/rijbewijs/vraag-en-antwoord/rijbewijs/met-welk-rijbewijs-mag-ik-een-motorvoertuig-met-aanhangwagen-besturen"
+ },
+ {
+  "id": 820,
+  "chapter": "Licence & load",
+  "type": "choice",
+  "question": "These are permitted maximum masses. Does B with code 96 cover this combination? Assume adequate towing capacity.",
+  "scene": "Car 2850 kg Trailer 800 kg",
+  "choices": [
+   "Yes",
+   "No"
+  ],
+  "unit": "",
+  "answer": "Yes",
+  "explanation": "The permitted maximum masses add up to 3650 kg. Above 750 kg for the trailer, B allows a combined 3,500 kg and B with code 96 allows 4,250 kg.",
+  "source": "https://www.rijksoverheid.nl/themas/verkeer-en-vervoer/rijbewijs/vraag-en-antwoord/rijbewijs/met-welk-rijbewijs-mag-ik-een-motorvoertuig-met-aanhangwagen-besturen"
+ },
+ {
+  "id": 821,
+  "chapter": "Licence & load",
+  "type": "choice",
+  "question": "These are permitted maximum masses. Does B with code 96 cover this combination? Assume adequate towing capacity.",
+  "scene": "Car 2850 kg Trailer 950 kg",
+  "choices": [
+   "Yes",
+   "No"
+  ],
+  "unit": "",
+  "answer": "Yes",
+  "explanation": "The permitted maximum masses add up to 3800 kg. Above 750 kg for the trailer, B allows a combined 3,500 kg and B with code 96 allows 4,250 kg.",
+  "source": "https://www.rijksoverheid.nl/themas/verkeer-en-vervoer/rijbewijs/vraag-en-antwoord/rijbewijs/met-welk-rijbewijs-mag-ik-een-motorvoertuig-met-aanhangwagen-besturen"
+ },
+ {
+  "id": 822,
+  "chapter": "Licence & load",
+  "type": "choice",
+  "question": "These are permitted maximum masses. Does B with code 96 cover this combination? Assume adequate towing capacity.",
+  "scene": "Car 2850 kg Trailer 1400 kg",
+  "choices": [
+   "Yes",
+   "No"
+  ],
+  "unit": "",
+  "answer": "Yes",
+  "explanation": "The permitted maximum masses add up to 4250 kg. Above 750 kg for the trailer, B allows a combined 3,500 kg and B with code 96 allows 4,250 kg.",
+  "source": "https://www.rijksoverheid.nl/themas/verkeer-en-vervoer/rijbewijs/vraag-en-antwoord/rijbewijs/met-welk-rijbewijs-mag-ik-een-motorvoertuig-met-aanhangwagen-besturen"
+ },
+ {
+  "id": 823,
+  "chapter": "Licence & load",
+  "type": "choice",
+  "question": "These are permitted maximum masses. Does B with code 96 cover this combination? Assume adequate towing capacity.",
+  "scene": "Car 2850 kg Trailer 1500 kg",
+  "choices": [
+   "Yes",
+   "No"
+  ],
+  "unit": "",
+  "answer": "No",
+  "explanation": "The permitted maximum masses add up to 4350 kg. Above 750 kg for the trailer, B allows a combined 3,500 kg and B with code 96 allows 4,250 kg.",
+  "source": "https://www.rijksoverheid.nl/themas/verkeer-en-vervoer/rijbewijs/vraag-en-antwoord/rijbewijs/met-welk-rijbewijs-mag-ik-een-motorvoertuig-met-aanhangwagen-besturen"
+ },
+ {
+  "id": 824,
+  "chapter": "Licence & load",
+  "type": "choice",
+  "question": "These are permitted maximum masses. Does B with code 96 cover this combination? Assume adequate towing capacity.",
+  "scene": "Car 2850 kg Trailer 1250 kg",
+  "choices": [
+   "Yes",
+   "No"
+  ],
+  "unit": "",
+  "answer": "Yes",
+  "explanation": "The permitted maximum masses add up to 4100 kg. Above 750 kg for the trailer, B allows a combined 3,500 kg and B with code 96 allows 4,250 kg.",
+  "source": "https://www.rijksoverheid.nl/themas/verkeer-en-vervoer/rijbewijs/vraag-en-antwoord/rijbewijs/met-welk-rijbewijs-mag-ik-een-motorvoertuig-met-aanhangwagen-besturen"
+ },
+ {
+  "id": 825,
+  "chapter": "Licence & load",
+  "type": "choice",
+  "question": "These are permitted maximum masses. Which is the lowest sufficient licence for this combination? Assume towing capacity is adequate.",
+  "scene": "Car 3100 kg Trailer 750 kg",
+  "choices": [
+   "B",
+   "B with code 96",
+   "BE"
+  ],
+  "unit": "",
+  "answer": "B",
+  "explanation": "The permitted maximum masses add up to 3850 kg. A trailer of up to 750 kg is allowed with B even if the combination exceeds 3,500 kg.",
+  "source": "https://www.rijksoverheid.nl/themas/verkeer-en-vervoer/rijbewijs/vraag-en-antwoord/rijbewijs/met-welk-rijbewijs-mag-ik-een-motorvoertuig-met-aanhangwagen-besturen"
+ },
+ {
+  "id": 826,
+  "chapter": "Licence & load",
+  "type": "choice",
+  "question": "These are permitted maximum masses. Which is the lowest sufficient licence for this combination? Assume towing capacity is adequate.",
+  "scene": "Car 3100 kg Trailer 800 kg",
+  "choices": [
+   "B",
+   "B with code 96",
+   "BE"
+  ],
+  "unit": "",
+  "answer": "B with code 96",
+  "explanation": "The permitted maximum masses add up to 3900 kg. Above 750 kg for the trailer, B allows a combined 3,500 kg and B with code 96 allows 4,250 kg.",
+  "source": "https://www.rijksoverheid.nl/themas/verkeer-en-vervoer/rijbewijs/vraag-en-antwoord/rijbewijs/met-welk-rijbewijs-mag-ik-een-motorvoertuig-met-aanhangwagen-besturen"
+ },
+ {
+  "id": 827,
+  "chapter": "Licence & load",
+  "type": "choice",
+  "question": "These are permitted maximum masses. Which is the lowest sufficient licence for this combination? Assume towing capacity is adequate.",
+  "scene": "Car 3100 kg Trailer 950 kg",
+  "choices": [
+   "B",
+   "B with code 96",
+   "BE"
+  ],
+  "unit": "",
+  "answer": "B with code 96",
+  "explanation": "The permitted maximum masses add up to 4050 kg. Above 750 kg for the trailer, B allows a combined 3,500 kg and B with code 96 allows 4,250 kg.",
+  "source": "https://www.rijksoverheid.nl/themas/verkeer-en-vervoer/rijbewijs/vraag-en-antwoord/rijbewijs/met-welk-rijbewijs-mag-ik-een-motorvoertuig-met-aanhangwagen-besturen"
+ },
+ {
+  "id": 828,
+  "chapter": "Licence & load",
+  "type": "choice",
+  "question": "These are permitted maximum masses. Which is the lowest sufficient licence for this combination? Assume towing capacity is adequate.",
+  "scene": "Car 3100 kg Trailer 1150 kg",
+  "choices": [
+   "B",
+   "B with code 96",
+   "BE"
+  ],
+  "unit": "",
+  "answer": "B with code 96",
+  "explanation": "The permitted maximum masses add up to 4250 kg. Above 750 kg for the trailer, B allows a combined 3,500 kg and B with code 96 allows 4,250 kg.",
+  "source": "https://www.rijksoverheid.nl/themas/verkeer-en-vervoer/rijbewijs/vraag-en-antwoord/rijbewijs/met-welk-rijbewijs-mag-ik-een-motorvoertuig-met-aanhangwagen-besturen"
+ },
+ {
+  "id": 829,
+  "chapter": "Road signs",
+  "type": "choice",
+  "question": "The width of your vehicle including its load is 1.8 m. Does this particular sign prohibit you from entering?",
+  "scene": "width restriction sign. Displayed value 1,9m",
+  "choices": [
+   "Yes",
+   "No"
+  ],
+  "unit": "",
+  "answer": "No",
+  "explanation": "This restriction applies when the width including the load exceeds 1.9 m. The displayed comma is a decimal separator.",
+  "source": "https://wetten.overheid.nl/BWBR0004825/"
+ },
+ {
+  "id": 830,
+  "chapter": "Road signs",
+  "type": "choice",
+  "question": "The width of your vehicle including its load is 1.9 m. Does this particular sign prohibit you from entering?",
+  "scene": "width restriction sign. Displayed value 1,9m",
+  "choices": [
+   "Yes",
+   "No"
+  ],
+  "unit": "",
+  "answer": "No",
+  "explanation": "This restriction applies when the width including the load exceeds 1.9 m. Equality does not exceed the limit. Check actual clearance separately.",
+  "source": "https://wetten.overheid.nl/BWBR0004825/"
+ },
+ {
+  "id": 831,
+  "chapter": "Road signs",
+  "type": "choice",
+  "question": "The width of your vehicle including its load is 2.1 m. Does this particular sign prohibit you from entering?",
+  "scene": "width restriction sign. Displayed value 1,9m",
+  "choices": [
+   "Yes",
+   "No"
+  ],
+  "unit": "",
+  "answer": "Yes",
+  "explanation": "This restriction applies when the width including the load exceeds 1.9 m. The displayed comma is a decimal separator.",
+  "source": "https://wetten.overheid.nl/BWBR0004825/"
+ },
+ {
+  "id": 832,
+  "chapter": "Road signs",
+  "type": "choice",
+  "question": "The width of your vehicle including its load is 2 m. Does this particular sign prohibit you from entering?",
+  "scene": "width restriction sign. Displayed value 2,1m",
+  "choices": [
+   "Yes",
+   "No"
+  ],
+  "unit": "",
+  "answer": "No",
+  "explanation": "This restriction applies when the width including the load exceeds 2.1 m. The displayed comma is a decimal separator.",
+  "source": "https://wetten.overheid.nl/BWBR0004825/"
+ },
+ {
+  "id": 833,
+  "chapter": "Road signs",
+  "type": "choice",
+  "question": "The width of your vehicle including its load is 2.1 m. Does this particular sign prohibit you from entering?",
+  "scene": "width restriction sign. Displayed value 2,1m",
+  "choices": [
+   "Yes",
+   "No"
+  ],
+  "unit": "",
+  "answer": "No",
+  "explanation": "This restriction applies when the width including the load exceeds 2.1 m. Equality does not exceed the limit. Check actual clearance separately.",
+  "source": "https://wetten.overheid.nl/BWBR0004825/"
+ },
+ {
+  "id": 834,
+  "chapter": "Road signs",
+  "type": "choice",
+  "question": "The width of your vehicle including its load is 2.3 m. Does this particular sign prohibit you from entering?",
+  "scene": "width restriction sign. Displayed value 2,1m",
+  "choices": [
+   "Yes",
+   "No"
+  ],
+  "unit": "",
+  "answer": "Yes",
+  "explanation": "This restriction applies when the width including the load exceeds 2.1 m. The displayed comma is a decimal separator.",
+  "source": "https://wetten.overheid.nl/BWBR0004825/"
+ },
+ {
+  "id": 835,
+  "chapter": "Road signs",
+  "type": "choice",
+  "question": "The width of your vehicle including its load is 2.2 m. Does this particular sign prohibit you from entering?",
+  "scene": "width restriction sign. Displayed value 2,3m",
+  "choices": [
+   "Yes",
+   "No"
+  ],
+  "unit": "",
+  "answer": "No",
+  "explanation": "This restriction applies when the width including the load exceeds 2.3 m. The displayed comma is a decimal separator.",
+  "source": "https://wetten.overheid.nl/BWBR0004825/"
+ },
+ {
+  "id": 836,
+  "chapter": "Road signs",
+  "type": "choice",
+  "question": "The width of your vehicle including its load is 2.3 m. Does this particular sign prohibit you from entering?",
+  "scene": "width restriction sign. Displayed value 2,3m",
+  "choices": [
+   "Yes",
+   "No"
+  ],
+  "unit": "",
+  "answer": "No",
+  "explanation": "This restriction applies when the width including the load exceeds 2.3 m. Equality does not exceed the limit. Check actual clearance separately.",
+  "source": "https://wetten.overheid.nl/BWBR0004825/"
+ },
+ {
+  "id": 837,
+  "chapter": "Road signs",
+  "type": "choice",
+  "question": "The width of your vehicle including its load is 2.5 m. Does this particular sign prohibit you from entering?",
+  "scene": "width restriction sign. Displayed value 2,3m",
+  "choices": [
+   "Yes",
+   "No"
+  ],
+  "unit": "",
+  "answer": "Yes",
+  "explanation": "This restriction applies when the width including the load exceeds 2.3 m. The displayed comma is a decimal separator.",
+  "source": "https://wetten.overheid.nl/BWBR0004825/"
+ },
+ {
+  "id": 838,
+  "chapter": "Road signs",
+  "type": "choice",
+  "question": "The height of your vehicle including its load is 2.1 m. Does this particular sign prohibit you from entering?",
+  "scene": "height restriction sign. Displayed value 2,2m",
+  "choices": [
+   "Yes",
+   "No"
+  ],
+  "unit": "",
+  "answer": "No",
+  "explanation": "This restriction applies when the height including the load exceeds 2.2 m. The displayed comma is a decimal separator.",
+  "source": "https://wetten.overheid.nl/BWBR0004825/"
+ },
+ {
+  "id": 839,
+  "chapter": "Road signs",
+  "type": "choice",
+  "question": "The height of your vehicle including its load is 2.2 m. Does this particular sign prohibit you from entering?",
+  "scene": "height restriction sign. Displayed value 2,2m",
+  "choices": [
+   "Yes",
+   "No"
+  ],
+  "unit": "",
+  "answer": "No",
+  "explanation": "This restriction applies when the height including the load exceeds 2.2 m. Equality does not exceed the limit. Check actual clearance separately.",
+  "source": "https://wetten.overheid.nl/BWBR0004825/"
+ },
+ {
+  "id": 840,
+  "chapter": "Road signs",
+  "type": "choice",
+  "question": "The height of your vehicle including its load is 2.4 m. Does this particular sign prohibit you from entering?",
+  "scene": "height restriction sign. Displayed value 2,2m",
+  "choices": [
+   "Yes",
+   "No"
+  ],
+  "unit": "",
+  "answer": "Yes",
+  "explanation": "This restriction applies when the height including the load exceeds 2.2 m. The displayed comma is a decimal separator.",
+  "source": "https://wetten.overheid.nl/BWBR0004825/"
+ },
+ {
+  "id": 841,
+  "chapter": "Road signs",
+  "type": "choice",
+  "question": "The height of your vehicle including its load is 2.4 m. Does this particular sign prohibit you from entering?",
+  "scene": "height restriction sign. Displayed value 2,5m",
+  "choices": [
+   "Yes",
+   "No"
+  ],
+  "unit": "",
+  "answer": "No",
+  "explanation": "This restriction applies when the height including the load exceeds 2.5 m. The displayed comma is a decimal separator.",
+  "source": "https://wetten.overheid.nl/BWBR0004825/"
+ },
+ {
+  "id": 842,
+  "chapter": "Road signs",
+  "type": "choice",
+  "question": "The height of your vehicle including its load is 2.5 m. Does this particular sign prohibit you from entering?",
+  "scene": "height restriction sign. Displayed value 2,5m",
+  "choices": [
+   "Yes",
+   "No"
+  ],
+  "unit": "",
+  "answer": "No",
+  "explanation": "This restriction applies when the height including the load exceeds 2.5 m. Equality does not exceed the limit. Check actual clearance separately.",
+  "source": "https://wetten.overheid.nl/BWBR0004825/"
+ },
+ {
+  "id": 843,
+  "chapter": "Road signs",
+  "type": "choice",
+  "question": "The height of your vehicle including its load is 2.7 m. Does this particular sign prohibit you from entering?",
+  "scene": "height restriction sign. Displayed value 2,5m",
+  "choices": [
+   "Yes",
+   "No"
+  ],
+  "unit": "",
+  "answer": "Yes",
+  "explanation": "This restriction applies when the height including the load exceeds 2.5 m. The displayed comma is a decimal separator.",
+  "source": "https://wetten.overheid.nl/BWBR0004825/"
+ },
+ {
+  "id": 844,
+  "chapter": "Road signs",
+  "type": "choice",
+  "question": "The height of your vehicle including its load is 3.1 m. Does this particular sign prohibit you from entering?",
+  "scene": "height restriction sign. Displayed value 3,2m",
+  "choices": [
+   "Yes",
+   "No"
+  ],
+  "unit": "",
+  "answer": "No",
+  "explanation": "This restriction applies when the height including the load exceeds 3.2 m. The displayed comma is a decimal separator.",
+  "source": "https://wetten.overheid.nl/BWBR0004825/"
+ },
+ {
+  "id": 845,
+  "chapter": "Road signs",
+  "type": "choice",
+  "question": "The height of your vehicle including its load is 3.2 m. Does this particular sign prohibit you from entering?",
+  "scene": "height restriction sign. Displayed value 3,2m",
+  "choices": [
+   "Yes",
+   "No"
+  ],
+  "unit": "",
+  "answer": "No",
+  "explanation": "This restriction applies when the height including the load exceeds 3.2 m. Equality does not exceed the limit. Check actual clearance separately.",
+  "source": "https://wetten.overheid.nl/BWBR0004825/"
+ },
+ {
+  "id": 846,
+  "chapter": "Road signs",
+  "type": "choice",
+  "question": "The height of your vehicle including its load is 3.4 m. Does this particular sign prohibit you from entering?",
+  "scene": "height restriction sign. Displayed value 3,2m",
+  "choices": [
+   "Yes",
+   "No"
+  ],
+  "unit": "",
+  "answer": "Yes",
+  "explanation": "This restriction applies when the height including the load exceeds 3.2 m. The displayed comma is a decimal separator.",
+  "source": "https://wetten.overheid.nl/BWBR0004825/"
+ },
+ {
+  "id": 847,
+  "chapter": "Road signs",
+  "type": "choice",
+  "question": "The length of your car and trailer including its load is 4.9 m. Does this particular sign prohibit you from entering?",
+  "scene": "length restriction sign. Displayed value 5 m",
+  "choices": [
+   "Yes",
+   "No"
+  ],
+  "unit": "",
+  "answer": "No",
+  "explanation": "This restriction applies when the length including the load exceeds 5 m. The displayed comma is a decimal separator.",
+  "source": "https://wetten.overheid.nl/BWBR0004825/"
+ },
+ {
+  "id": 848,
+  "chapter": "Road signs",
+  "type": "choice",
+  "question": "The length of your car and trailer including its load is 5 m. Does this particular sign prohibit you from entering?",
+  "scene": "length restriction sign. Displayed value 5 m",
+  "choices": [
+   "Yes",
+   "No"
+  ],
+  "unit": "",
+  "answer": "No",
+  "explanation": "This restriction applies when the length including the load exceeds 5 m. Equality does not exceed the limit. Check actual clearance separately.",
+  "source": "https://wetten.overheid.nl/BWBR0004825/"
+ },
+ {
+  "id": 849,
+  "chapter": "Road signs",
+  "type": "choice",
+  "question": "The length of your car and trailer including its load is 5.2 m. Does this particular sign prohibit you from entering?",
+  "scene": "length restriction sign. Displayed value 5 m",
+  "choices": [
+   "Yes",
+   "No"
+  ],
+  "unit": "",
+  "answer": "Yes",
+  "explanation": "This restriction applies when the length including the load exceeds 5 m. The displayed comma is a decimal separator.",
+  "source": "https://wetten.overheid.nl/BWBR0004825/"
+ },
+ {
+  "id": 850,
+  "chapter": "Road signs",
+  "type": "choice",
+  "question": "The length of your car and trailer including its load is 6.9 m. Does this particular sign prohibit you from entering?",
+  "scene": "length restriction sign. Displayed value 7 m",
+  "choices": [
+   "Yes",
+   "No"
+  ],
+  "unit": "",
+  "answer": "No",
+  "explanation": "This restriction applies when the length including the load exceeds 7 m. The displayed comma is a decimal separator.",
+  "source": "https://wetten.overheid.nl/BWBR0004825/"
+ },
+ {
+  "id": 851,
+  "chapter": "Road signs",
+  "type": "choice",
+  "question": "The length of your car and trailer including its load is 7 m. Does this particular sign prohibit you from entering?",
+  "scene": "length restriction sign. Displayed value 7 m",
+  "choices": [
+   "Yes",
+   "No"
+  ],
+  "unit": "",
+  "answer": "No",
+  "explanation": "This restriction applies when the length including the load exceeds 7 m. Equality does not exceed the limit. Check actual clearance separately.",
+  "source": "https://wetten.overheid.nl/BWBR0004825/"
+ },
+ {
+  "id": 852,
+  "chapter": "Road signs",
+  "type": "choice",
+  "question": "The length of your car and trailer including its load is 7.2 m. Does this particular sign prohibit you from entering?",
+  "scene": "length restriction sign. Displayed value 7 m",
+  "choices": [
+   "Yes",
+   "No"
+  ],
+  "unit": "",
+  "answer": "Yes",
+  "explanation": "This restriction applies when the length including the load exceeds 7 m. The displayed comma is a decimal separator.",
+  "source": "https://wetten.overheid.nl/BWBR0004825/"
+ },
+ {
+  "id": 853,
+  "chapter": "Road signs",
+  "type": "choice",
+  "question": "The length of your car and trailer including its load is 8.9 m. Does this particular sign prohibit you from entering?",
+  "scene": "length restriction sign. Displayed value 9 m",
+  "choices": [
+   "Yes",
+   "No"
+  ],
+  "unit": "",
+  "answer": "No",
+  "explanation": "This restriction applies when the length including the load exceeds 9 m. The displayed comma is a decimal separator.",
+  "source": "https://wetten.overheid.nl/BWBR0004825/"
+ },
+ {
+  "id": 854,
+  "chapter": "Road signs",
+  "type": "choice",
+  "question": "The length of your car and trailer including its load is 9 m. Does this particular sign prohibit you from entering?",
+  "scene": "length restriction sign. Displayed value 9 m",
+  "choices": [
+   "Yes",
+   "No"
+  ],
+  "unit": "",
+  "answer": "No",
+  "explanation": "This restriction applies when the length including the load exceeds 9 m. Equality does not exceed the limit. Check actual clearance separately.",
+  "source": "https://wetten.overheid.nl/BWBR0004825/"
+ },
+ {
+  "id": 855,
+  "chapter": "Road signs",
+  "type": "choice",
+  "question": "The length of your car and trailer including its load is 9.2 m. Does this particular sign prohibit you from entering?",
+  "scene": "length restriction sign. Displayed value 9 m",
+  "choices": [
+   "Yes",
+   "No"
+  ],
+  "unit": "",
+  "answer": "Yes",
+  "explanation": "This restriction applies when the length including the load exceeds 9 m. The displayed comma is a decimal separator.",
+  "source": "https://wetten.overheid.nl/BWBR0004825/"
+ },
+ {
+  "id": 856,
+  "chapter": "Road signs",
+  "type": "choice",
+  "question": "The actual mass of your vehicle including its load is 1.7 t. Does this particular sign prohibit you from entering?",
+  "scene": "actual mass restriction sign. Displayed value 1,8t",
+  "choices": [
+   "Yes",
+   "No"
+  ],
+  "unit": "",
+  "answer": "No",
+  "explanation": "This restriction applies when the actual mass including the load exceeds 1.8 t. The displayed comma is a decimal separator.",
+  "source": "https://wetten.overheid.nl/BWBR0004825/"
+ },
+ {
+  "id": 857,
+  "chapter": "Road signs",
+  "type": "choice",
+  "question": "The actual mass of your vehicle including its load is 1.8 t. Does this particular sign prohibit you from entering?",
+  "scene": "actual mass restriction sign. Displayed value 1,8t",
+  "choices": [
+   "Yes",
+   "No"
+  ],
+  "unit": "",
+  "answer": "No",
+  "explanation": "This restriction applies when the actual mass including the load exceeds 1.8 t. Equality does not exceed the limit. Check actual clearance separately.",
+  "source": "https://wetten.overheid.nl/BWBR0004825/"
+ },
+ {
+  "id": 858,
+  "chapter": "Road signs",
+  "type": "choice",
+  "question": "The actual mass of your vehicle including its load is 2 t. Does this particular sign prohibit you from entering?",
+  "scene": "actual mass restriction sign. Displayed value 1,8t",
+  "choices": [
+   "Yes",
+   "No"
+  ],
+  "unit": "",
+  "answer": "Yes",
+  "explanation": "This restriction applies when the actual mass including the load exceeds 1.8 t. The displayed comma is a decimal separator.",
+  "source": "https://wetten.overheid.nl/BWBR0004825/"
+ },
+ {
+  "id": 859,
+  "chapter": "Road signs",
+  "type": "choice",
+  "question": "The actual mass of your vehicle including its load is 2.1 t. Does this particular sign prohibit you from entering?",
+  "scene": "actual mass restriction sign. Displayed value 2,2t",
+  "choices": [
+   "Yes",
+   "No"
+  ],
+  "unit": "",
+  "answer": "No",
+  "explanation": "This restriction applies when the actual mass including the load exceeds 2.2 t. The displayed comma is a decimal separator.",
+  "source": "https://wetten.overheid.nl/BWBR0004825/"
+ },
+ {
+  "id": 860,
+  "chapter": "Road signs",
+  "type": "choice",
+  "question": "The actual mass of your vehicle including its load is 2.2 t. Does this particular sign prohibit you from entering?",
+  "scene": "actual mass restriction sign. Displayed value 2,2t",
+  "choices": [
+   "Yes",
+   "No"
+  ],
+  "unit": "",
+  "answer": "No",
+  "explanation": "This restriction applies when the actual mass including the load exceeds 2.2 t. Equality does not exceed the limit. Check actual clearance separately.",
+  "source": "https://wetten.overheid.nl/BWBR0004825/"
+ },
+ {
+  "id": 861,
+  "chapter": "Road signs",
+  "type": "choice",
+  "question": "The actual mass of your vehicle including its load is 2.4 t. Does this particular sign prohibit you from entering?",
+  "scene": "actual mass restriction sign. Displayed value 2,2t",
+  "choices": [
+   "Yes",
+   "No"
+  ],
+  "unit": "",
+  "answer": "Yes",
+  "explanation": "This restriction applies when the actual mass including the load exceeds 2.2 t. The displayed comma is a decimal separator.",
+  "source": "https://wetten.overheid.nl/BWBR0004825/"
+ },
+ {
+  "id": 862,
+  "chapter": "Road signs",
+  "type": "choice",
+  "question": "The actual mass of your vehicle including its load is 3.4 t. Does this particular sign prohibit you from entering?",
+  "scene": "actual mass restriction sign. Displayed value 3,5t",
+  "choices": [
+   "Yes",
+   "No"
+  ],
+  "unit": "",
+  "answer": "No",
+  "explanation": "This restriction applies when the actual mass including the load exceeds 3.5 t. The displayed comma is a decimal separator.",
+  "source": "https://wetten.overheid.nl/BWBR0004825/"
+ },
+ {
+  "id": 863,
+  "chapter": "Road signs",
+  "type": "choice",
+  "question": "The actual mass of your vehicle including its load is 3.5 t. Does this particular sign prohibit you from entering?",
+  "scene": "actual mass restriction sign. Displayed value 3,5t",
+  "choices": [
+   "Yes",
+   "No"
+  ],
+  "unit": "",
+  "answer": "No",
+  "explanation": "This restriction applies when the actual mass including the load exceeds 3.5 t. Equality does not exceed the limit. Check actual clearance separately.",
+  "source": "https://wetten.overheid.nl/BWBR0004825/"
+ },
+ {
+  "id": 864,
+  "chapter": "Road signs",
+  "type": "choice",
+  "question": "The actual mass of your vehicle including its load is 3.7 t. Does this particular sign prohibit you from entering?",
+  "scene": "actual mass restriction sign. Displayed value 3,5t",
+  "choices": [
+   "Yes",
+   "No"
+  ],
+  "unit": "",
+  "answer": "Yes",
+  "explanation": "This restriction applies when the actual mass including the load exceeds 3.5 t. The displayed comma is a decimal separator.",
+  "source": "https://wetten.overheid.nl/BWBR0004825/"
+ },
+ {
+  "id": 865,
+  "chapter": "Stopping & parking",
+  "type": "choice",
+  "question": "You are 1 m before a zebra crossing. May you stop to let a passenger out here? Assume a safe location with no other restrictions.",
+  "scene": "Distance 1 m Position Before",
+  "choices": [
+   "Yes",
+   "No"
+  ],
+  "unit": "",
+  "answer": "No",
+  "explanation": "The exclusion distance for this action is 5 metres on either side.",
+  "source": "https://wetten.overheid.nl/BWBR0004825/"
+ },
+ {
+  "id": 866,
+  "chapter": "Stopping & parking",
+  "type": "choice",
+  "question": "You are 3 m before a zebra crossing. May you stop to let a passenger out here? Assume a safe location with no other restrictions.",
+  "scene": "Distance 3 m Position Before",
+  "choices": [
+   "Yes",
+   "No"
+  ],
+  "unit": "",
+  "answer": "No",
+  "explanation": "The exclusion distance for this action is 5 metres on either side.",
+  "source": "https://wetten.overheid.nl/BWBR0004825/"
+ },
+ {
+  "id": 867,
+  "chapter": "Stopping & parking",
+  "type": "choice",
+  "question": "You are 4 m past a zebra crossing. May you stop to let a passenger out here? Assume a safe location with no other restrictions.",
+  "scene": "Distance 4 m Position After",
+  "choices": [
+   "Yes",
+   "No"
+  ],
+  "unit": "",
+  "answer": "No",
+  "explanation": "The exclusion distance for this action is 5 metres on either side.",
+  "source": "https://wetten.overheid.nl/BWBR0004825/"
+ },
+ {
+  "id": 868,
+  "chapter": "Stopping & parking",
+  "type": "choice",
+  "question": "You are 6 m past a zebra crossing. May you stop to let a passenger out here? Assume a safe location with no other restrictions.",
+  "scene": "Distance 6 m Position After",
+  "choices": [
+   "Yes",
+   "No"
+  ],
+  "unit": "",
+  "answer": "Yes",
+  "explanation": "The exclusion distance for this action is 5 metres on either side.",
+  "source": "https://wetten.overheid.nl/BWBR0004825/"
+ },
+ {
+  "id": 869,
+  "chapter": "Stopping & parking",
+  "type": "choice",
+  "question": "You are 7 m before a zebra crossing. May you stop to let a passenger out here? Assume a safe location with no other restrictions.",
+  "scene": "Distance 7 m Position Before",
+  "choices": [
+   "Yes",
+   "No"
+  ],
+  "unit": "",
+  "answer": "Yes",
+  "explanation": "The exclusion distance for this action is 5 metres on either side.",
+  "source": "https://wetten.overheid.nl/BWBR0004825/"
+ },
+ {
+  "id": 870,
+  "chapter": "Stopping & parking",
+  "type": "choice",
+  "question": "You are 10 m past a zebra crossing. May you stop to let a passenger out here? Assume a safe location with no other restrictions.",
+  "scene": "Distance 10 m Position After",
+  "choices": [
+   "Yes",
+   "No"
+  ],
+  "unit": "",
+  "answer": "Yes",
+  "explanation": "The exclusion distance for this action is 5 metres on either side.",
+  "source": "https://wetten.overheid.nl/BWBR0004825/"
+ },
+ {
+  "id": 871,
+  "chapter": "Stopping & parking",
+  "type": "choice",
+  "question": "You are 1 m before a junction. May you park here? Assume a safe location with no other restrictions.",
+  "scene": "Distance 1 m Position Before",
+  "choices": [
+   "Yes",
+   "No"
+  ],
+  "unit": "",
+  "answer": "No",
+  "explanation": "The exclusion distance for this action is 5 metres from the junction.",
+  "source": "https://wetten.overheid.nl/BWBR0004825/"
+ },
+ {
+  "id": 872,
+  "chapter": "Stopping & parking",
+  "type": "choice",
+  "question": "You are 3 m before a junction. May you park here? Assume a safe location with no other restrictions.",
+  "scene": "Distance 3 m Position Before",
+  "choices": [
+   "Yes",
+   "No"
+  ],
+  "unit": "",
+  "answer": "No",
+  "explanation": "The exclusion distance for this action is 5 metres from the junction.",
+  "source": "https://wetten.overheid.nl/BWBR0004825/"
+ },
+ {
+  "id": 873,
+  "chapter": "Stopping & parking",
+  "type": "choice",
+  "question": "You are 4 m past a junction. May you park here? Assume a safe location with no other restrictions.",
+  "scene": "Distance 4 m Position After",
+  "choices": [
+   "Yes",
+   "No"
+  ],
+  "unit": "",
+  "answer": "No",
+  "explanation": "The exclusion distance for this action is 5 metres from the junction.",
+  "source": "https://wetten.overheid.nl/BWBR0004825/"
+ },
+ {
+  "id": 874,
+  "chapter": "Stopping & parking",
+  "type": "choice",
+  "question": "You are 6 m past a junction. May you park here? Assume a safe location with no other restrictions.",
+  "scene": "Distance 6 m Position After",
+  "choices": [
+   "Yes",
+   "No"
+  ],
+  "unit": "",
+  "answer": "Yes",
+  "explanation": "The exclusion distance for this action is 5 metres from the junction.",
+  "source": "https://wetten.overheid.nl/BWBR0004825/"
+ },
+ {
+  "id": 875,
+  "chapter": "Stopping & parking",
+  "type": "choice",
+  "question": "You are 7 m before a junction. May you park here? Assume a safe location with no other restrictions.",
+  "scene": "Distance 7 m Position Before",
+  "choices": [
+   "Yes",
+   "No"
+  ],
+  "unit": "",
+  "answer": "Yes",
+  "explanation": "The exclusion distance for this action is 5 metres from the junction.",
+  "source": "https://wetten.overheid.nl/BWBR0004825/"
+ },
+ {
+  "id": 876,
+  "chapter": "Stopping & parking",
+  "type": "choice",
+  "question": "You are 10 m past a junction. May you park here? Assume a safe location with no other restrictions.",
+  "scene": "Distance 10 m Position After",
+  "choices": [
+   "Yes",
+   "No"
+  ],
+  "unit": "",
+  "answer": "Yes",
+  "explanation": "The exclusion distance for this action is 5 metres from the junction.",
+  "source": "https://wetten.overheid.nl/BWBR0004825/"
+ },
+ {
+  "id": 877,
+  "chapter": "Stopping & parking",
+  "type": "choice",
+  "question": "You are 8 m past a bus stop sign without any block markings. May you park here? Assume a safe location with no other restrictions.",
+  "scene": "Distance 8 m Position After",
+  "choices": [
+   "Yes",
+   "No"
+  ],
+  "unit": "",
+  "answer": "No",
+  "explanation": "The exclusion distance for this action is 12 metres on either side.",
+  "source": "https://wetten.overheid.nl/BWBR0004825/"
+ },
+ {
+  "id": 878,
+  "chapter": "Stopping & parking",
+  "type": "choice",
+  "question": "You are 10 m past a bus stop sign without any block markings. May you park here? Assume a safe location with no other restrictions.",
+  "scene": "Distance 10 m Position After",
+  "choices": [
+   "Yes",
+   "No"
+  ],
+  "unit": "",
+  "answer": "No",
+  "explanation": "The exclusion distance for this action is 12 metres on either side.",
+  "source": "https://wetten.overheid.nl/BWBR0004825/"
+ },
+ {
+  "id": 879,
+  "chapter": "Stopping & parking",
+  "type": "choice",
+  "question": "You are 11 m before a bus stop sign without any block markings. May you park here? Assume a safe location with no other restrictions.",
+  "scene": "Distance 11 m Position Before",
+  "choices": [
+   "Yes",
+   "No"
+  ],
+  "unit": "",
+  "answer": "No",
+  "explanation": "The exclusion distance for this action is 12 metres on either side.",
+  "source": "https://wetten.overheid.nl/BWBR0004825/"
+ },
+ {
+  "id": 880,
+  "chapter": "Stopping & parking",
+  "type": "choice",
+  "question": "You are 13 m before a bus stop sign without any block markings. May you park here? Assume a safe location with no other restrictions.",
+  "scene": "Distance 13 m Position Before",
+  "choices": [
+   "Yes",
+   "No"
+  ],
+  "unit": "",
+  "answer": "Yes",
+  "explanation": "The exclusion distance for this action is 12 metres on either side.",
+  "source": "https://wetten.overheid.nl/BWBR0004825/"
+ }
+]

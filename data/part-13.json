@@ -1,0 +1,1286 @@
+[
+ {
+  "id": 961,
+  "chapter": "Safe distance",
+  "type": "number",
+  "question": "How many metres correspond to this time gap at constant speed? Round to the nearest metre.",
+  "scene": "Speed 70 km/h Time gap 2 s",
+  "choices": [],
+  "unit": "m",
+  "answer": "39",
+  "explanation": "70 ÷ 3.6 × 2 ≈ 39 metres. This is distance travelled, excluding any braking calculation.",
+  "source": "https://www.anwb.nl/auto/rijden/bumperkleven"
+ },
+ {
+  "id": 962,
+  "chapter": "Safe distance",
+  "type": "number",
+  "question": "How many metres correspond to this time gap at constant speed? Round to the nearest metre.",
+  "scene": "Speed 70 km/h Time gap 3 s",
+  "choices": [],
+  "unit": "m",
+  "answer": "58",
+  "explanation": "70 ÷ 3.6 × 3 ≈ 58 metres. This is distance travelled, excluding any braking calculation.",
+  "source": "https://www.anwb.nl/auto/rijden/bumperkleven"
+ },
+ {
+  "id": 963,
+  "chapter": "Safe distance",
+  "type": "choice",
+  "question": "Does this gap meet the two-second guideline at a steady speed in good conditions?",
+  "scene": "Speed 70 km/h Distance 33 m",
+  "choices": [
+   "Yes",
+   "No"
+  ],
+  "unit": "",
+  "answer": "No",
+  "explanation": "Two seconds here is about 39 m. This is a rule of thumb. Allow more space in poor conditions.",
+  "source": "https://www.anwb.nl/auto/rijden/bumperkleven"
+ },
+ {
+  "id": 964,
+  "chapter": "Safe distance",
+  "type": "choice",
+  "question": "Does this gap meet the two-second guideline at a steady speed in good conditions?",
+  "scene": "Speed 70 km/h Distance 43 m",
+  "choices": [
+   "Yes",
+   "No"
+  ],
+  "unit": "",
+  "answer": "Yes",
+  "explanation": "Two seconds here is about 39 m. This is a rule of thumb. Allow more space in poor conditions.",
+  "source": "https://www.anwb.nl/auto/rijden/bumperkleven"
+ },
+ {
+  "id": 965,
+  "chapter": "Safe distance",
+  "type": "number",
+  "question": "At a constant speed, how far do you travel during this reaction time? Round to the nearest metre.",
+  "scene": "Speed 80 km/h Reaction 1 s",
+  "choices": [],
+  "unit": "m",
+  "answer": "22",
+  "explanation": "80 ÷ 3.6 × 1 ≈ 22 metres. This is distance travelled, excluding any braking calculation.",
+  "source": "https://www.anwb.nl/auto/rijden/bumperkleven"
+ },
+ {
+  "id": 966,
+  "chapter": "Safe distance",
+  "type": "number",
+  "question": "How many metres correspond to this time gap at constant speed? Round to the nearest metre.",
+  "scene": "Speed 80 km/h Time gap 2 s",
+  "choices": [],
+  "unit": "m",
+  "answer": "44",
+  "explanation": "80 ÷ 3.6 × 2 ≈ 44 metres. This is distance travelled, excluding any braking calculation.",
+  "source": "https://www.anwb.nl/auto/rijden/bumperkleven"
+ },
+ {
+  "id": 967,
+  "chapter": "Safe distance",
+  "type": "number",
+  "question": "How many metres correspond to this time gap at constant speed? Round to the nearest metre.",
+  "scene": "Speed 80 km/h Time gap 3 s",
+  "choices": [],
+  "unit": "m",
+  "answer": "67",
+  "explanation": "80 ÷ 3.6 × 3 ≈ 67 metres. This is distance travelled, excluding any braking calculation.",
+  "source": "https://www.anwb.nl/auto/rijden/bumperkleven"
+ },
+ {
+  "id": 968,
+  "chapter": "Safe distance",
+  "type": "choice",
+  "question": "Does this gap meet the two-second guideline at a steady speed in good conditions?",
+  "scene": "Speed 80 km/h Distance 38 m",
+  "choices": [
+   "Yes",
+   "No"
+  ],
+  "unit": "",
+  "answer": "No",
+  "explanation": "Two seconds here is about 44 m. This is a rule of thumb. Allow more space in poor conditions.",
+  "source": "https://www.anwb.nl/auto/rijden/bumperkleven"
+ },
+ {
+  "id": 969,
+  "chapter": "Safe distance",
+  "type": "choice",
+  "question": "Does this gap meet the two-second guideline at a steady speed in good conditions?",
+  "scene": "Speed 80 km/h Distance 48 m",
+  "choices": [
+   "Yes",
+   "No"
+  ],
+  "unit": "",
+  "answer": "Yes",
+  "explanation": "Two seconds here is about 44 m. This is a rule of thumb. Allow more space in poor conditions.",
+  "source": "https://www.anwb.nl/auto/rijden/bumperkleven"
+ },
+ {
+  "id": 970,
+  "chapter": "Safe distance",
+  "type": "number",
+  "question": "At a constant speed, how far do you travel during this reaction time? Round to the nearest metre.",
+  "scene": "Speed 90 km/h Reaction 1 s",
+  "choices": [],
+  "unit": "m",
+  "answer": "25",
+  "explanation": "90 ÷ 3.6 × 1 ≈ 25 metres. This is distance travelled, excluding any braking calculation.",
+  "source": "https://www.anwb.nl/auto/rijden/bumperkleven"
+ },
+ {
+  "id": 971,
+  "chapter": "Safe distance",
+  "type": "number",
+  "question": "How many metres correspond to this time gap at constant speed? Round to the nearest metre.",
+  "scene": "Speed 90 km/h Time gap 2 s",
+  "choices": [],
+  "unit": "m",
+  "answer": "50",
+  "explanation": "90 ÷ 3.6 × 2 ≈ 50 metres. This is distance travelled, excluding any braking calculation.",
+  "source": "https://www.anwb.nl/auto/rijden/bumperkleven"
+ },
+ {
+  "id": 972,
+  "chapter": "Safe distance",
+  "type": "number",
+  "question": "How many metres correspond to this time gap at constant speed? Round to the nearest metre.",
+  "scene": "Speed 90 km/h Time gap 3 s",
+  "choices": [],
+  "unit": "m",
+  "answer": "75",
+  "explanation": "90 ÷ 3.6 × 3 ≈ 75 metres. This is distance travelled, excluding any braking calculation.",
+  "source": "https://www.anwb.nl/auto/rijden/bumperkleven"
+ },
+ {
+  "id": 973,
+  "chapter": "Safe distance",
+  "type": "choice",
+  "question": "Does this gap meet the two-second guideline at a steady speed in good conditions?",
+  "scene": "Speed 90 km/h Distance 44 m",
+  "choices": [
+   "Yes",
+   "No"
+  ],
+  "unit": "",
+  "answer": "No",
+  "explanation": "Two seconds here is about 50 m. This is a rule of thumb. Allow more space in poor conditions.",
+  "source": "https://www.anwb.nl/auto/rijden/bumperkleven"
+ },
+ {
+  "id": 974,
+  "chapter": "Safe distance",
+  "type": "choice",
+  "question": "Does this gap meet the two-second guideline at a steady speed in good conditions?",
+  "scene": "Speed 90 km/h Distance 54 m",
+  "choices": [
+   "Yes",
+   "No"
+  ],
+  "unit": "",
+  "answer": "Yes",
+  "explanation": "Two seconds here is about 50 m. This is a rule of thumb. Allow more space in poor conditions.",
+  "source": "https://www.anwb.nl/auto/rijden/bumperkleven"
+ },
+ {
+  "id": 975,
+  "chapter": "Safe distance",
+  "type": "number",
+  "question": "At a constant speed, how far do you travel during this reaction time? Round to the nearest metre.",
+  "scene": "Speed 100 km/h Reaction 1 s",
+  "choices": [],
+  "unit": "m",
+  "answer": "28",
+  "explanation": "100 ÷ 3.6 × 1 ≈ 28 metres. This is distance travelled, excluding any braking calculation.",
+  "source": "https://www.anwb.nl/auto/rijden/bumperkleven"
+ },
+ {
+  "id": 976,
+  "chapter": "Safe distance",
+  "type": "number",
+  "question": "How many metres correspond to this time gap at constant speed? Round to the nearest metre.",
+  "scene": "Speed 100 km/h Time gap 2 s",
+  "choices": [],
+  "unit": "m",
+  "answer": "56",
+  "explanation": "100 ÷ 3.6 × 2 ≈ 56 metres. This is distance travelled, excluding any braking calculation.",
+  "source": "https://www.anwb.nl/auto/rijden/bumperkleven"
+ },
+ {
+  "id": 977,
+  "chapter": "Safe distance",
+  "type": "number",
+  "question": "How many metres correspond to this time gap at constant speed? Round to the nearest metre.",
+  "scene": "Speed 100 km/h Time gap 3 s",
+  "choices": [],
+  "unit": "m",
+  "answer": "83",
+  "explanation": "100 ÷ 3.6 × 3 ≈ 83 metres. This is distance travelled, excluding any braking calculation.",
+  "source": "https://www.anwb.nl/auto/rijden/bumperkleven"
+ },
+ {
+  "id": 978,
+  "chapter": "Safe distance",
+  "type": "choice",
+  "question": "Does this gap meet the two-second guideline at a steady speed in good conditions?",
+  "scene": "Speed 100 km/h Distance 50 m",
+  "choices": [
+   "Yes",
+   "No"
+  ],
+  "unit": "",
+  "answer": "No",
+  "explanation": "Two seconds here is about 56 m. This is a rule of thumb. Allow more space in poor conditions.",
+  "source": "https://www.anwb.nl/auto/rijden/bumperkleven"
+ },
+ {
+  "id": 979,
+  "chapter": "Safe distance",
+  "type": "choice",
+  "question": "Does this gap meet the two-second guideline at a steady speed in good conditions?",
+  "scene": "Speed 100 km/h Distance 60 m",
+  "choices": [
+   "Yes",
+   "No"
+  ],
+  "unit": "",
+  "answer": "Yes",
+  "explanation": "Two seconds here is about 56 m. This is a rule of thumb. Allow more space in poor conditions.",
+  "source": "https://www.anwb.nl/auto/rijden/bumperkleven"
+ },
+ {
+  "id": 980,
+  "chapter": "Safe distance",
+  "type": "number",
+  "question": "At a constant speed, how far do you travel during this reaction time? Round to the nearest metre.",
+  "scene": "Speed 120 km/h Reaction 1 s",
+  "choices": [],
+  "unit": "m",
+  "answer": "33",
+  "explanation": "120 ÷ 3.6 × 1 ≈ 33 metres. This is distance travelled, excluding any braking calculation.",
+  "source": "https://www.anwb.nl/auto/rijden/bumperkleven"
+ },
+ {
+  "id": 981,
+  "chapter": "Safe distance",
+  "type": "number",
+  "question": "How many metres correspond to this time gap at constant speed? Round to the nearest metre.",
+  "scene": "Speed 120 km/h Time gap 2 s",
+  "choices": [],
+  "unit": "m",
+  "answer": "67",
+  "explanation": "120 ÷ 3.6 × 2 ≈ 67 metres. This is distance travelled, excluding any braking calculation.",
+  "source": "https://www.anwb.nl/auto/rijden/bumperkleven"
+ },
+ {
+  "id": 982,
+  "chapter": "Safe distance",
+  "type": "number",
+  "question": "How many metres correspond to this time gap at constant speed? Round to the nearest metre.",
+  "scene": "Speed 120 km/h Time gap 3 s",
+  "choices": [],
+  "unit": "m",
+  "answer": "100",
+  "explanation": "120 ÷ 3.6 × 3 ≈ 100 metres. This is distance travelled, excluding any braking calculation.",
+  "source": "https://www.anwb.nl/auto/rijden/bumperkleven"
+ },
+ {
+  "id": 983,
+  "chapter": "Safe distance",
+  "type": "choice",
+  "question": "Does this gap meet the two-second guideline at a steady speed in good conditions?",
+  "scene": "Speed 120 km/h Distance 61 m",
+  "choices": [
+   "Yes",
+   "No"
+  ],
+  "unit": "",
+  "answer": "No",
+  "explanation": "Two seconds here is about 67 m. This is a rule of thumb. Allow more space in poor conditions.",
+  "source": "https://www.anwb.nl/auto/rijden/bumperkleven"
+ },
+ {
+  "id": 984,
+  "chapter": "Safe distance",
+  "type": "choice",
+  "question": "Does this gap meet the two-second guideline at a steady speed in good conditions?",
+  "scene": "Speed 120 km/h Distance 71 m",
+  "choices": [
+   "Yes",
+   "No"
+  ],
+  "unit": "",
+  "answer": "Yes",
+  "explanation": "Two seconds here is about 67 m. This is a rule of thumb. Allow more space in poor conditions.",
+  "source": "https://www.anwb.nl/auto/rijden/bumperkleven"
+ },
+ {
+  "id": 985,
+  "chapter": "Safe distance",
+  "type": "number",
+  "question": "At a constant speed, how far do you travel during this reaction time? Round to the nearest metre.",
+  "scene": "Speed 130 km/h Reaction 1 s",
+  "choices": [],
+  "unit": "m",
+  "answer": "36",
+  "explanation": "130 ÷ 3.6 × 1 ≈ 36 metres. This is distance travelled, excluding any braking calculation.",
+  "source": "https://www.anwb.nl/auto/rijden/bumperkleven"
+ },
+ {
+  "id": 986,
+  "chapter": "Safe distance",
+  "type": "number",
+  "question": "How many metres correspond to this time gap at constant speed? Round to the nearest metre.",
+  "scene": "Speed 130 km/h Time gap 2 s",
+  "choices": [],
+  "unit": "m",
+  "answer": "72",
+  "explanation": "130 ÷ 3.6 × 2 ≈ 72 metres. This is distance travelled, excluding any braking calculation.",
+  "source": "https://www.anwb.nl/auto/rijden/bumperkleven"
+ },
+ {
+  "id": 987,
+  "chapter": "Safe distance",
+  "type": "number",
+  "question": "How many metres correspond to this time gap at constant speed? Round to the nearest metre.",
+  "scene": "Speed 130 km/h Time gap 3 s",
+  "choices": [],
+  "unit": "m",
+  "answer": "108",
+  "explanation": "130 ÷ 3.6 × 3 ≈ 108 metres. This is distance travelled, excluding any braking calculation.",
+  "source": "https://www.anwb.nl/auto/rijden/bumperkleven"
+ },
+ {
+  "id": 988,
+  "chapter": "Safe distance",
+  "type": "choice",
+  "question": "Does this gap meet the two-second guideline at a steady speed in good conditions?",
+  "scene": "Speed 130 km/h Distance 66 m",
+  "choices": [
+   "Yes",
+   "No"
+  ],
+  "unit": "",
+  "answer": "No",
+  "explanation": "Two seconds here is about 72 m. This is a rule of thumb. Allow more space in poor conditions.",
+  "source": "https://www.anwb.nl/auto/rijden/bumperkleven"
+ },
+ {
+  "id": 989,
+  "chapter": "Safe distance",
+  "type": "choice",
+  "question": "Does this gap meet the two-second guideline at a steady speed in good conditions?",
+  "scene": "Speed 130 km/h Distance 76 m",
+  "choices": [
+   "Yes",
+   "No"
+  ],
+  "unit": "",
+  "answer": "Yes",
+  "explanation": "Two seconds here is about 72 m. This is a rule of thumb. Allow more space in poor conditions.",
+  "source": "https://www.anwb.nl/auto/rijden/bumperkleven"
+ },
+ {
+  "id": 990,
+  "chapter": "Safe distance",
+  "type": "choice",
+  "question": "You can see 35 m of clear road. Can you stop within that distance at your present speed?",
+  "scene": "Bend · 35 m clear Reaction 9 m Braking 16 m",
+  "choices": [
+   "Yes",
+   "No"
+  ],
+  "unit": "",
+  "answer": "Yes",
+  "explanation": "Add the reaction distance to the braking distance. You need 25 m in total. You must be able to stop within the clear road you can see.",
+  "source": "https://wetten.overheid.nl/BWBR0004825/"
+ },
+ {
+  "id": 991,
+  "chapter": "Safe distance",
+  "type": "choice",
+  "question": "You can see 35 m of clear road. Can you stop within that distance at your present speed?",
+  "scene": "Bend · 35 m clear Reaction 12 m Braking 20 m",
+  "choices": [
+   "Yes",
+   "No"
+  ],
+  "unit": "",
+  "answer": "Yes",
+  "explanation": "Add the reaction distance to the braking distance. You need 32 m in total. You must be able to stop within the clear road you can see.",
+  "source": "https://wetten.overheid.nl/BWBR0004825/"
+ },
+ {
+  "id": 992,
+  "chapter": "Safe distance",
+  "type": "choice",
+  "question": "You can see 35 m of clear road. Can you stop within that distance at your present speed?",
+  "scene": "Bend · 35 m clear Reaction 15 m Braking 25 m",
+  "choices": [
+   "Yes",
+   "No"
+  ],
+  "unit": "",
+  "answer": "No",
+  "explanation": "Add the reaction distance to the braking distance. You need 40 m in total. You must be able to stop within the clear road you can see.",
+  "source": "https://wetten.overheid.nl/BWBR0004825/"
+ },
+ {
+  "id": 993,
+  "chapter": "Safe distance",
+  "type": "choice",
+  "question": "You can see 35 m of clear road. Can you stop within that distance at your present speed?",
+  "scene": "Bend · 35 m clear Reaction 19 m Braking 31 m",
+  "choices": [
+   "Yes",
+   "No"
+  ],
+  "unit": "",
+  "answer": "No",
+  "explanation": "Add the reaction distance to the braking distance. You need 50 m in total. You must be able to stop within the clear road you can see.",
+  "source": "https://wetten.overheid.nl/BWBR0004825/"
+ },
+ {
+  "id": 994,
+  "chapter": "Safe distance",
+  "type": "choice",
+  "question": "You can see 55 m of clear road. Can you stop within that distance at your present speed?",
+  "scene": "Crest · 55 m clear Reaction 17 m Braking 28 m",
+  "choices": [
+   "Yes",
+   "No"
+  ],
+  "unit": "",
+  "answer": "Yes",
+  "explanation": "Add the reaction distance to the braking distance. You need 45 m in total. You must be able to stop within the clear road you can see.",
+  "source": "https://wetten.overheid.nl/BWBR0004825/"
+ },
+ {
+  "id": 995,
+  "chapter": "Safe distance",
+  "type": "choice",
+  "question": "You can see 55 m of clear road. Can you stop within that distance at your present speed?",
+  "scene": "Crest · 55 m clear Reaction 19 m Braking 33 m",
+  "choices": [
+   "Yes",
+   "No"
+  ],
+  "unit": "",
+  "answer": "Yes",
+  "explanation": "Add the reaction distance to the braking distance. You need 52 m in total. You must be able to stop within the clear road you can see.",
+  "source": "https://wetten.overheid.nl/BWBR0004825/"
+ },
+ {
+  "id": 996,
+  "chapter": "Safe distance",
+  "type": "choice",
+  "question": "You can see 55 m of clear road. Can you stop within that distance at your present speed?",
+  "scene": "Crest · 55 m clear Reaction 22 m Braking 38 m",
+  "choices": [
+   "Yes",
+   "No"
+  ],
+  "unit": "",
+  "answer": "No",
+  "explanation": "Add the reaction distance to the braking distance. You need 60 m in total. You must be able to stop within the clear road you can see.",
+  "source": "https://wetten.overheid.nl/BWBR0004825/"
+ },
+ {
+  "id": 997,
+  "chapter": "Safe distance",
+  "type": "choice",
+  "question": "You can see 55 m of clear road. Can you stop within that distance at your present speed?",
+  "scene": "Crest · 55 m clear Reaction 26 m Braking 44 m",
+  "choices": [
+   "Yes",
+   "No"
+  ],
+  "unit": "",
+  "answer": "No",
+  "explanation": "Add the reaction distance to the braking distance. You need 70 m in total. You must be able to stop within the clear road you can see.",
+  "source": "https://wetten.overheid.nl/BWBR0004825/"
+ },
+ {
+  "id": 998,
+  "chapter": "Safe distance",
+  "type": "choice",
+  "question": "You can see 45 m of clear road. Can you stop within that distance at your present speed?",
+  "scene": "Fog · 45 m clear Reaction 13 m Braking 22 m",
+  "choices": [
+   "Yes",
+   "No"
+  ],
+  "unit": "",
+  "answer": "Yes",
+  "explanation": "Add the reaction distance to the braking distance. You need 35 m in total. You must be able to stop within the clear road you can see.",
+  "source": "https://wetten.overheid.nl/BWBR0004825/"
+ },
+ {
+  "id": 999,
+  "chapter": "Safe distance",
+  "type": "choice",
+  "question": "You can see 45 m of clear road. Can you stop within that distance at your present speed?",
+  "scene": "Fog · 45 m clear Reaction 15 m Braking 27 m",
+  "choices": [
+   "Yes",
+   "No"
+  ],
+  "unit": "",
+  "answer": "Yes",
+  "explanation": "Add the reaction distance to the braking distance. You need 42 m in total. You must be able to stop within the clear road you can see.",
+  "source": "https://wetten.overheid.nl/BWBR0004825/"
+ },
+ {
+  "id": 1000,
+  "chapter": "Safe distance",
+  "type": "choice",
+  "question": "You can see 45 m of clear road. Can you stop within that distance at your present speed?",
+  "scene": "Fog · 45 m clear Reaction 19 m Braking 31 m",
+  "choices": [
+   "Yes",
+   "No"
+  ],
+  "unit": "",
+  "answer": "No",
+  "explanation": "Add the reaction distance to the braking distance. You need 50 m in total. You must be able to stop within the clear road you can see.",
+  "source": "https://wetten.overheid.nl/BWBR0004825/"
+ },
+ {
+  "id": 1001,
+  "chapter": "Safe distance",
+  "type": "choice",
+  "question": "You can see 45 m of clear road. Can you stop within that distance at your present speed?",
+  "scene": "Fog · 45 m clear Reaction 22 m Braking 38 m",
+  "choices": [
+   "Yes",
+   "No"
+  ],
+  "unit": "",
+  "answer": "No",
+  "explanation": "Add the reaction distance to the braking distance. You need 60 m in total. You must be able to stop within the clear road you can see.",
+  "source": "https://wetten.overheid.nl/BWBR0004825/"
+ },
+ {
+  "id": 1002,
+  "chapter": "Safe distance",
+  "type": "choice",
+  "question": "You can see 70 m of clear road. Can you stop within that distance at your present speed?",
+  "scene": "Queue · 70 m clear Reaction 22 m Braking 38 m",
+  "choices": [
+   "Yes",
+   "No"
+  ],
+  "unit": "",
+  "answer": "Yes",
+  "explanation": "Add the reaction distance to the braking distance. You need 60 m in total. You must be able to stop within the clear road you can see.",
+  "source": "https://wetten.overheid.nl/BWBR0004825/"
+ },
+ {
+  "id": 1003,
+  "chapter": "Safe distance",
+  "type": "choice",
+  "question": "You can see 70 m of clear road. Can you stop within that distance at your present speed?",
+  "scene": "Queue · 70 m clear Reaction 25 m Braking 42 m",
+  "choices": [
+   "Yes",
+   "No"
+  ],
+  "unit": "",
+  "answer": "Yes",
+  "explanation": "Add the reaction distance to the braking distance. You need 67 m in total. You must be able to stop within the clear road you can see.",
+  "source": "https://wetten.overheid.nl/BWBR0004825/"
+ },
+ {
+  "id": 1004,
+  "chapter": "Safe distance",
+  "type": "choice",
+  "question": "You can see 70 m of clear road. Can you stop within that distance at your present speed?",
+  "scene": "Queue · 70 m clear Reaction 28 m Braking 47 m",
+  "choices": [
+   "Yes",
+   "No"
+  ],
+  "unit": "",
+  "answer": "No",
+  "explanation": "Add the reaction distance to the braking distance. You need 75 m in total. You must be able to stop within the clear road you can see.",
+  "source": "https://wetten.overheid.nl/BWBR0004825/"
+ },
+ {
+  "id": 1005,
+  "chapter": "Safe distance",
+  "type": "choice",
+  "question": "You can see 70 m of clear road. Can you stop within that distance at your present speed?",
+  "scene": "Queue · 70 m clear Reaction 32 m Braking 53 m",
+  "choices": [
+   "Yes",
+   "No"
+  ],
+  "unit": "",
+  "answer": "No",
+  "explanation": "Add the reaction distance to the braking distance. You need 85 m in total. You must be able to stop within the clear road you can see.",
+  "source": "https://wetten.overheid.nl/BWBR0004825/"
+ },
+ {
+  "id": 1006,
+  "chapter": "Safe distance",
+  "type": "choice",
+  "question": "You can see 60 m of clear road. Can you stop within that distance at your present speed?",
+  "scene": "Night · 60 m clear Reaction 19 m Braking 31 m",
+  "choices": [
+   "Yes",
+   "No"
+  ],
+  "unit": "",
+  "answer": "Yes",
+  "explanation": "Add the reaction distance to the braking distance. You need 50 m in total. You must be able to stop within the clear road you can see.",
+  "source": "https://wetten.overheid.nl/BWBR0004825/"
+ },
+ {
+  "id": 1007,
+  "chapter": "Safe distance",
+  "type": "choice",
+  "question": "You can see 60 m of clear road. Can you stop within that distance at your present speed?",
+  "scene": "Night · 60 m clear Reaction 21 m Braking 36 m",
+  "choices": [
+   "Yes",
+   "No"
+  ],
+  "unit": "",
+  "answer": "Yes",
+  "explanation": "Add the reaction distance to the braking distance. You need 57 m in total. You must be able to stop within the clear road you can see.",
+  "source": "https://wetten.overheid.nl/BWBR0004825/"
+ },
+ {
+  "id": 1008,
+  "chapter": "Safe distance",
+  "type": "choice",
+  "question": "You can see 60 m of clear road. Can you stop within that distance at your present speed?",
+  "scene": "Night · 60 m clear Reaction 24 m Braking 41 m",
+  "choices": [
+   "Yes",
+   "No"
+  ],
+  "unit": "",
+  "answer": "No",
+  "explanation": "Add the reaction distance to the braking distance. You need 65 m in total. You must be able to stop within the clear road you can see.",
+  "source": "https://wetten.overheid.nl/BWBR0004825/"
+ },
+ {
+  "id": 1009,
+  "chapter": "Safe distance",
+  "type": "choice",
+  "question": "You can see 60 m of clear road. Can you stop within that distance at your present speed?",
+  "scene": "Night · 60 m clear Reaction 28 m Braking 47 m",
+  "choices": [
+   "Yes",
+   "No"
+  ],
+  "unit": "",
+  "answer": "No",
+  "explanation": "Add the reaction distance to the braking distance. You need 75 m in total. You must be able to stop within the clear road you can see.",
+  "source": "https://wetten.overheid.nl/BWBR0004825/"
+ },
+ {
+  "id": 1010,
+  "chapter": "Safe distance",
+  "type": "choice",
+  "question": "You can see 50 m of clear road. Can you stop within that distance at your present speed?",
+  "scene": "Heavy rain · 50 m clear Reaction 15 m Braking 25 m",
+  "choices": [
+   "Yes",
+   "No"
+  ],
+  "unit": "",
+  "answer": "Yes",
+  "explanation": "Add the reaction distance to the braking distance. You need 40 m in total. You must be able to stop within the clear road you can see.",
+  "source": "https://wetten.overheid.nl/BWBR0004825/"
+ },
+ {
+  "id": 1011,
+  "chapter": "Safe distance",
+  "type": "choice",
+  "question": "You can see 50 m of clear road. Can you stop within that distance at your present speed?",
+  "scene": "Heavy rain · 50 m clear Reaction 17 m Braking 30 m",
+  "choices": [
+   "Yes",
+   "No"
+  ],
+  "unit": "",
+  "answer": "Yes",
+  "explanation": "Add the reaction distance to the braking distance. You need 47 m in total. You must be able to stop within the clear road you can see.",
+  "source": "https://wetten.overheid.nl/BWBR0004825/"
+ },
+ {
+  "id": 1012,
+  "chapter": "Safe distance",
+  "type": "choice",
+  "question": "You can see 50 m of clear road. Can you stop within that distance at your present speed?",
+  "scene": "Heavy rain · 50 m clear Reaction 20 m Braking 35 m",
+  "choices": [
+   "Yes",
+   "No"
+  ],
+  "unit": "",
+  "answer": "No",
+  "explanation": "Add the reaction distance to the braking distance. You need 55 m in total. You must be able to stop within the clear road you can see.",
+  "source": "https://wetten.overheid.nl/BWBR0004825/"
+ },
+ {
+  "id": 1013,
+  "chapter": "Safe distance",
+  "type": "choice",
+  "question": "You can see 50 m of clear road. Can you stop within that distance at your present speed?",
+  "scene": "Heavy rain · 50 m clear Reaction 24 m Braking 41 m",
+  "choices": [
+   "Yes",
+   "No"
+  ],
+  "unit": "",
+  "answer": "No",
+  "explanation": "Add the reaction distance to the braking distance. You need 65 m in total. You must be able to stop within the clear road you can see.",
+  "source": "https://wetten.overheid.nl/BWBR0004825/"
+ },
+ {
+  "id": 1014,
+  "chapter": "Hazards",
+  "type": "multi",
+  "question": "A ball rolls from behind parked cars outside a school.",
+  "scene": "Dutch road sign J21",
+  "choices": [
+   "Slow enough to stop before the hidden gap",
+   "Look for a child following the ball",
+   "Keep speed until a child becomes visible",
+   "Focus only on where the ball goes"
+  ],
+  "unit": "",
+  "answer": [
+   "Slow enough to stop before the hidden gap",
+   "Look for a child following the ball"
+  ],
+  "explanation": "A parked vehicle can hide a small child. Speed must suit the part of the road you can see.",
+  "source": "https://wetten.overheid.nl/BWBR0004825/"
+ },
+ {
+  "id": 1015,
+  "chapter": "Hazards",
+  "type": "multi",
+  "question": "You are turning right across a parallel cycle lane.",
+  "scene": "Dutch road sign J24",
+  "choices": [
+   "Check your right blind spot before turning",
+   "Let a cyclist continuing straight alongside you go first",
+   "Use the indicator to claim priority",
+   "Rely on the interior mirror alone"
+  ],
+  "unit": "",
+  "answer": [
+   "Check your right blind spot before turning",
+   "Let a cyclist continuing straight alongside you go first"
+  ],
+  "explanation": "A turning driver must let traffic continuing on the same road pass. A cyclist may be outside the mirror view.",
+  "source": "https://wetten.overheid.nl/BWBR0004825/"
+ },
+ {
+  "id": 1016,
+  "chapter": "Hazards",
+  "type": "multi",
+  "question": "A van is slowing just before a zebra crossing.",
+  "scene": "Dutch road sign J22",
+  "choices": [
+   "Stay behind the van",
+   "Prepare to stop for a hidden pedestrian",
+   "Pass the van if you see no one",
+   "Sound the horn and pass slowly"
+  ],
+  "unit": "",
+  "answer": [
+   "Stay behind the van",
+   "Prepare to stop for a hidden pedestrian"
+  ],
+  "explanation": "Overtaking on or immediately before a crossing is prohibited. The van may hide someone crossing.",
+  "source": "https://wetten.overheid.nl/BWBR0004825/"
+ },
+ {
+  "id": 1017,
+  "chapter": "Hazards",
+  "type": "multi",
+  "question": "The barrier is rising, the red lights still flash and traffic ahead is queuing.",
+  "scene": "Dutch road sign J10",
+  "choices": [
+   "Wait for the red lights to stop",
+   "Wait for enough room beyond the rails",
+   "Follow the vehicle ahead immediately",
+   "Stop on the rails until the queue moves"
+  ],
+  "unit": "",
+  "answer": [
+   "Wait for the red lights to stop",
+   "Wait for enough room beyond the rails"
+  ],
+  "explanation": "A crossing must be clear all the way through and the signals must permit entry.",
+  "source": "https://wetten.overheid.nl/BWBR0004825/"
+ },
+ {
+  "id": 1018,
+  "chapter": "Hazards",
+  "type": "multi",
+  "question": "One train has passed and the warning is still active.",
+  "scene": "Dutch road sign J13",
+  "choices": [
+   "Remain behind the stop line",
+   "Expect a possible second train",
+   "Cross if the first track is clear",
+   "Drive around the half barrier"
+  ],
+  "unit": "",
+  "answer": [
+   "Remain behind the stop line",
+   "Expect a possible second train"
+  ],
+  "explanation": "More than one track means another train may be hidden by the first.",
+  "source": "https://wetten.overheid.nl/BWBR0004825/"
+ },
+ {
+  "id": 1019,
+  "chapter": "Hazards",
+  "type": "multi",
+  "question": "You see stationary traffic beyond the bend. There is still ample braking room.",
+  "scene": "Dutch road sign J33",
+  "choices": [
+   "Check following traffic as you slow",
+   "Reduce speed progressively now",
+   "Accelerate until the last moment",
+   "Move onto the hard shoulder to pass"
+  ],
+  "unit": "",
+  "answer": [
+   "Check following traffic as you slow",
+   "Reduce speed progressively now"
+  ],
+  "explanation": "Early slowing gives following drivers time to respond. Keep room to stop.",
+  "source": "https://wetten.overheid.nl/BWBR0004825/"
+ },
+ {
+  "id": 1020,
+  "chapter": "Hazards",
+  "type": "multi",
+  "question": "Rain has left standing water in your lane. You have time to respond.",
+  "scene": "Dutch road sign J20",
+  "choices": [
+   "Reduce speed before the water",
+   "Increase your following distance",
+   "Brake hard in the deepest water",
+   "Use cruise control to maintain speed"
+  ],
+  "unit": "",
+  "answer": [
+   "Reduce speed before the water",
+   "Increase your following distance"
+  ],
+  "explanation": "Water can reduce tyre contact. Approach more slowly and avoid abrupt inputs.",
+  "source": "https://www.anwb.nl/auto/rijden/rijden-bij-wateroverlast-en-aquaplaning"
+ },
+ {
+  "id": 1021,
+  "chapter": "Hazards",
+  "type": "multi",
+  "question": "A shaded bridge looks icy. You are still on dry asphalt.",
+  "scene": "Dutch road sign J36",
+  "choices": [
+   "Slow gradually before the bridge",
+   "Use smooth steering on the bridge",
+   "Brake abruptly to test the ice",
+   "Follow closely in another car’s tracks"
+  ],
+  "unit": "",
+  "answer": [
+   "Slow gradually before the bridge",
+   "Use smooth steering on the bridge"
+  ],
+  "explanation": "On a slippery surface, sudden changes of speed or direction can break traction.",
+  "source": "https://www.anwb.nl/auto/rijden/rijden-bij-gladheid"
+ },
+ {
+  "id": 1022,
+  "chapter": "Hazards",
+  "type": "multi",
+  "question": "You leave the shelter of a noise barrier on a windy day.",
+  "scene": "Dutch road sign J31",
+  "choices": [
+   "Prepare for a sudden side gust",
+   "Leave extra space beside cyclists",
+   "Pass cyclists as closely as possible",
+   "Steer sharply before feeling any gust"
+  ],
+  "unit": "",
+  "answer": [
+   "Prepare for a sudden side gust",
+   "Leave extra space beside cyclists"
+  ],
+  "explanation": "Wind can move both your car and vulnerable road users as shelter ends.",
+  "source": "https://wetten.overheid.nl/BWBR0004825/"
+ },
+ {
+  "id": 1023,
+  "chapter": "Hazards",
+  "type": "multi",
+  "question": "Yellow temporary lane lines cross the original white lines.",
+  "scene": "Dutch road sign J16",
+  "choices": [
+   "Follow the temporary yellow route",
+   "Watch for workers near the lanes",
+   "Use the original white lines instead",
+   "Treat a temporary speed limit as advice"
+  ],
+  "unit": "",
+  "answer": [
+   "Follow the temporary yellow route",
+   "Watch for workers near the lanes"
+  ],
+  "explanation": "Temporary markings take priority over conflicting permanent ones.",
+  "source": "https://wetten.overheid.nl/BWBR0004825/"
+ },
+ {
+  "id": 1024,
+  "chapter": "Hazards",
+  "type": "multi",
+  "question": "Your side of a narrow street is obstructed. An oncoming bus is close.",
+  "scene": "Dutch road sign J18",
+  "choices": [
+   "Wait before the obstruction if you cannot pass safely",
+   "Check behind before moving out",
+   "Force the bus to reverse",
+   "Pass into the oncoming lane without looking"
+  ],
+  "unit": "",
+  "answer": [
+   "Wait before the obstruction if you cannot pass safely",
+   "Check behind before moving out"
+  ],
+  "explanation": "Wait for a safe opening and check for road users already beside you.",
+  "source": "https://wetten.overheid.nl/BWBR0004825/"
+ },
+ {
+  "id": 1025,
+  "chapter": "Hazards",
+  "type": "multi",
+  "question": "A green light faces a junction blocked by a queue.",
+  "scene": "Dutch road sign J32",
+  "choices": [
+   "Keep the junction clear",
+   "Wait until your exit has space",
+   "Enter so you do not miss the light",
+   "Wait in the middle of the junction"
+  ],
+  "unit": "",
+  "answer": [
+   "Keep the junction clear",
+   "Wait until your exit has space"
+  ],
+  "explanation": "A green signal does not allow you to obstruct the junction.",
+  "source": "https://wetten.overheid.nl/BWBR0004825/"
+ },
+ {
+  "id": 1026,
+  "chapter": "Hazards",
+  "type": "multi",
+  "question": "The view around this bend is blocked by a hedge.",
+  "scene": "Dutch road sign J2",
+  "choices": [
+   "Adapt your speed before the bend",
+   "Stay able to stop in the clear distance",
+   "Assume your lane is clear beyond the hedge",
+   "Cut across the centre to see farther"
+  ],
+  "unit": "",
+  "answer": [
+   "Adapt your speed before the bend",
+   "Stay able to stop in the clear distance"
+  ],
+  "explanation": "The visible clear distance sets an upper bound on safe stopping distance.",
+  "source": "https://wetten.overheid.nl/BWBR0004825/"
+ },
+ {
+  "id": 1027,
+  "chapter": "Hazards",
+  "type": "multi",
+  "question": "You enter this area. Children are walking in the middle of the road.",
+  "scene": "Dutch road sign G5",
+  "choices": [
+   "Keep to 15 km/h or less",
+   "Allow for pedestrians across the full width",
+   "Drive at 30 km/h if the road is straight",
+   "Park on any unmarked stretch of the street"
+  ],
+  "unit": "",
+  "answer": [
+   "Keep to 15 km/h or less",
+   "Allow for pedestrians across the full width"
+  ],
+  "explanation": "In an erf, pedestrians may use the full width and motor vehicles may only park in designated places.",
+  "source": "https://wetten.overheid.nl/BWBR0004825/"
+ },
+ {
+  "id": 1028,
+  "chapter": "Hazards",
+  "type": "multi",
+  "question": "There is no other traffic in sight. You face this sign with a stop line.",
+  "scene": "Dutch road sign B7",
+  "choices": [
+   "Stop completely at the line",
+   "Check both ways before proceeding",
+   "Roll through at walking pace",
+   "Stop only when another driver approaches"
+  ],
+  "unit": "",
+  "answer": [
+   "Stop completely at the line",
+   "Check both ways before proceeding"
+  ],
+  "explanation": "A full stop is required even if you see no crossing driver.",
+  "source": "https://wetten.overheid.nl/BWBR0004825/"
+ },
+ {
+  "id": 1029,
+  "chapter": "Hazards",
+  "type": "multi",
+  "question": "You approach a roundabout with shark teeth at your entrance.",
+  "scene": "Dutch road sign D1",
+  "choices": [
+   "Give way to drivers already crossing your entry",
+   "Signal right before leaving the roundabout",
+   "Enter first because you are on the right",
+   "Leave without checking for parallel cyclists"
+  ],
+  "unit": "",
+  "answer": [
+   "Give way to drivers already crossing your entry",
+   "Signal right before leaving the roundabout"
+  ],
+  "explanation": "The priority markings govern entry. Signal when exiting and check for other road users.",
+  "source": "https://wetten.overheid.nl/BWBR0004825/"
+ },
+ {
+  "id": 1030,
+  "chapter": "Hazards",
+  "type": "multi",
+  "question": "You missed your motorway exit.",
+  "scene": "Dutch road sign G1",
+  "choices": [
+   "Continue to the next suitable exit",
+   "Stay in a normal open lane",
+   "Reverse briefly on the hard shoulder",
+   "Make a U-turn through a service opening"
+  ],
+  "unit": "",
+  "answer": [
+   "Continue to the next suitable exit",
+   "Stay in a normal open lane"
+  ],
+  "explanation": "Reversing and turning around on a motorway are prohibited.",
+  "source": "https://wetten.overheid.nl/BWBR0004825/"
+ },
+ {
+  "id": 1031,
+  "chapter": "Hazards",
+  "type": "multi",
+  "question": "Your lane is ending in moving traffic.",
+  "scene": "Dutch road sign L5",
+  "choices": [
+   "Check mirrors and blind spot",
+   "Give way as you change lanes",
+   "Assume your indicator gives priority",
+   "Continue onto the shoulder at normal speed"
+  ],
+  "unit": "",
+  "answer": [
+   "Check mirrors and blind spot",
+   "Give way as you change lanes"
+  ],
+  "explanation": "Changing lanes is a special manoeuvre. Let other traffic go first.",
+  "source": "https://wetten.overheid.nl/BWBR0004825/"
+ },
+ {
+  "id": 1032,
+  "chapter": "Hazards",
+  "type": "multi",
+  "question": "Traffic slows in a tunnel.",
+  "scene": "Dutch road sign L13",
+  "choices": [
+   "Leave room to stop behind the vehicle ahead",
+   "Follow instructions from the tunnel operator",
+   "Reverse to the entrance",
+   "Make a U-turn across the lanes"
+  ],
+  "unit": "",
+  "answer": [
+   "Leave room to stop behind the vehicle ahead",
+   "Follow instructions from the tunnel operator"
+  ],
+  "explanation": "Allow room for a sudden stop and follow safety directions.",
+  "source": "https://wetten.overheid.nl/BWBR0004825/"
+ },
+ {
+  "id": 1033,
+  "chapter": "Hazards",
+  "type": "multi",
+  "question": "A pedestrian with a white cane with red rings is starting to cross away from a zebra.",
+  "scene": "Dutch road sign J23",
+  "choices": [
+   "Let the pedestrian go first",
+   "Approach slowly enough to stop",
+   "Drive past because there is no zebra",
+   "Use a horn to make the pedestrian wait"
+  ],
+  "unit": "",
+  "answer": [
+   "Let the pedestrian go first",
+   "Approach slowly enough to stop"
+  ],
+  "explanation": "People indicating blindness with a white cane with red rings must be allowed to go first.",
+  "source": "https://wetten.overheid.nl/BWBR0004825/"
+ },
+ {
+  "id": 1034,
+  "chapter": "Hazards",
+  "type": "multi",
+  "question": "A car approaches the narrow section from the other end.",
+  "scene": "Dutch road sign F5",
+  "choices": [
+   "Wait before entering the narrow section",
+   "Check that the section is clear before proceeding",
+   "Enter first because your car is smaller",
+   "Drive on the pavement to pass"
+  ],
+  "unit": "",
+  "answer": [
+   "Wait before entering the narrow section",
+   "Check that the section is clear before proceeding"
+  ],
+  "explanation": "The sign requires you to let the opposing traffic pass.",
+  "source": "https://wetten.overheid.nl/BWBR0004825/"
+ },
+ {
+  "id": 1035,
+  "chapter": "Hazards",
+  "type": "multi",
+  "question": "An oncoming van has already entered the narrow passage and cannot safely pass you.",
+  "scene": "Dutch road sign F6",
+  "choices": [
+   "Avoid forcing a confrontation",
+   "Wait where the van can clear the passage",
+   "Drive at the van to enforce priority",
+   "Squeeze through on the pavement"
+  ],
+  "unit": "",
+  "answer": [
+   "Avoid forcing a confrontation",
+   "Wait where the van can clear the passage"
+  ],
+  "explanation": "Having priority never removes the duty to avoid danger.",
+  "source": "https://wetten.overheid.nl/BWBR0004825/"
+ },
+ {
+  "id": 1036,
+  "chapter": "Hazards",
+  "type": "multi",
+  "question": "You plan to exit a roundabout. A cyclist on the same road is continuing beside you across your exit. No contrary signs apply.",
+  "scene": "Dutch road sign J9",
+  "choices": [
+   "Signal right",
+   "Let the cyclist continue first",
+   "Turn in front of the cyclist",
+   "Leave without indicating"
+  ],
+  "unit": "",
+  "answer": [
+   "Signal right",
+   "Let the cyclist continue first"
+  ],
+  "explanation": "The cyclist is continuing on the same road. Check the blind spot and indicate the exit.",
+  "source": "https://wetten.overheid.nl/BWBR0004825/"
+ },
+ {
+  "id": 1037,
+  "chapter": "Hazards",
+  "type": "multi",
+  "question": "You approach an equal, uncontrolled junction. A tram comes from the left.",
+  "scene": "Dutch road sign J14",
+  "choices": [
+   "Give the tram priority",
+   "Keep the tracks clear while waiting",
+   "Apply the normal right-hand rule against the tram",
+   "Wait on the track for a better view"
+  ],
+  "unit": "",
+  "answer": [
+   "Give the tram priority",
+   "Keep the tracks clear while waiting"
+  ],
+  "explanation": "Trams are an exception to the usual right-hand rule at an equal junction.",
+  "source": "https://wetten.overheid.nl/BWBR0004825/"
+ },
+ {
+  "id": 1038,
+  "chapter": "Hazards",
+  "type": "multi",
+  "question": "A friend asks for a lift on the side of the road with this sign.",
+  "scene": "Dutch road sign E2",
+  "choices": [
+   "Find a safe legal stopping place elsewhere",
+   "Continue past this restriction before stopping voluntarily",
+   "Stop here with hazard lights on",
+   "Stop here just for immediate boarding"
+  ],
+  "unit": "",
+  "answer": [
+   "Find a safe legal stopping place elsewhere",
+   "Continue past this restriction before stopping voluntarily"
+  ],
+  "explanation": "A no-stopping prohibition also prevents voluntary stops to pick up passengers.",
+  "source": "https://wetten.overheid.nl/BWBR0004825/"
+ },
+ {
+  "id": 1039,
+  "chapter": "Hazards",
+  "type": "multi",
+  "question": "Along this kerb, no other restriction applies. Which actions are allowed if safe?",
+  "scene": "Dutch road sign E1",
+  "choices": [
+   "Let a waiting passenger get in immediately",
+   "Unload a bulky item without delay",
+   "Wait five minutes for a friend",
+   "Leave the car while you go shopping"
+  ],
+  "unit": "",
+  "answer": [
+   "Let a waiting passenger get in immediately",
+   "Unload a bulky item without delay"
+  ],
+  "explanation": "Immediate boarding and genuine immediate loading or unloading are excluded from parking.",
+  "source": "https://wetten.overheid.nl/BWBR0004825/"
+ },
+ {
+  "id": 1040,
+  "chapter": "Hazards",
+  "type": "multi",
+  "question": "Your passenger wants to change seats while you are on this road.",
+  "scene": "Dutch road sign G3",
+  "choices": [
+   "Continue to a safe designated parking area",
+   "Keep everyone belted while moving",
+   "Stop on the carriageway just for a minute",
+   "Use the emergency strip for convenience"
+  ],
+  "unit": "",
+  "answer": [
+   "Continue to a safe designated parking area",
+   "Keep everyone belted while moving"
+  ],
+  "explanation": "On an autoweg, a convenience stop does not qualify as an emergency.",
+  "source": "https://wetten.overheid.nl/BWBR0004825/"
+ }
+]

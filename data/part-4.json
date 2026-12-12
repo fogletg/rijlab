@@ -1,0 +1,1268 @@
+[
+ {
+  "id": 241,
+  "chapter": "Vehicle",
+  "type": "choice",
+  "question": "On the same wet road, how does worn tread affect aquaplaning risk?",
+  "scene": "",
+  "choices": [
+   "It increases the risk",
+   "It decreases the risk",
+   "It makes no difference"
+  ],
+  "unit": "",
+  "answer": "It increases the risk",
+  "explanation": "Shallow grooves displace less water. The tyres can lose contact with the road sooner.",
+  "source": "https://www.anwb.nl/auto/rijden/rijden-bij-wateroverlast-en-aquaplaning"
+ },
+ {
+  "id": 242,
+  "chapter": "Vehicle",
+  "type": "choice",
+  "question": "A red oil-can symbol lights up while the engine is running. What does it usually mean?",
+  "scene": "",
+  "choices": [
+   "Oil pressure is too low",
+   "The washer tank is empty",
+   "The next oil change is due soon"
+  ],
+  "unit": "",
+  "answer": "Oil pressure is too low",
+  "explanation": "Stop safely and switch off the engine. Low oil pressure can quickly cause serious engine damage.",
+  "source": "https://www.anwb.nl/auto/onderhoud-en-reparatie/autopech/waarschuwingslampjes"
+ },
+ {
+  "id": 243,
+  "chapter": "Vehicle",
+  "type": "choice",
+  "question": "The red oil-pressure light stays on even though the oil level is correct. May you continue normally?",
+  "scene": "",
+  "choices": [
+   "No",
+   "Yes"
+  ],
+  "unit": "",
+  "answer": "No",
+  "explanation": "An adequate oil level does not guarantee oil pressure. Switch off safely and call for assistance.",
+  "source": "https://www.anwb.nl/auto/onderhoud-en-reparatie/autopech/waarschuwingslampjes"
+ },
+ {
+  "id": 244,
+  "chapter": "Vehicle",
+  "type": "choice",
+  "question": "A red thermometer above wavy lines lights up while driving. Which system is involved?",
+  "scene": "",
+  "choices": [
+   "Engine cooling",
+   "Battery charging",
+   "Windscreen washing"
+  ],
+  "unit": "",
+  "answer": "Engine cooling",
+  "explanation": "The engine may be overheating. Stop safely, turn it off and get assistance. Do not open a hot cooling system.",
+  "source": "https://www.anwb.nl/auto/onderhoud-en-reparatie/autopech/waarschuwingslampjes"
+ },
+ {
+  "id": 245,
+  "chapter": "Vehicle",
+  "type": "choice",
+  "question": "The red battery symbol remains lit after the engine starts. What might be wrong?",
+  "scene": "",
+  "choices": [
+   "The charging system",
+   "The brake fluid level",
+   "The fuel gauge"
+  ],
+  "unit": "",
+  "answer": "The charging system",
+  "explanation": "An alternator, cable or belt problem can interrupt charging. Stop safely and seek advice.",
+  "source": "https://www.anwb.nl/auto/onderhoud-en-reparatie/autopech/waarschuwingslampjes"
+ },
+ {
+  "id": 246,
+  "chapter": "Vehicle",
+  "type": "choice",
+  "question": "A red brake warning light stays on with the parking brake fully released. What is the safest response?",
+  "scene": "",
+  "choices": [
+   "Stop safely and get the brakes checked",
+   "Keep driving until the pedal feels different",
+   "Reset the navigation system"
+  ],
+  "unit": "",
+  "answer": "Stop safely and get the brakes checked",
+  "explanation": "The warning may indicate low brake fluid or another serious brake fault. Do not risk continuing.",
+  "source": "https://www.anwb.nl/auto/onderhoud-en-reparatie/autopech/waarschuwingslampjes"
+ },
+ {
+  "id": 247,
+  "chapter": "Vehicle",
+  "type": "choice",
+  "question": "A yellow tyre-shaped symbol with an exclamation mark appears. What should you check first once safely parked?",
+  "scene": "",
+  "choices": [
+   "Tyre pressures and possible damage",
+   "The engine oil filter",
+   "The headlamp alignment"
+  ],
+  "unit": "",
+  "answer": "Tyre pressures and possible damage",
+  "explanation": "One or more tyres may have lost pressure. Find the cause before resetting the warning.",
+  "source": "https://www.anwb.nl/auto/onderhoud-en-reparatie/autopech/waarschuwingslampjes"
+ },
+ {
+  "id": 248,
+  "chapter": "Vehicle",
+  "type": "choice",
+  "question": "An amber engine-shaped warning starts flashing. How should you respond?",
+  "scene": "",
+  "choices": [
+   "Stop safely and contact breakdown assistance",
+   "Continue until the next routine service",
+   "Increase engine speed to clear the light"
+  ],
+  "unit": "",
+  "answer": "Stop safely and contact breakdown assistance",
+  "explanation": "A flashing engine warning can signal a serious fault. Avoid further damage.",
+  "source": "https://www.anwb.nl/auto/onderhoud-en-reparatie/autopech/waarschuwingslampjes"
+ },
+ {
+  "id": 249,
+  "chapter": "Vehicle",
+  "type": "choice",
+  "question": "An airbag warning stays on after start-up. What could be affected?",
+  "scene": "",
+  "choices": [
+   "Airbags or seat belt pretensioners",
+   "Tyre inflation",
+   "Automatic headlights"
+  ],
+  "unit": "",
+  "answer": "Airbags or seat belt pretensioners",
+  "explanation": "Occupant protection may be impaired. Have the restraint system inspected promptly.",
+  "source": "https://www.anwb.nl/auto/onderhoud-en-reparatie/autopech/waarschuwingslampjes"
+ },
+ {
+  "id": 250,
+  "chapter": "Vehicle",
+  "type": "choice",
+  "question": "The steering wheel warning appears and parking now takes much more effort. Which system may have failed?",
+  "scene": "",
+  "choices": [
+   "Power steering",
+   "Cruise control",
+   "Anti-lock braking"
+  ],
+  "unit": "",
+  "answer": "Power steering",
+  "explanation": "Loss of steering assistance is especially noticeable at low speeds. Stop safely if steering is compromised.",
+  "source": "https://www.anwb.nl/auto/onderhoud-en-reparatie/autopech/waarschuwingslampjes"
+ },
+ {
+  "id": 251,
+  "chapter": "Vehicle",
+  "type": "choice",
+  "question": "Your dashboard reports a faulty exterior bulb. Both headlights work. What else should you check?",
+  "scene": "",
+  "choices": [
+   "The other lights, including brake lights",
+   "Only the interior reading lights",
+   "Only the dashboard backlight"
+  ],
+  "unit": "",
+  "answer": "The other lights, including brake lights",
+  "explanation": "The fault may be at the rear. Check and repair any failed exterior lights.",
+  "source": "https://www.anwb.nl/auto/onderhoud-en-reparatie/autopech/waarschuwingslampjes"
+ },
+ {
+  "id": 252,
+  "chapter": "Vehicle",
+  "type": "choice",
+  "question": "Where should you park to obtain a reliable engine oil reading with a dipstick?",
+  "scene": "",
+  "choices": [
+   "On level ground",
+   "On a steep uphill slope",
+   "With one side on the kerb"
+  ],
+  "unit": "",
+  "answer": "On level ground",
+  "explanation": "A slope changes the oil level at the dipstick. Let the oil settle with the engine off.",
+  "source": "https://www.anwb.nl/auto/onderhoud-en-reparatie/vloeistoffen/oliepeil-controleren"
+ },
+ {
+  "id": 253,
+  "chapter": "Vehicle",
+  "type": "choice",
+  "question": "When checking oil with a conventional dipstick, what comes after pulling it out and wiping it clean?",
+  "scene": "",
+  "choices": [
+   "Reinsert it fully, then withdraw and read it",
+   "Read the clean stick immediately",
+   "Start the engine with the dipstick out"
+  ],
+  "unit": "",
+  "answer": "Reinsert it fully, then withdraw and read it",
+  "explanation": "Reinserting the clean dipstick gives a fresh reading of the oil level.",
+  "source": "https://www.anwb.nl/auto/onderhoud-en-reparatie/vloeistoffen/oliepeil-controleren"
+ },
+ {
+  "id": 254,
+  "chapter": "Vehicle",
+  "type": "choice",
+  "question": "A reliable dipstick reading is below MIN. What should you do before continuing?",
+  "scene": "",
+  "choices": [
+   "Add suitable oil and recheck the level",
+   "Wait until the red pressure warning appears",
+   "Fill well above MAX to allow for use"
+  ],
+  "unit": "",
+  "answer": "Add suitable oil and recheck the level",
+  "explanation": "Use oil of the correct specification. Bring the level into the marked range without overfilling.",
+  "source": "https://www.anwb.nl/auto/onderhoud-en-reparatie/vloeistoffen/oliepeil-controleren"
+ },
+ {
+  "id": 255,
+  "chapter": "Vehicle",
+  "type": "choice",
+  "question": "Why should you never open the coolant reservoir cap while the engine is hot?",
+  "scene": "",
+  "choices": [
+   "Pressurised hot liquid can cause burns",
+   "Cold air will flatten the battery",
+   "Opening the cap engages the starter"
+  ],
+  "unit": "",
+  "answer": "Pressurised hot liquid can cause burns",
+  "explanation": "Let the engine cool fully. The hot system may eject scalding coolant under pressure.",
+  "source": "https://www.anwb.nl/auto/onderhoud-en-reparatie/vloeistoffen/koelvloeistof-bijvullen"
+ },
+ {
+  "id": 256,
+  "chapter": "Vehicle",
+  "type": "choice",
+  "question": "Should you fill a cold coolant reservoir above the MAX mark before a long trip?",
+  "scene": "",
+  "choices": [
+   "No",
+   "Yes"
+  ],
+  "unit": "",
+  "answer": "No",
+  "explanation": "The liquid expands as it heats up. Keep the cold level within the manufacturer's range.",
+  "source": "https://www.anwb.nl/auto/onderhoud-en-reparatie/vloeistoffen/koelvloeistof-bijvullen"
+ },
+ {
+  "id": 257,
+  "chapter": "Vehicle",
+  "type": "choice",
+  "question": "You see a red light well ahead on a level road. How can you slow a modern manual petrol car economically?",
+  "scene": "",
+  "choices": [
+   "Release the accelerator early and stay in gear",
+   "Accelerate longer and brake hard at the line",
+   "Press the clutch and rev the engine"
+  ],
+  "unit": "",
+  "answer": "Release the accelerator early and stay in gear",
+  "explanation": "Anticipate the stop and let the car slow in gear. Brake and use the clutch as needed to stop safely.",
+  "source": "https://www.milieucentraal.nl/duurzaam-vervoer/auto-op-diesel-benzine-of-gas/zuinig-rijden/"
+ },
+ {
+  "id": 258,
+  "chapter": "Vehicle",
+  "type": "choice",
+  "question": "On a clear, level road, which driving pattern usually saves fuel?",
+  "scene": "",
+  "choices": [
+   "A steady appropriate speed",
+   "Repeated bursts of acceleration and braking",
+   "Staying in a low gear at high revs"
+  ],
+  "unit": "",
+  "answer": "A steady appropriate speed",
+  "explanation": "Keeping a steady speed avoids spending fuel repeatedly regaining lost speed.",
+  "source": "https://www.milieucentraal.nl/duurzaam-vervoer/auto-op-diesel-benzine-of-gas/zuinig-rijden/"
+ },
+ {
+  "id": 259,
+  "chapter": "Vehicle",
+  "type": "choice",
+  "question": "The engine runs smoothly in a higher gear. What is normally the economical choice in a manual petrol car?",
+  "scene": "",
+  "choices": [
+   "Change up reasonably early",
+   "Stay in the lower gear until maximum revs",
+   "Change down to increase engine speed"
+  ],
+  "unit": "",
+  "answer": "Change up reasonably early",
+  "explanation": "Use a suitable higher gear without making the engine struggle. The shift indicator can help.",
+  "source": "https://www.milieucentraal.nl/duurzaam-vervoer/auto-op-diesel-benzine-of-gas/zuinig-rijden/"
+ },
+ {
+  "id": 260,
+  "chapter": "Vehicle",
+  "type": "choice",
+  "question": "Which setting is generally most economical in a modern automatic car under ordinary conditions?",
+  "scene": "",
+  "choices": [
+   "Eco mode",
+   "Sport mode",
+   "Holding a low gear at high revs"
+  ],
+  "unit": "",
+  "answer": "Eco mode",
+  "explanation": "Eco mode usually favours earlier upshifts and more efficient operation of auxiliary systems.",
+  "source": "https://www.milieucentraal.nl/duurzaam-vervoer/auto-op-diesel-benzine-of-gas/zuinig-rijden/"
+ },
+ {
+  "id": 261,
+  "chapter": "Vehicle",
+  "type": "choice",
+  "question": "Both speeds are permitted and conditions are good. Which motorway speed generally uses less fuel per kilometre in the same petrol car?",
+  "scene": "",
+  "choices": [
+   "100 km/h",
+   "130 km/h",
+   "Both use the same amount"
+  ],
+  "unit": "",
+  "answer": "100 km/h",
+  "explanation": "Air resistance rises with speed. Maintaining 100 km/h generally uses less fuel than 130 km/h.",
+  "source": "https://www.milieucentraal.nl/duurzaam-vervoer/auto-op-diesel-benzine-of-gas/zuinig-rijden/"
+ },
+ {
+  "id": 262,
+  "chapter": "Vehicle",
+  "type": "choice",
+  "question": "On a cold morning the windows are clear. Should you idle a petrol engine for several minutes just to warm it up before leaving?",
+  "scene": "",
+  "choices": [
+   "No",
+   "Yes"
+  ],
+  "unit": "",
+  "answer": "No",
+  "explanation": "Long stationary warm-ups waste fuel. Drive gently until the engine reaches operating temperature.",
+  "source": "https://www.milieucentraal.nl/duurzaam-vervoer/auto-op-diesel-benzine-of-gas/zuinig-rijden/"
+ },
+ {
+  "id": 263,
+  "chapter": "Vehicle",
+  "type": "choice",
+  "question": "What is the main fuel-saving function of an automatic start-stop system?",
+  "scene": "",
+  "choices": [
+   "It switches off the engine during suitable stops",
+   "It keeps the engine at higher revs",
+   "It lowers tyre pressures at low speeds"
+  ],
+  "unit": "",
+  "answer": "It switches off the engine during suitable stops",
+  "explanation": "The system avoids unnecessary idling while the vehicle is stationary.",
+  "source": "https://www.milieucentraal.nl/duurzaam-vervoer/auto-op-diesel-benzine-of-gas/zuinig-rijden/"
+ },
+ {
+  "id": 264,
+  "chapter": "Vehicle",
+  "type": "choice",
+  "question": "What is the likely effect of driving with tyres below their recommended pressure?",
+  "scene": "",
+  "choices": [
+   "Increased fuel use",
+   "Reduced rolling resistance",
+   "Improved fuel economy"
+  ],
+  "unit": "",
+  "answer": "Increased fuel use",
+  "explanation": "Underinflated tyres increase rolling resistance. Check the pressures regularly.",
+  "source": "https://www.milieucentraal.nl/duurzaam-vervoer/auto-op-diesel-benzine-of-gas/zuinig-rijden/"
+ },
+ {
+  "id": 265,
+  "chapter": "Vehicle",
+  "type": "choice",
+  "question": "Which feature helps maintain a steady speed on a quiet, dry, level motorway?",
+  "scene": "",
+  "choices": [
+   "Cruise control",
+   "The parking sensors",
+   "The anti-lock braking system"
+  ],
+  "unit": "",
+  "answer": "Cruise control",
+  "explanation": "Cruise control can smooth speed changes. Remain alert and intervene whenever conditions require it.",
+  "source": "https://www.milieucentraal.nl/duurzaam-vervoer/auto-op-diesel-benzine-of-gas/zuinig-rijden/"
+ },
+ {
+  "id": 266,
+  "chapter": "Vehicle",
+  "type": "choice",
+  "question": "Why can urban stop-start driving consume more petrol per kilometre than steady driving?",
+  "scene": "",
+  "choices": [
+   "Repeated acceleration requires energy",
+   "Traffic lights increase engine capacity",
+   "Braking always returns all the energy used"
+  ],
+  "unit": "",
+  "answer": "Repeated acceleration requires energy",
+  "explanation": "Accelerating after each stop takes energy. Looking ahead can reduce avoidable stops.",
+  "source": "https://www.milieucentraal.nl/duurzaam-vervoer/auto-op-diesel-benzine-of-gas/zuinig-rijden/"
+ },
+ {
+  "id": 267,
+  "chapter": "Vehicle",
+  "type": "choice",
+  "question": "When is the first periodic inspection (APK) normally due for a new private petrol car under 3,500 kg?",
+  "scene": "",
+  "choices": [
+   "At four years",
+   "At three years",
+   "At one year"
+  ],
+  "unit": "",
+  "answer": "At four years",
+  "explanation": "The normal schedule is at ages four, six and eight, then every year for a conventional modern petrol car.",
+  "source": "https://www.rdw.nl/apk/wanneer-en-hoe-vaak-apk-keuren"
+ },
+ {
+  "id": 268,
+  "chapter": "Vehicle",
+  "type": "choice",
+  "question": "When is the first APK normally due for a new private diesel car under 3,500 kg?",
+  "scene": "",
+  "choices": [
+   "At three years",
+   "At four years",
+   "At two years"
+  ],
+  "unit": "",
+  "answer": "At three years",
+  "explanation": "An ordinary diesel car first needs inspection at age three and then annually while under 30.",
+  "source": "https://www.rdw.nl/apk/wanneer-en-hoe-vaak-apk-keuren"
+ },
+ {
+  "id": 269,
+  "chapter": "Vehicle",
+  "type": "choice",
+  "question": "Does a new fully electric private car under 3,500 kg have a permanent exemption from APK inspections?",
+  "scene": "",
+  "choices": [
+   "No",
+   "Yes"
+  ],
+  "unit": "",
+  "answer": "No",
+  "explanation": "Electric cars follow the same standard inspection schedule as petrol cars, starting at four years.",
+  "source": "https://www.rdw.nl/apk/wanneer-en-hoe-vaak-apk-keuren"
+ },
+ {
+  "id": 270,
+  "chapter": "Vehicle",
+  "type": "choice",
+  "question": "Your ordinary private petrol car is ten years old. How often is its APK due?",
+  "scene": "",
+  "choices": [
+   "Every year",
+   "Every two years",
+   "Every four years"
+  ],
+  "unit": "",
+  "answer": "Every year",
+  "explanation": "For a petrol car of this age the periodic inspection is annual.",
+  "source": "https://www.rdw.nl/apk/wanneer-en-hoe-vaak-apk-keuren"
+ },
+ {
+  "id": 271,
+  "chapter": "Licence & load",
+  "type": "choice",
+  "question": "How many passengers may you carry with a category B licence in a suitably equipped ordinary car, excluding yourself?",
+  "scene": "",
+  "choices": [
+   "8",
+   "7",
+   "9"
+  ],
+  "unit": "",
+  "answer": "8",
+  "explanation": "The limit is eight passengers plus the driver. The vehicle also needs enough approved places for them.",
+  "source": "https://www.rijksoverheid.nl/documenten/vraag-en-antwoord/rijbewijs/rijbewijs-auto"
+ },
+ {
+  "id": 272,
+  "chapter": "Licence & load",
+  "type": "choice",
+  "question": "An ordinary petrol van has a maximum authorised mass of 3,600 kg. Is category B alone enough to drive it empty?",
+  "scene": "",
+  "choices": [
+   "No",
+   "Yes"
+  ],
+  "unit": "",
+  "answer": "No",
+  "explanation": "The normal B limit is 3,500 kg maximum authorised mass. Unloading the van does not change its rating.",
+  "source": "https://www.rijksoverheid.nl/documenten/vraag-en-antwoord/rijbewijs/rijbewijs-auto"
+ },
+ {
+  "id": 273,
+  "chapter": "Licence & load",
+  "type": "choice",
+  "question": "Which maximum authorised mass normally applies to a conventional diesel passenger car driven on category B alone?",
+  "scene": "",
+  "choices": [
+   "3,500 kg",
+   "4,250 kg",
+   "7,500 kg"
+  ],
+  "unit": "",
+  "answer": "3,500 kg",
+  "explanation": "The ordinary B limit includes permitted load. Special rules apply to certain alternatively fuelled vehicles.",
+  "source": "https://www.rijksoverheid.nl/documenten/vraag-en-antwoord/rijbewijs/rijbewijs-auto"
+ },
+ {
+  "id": 274,
+  "chapter": "Licence & load",
+  "type": "choice",
+  "question": "At what age can you first take the Dutch category B theory exam?",
+  "scene": "",
+  "choices": [
+   "16 years",
+   "16 years and six months",
+   "17 years"
+  ],
+  "unit": "",
+  "answer": "16 years",
+  "explanation": "The theory exam is available from 16. Driving lessons start later.",
+  "source": "https://www.rijksoverheid.nl/themas/verkeer-en-vervoer/rijbewijs/vraag-en-antwoord/rijbewijs/wanneer-mag-ik-rijles-nemen-en-rijexamen-doen-voor-mijn-autorijbewijs"
+ },
+ {
+  "id": 275,
+  "chapter": "Licence & load",
+  "type": "choice",
+  "question": "When may you normally begin category B driving lessons on public roads in the Netherlands?",
+  "scene": "",
+  "choices": [
+   "At 16 years and six months",
+   "On your 16th birthday",
+   "Only after turning 18"
+  ],
+  "unit": "",
+  "answer": "At 16 years and six months",
+  "explanation": "Car driving lessons are allowed from age 16½. The practical test is available from 17.",
+  "source": "https://www.rijksoverheid.nl/themas/verkeer-en-vervoer/rijbewijs/vraag-en-antwoord/rijbewijs/wanneer-mag-ik-rijles-nemen-en-rijexamen-doen-voor-mijn-autorijbewijs"
+ },
+ {
+  "id": 276,
+  "chapter": "Licence & load",
+  "type": "choice",
+  "question": "You are 17 and have your Dutch car licence. May you drive alone to school on public roads?",
+  "scene": "",
+  "choices": [
+   "No",
+   "Yes"
+  ],
+  "unit": "",
+  "answer": "No",
+  "explanation": "Until 18 you must drive with an approved accompanying coach and carry the companion pass.",
+  "source": "https://www.rijksoverheid.nl/themas/verkeer-en-vervoer/rijbewijs/vraag-en-antwoord/rijbewijs/wanneer-mag-ik-rijles-nemen-en-rijexamen-doen-voor-mijn-autorijbewijs"
+ },
+ {
+  "id": 277,
+  "chapter": "Licence & load",
+  "type": "choice",
+  "question": "You are 17 and driving with your approved coach. What must you carry in addition to the usual driving documents?",
+  "scene": "",
+  "choices": [
+   "Your companion pass (begeleiderspas)",
+   "Your school timetable",
+   "A copy of your theory result"
+  ],
+  "unit": "",
+  "answer": "Your companion pass (begeleiderspas)",
+  "explanation": "The pass names your approved coaches. You must carry it until you turn 18.",
+  "source": "https://www.rijksoverheid.nl/themas/verkeer-en-vervoer/rijbewijs/vraag-en-antwoord/rijbewijs/wanneer-mag-ik-rijles-nemen-en-rijexamen-doen-voor-mijn-autorijbewijs"
+ },
+ {
+  "id": 278,
+  "chapter": "Licence & load",
+  "type": "choice",
+  "question": "Your first licence is category B, issued when you were 21. How long is your novice period?",
+  "scene": "",
+  "choices": [
+   "Five years",
+   "Two years",
+   "Seven years"
+  ],
+  "unit": "",
+  "answer": "Five years",
+  "explanation": "A first licence issued at 18 or older normally starts a five-year novice period.",
+  "source": "https://www.rijksoverheid.nl/themas/verkeer-en-vervoer/rijbewijs/vraag-en-antwoord/rijbewijs/wat-is-het-beginnersrijbewijs"
+ },
+ {
+  "id": 279,
+  "chapter": "Licence & load",
+  "type": "choice",
+  "question": "Your first licence was a moped licence at age 16. You did not obtain category B at 17. How long is your novice period?",
+  "scene": "",
+  "choices": [
+   "Seven years",
+   "Five years",
+   "Until your 18th birthday"
+  ],
+  "unit": "",
+  "answer": "Seven years",
+  "explanation": "The usual period for a first licence at 16 is seven years. Obtaining B at 17 has a special rule.",
+  "source": "https://www.rijksoverheid.nl/themas/verkeer-en-vervoer/rijbewijs/vraag-en-antwoord/rijbewijs/wat-is-het-beginnersrijbewijs"
+ },
+ {
+  "id": 280,
+  "chapter": "Licence & load",
+  "type": "choice",
+  "question": "You have a photograph of your driving licence on your phone. Can it replace the original if police ask for your licence?",
+  "scene": "",
+  "choices": [
+   "No",
+   "Yes"
+  ],
+  "unit": "",
+  "answer": "No",
+  "explanation": "Carry the original, valid driving licence. A photograph or photocopy does not replace it.",
+  "source": "https://www.rijksoverheid.nl/documenten/vraag-en-antwoord/rijbewijs/kan-ik-een-boete-bekeuring-krijgen-voor-het-rijden-zonder-rijbewijs"
+ },
+ {
+  "id": 281,
+  "chapter": "Licence & load",
+  "type": "choice",
+  "question": "You are driving your Dutch car several months after receiving the registration card. Which registration document should travel with you?",
+  "scene": "",
+  "choices": [
+   "The registration card (kentekencard)",
+   "Only the nine-digit transfer code",
+   "Only the purchase invoice"
+  ],
+  "unit": "",
+  "answer": "The registration card (kentekencard)",
+  "explanation": "Take the registration card with you on the road. Keep the transfer code secure at home.",
+  "source": "https://www.rdw.nl/het-kentekenbewijs/over-het-kentekenbewijsdocument"
+ },
+ {
+  "id": 282,
+  "chapter": "Licence & load",
+  "type": "choice",
+  "question": "Where should the nine-digit registration transfer code normally be kept?",
+  "scene": "",
+  "choices": [
+   "Securely at home",
+   "In the glovebox with the card",
+   "Attached to the ignition key"
+  ],
+  "unit": "",
+  "answer": "Securely at home",
+  "explanation": "This code is used for registration transactions. Keep it separate from the registration card.",
+  "source": "https://www.rdw.nl/het-kentekenbewijs/over-het-kentekenbewijsdocument"
+ },
+ {
+  "id": 283,
+  "chapter": "Licence & load",
+  "type": "choice",
+  "question": "What is the minimum compulsory insurance for an ordinary car registered to you and used on Dutch roads?",
+  "scene": "",
+  "choices": [
+   "Third-party liability (WA)",
+   "Fully comprehensive cover",
+   "Breakdown assistance"
+  ],
+  "unit": "",
+  "answer": "Third-party liability (WA)",
+  "explanation": "WA insurance covers liability for damage caused to others. Broader cover is optional.",
+  "source": "https://www.rijksoverheid.nl/themas/verkeer-en-vervoer/fiets/vraag-en-antwoord/auto/wa-verzekering-voertuig"
+ },
+ {
+  "id": 284,
+  "chapter": "Licence & load",
+  "type": "choice",
+  "question": "Your registered car will stay in a private garage for months. Is simply leaving it unused enough to end compulsory WA cover?",
+  "scene": "",
+  "choices": [
+   "No",
+   "Yes"
+  ],
+  "unit": "",
+  "answer": "No",
+  "explanation": "The insurance obligation normally continues until registration is formally suspended through RDW or otherwise ends.",
+  "source": "https://www.rijksoverheid.nl/themas/verkeer-en-vervoer/fiets/vraag-en-antwoord/auto/wa-verzekering-voertuig"
+ },
+ {
+  "id": 285,
+  "chapter": "Licence & load",
+  "type": "choice",
+  "question": "Which masses determine whether your category B licence covers a car and trailer combination?",
+  "scene": "",
+  "choices": [
+   "Their maximum authorised masses",
+   "Only their actual weights today",
+   "Only their empty weights"
+  ],
+  "unit": "",
+  "answer": "Their maximum authorised masses",
+  "explanation": "For licence categories use the registered maximums. Also check the car's technical towing limits.",
+  "source": "https://www.rijksoverheid.nl/themas/verkeer-en-vervoer/rijbewijs/vraag-en-antwoord/rijbewijs/met-welk-rijbewijs-mag-ik-een-motorvoertuig-met-aanhangwagen-besturen"
+ },
+ {
+  "id": 286,
+  "chapter": "Licence & load",
+  "type": "choice",
+  "question": "A trailer weighs 240 kg empty and has a permitted payload of 510 kg. What is its maximum authorised mass?",
+  "scene": "",
+  "choices": [
+   "750 kg",
+   "510 kg",
+   "270 kg"
+  ],
+  "unit": "",
+  "answer": "750 kg",
+  "explanation": "Add the empty weight and permitted payload. The total is 240 + 510 = 750 kg.",
+  "source": "https://www.rijksoverheid.nl/themas/verkeer-en-vervoer/rijbewijs/vraag-en-antwoord/rijbewijs/met-welk-rijbewijs-mag-ik-een-motorvoertuig-met-aanhangwagen-besturen"
+ },
+ {
+  "id": 287,
+  "chapter": "Licence & load",
+  "type": "choice",
+  "question": "A car is rated at 3,200 kg and its trailer at exactly 750 kg maximum authorised mass. Does category B cover the combination if the car can tow it?",
+  "scene": "",
+  "choices": [
+   "Yes",
+   "No"
+  ],
+  "unit": "",
+  "answer": "Yes",
+  "explanation": "The separate light-trailer rule permits a trailer up to and including 750 kg behind a category B vehicle.",
+  "source": "https://www.rijksoverheid.nl/themas/verkeer-en-vervoer/rijbewijs/vraag-en-antwoord/rijbewijs/met-welk-rijbewijs-mag-ik-een-motorvoertuig-met-aanhangwagen-besturen"
+ },
+ {
+  "id": 288,
+  "chapter": "Licence & load",
+  "type": "choice",
+  "question": "Maximum authorised masses are 2,250 kg for the car and 1,250 kg for the caravan. Is standard B sufficient if technical limits are met?",
+  "scene": "",
+  "choices": [
+   "Yes",
+   "No"
+  ],
+  "unit": "",
+  "answer": "Yes",
+  "explanation": "The total is exactly 3,500 kg. For trailers over 750 kg the normal B combination limit is inclusive.",
+  "source": "https://www.rijksoverheid.nl/themas/verkeer-en-vervoer/rijbewijs/vraag-en-antwoord/rijbewijs/met-welk-rijbewijs-mag-ik-een-motorvoertuig-met-aanhangwagen-besturen"
+ },
+ {
+  "id": 289,
+  "chapter": "Licence & load",
+  "type": "choice",
+  "question": "A car and trailer have maximum authorised masses of 2,400 kg and 1,200 kg. The trailer is empty today. Does standard B suffice?",
+  "scene": "",
+  "choices": [
+   "No",
+   "Yes"
+  ],
+  "unit": "",
+  "answer": "No",
+  "explanation": "The registered maximums total 3,600 kg. Emptying the trailer does not change the required licence.",
+  "source": "https://www.rijksoverheid.nl/themas/verkeer-en-vervoer/rijbewijs/vraag-en-antwoord/rijbewijs/met-welk-rijbewijs-mag-ik-een-motorvoertuig-met-aanhangwagen-besturen"
+ },
+ {
+  "id": 290,
+  "chapter": "Licence & load",
+  "type": "choice",
+  "question": "The car is rated at 2,100 kg. What is the largest trailer maximum authorised mass covered by standard B if towing capacity is sufficient?",
+  "scene": "",
+  "choices": [
+   "1,400 kg",
+   "1,500 kg",
+   "2,150 kg"
+  ],
+  "unit": "",
+  "answer": "1,400 kg",
+  "explanation": "For a trailer over 750 kg the combined maximums must fit within 3,500 kg. Subtract 2,100 kg.",
+  "source": "https://www.rijksoverheid.nl/themas/verkeer-en-vervoer/rijbewijs/vraag-en-antwoord/rijbewijs/met-welk-rijbewijs-mag-ik-een-motorvoertuig-met-aanhangwagen-besturen"
+ },
+ {
+  "id": 291,
+  "chapter": "Licence & load",
+  "type": "choice",
+  "question": "Which limit applies to the combined maximum authorised masses of a category B car and trailer with code 96 (B+)?",
+  "scene": "",
+  "choices": [
+   "4,250 kg",
+   "3,500 kg",
+   "5,000 kg"
+  ],
+  "unit": "",
+  "answer": "4,250 kg",
+  "explanation": "Code 96 extends the combination limit to 4,250 kg. The car's technical limits still apply.",
+  "source": "https://www.rijksoverheid.nl/themas/verkeer-en-vervoer/rijbewijs/vraag-en-antwoord/rijbewijs/met-welk-rijbewijs-mag-ik-een-motorvoertuig-met-aanhangwagen-besturen"
+ },
+ {
+  "id": 292,
+  "chapter": "Licence & load",
+  "type": "choice",
+  "question": "A car rated at 2,500 kg tows a caravan rated at 1,600 kg. Which is the least extensive licence listed that covers these masses?",
+  "scene": "",
+  "choices": [
+   "B with code 96",
+   "Standard B",
+   "BE"
+  ],
+  "unit": "",
+  "answer": "B with code 96",
+  "explanation": "The total is 4,100 kg and the caravan exceeds 750 kg. Code 96 is sufficient if technical limits are met.",
+  "source": "https://www.rijksoverheid.nl/themas/verkeer-en-vervoer/rijbewijs/vraag-en-antwoord/rijbewijs/met-welk-rijbewijs-mag-ik-een-motorvoertuig-met-aanhangwagen-besturen"
+ },
+ {
+  "id": 293,
+  "chapter": "Licence & load",
+  "type": "choice",
+  "question": "You obtained BE in 2024. What is the usual maximum authorised mass of an ordinary drawbar trailer under that licence?",
+  "scene": "",
+  "choices": [
+   "3,500 kg",
+   "750 kg",
+   "4,250 kg"
+  ],
+  "unit": "",
+  "answer": "3,500 kg",
+  "explanation": "For a modern BE licence the ordinary trailer limit is 3,500 kg. Check the towing vehicle's separate limits.",
+  "source": "https://www.rijksoverheid.nl/themas/verkeer-en-vervoer/rijbewijs/vraag-en-antwoord/rijbewijs/met-welk-rijbewijs-mag-ik-een-motorvoertuig-met-aanhangwagen-besturen"
+ },
+ {
+  "id": 294,
+  "chapter": "Licence & load",
+  "type": "choice",
+  "question": "Your licence covers the combination. Your car may tow 1,200 kg braked, but the loaded braked trailer actually weighs 1,350 kg. May you set off?",
+  "scene": "",
+  "choices": [
+   "No",
+   "Yes"
+  ],
+  "unit": "",
+  "answer": "No",
+  "explanation": "The car's permitted towing mass is an independent restriction. The trailer exceeds it by 150 kg.",
+  "source": "https://www.rijksoverheid.nl/themas/verkeer-en-vervoer/rijbewijs/vraag-en-antwoord/rijbewijs/met-welk-rijbewijs-mag-ik-een-motorvoertuig-met-aanhangwagen-besturen"
+ },
+ {
+  "id": 295,
+  "chapter": "Licence & load",
+  "type": "choice",
+  "question": "Is a bicycle rack mounted on the towbar classified as a trailer for driving licence purposes?",
+  "scene": "",
+  "choices": [
+   "No",
+   "Yes"
+  ],
+  "unit": "",
+  "answer": "No",
+  "explanation": "A rack supported by the car is a load carrier. Its weight and the towbar load must still be suitable.",
+  "source": "https://www.rijksoverheid.nl/themas/verkeer-en-vervoer/rijbewijs/vraag-en-antwoord/rijbewijs/met-welk-rijbewijs-mag-ik-een-motorvoertuig-met-aanhangwagen-besturen"
+ },
+ {
+  "id": 296,
+  "chapter": "Licence & load",
+  "type": "choice",
+  "question": "A modern Dutch car tows a trailer rated at exactly 750 kg. Which plate should the trailer display?",
+  "scene": "",
+  "choices": [
+   "A white plate with the car's number",
+   "Its own yellow registration plate",
+   "No plate if the car's plate is visible"
+  ],
+  "unit": "",
+  "answer": "A white plate with the car's number",
+  "explanation": "A trailer with a maximum authorised mass of 750 kg or less repeats the towing vehicle's registration on white.",
+  "source": "https://www.rijksoverheid.nl/themas/verkeer-en-vervoer/verkeersveiligheid/veilig-rijden-op-de-motor/vraag-en-antwoord/auto/wat-voor-kentekenplaat-heb-ik-nodig-voor-mijn-aanhangwagen-of-caravan"
+ },
+ {
+  "id": 297,
+  "chapter": "Licence & load",
+  "type": "choice",
+  "question": "A modern Dutch caravan is rated at 1,300 kg. Which registration must it display?",
+  "scene": "",
+  "choices": [
+   "Its own yellow registration plate",
+   "A white copy of the car's plate",
+   "The car's rear yellow plate"
+  ],
+  "unit": "",
+  "answer": "Its own yellow registration plate",
+  "explanation": "A maximum authorised mass above 750 kg requires the caravan's own registration.",
+  "source": "https://www.rijksoverheid.nl/themas/verkeer-en-vervoer/verkeersveiligheid/veilig-rijden-op-de-motor/vraag-en-antwoord/auto/wat-voor-kentekenplaat-heb-ik-nodig-voor-mijn-aanhangwagen-of-caravan"
+ },
+ {
+  "id": 298,
+  "chapter": "Licence & load",
+  "type": "choice",
+  "question": "Your bicycle rack hides the car's rear number plate. What must you fit?",
+  "scene": "",
+  "choices": [
+   "A white plate repeating the car's registration",
+   "A yellow plate with a new number",
+   "A handwritten card inside the rear window"
+  ],
+  "unit": "",
+  "answer": "A white plate repeating the car's registration",
+  "explanation": "A proper white duplicate makes the car's number visible behind the rack.",
+  "source": "https://www.rijksoverheid.nl/themas/verkeer-en-vervoer/verkeersveiligheid/veilig-rijden-op-de-motor/vraag-en-antwoord/auto/wat-voor-kentekenplaat-heb-ik-nodig-voor-mijn-aanhangwagen-of-caravan"
+ },
+ {
+  "id": 299,
+  "chapter": "Licence & load",
+  "type": "choice",
+  "question": "Where should you place the heaviest suitcase when using a roof box?",
+  "scene": "",
+  "choices": [
+   "Secured low in the boot",
+   "At the front of the roof box",
+   "At the rear of the roof box"
+  ],
+  "unit": "",
+  "answer": "Secured low in the boot",
+  "explanation": "Keep heavy luggage low to limit the effect on handling. Use the roof box for lighter items.",
+  "source": "https://www.anwb.nl/auto/auto-accessoires/dakkoffer-gebruiken-tips"
+ },
+ {
+  "id": 300,
+  "chapter": "Licence & load",
+  "type": "choice",
+  "question": "Your roof box locks securely. Do items inside still need to be secured?",
+  "scene": "",
+  "choices": [
+   "Yes",
+   "No"
+  ],
+  "unit": "",
+  "answer": "Yes",
+  "explanation": "A locked lid does not prevent baggage moving under hard braking. Use the internal restraints.",
+  "source": "https://www.anwb.nl/auto/auto-accessoires/dakkoffer-gebruiken-tips"
+ },
+ {
+  "id": 301,
+  "chapter": "Licence & load",
+  "type": "choice",
+  "question": "You fit a roof box before entering a low car park. Which measurement should you compare with the entrance limit?",
+  "scene": "",
+  "choices": [
+   "The car's total height including the box",
+   "The height printed for the basic car",
+   "Only the height of the roof bars"
+  ],
+  "unit": "",
+  "answer": "The car's total height including the box",
+  "explanation": "The highest point of the loaded vehicle must clear the entrance and internal restrictions.",
+  "source": "https://www.anwb.nl/auto/auto-accessoires/dakkoffer-gebruiken-tips"
+ },
+ {
+  "id": 302,
+  "chapter": "Licence & load",
+  "type": "choice",
+  "question": "What is a good reason to remove an unused roof box after your holiday?",
+  "scene": "",
+  "choices": [
+   "It adds air resistance and fuel use",
+   "It lowers tyre pressure automatically",
+   "It disables the brake lights"
+  ],
+  "unit": "",
+  "answer": "It adds air resistance and fuel use",
+  "explanation": "The box adds drag and weight even when empty. Removing it improves efficiency.",
+  "source": "https://www.anwb.nl/auto/auto-accessoires/dakkoffer-gebruiken-tips"
+ },
+ {
+  "id": 303,
+  "chapter": "Licence & load",
+  "type": "choice",
+  "question": "Where should heavy luggage go inside a caravan to help prevent swaying?",
+  "scene": "",
+  "choices": [
+   "Low and close to the axle",
+   "High in the rear cupboards",
+   "As far behind the axle as possible"
+  ],
+  "unit": "",
+  "answer": "Low and close to the axle",
+  "explanation": "Keep heavy items close to the axle, secured and balanced left to right. Check the nose weight too.",
+  "source": "https://www.anwb.nl/kamperen/caravan/rijden-met-de-caravan/tips-tegen-slingeren"
+ },
+ {
+  "id": 304,
+  "chapter": "Licence & load",
+  "type": "choice",
+  "question": "The caravan places too little downward load on the towball. What risk increases?",
+  "scene": "",
+  "choices": [
+   "Swaying and loss of stability",
+   "Automatic brake activation while parked",
+   "Excessive engine oil pressure"
+  ],
+  "unit": "",
+  "answer": "Swaying and loss of stability",
+  "explanation": "Too little nose weight makes the combination less stable. Adjust the load and measure again.",
+  "source": "https://www.anwb.nl/kamperen/caravan/rijden-met-de-caravan/kogeldruk"
+ },
+ {
+  "id": 305,
+  "chapter": "Licence & load",
+  "type": "choice",
+  "question": "Your caravan nose weight is too high because of heavy luggage in the front locker. Which change is preferable?",
+  "scene": "",
+  "choices": [
+   "Move some luggage towards the axle",
+   "Add heavy counterweights at the extreme rear",
+   "Move the luggage farther forward"
+  ],
+  "unit": "",
+  "answer": "Move some luggage towards the axle",
+  "explanation": "Move existing weight towards the axle and recheck. Heavy loads at both ends can encourage sway.",
+  "source": "https://www.anwb.nl/kamperen/caravan/rijden-met-de-caravan/kogeldruk"
+ },
+ {
+  "id": 306,
+  "chapter": "Licence & load",
+  "type": "choice",
+  "question": "When checking the actual loaded weight of the towing car, what must you include?",
+  "scene": "",
+  "choices": [
+   "Occupants and luggage",
+   "Only the driver",
+   "Only luggage outside the cabin"
+  ],
+  "unit": "",
+  "answer": "Occupants and luggage",
+  "explanation": "Passengers and baggage all contribute to the car's actual weight. Check the vehicle and combination limits.",
+  "source": "https://www.anwb.nl/kamperen/caravan/rijden-met-de-caravan/gewicht-en-laadvermogen"
+ },
+ {
+  "id": 307,
+  "chapter": "Road signs",
+  "type": "choice",
+  "question": "What does this sign mean?",
+  "scene": "Dutch road sign A1",
+  "choices": [
+   "Maximum speed of 50 km/h",
+   "End of the 50 km/h limit",
+   "Electronic speed limit of 70 km/h"
+  ],
+  "unit": "",
+  "answer": "Maximum speed of 50 km/h",
+  "explanation": "A1 · The red ring makes 50 a legal ceiling. Slow down further if conditions require it.",
+  "source": "https://www.government.nl/documents/2024/02/09/road-traffic-signs-and-regulations-in-the-netherlands"
+ },
+ {
+  "id": 308,
+  "chapter": "Road signs",
+  "type": "image",
+  "question": "Select the sign that means “Maximum speed of 50 km/h”.",
+  "scene": "",
+  "choices": [
+   "A1",
+   "A2",
+   "A3"
+  ],
+  "unit": "",
+  "answer": "A1",
+  "explanation": "A1 · The red ring makes 50 a legal ceiling. Slow down further if conditions require it.",
+  "source": "https://www.government.nl/documents/2024/02/09/road-traffic-signs-and-regulations-in-the-netherlands"
+ },
+ {
+  "id": 309,
+  "chapter": "Road signs",
+  "type": "choice",
+  "question": "What does this sign mean?",
+  "scene": "Dutch road sign A2",
+  "choices": [
+   "End of the 50 km/h limit",
+   "Electronic speed limit of 70 km/h",
+   "Advisory speed of 50 km/h"
+  ],
+  "unit": "",
+  "answer": "End of the 50 km/h limit",
+  "explanation": "A2 · Check the road type and any other restrictions before increasing speed.",
+  "source": "https://www.government.nl/documents/2024/02/09/road-traffic-signs-and-regulations-in-the-netherlands"
+ },
+ {
+  "id": 310,
+  "chapter": "Road signs",
+  "type": "image",
+  "question": "Select the sign that means “End of the 50 km/h limit”.",
+  "scene": "",
+  "choices": [
+   "A2",
+   "A3",
+   "A4"
+  ],
+  "unit": "",
+  "answer": "A2",
+  "explanation": "A2 · Check the road type and any other restrictions before increasing speed.",
+  "source": "https://www.government.nl/documents/2024/02/09/road-traffic-signs-and-regulations-in-the-netherlands"
+ },
+ {
+  "id": 311,
+  "chapter": "Road signs",
+  "type": "choice",
+  "question": "What does this sign mean?",
+  "scene": "Dutch road sign A3",
+  "choices": [
+   "Electronic speed limit of 70 km/h",
+   "Advisory speed of 50 km/h",
+   "End of the 50 km/h advisory speed"
+  ],
+  "unit": "",
+  "answer": "Electronic speed limit of 70 km/h",
+  "explanation": "A3 · The displayed limit is binding. If another speed limit also applies, observe the lower one.",
+  "source": "https://www.government.nl/documents/2024/02/09/road-traffic-signs-and-regulations-in-the-netherlands"
+ },
+ {
+  "id": 312,
+  "chapter": "Road signs",
+  "type": "image",
+  "question": "Select the sign that means “Electronic speed limit of 70 km/h”.",
+  "scene": "",
+  "choices": [
+   "A3",
+   "A4",
+   "A5"
+  ],
+  "unit": "",
+  "answer": "A3",
+  "explanation": "A3 · The displayed limit is binding. If another speed limit also applies, observe the lower one.",
+  "source": "https://www.government.nl/documents/2024/02/09/road-traffic-signs-and-regulations-in-the-netherlands"
+ },
+ {
+  "id": 313,
+  "chapter": "Road signs",
+  "type": "choice",
+  "question": "What does this sign mean?",
+  "scene": "Dutch road sign A4",
+  "choices": [
+   "Advisory speed of 50 km/h",
+   "End of the 50 km/h advisory speed",
+   "Maximum speed of 50 km/h"
+  ],
+  "unit": "",
+  "answer": "Advisory speed of 50 km/h",
+  "explanation": "A4 · This is a recommended speed. Other applicable limits remain in force.",
+  "source": "https://www.government.nl/documents/2024/02/09/road-traffic-signs-and-regulations-in-the-netherlands"
+ },
+ {
+  "id": 314,
+  "chapter": "Road signs",
+  "type": "image",
+  "question": "Select the sign that means “Advisory speed of 50 km/h”.",
+  "scene": "",
+  "choices": [
+   "A4",
+   "A5",
+   "A1"
+  ],
+  "unit": "",
+  "answer": "A4",
+  "explanation": "A4 · This is a recommended speed. Other applicable limits remain in force.",
+  "source": "https://www.government.nl/documents/2024/02/09/road-traffic-signs-and-regulations-in-the-netherlands"
+ },
+ {
+  "id": 315,
+  "chapter": "Road signs",
+  "type": "choice",
+  "question": "What does this sign mean?",
+  "scene": "Dutch road sign A5",
+  "choices": [
+   "End of the 50 km/h advisory speed",
+   "Maximum speed of 50 km/h",
+   "End of the 50 km/h limit"
+  ],
+  "unit": "",
+  "answer": "End of the 50 km/h advisory speed",
+  "explanation": "A5 · The speed recommendation ends here. Check the legal limit separately.",
+  "source": "https://www.government.nl/documents/2024/02/09/road-traffic-signs-and-regulations-in-the-netherlands"
+ },
+ {
+  "id": 316,
+  "chapter": "Road signs",
+  "type": "image",
+  "question": "Select the sign that means “End of the 50 km/h advisory speed”.",
+  "scene": "",
+  "choices": [
+   "A5",
+   "A1",
+   "A2"
+  ],
+  "unit": "",
+  "answer": "A5",
+  "explanation": "A5 · The speed recommendation ends here. Check the legal limit separately.",
+  "source": "https://www.government.nl/documents/2024/02/09/road-traffic-signs-and-regulations-in-the-netherlands"
+ },
+ {
+  "id": 317,
+  "chapter": "Road signs",
+  "type": "choice",
+  "question": "What does this sign mean?",
+  "scene": "Dutch road sign B1",
+  "choices": [
+   "Priority road",
+   "Stop and give way to crossing drivers",
+   "End of priority road"
+  ],
+  "unit": "",
+  "answer": "Priority road",
+  "explanation": "B1 · Drivers on crossing roads must give way. Keep checking for hazards and traffic signals.",
+  "source": "https://www.government.nl/documents/2024/02/09/road-traffic-signs-and-regulations-in-the-netherlands"
+ },
+ {
+  "id": 318,
+  "chapter": "Road signs",
+  "type": "image",
+  "question": "Select the sign that means “Priority road”.",
+  "scene": "",
+  "choices": [
+   "B1",
+   "B7",
+   "B2"
+  ],
+  "unit": "",
+  "answer": "B1",
+  "explanation": "B1 · Drivers on crossing roads must give way. Keep checking for hazards and traffic signals.",
+  "source": "https://www.government.nl/documents/2024/02/09/road-traffic-signs-and-regulations-in-the-netherlands"
+ },
+ {
+  "id": 319,
+  "chapter": "Road signs",
+  "type": "choice",
+  "question": "What does this sign mean?",
+  "scene": "Dutch road sign B2",
+  "choices": [
+   "End of priority road",
+   "Priority road",
+   "Priority at the next crossroads"
+  ],
+  "unit": "",
+  "answer": "End of priority road",
+  "explanation": "B2 · Look for fresh priority signs. The previous road status has ended.",
+  "source": "https://www.government.nl/documents/2024/02/09/road-traffic-signs-and-regulations-in-the-netherlands"
+ },
+ {
+  "id": 320,
+  "chapter": "Road signs",
+  "type": "image",
+  "question": "Select the sign that means “End of priority road”.",
+  "scene": "",
+  "choices": [
+   "B2",
+   "B1",
+   "B3"
+  ],
+  "unit": "",
+  "answer": "B2",
+  "explanation": "B2 · Look for fresh priority signs. The previous road status has ended.",
+  "source": "https://www.government.nl/documents/2024/02/09/road-traffic-signs-and-regulations-in-the-netherlands"
+ }
+]
