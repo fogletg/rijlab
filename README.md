@@ -1,0 +1,68 @@
+# Rijlab | Dutch driving theory in English
+
+[Start practising for free](https://rijlab.srv1345338.hstgr.cloud/) · [Question data](data/manifest.json) · [Security](SECURITY.md) · [Reuse](NOTICE.md)
+
+Independent study material for the Dutch category B car theory exam. Study 13 chapters, practise with 1,080 exercises including variations, compare two roads, work out crossing order and review explanations for mistakes. The mock exam gives you 30 minutes for 52 questions. Two are unscored and you need 44 of 50 scored answers.
+
+These are original study exercises. CBR does not supply or endorse them. Some road illustrations are AI generated. Check the linked sources for current rules and the [CBR website](https://www.cbr.nl/) for exam requirements. Please report unclear questions with the exact wording, the conflicting rule and a primary source.
+
+## Run locally
+
+Download a reviewed copy and open the top-level `index.html` in a modern browser. No sign-in or package installation is required. Study history stays in the browser. Opening another copy or clearing site data can disconnect you from that history.
+
+## Practise with an AI assistant
+
+Use a client that supports **local MCP over stdio** and Node.js 24. Download the repository, keep `data/` beside `mcp.cjs` and run `node test-mcp.cjs` from the repository root. No npm install is needed. Use your client's local server settings and replace the example with the absolute path on your computer. Windows paths can use forward slashes.
+
+```json
+{
+  "mcpServers": {
+    "rijlab": {
+      "command": "node",
+      "args": ["/absolute/path/to/rijlab/mcp.cjs"]
+    }
+  }
+}
+```
+
+Restart the client and try this prompt.
+
+> List the chapters. Ask me one Priority question at a time. Wait for my answer, then call explain_answer with the same ID. Explain my mistake in simple English, show the source and give me another question on the rule I missed.
+
+| Tool | Input | Result |
+| --- | --- | --- |
+| `list_chapters` | None | Chapter names and counts |
+| `practice_question` | Optional `id`, `chapter` or `type` | One question with shuffled choices and no answer key |
+| `explain_answer` | Integer `id` from the previous result | Answer, explanation and source |
+
+Use IDs 1 to 1080 and chapter names exactly as returned. Types are `choice`, `multi`, `order`, `image` and `number`. The text interface uses scene descriptions and Dutch sign codes. Use the website for visual recognition. The assistant controls when it requests the answer. This is a study aid with a public answer key.
+
+The website URL cannot be used as a remote MCP endpoint. Check how your AI client handles conversation data before sharing personal information.
+
+## Customise a copy
+
+1. Fork the repository. Use a distinct brand, preserve attribution and keep the original root HTML as input to the build. It holds the two embedded picture sheets.
+2. Edit the lessons, question modules, interface and styles in `src/`. The template in that directory needs to be built. Review any code changes before running them.
+3. Run the following in the root with Node.js 24.
+
+```sh
+node build.cjs --site
+node test-mcp.cjs
+```
+
+This regenerates the HTML, JSON data, disabled ads file and script hashes for Caddy. Running `node build.cjs` alone refreshes the JSON. Review the diff, test mobile and desktop layouts and check that every changed visual matches the question and its explanation. Automated checks cover structure and answer retrieval. A qualified instructor should review the driving content.
+
+## Host a copy
+
+Run the customisation build first to remove the original publisher details. For a dedicated host with free ports 80 and 443, point a hostname at the server, set `SITE_DOMAIN` to that hostname and run `docker compose up -d --build`. Retain the TLS volume. On a shared host with an existing reverse proxy, use [the loopback configuration](compose.local.yaml) instead.
+
+```sh
+docker compose -f compose.local.yaml up -d --build
+```
+
+Point a separate HTTPS virtual host at `http://127.0.0.1:18742`. Keep the application port private. Serve only the built site. Check headers and the practice flow after each release. Deploy reviewed revisions and retain a working revision for rollback.
+
+## Reuse
+
+[MIT](LICENSE) covers the software. [CC BY 4.0](NOTICE.md) covers the original learning material where applicable. Include attribution, link the licence and describe changes. Never reuse another publisher's ads configuration.
+
