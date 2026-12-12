@@ -38,7 +38,7 @@ function calendarData(now,time){
  const stamp=now.toISOString().replace(/[-:]/g,'').slice(0,15)+'Z'
  const first=dayKey(now)+(time<=String(now.getHours()).padStart(2,'0')+':'+String(now.getMinutes()).padStart(2,'0')?1:0)
  const escIcs=s=>s.replaceAll('\\','\\\\').replaceAll('\n','\\n').replaceAll(';','\\;').replaceAll(',','\\,')
- const lines=['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//Rijlab//Daily five//EN','CALSCALE:GREGORIAN']
+ const lines=['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//Free Driving Theory//Daily five//EN','CALSCALE:GREGORIAN']
  for(let n=first;n<first+30;n++){
   let when=dayText(n).replaceAll('-','')+'T'+time.replace(':','')+'00'
   const note=dailyLink(n)+'\nOpen the link to see the picture, choices and explanations.\n\n'+dailySet(n).map((q,i)=>(i+1)+'. '+(q.clip?q.art().match(/aria-label="([^"]+)"/)[1]+'. ':'')+q.q).join('\n')
@@ -90,6 +90,8 @@ function checkedBackup(raw){
  const x=pack.progress,y=empty()
  pairs(x.seen,bank.length-1,(id,v)=>{check(object(v)&&typeof v.last==='boolean'&&integer(v.count,1e8));y.seen[id]={last:v.last,count:v.count}})
  const bools=(o,max)=>{let b={};pairs(o,max,(id,v)=>{check(typeof v==='boolean');if(v)b[id]=true});return b}
+ y.units=bools(x.units||{},courseUnits.length-1)
+ if(x.lastUnit!=null){check(integer(x.lastUnit,courseUnits.length-1));y.lastUnit=x.lastUnit}
  y.flags=bools(x.flags,bank.length-1);y.studied=bools(x.studied||{},names.length-1)
  check(Array.isArray(x.history)&&x.history.length<=100)
  y.history=x.history.map(({title,at,score,max,exam})=>{check(validTitle(title)&&integer(at,8640000000000000)&&integer(max,bank.length)&&max>0&&integer(score,max)&&typeof exam==='boolean');return {title,at,score,max,exam}})
@@ -119,7 +121,7 @@ async function restorePreview(file){
   if(file.size>1500000)throw Error()
   pendingBackup=checkedBackup(await file.text())
   modal('<h2>Restore this backup?</h2><p>'+Object.keys(pendingBackup.seen).length+' questions practised · '+pendingBackup.history.length+' completed sessions.</p><p>This replaces progress in this browser, including any unfinished set. Download your current backup first if you need it.</p>'+button('Download current backup','exportProgress()','outline')+button('Replace progress','restoreNow()','primary')+button('Cancel','pendingBackup=null;dialog.close()','text'))
- }catch{pendingBackup=null;modal('<h2>Could not open this backup</h2><p>Choose an original Rijlab progress JSON file. Your progress has not changed.</p>')}
+ }catch{pendingBackup=null;modal('<h2>Could not open this backup</h2><p>Choose an original Free Driving Theory progress JSON file. Your progress has not changed.</p>')}
 }
 function restoreNow(){
  if(!pendingBackup)return

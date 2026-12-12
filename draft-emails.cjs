@@ -27,7 +27,7 @@ for(let day=start;day<start+30;day++){
  '<p>Take ten minutes for the five questions and five minutes to review your mistakes. Open the quiz for the junction drawing and explanations.</p>'+
  '<p><a style="display:inline-block;background:#284fd9;color:white;padding:12px 20px;border-radius:8px" href="'+url+'">Start today’s five questions →</a></p>'+
  '<ol>'+questions.map(item).join('')+'</ol><p>Choose by meaning. Answer order can change when you open the quiz.</p>'+
- '<p style="font-size:13px">Independent beta by Guido van de Graaf with AI assistance. Errors are possible. <a href="mailto:contact@thesmartsafari.com?subject=FreeDrivingTheory%20'+date+'">Report a mistake</a>.</p>'+
+ '<p style="font-size:13px">Independent beta by Guido van de Graaf with AI assistance. Errors are possible. <a href="https://github.com/fogletg/rijlab/issues/new?title=Daily%20five%20'+date+'">Report publicly on GitHub</a>.</p>'+
  '<p style="font-size:13px">You signed up for Daily five at FreeDrivingTheory.nl. <a href="{{ UnsubscribeURL }}">Unsubscribe or change preferences</a>.</p></div>'
  assert.equal((body.match(/<li /g)||[]).length,5)
  assert(body.includes('{{ UnsubscribeURL }}')&&!body.includes('<script'))

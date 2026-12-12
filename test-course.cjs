@@ -1,0 +1,48 @@
+const fs=require('node:fs'),vm=require('node:vm'),assert=require('node:assert/strict')
+const read=path=>fs.readFileSync('site/'+path,'utf8')
+const html=read('index.html')
+for(const slug of ['', 'about-us/','english-driving-theory/','dutch-priority-rules/','dutch-theory-mock-exam/','dutch-road-signs/']){
+ const page=read(slug+'index.html')
+ assert.match(page,/<title>[^<]*Free Driving Theory/)
+ assert(!page.match(/thesmartsafari|contact@freedrivingtheory|>Rijlab|\{\{diagram\}\}/i),slug)
+ assert(page.includes('/about-us/'))
+}
+assert(read('sitemap.xml').includes('/about-us/'))
+assert(read('Caddyfile').includes('/about-us/'))
+const source=[...html.matchAll(/<script>([\s\S]*?)<\/script>/g)].map(m=>m[1]).join('\n;\n')
+const nodes={}
+const getElementById=id=>nodes[id]??={innerHTML:'',close(){},showModal(){},insertAdjacentHTML(_,s){this.innerHTML+=s}}
+const scope={assert,TextEncoder,location:{origin:'https://freedrivingtheory.nl',hash:''},setInterval(){},document:{getElementById},window:{scrollTo(){}},localStorage:{getItem(){},setItem(){}},console}
+vm.runInNewContext(source+`
+assert.equal(courseUnits.length,66)
+assert.equal(courseByChapter.length,13)
+const covered=new Set()
+for(const u of courseUnits){
+ assert(u.ids.length>=3)
+ for(const field of ['title','terms','rule','change','ask','answer'])assert(u[field]?.length>5,field)
+ chapter(u.chapterIndex,u.index)
+ assert(root.innerHTML.includes(esc(u.title)))
+ for(const [j,id] of u.ids.entries()){
+  assert(!covered.has(id));covered.add(id)
+  assert.equal(bank[id].cat,names[u.chapterIndex],id)
+  assert.equal(courseByQuestion[id],u)
+  loadCase(u.index,j)
+  const out=$('case'+u.index).innerHTML
+  assert(out.includes(esc(bank[id].why))&&!out.includes('undefined'),id)
+  focusRule(id);assert(dialog.innerHTML.includes(esc(u.rule)))
+ }
+ db.run=null;unitPractice(u.index)
+ assert(s.ids.length&&s.ids.every(id=>u.ids.includes(id)))
+ assert(courseReturn().includes(esc(u.title)))
+ finishUnit(u.index)
+ assert(db.units[u.index])
+}
+assert.equal(covered.size,bank.length)
+assert.equal(Object.keys(db.studied).length,13)
+const copy=checkedBackup(JSON.stringify({format:'rijlab-progress-v1',progress:db}))
+assert.equal(Object.keys(copy.units).length,66)
+assert.equal(copy.lastUnit,db.lastUnit)
+$('lessonSearch').value='kogeldruk';lookupUnits()
+assert($('lessonHits').innerHTML.includes('trailer stability'))
+console.log('Verified six site pages, 66 lesson checks and '+covered.size+' worked examples with practice, topic lookup and restore.')
+`,scope,{timeout:15000})

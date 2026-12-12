@@ -4,13 +4,13 @@
 
 **Free reuse only.** Paid courses require written permission. [Read the licence](LICENSE).
 
-Independent study material for the Dutch category B car theory exam. Study 13 chapters, practise with 1,080 exercises including variations, compare two roads, work out crossing order and review explanations for mistakes. The mock exam gives you 30 minutes for 52 questions. Two are unscored and you need 44 of 50 scored answers.
+Independent study material for the Dutch category B car theory exam. Study 66 lessons across 13 chapters, practise with 1,080 exercises including variations, compare two roads, work out crossing order and review explanations for mistakes. The mock exam gives you 30 minutes for 52 questions. Two are unscored and you need 44 of 50 scored answers.
 
 These are original study exercises. CBR does not supply or endorse them. Some road illustrations are AI generated. Check the linked sources for current rules and the [CBR website](https://www.cbr.nl/) for exam requirements. Please report unclear questions with the exact wording, the conflicting rule and a primary source.
 
 ## Daily five and saved progress
 
-Guido van de Graaf built this beta with AI assistance. Errors are possible. Use the report link on an explanation to include the question number in your email. See [About us and contact](https://freedrivingtheory.nl/about-us/#contact). Forks should replace the contact address and author details before deploying.
+Guido van de Graaf built this beta with AI assistance. Errors are possible. Use the report link on an explanation to include the question number in a public GitHub report. Do not include personal data. See [About us and contact](https://freedrivingtheory.nl/about-us/#contact). Forks should replace the contact address and author details before deploying.
 
 Open [Daily five](https://freedrivingtheory.nl/#daily) for a 30-day calendar download, a prompt to paste into an AI assistant or a link to share with a study partner. The calendar uses local times and includes the questions and a link for each date. Import once and enable notifications in your calendar. These controls do not enrol you in a mailing list or send automatic messages.
 

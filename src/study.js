@@ -4,7 +4,7 @@ function chapterStats(i) {
 }
 function chapterCard(i) {
  const {all,tried,wrong,pct}=chapterStats(i)
- return `<button class="chaptercard" onclick="chapter(${i})">${streetPhoto(teaching[i][0])}<span class="cap">Chapter ${i+1}</span><b>${names[i]}</b><span class="artmark">${pic(lessons[i][1])}</span>${track(tried.length,all.length)}<small>${tried.length} of ${all.length} tried${pct===null?'':' · '+pct+'% correct'}</small><small class="retryline">${wrong.length?wrong.length+' to review':db.studied?.[i]?'Lesson read':'Read lesson'}</small></button>`
+ return `<button class="chaptercard" onclick="chapter(${i})">${streetPhoto(teaching[i][0])}<span class="cap">Chapter ${i+1}</span><b>${names[i]}</b><span class="artmark">${pic(lessons[i][1])}</span>${track(tried.length,all.length)}<small>${tried.length} of ${all.length} tried${pct===null?'':' · '+pct+'% correct'}</small><small>${unitProgress(i)}</small><small class="retryline">${wrong.length?wrong.length+' to review':db.studied?.[i]?'Lesson read':'Read lesson'}</small></button>`
 }
 function topicsView(){
  nav('topicsView')
@@ -12,6 +12,8 @@ function topicsView(){
  const focus=chapterStats(next).wrong.length?next:names.findIndex((t,i)=>!db.studied?.[i])
  root.innerHTML=`<div class="intro"><h1>Study by chapter</h1><span class="tag">${Object.keys(db.studied||{}).length} / 13 read</span></div>
  ${focus>=0?`<div class="resume"><div><b>${chapterStats(focus).wrong.length?'Focus on':'Up next'} · ${names[focus]}</b><small>${lessons[focus][0]}</small></div>${button('Study','chapter('+focus+')','primary','book')}</div>`:''}
+ <section class="card lessonfind"><label for="lessonSearch">Find a lesson in English or Dutch</label><input id="lessonSearch" type="search" placeholder="Try fog, trailer, voorrang or parkeren" oninput="lookupUnits()"><small>${courseUnits.length} lessons · ${Object.values(db.units||{}).filter(Boolean).length} read</small><div id="lessonHits" aria-live="polite"></div></section>
+ ${courseUnits[db.lastUnit]?button('Continue · '+esc(courseUnits[db.lastUnit].title),'chapter('+courseUnits[db.lastUnit].chapterIndex+','+db.lastUnit+')','outline','book'):''}
  <section class="tiles chapters">${names.map((_,i)=>chapterCard(i)).join('')}</section>`
 }
 function lessonBody(i){
@@ -21,17 +23,19 @@ function lessonBody(i){
  <div class="worked"><span class="cap">Test yourself</span><p>${ask}</p><details><summary>Show explanation</summary><p>${answer}</p></details></div>
  <p class="references">${link(source,'Read the source')} · ${link(EN,'English traffic guide')}</p>`
 }
-function chapter(i){
+function chapter(i,selected){
  nav('topicsView')
  const {all,tried,wrong,pct}=chapterStats(i)
  root.innerHTML=`<div class="intro"><div><span class="cap">Chapter ${i+1} of 13</span><h1>${names[i]}</h1></div>${button('All chapters','topicsView()','text','grid')}</div>
- <div class="studygrid"><article class="card lesson">${lessonBody(i)}
+ <div class="studygrid"><article class="card lesson"><div class="courseContinue"><strong>${unitProgress(i)}</strong>${button('Go to lessons','document.getElementById(&quot;reader&quot;).scrollIntoView()','text','book')}</div>
+ ${lessonBody(i)}${unitReader(i,selected)}
  <div class="bar lessonend">${button(db.studied?.[i]?'Lesson read':'Mark as read','readLesson('+i+')',db.studied?.[i]?'outline good':'outline','check','id="readBtn"')}${button(i<12?'Next chapter':'All chapters',i<12?'chapter('+(i+1)+')':'topicsView()','text')}</div></article>
- <aside class="card studytools"><h2>Chapter practice</h2><p>${tried.length} of ${all.length} tried${pct===null?'':' · '+pct+'% correct'}</p>${track(tried.length,all.length)}
+ <aside class="card studytools"><h2>Chapter practice</h2><p>${unitProgress(i)}</p><p>${tried.length} of ${all.length} tried${pct===null?'':' · '+pct+'% correct'}</p>${track(tried.length,all.length)}
  <small>Choose a set. New questions come first.</small><div class="stack">${[5,10,20].map(n=>button('Practise '+n+' questions','begin('+(i+4)+','+n+')',n===10?'primary':'outline')).join('')}
  ${wrong.length?button('Retry mistakes ('+wrong.length+')','retryChapter('+i+')','text','repeat'):''}
  ${i===0?button('Open sign guide','guide()','text','book'):''}</div></aside></div>`
  showAd()
+ if(selected!=null)$(selected<0?'reader':'unit'+selected)?.scrollIntoView?.({block:'start'})
 }
 function readLesson(i){
  db.studied ||= {};db.studied[i]=true;save()
@@ -73,7 +77,7 @@ function explain(q){
  return `<aside class="feedback ${ok?'good':'correction'}" aria-live="polite"><b>${ok?'Correct':complete(q)?'Not quite':'Unanswered'}</b>
  ${ok?'':`<dl><dt>Your answer</dt><dd>${complete(q)?esc(format(q,a)):'Incomplete or unanswered'}</dd><dt>Correct answer</dt><dd>${esc(format(q,q.ans))}</dd></dl>`}
  ${!ok?'<strong>Why this answer?</strong>':''}<p>${esc(q.why)}</p>${hint?'<p class="cue">'+esc(hint)+'</p>':''}
- <div class="refs">${button('Study '+names[i],'studyInPlace('+i+')','text','book')}${link(q.src,'Check the source')} <a href="mailto:contact@thesmartsafari.com?subject=FreeDrivingTheory%20question%20${q.id+1}">Report a mistake · #${q.id+1}</a></div></aside>`
+ <div class="refs">${button('Review rule · '+esc(courseByQuestion[q.id].title),'focusRule('+q.id+')','text','book')}${button('Chapter summary','studyInPlace('+i+')','text')}${link(q.src,'Check the source')} <a href="https://github.com/fogletg/rijlab/issues/new?title=Free%20Driving%20Theory%20question%20%23${q.id+1}">Report publicly on GitHub · #${q.id+1}</a></div></aside>`
 }
 function recap(){
  const ids=s.ids.filter(id=>!s.trial.includes(id))
@@ -85,7 +89,7 @@ function reviewLesson(i){
 }
 function retryHere(i){let pool=s.ids.map(id=>bank[id]).filter(q=>q.cat===names[i]&&!right(q));if(pool.length)start(pool,names[i]+' · Retry')}
 function privacy(){
- modal('<h2>Privacy & free access</h2><p>All lessons, practice sets and mock exams are free. Rijlab does not require an account.</p><h3>Study data</h3><p>Answers, saved questions, lesson progress and results stay in this browser. You can erase them under Progress, then Storage & reset. Changing browsers or domains starts a separate record.</p><h3>Hosting and advertising</h3><p>When you visit online, the hosting provider receives ordinary web requests, including your IP address. This version does not request ads or send quiz answers to Google. External websites have their own privacy policies.</p>'+link('https://www.hostinger.com/legal/privacy-policy','Hostinger privacy policy'))
+ modal('<h2>Privacy & free access</h2><p>All lessons, practice sets and mock exams are free. Free Driving Theory does not require an account.</p><h3>Study data</h3><p>Answers, saved questions, lesson progress and results stay in this browser. You can erase them under Progress, then Storage & reset. Changing browsers or domains starts a separate record.</p><h3>Hosting and advertising</h3><p>When you visit online, the hosting provider receives ordinary web requests, including your IP address. This version does not request ads or send quiz answers to Google. External websites have their own privacy policies.</p>'+link('https://www.hostinger.com/legal/privacy-policy','Hostinger privacy policy'))
 }
 function showAd(){
  if(typeof adConfig==='undefined'||!adConfig.enabled||!adConfig.slot||!adConfig.domain||!adConfig.consentReady||!['home','topicsView'].includes(view)||location.protocol!=='https:'||location.hostname!==adConfig.domain)return

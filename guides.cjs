@@ -76,22 +76,31 @@ for(const p of pages){
  const cta='<a class="start" href="'+link+'">'+p.button+' <span aria-hidden="true">→</span></a>'
  const page=`<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>${p.title} | Rijlab</title><meta name="description" content="${p.description}"><link rel="canonical" href="${url}">
-<meta property="og:title" content="${p.title}"><meta property="og:type" content="website"><meta property="og:url" content="${url}"><meta property="og:description" content="${p.description}">
+<title>${p.title} | Free Driving Theory</title><meta name="description" content="${p.description}"><link rel="canonical" href="${url}">
+<meta property="og:title" content="${p.title} | Free Driving Theory"><meta property="og:type" content="website"><meta property="og:url" content="${url}"><meta property="og:description" content="${p.description}">
 <style>${css}</style></head>
-<body><header><nav><a class="logo" href="/"><svg viewBox="0 0 32 32" width="32" height="32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#284fd9"/><path d="M5 26 12 6H20L27 26Z" fill="white"/><path d="M16 6V26" stroke="#284fd9" stroke-dasharray="4 4" stroke-width="2.6"/></svg>Rijlab</a><a href="/">All practice ↗</a></nav></header>
-<main><div class="hero"><section><small>Netherlands &nbsp; / &nbsp; Car licence B</small><h1>${p.title}</h1><p>${p.intro}</p>${cta}<p class="note">Free · No account required</p><p style="font-size:14px;margin-top:14px"><b>Beta</b> · Created by Guido van de Graaf with AI assistance. Questions and pictures may contain mistakes. <a href="mailto:contact@thesmartsafari.com?subject=FreeDrivingTheory%20feedback">Report an error</a></p></section>
+<body><header><nav><a class="logo" href="/"><svg viewBox="0 0 32 32" width="32" height="32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#284fd9"/><path d="M5 26 12 6H20L27 26Z" fill="white"/><path d="M16 6V26" stroke="#284fd9" stroke-dasharray="4 4" stroke-width="2.6"/></svg>Free Driving Theory</a><a href="/about-us/">About us</a><a href="/">All practice ↗</a></nav></header>
+<main><div class="hero"><section><small>Netherlands &nbsp; / &nbsp; Car licence B</small><h1>${p.title}</h1><p>${p.intro}</p>${cta}<p class="note">Free · No account required</p><p style="font-size:14px;margin-top:14px"><b>Beta</b> · Created by Guido van de Graaf with AI assistance. Questions and pictures may contain mistakes. <a href="https://freedrivingtheory.nl/about-us/#contact">Report an error</a></p></section>
 <article><figure>${p.visual}<figcaption>${p.caption}</figcaption></figure>
 <fieldset><legend>${p.question}</legend><div class="choices">${quiz}</div><div aria-live="polite"><p class="explain"><b class="yes">Correct. </b><b class="no">Try again. </b>${p.why}</p></div></fieldset></article></div>
 <section class="study"><h2>${p.heading}</h2><div class="tips">${p.tips.map(([title,line],i)=>'<section><small>0'+(i+1)+'</small><h3>'+title+'</h3><p>'+line+'</p></section>').join('')}</div>
 <p class="more">${p.more}</p>${cta} ${p.go==='signs'?'<a class="extra" href="/#guide">Open the sign guide</a>':''}</section>
 <aside><h2>Check the sources</h2>${p.refs.map(([href,t])=>'<a rel="noreferrer" href="'+href+'">'+t+' ↗</a>').join('')}</aside>
-<footer><nav aria-label="Related practice">${links(p)}</nav><p>Rijlab is independent of CBR. Progress stays in this browser. <a href="mailto:contact@thesmartsafari.com?subject=FreeDrivingTheory%20feedback">contact@thesmartsafari.com</a></p></footer></main></body></html>`
+<footer><nav aria-label="Related practice"><a href="/about-us/">About us</a>${links(p)}</nav><p>Free Driving Theory is independent of CBR. Progress stays in this browser. <a href="https://freedrivingtheory.nl/about-us/#contact">Contact Free Driving Theory</a></p></footer></main></body></html>`
  fs.mkdirSync('site/'+p.slug,{recursive:true})
  write(p.slug+'/index.html',page)
 }
 const nav='<nav aria-label="Study guides" style="display:flex;gap:12px 24px;flex-wrap:wrap;margin:26px auto;font-weight:600">'+links()+'</nav>'
-const app=source.replace('</head>','<link rel="canonical" href="'+base+'/"></head>').replace('</main>',nav+'</main>')
+const aboutPage=read('src/about.html')
+ .replace('{{origin}}',base).replace('{{origin}}',base)
+ .replace('{{css}}',()=>css)
+ .replace('{{diagram}}',()=>pages[0].visual)
+ .replace('{{answer}}',()=>pages[0].why)
+ .replace('{{links}}',()=>links())
+assert(!aboutPage.includes('{{')&&aboutPage.includes('id="contact"'))
+fs.mkdirSync('site/about-us',{recursive:true})
+write('about-us/index.html',aboutPage)
+const app=source.replaceAll('https://freedrivingtheory.nl/about-us/','/about-us/').replace('</head>','<link rel="canonical" href="'+base+'/"></head>').replace('</main>',nav+'</main>')
  .replace('// Public website study links',"root.insertAdjacentHTML('beforeend',"+JSON.stringify(nav)+")")
  .replace(/home\(\)\s*<\/script>\s*<\/body>/,`home()
 const entryPoints={'#daily':dailyTools,'#mixed':()=>begin(0,10),'#signs':()=>begin(4,10),'#priority':()=>begin(5,10),'#exam':setupExam,'#guide':guide}
@@ -108,11 +117,11 @@ if(Object.hasOwn(entryPoints,location.hash)){
 </script></body>`)
 assert(app.includes('const entryPoints=')&&app.includes('root.insertAdjacentHTML'))
 write('index.html',app)
-write('sitemap.xml','<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'+['/',...pages.map(p=>'/'+p.slug+'/')].map(path=>'<url><loc>'+base+path+'</loc></url>').join('\n')+'</urlset>\n')
+write('sitemap.xml','<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'+['/','/about-us/',...pages.map(p=>'/'+p.slug+'/')].map(path=>'<url><loc>'+base+path+'</loc></url>').join('\n')+'</urlset>\n')
 write('robots.txt','User-agent: *\nAllow: /\nSitemap: '+base+'/sitemap.xml\n')
 fs.copyFileSync('Caddyfile','site/Caddyfile')
 process.chdir('site')
 delete require.cache[require.resolve('./headers.cjs')]
 require('./headers.cjs')
-console.log('Built five pages for '+base)
+console.log('Built six pages for '+base)
 
