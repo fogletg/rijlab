@@ -1,0 +1,183 @@
+'use strict'
+const $=s=>document.getElementById(s), root=$('main'),dialog=$('modal'),key='rijlab-en-v1'
+const topics={'Road signs':'sign','Priority':'cross','Speed limits':'speed','Hazards':'eye','Road use':'car','Other road users':'person','Lights & signals':'sun','Stopping & parking':'park','Safe distance':'clock','Vehicle':'car','Driver fitness':'person','Safety':'shield','Licence & load':'load'}
+const names=Object.keys(topics),total=bank.length,fmt=n=>n.toLocaleString('en-GB'),esc=s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;')
+const button=(txt,fn,cls='',ic='',extra='')=>`<button type="button" class="${cls}" onclick="${fn}" ${extra}>${ic?icon(ic):''}${txt}</button>`
+const link=(url,txt)=>`<a href="${esc(url)}" target="_blank" rel="noopener noreferrer">${txt}</a>`
+const empty=()=>({seen:{},history:[],flags:{},run:null})
+let db=empty(),storageOK=true,s=null,last=null,reviewing=false,view='home',filter='',size=10,drag=null
+try{db=JSON.parse(localStorage.getItem(key))||db}catch{storageOK=false}
+function save(){try{localStorage.setItem(key,JSON.stringify(db))}catch{storageOK=false}}
+const missed=()=>bank.filter(q=>db.seen[q.id]?.last===false),marked=()=>bank.filter(q=>db.flags[q.id])
+function nav(v){
+view=v;s=null;reviewing=false;dialog.close();window.scrollTo(0,0)
+$('head').innerHTML=`<div class="wrap bar"><button class="logo" onclick="home()" aria-label="Rijlab home"><span><svg width="26" height="26" viewBox="0 0 32 32"><path d="M4 28 11 4H21L28 28Z" fill="white"/><path d="M16 4V28" stroke="#3158e6" stroke-dasharray="4 4" stroke-width="2.6"/></svg></span>Rijlab</button><nav>${[['Practice','home','home'],['Chapters','topicsView','book'],['Progress','progress','stats'],['Sign guide','guide','sign']].map(([t,id,ic])=>button(t,id+'()',v===id?'active':'',ic)).join('')}</nav><div class="lang"><i></i> English</div></div>`
+$('foot').innerHTML=`<div class="wrap bar"><span>Free practice for the Dutch B licence · Unofficial</span>${button('Privacy','privacy()','text')}${button('Sources & exam format','about()','text','info')}</div>`
+}
+function about(){modal(`<h2>About Rijlab</h2><p>English practice for the Dutch category B car theory exam. The ${fmt(total)} original questions include variations of similar scenarios. The road photographs are AI-generated illustrations. Use the stated conditions, sign insets and measurements for each problem. Junction diagrams show the intended routes in white. There is no affiliation with CBR or instructor certification.</p><h3>Exam simulation</h3><p>Two warm-ups, then 52 questions, including two randomly placed trial questions. Pass with 44 out of 50. Here the countdown starts after the warm-ups. Topic distribution, illustrations and controls are for practice.</p><p>${link(CBR,'CBR exam rules')} · ${link('https://www.cbr.nl/nl/service/nl/nl/testvragen-in-het-theorie-examen-1','Trial questions')}</p><h3>Check the rules</h3><p>Each explanation links to a source. The current Dutch rules take precedence over translations. Some questions test safe choices or calculation skills rather than a legal requirement.</p><p>${link(RVV,'RVV 1990 and official signs')} · ${link(EN,'English government handbook (2024)')} · ${link(SPEED,'Motorway limits')} · ${link(TOW,'Trailer licences')}</p><p>Progress is stored in this browser on this device. Clearing site data removes it.</p>`)}
+function modal(html){dialog.innerHTML=button('','dialog.close()','x','close','aria-label="Close dialog"')+html;if(!dialog.open)dialog.showModal();dialog.scrollTop=0}
+const track=(n,max)=>`<div class="track"><div style="width:${100*n/max}%"></div></div>`
+const tile=(ic,title,line,fn,cl='')=>button(`<span class="tileicon ${cl}">${icon(ic,25)}</span><span><b>${title}</b><small>${line}</small></span>`,fn,'tile')
+const done=()=>Object.keys(db.seen).length
+function home(){
+nav('home')
+let r=db.run,remaining=total-done()
+root.innerHTML=`${!storageOK?'<p>Browser storage is off. Progress lasts only until you close or reload this page.</p>':''}
+<div class="intro"><h1>Dutch driving theory</h1><span class="tag">${icon('car',18)} Category B</span></div>
+${r?`<div class="resume"><div><b>${r.exam?'Mock exam':'Practice'} in progress</b><small>${r.exam?'The clock keeps running while you are away.':r.title+' · '+Object.keys(r.checked).length+' of '+r.ids.length+' checked'}</small></div>${button(r.exam&&r.end<Date.now()?'See result':'Resume','resume()','primary')}</div>`:''}
+<section class="hero"><div class="art">${landscape()}</div><div class="heroCopy"><span class="cap">Free CBR-style practice</span><h2>Mock theory exam</h2><div class="spec">${icon('list',19)}52 questions <i></i>${icon('clock',18)}30 minutes</div><p>Get 44 of 50 scored questions right to pass.</p>${button('Start mock exam','setupExam()','primary','play')}</div></section>
+<div class="heading"><h2>Practice your way</h2>${button('All chapters','topicsView()','text','grid')}</div>
+<div class="tiles">${tile('bolt','Quick practice','10 mixed questions','begin(0,10)')}${tile('target','Study by chapter','13 lessons with practice sets','topicsView()','green')}${tile('repeat','Review mistakes',missed().length?missed().length+' questions to retry':'No mistakes to review','startPool(1)','orange')}</div>
+<button class="startvisual" onclick="visualPractice()">${streetPhoto(12)}<span><b>Visual practice</b><small>Compare roads and tap vehicles in crossing order · 10 questions</small></span>${icon("play",25)}</button><div class="coverage"><div class="bar"><h3>Question bank</h3><span><strong>${fmt(done())}</strong> / ${fmt(total)} practised</span></div>${track(done(),total)}<div class="bar"><small>${remaining?fmt(remaining)+' questions still to try':'You’ve practised every question.'}</small>${button(remaining?'Practise unseen':'Practise again',remaining?'startPool(3)':'begin(0,10)','text')}</div></div>`
+showAd()
+}
+function guide(){
+nav('guide');root.innerHTML=`<div class="intro"><h1>Sign guide</h1>${button('Practise signs','begin(4,10)','primary')}</div><input id="search" type="search" placeholder="Search ${SIGNS.length} signs by code or meaning" aria-label="Search signs" oninput="showSigns(this.value)"><section class="signs" id="signs"></section>`;showSigns('')
+}
+function showSigns(q){$('signs').innerHTML=SIGNS.filter(([c,n,,w])=>[c,n,w].join(' ').toLowerCase().includes(q.trim().toLowerCase())).map(([c,n,,w])=>`<article>${pic(c)}<small>${c}</small><b>${n}</b><p>${w}</p></article>`).join('')||'<p>No matching signs. Try a different word.</p>'}
+function progress(){
+nav('progress');let hist=db.history.filter(h=>h.exam),passed=hist.filter(h=>h.score>=44).length
+root.innerHTML=`<div class="intro"><h1>Your progress</h1>${button('Storage & reset','settings()','text')}</div><div class="tiles">${tile('stats','Mock exams',passed+' of '+hist.length+' passed','setupExam()')}${tile('repeat','Review mistakes',missed().length+' questions','startPool(1)','orange')}${tile('flag','Saved questions',marked().length+' bookmarked','startPool(2)','green')}</div>
+<div class="heading"><h2>By chapter</h2><small>Based on your latest answer</small></div><section class="card rows">${names.map((t,i)=>{let a=bank.filter(q=>q.cat===t),b=a.filter(q=>db.seen[q.id]),c=b.filter(q=>db.seen[q.id].last);return `<button onclick="chapter(${i})"><b>${t}</b>${track(b.length,a.length)}<span>${b.length} / ${a.length} tried</span><span>${b.length?Math.round(100*c.length/b.length)+'% correct':'No score'}</span></button>`}).join('')}</section>
+<div class="heading"><h2>Recent sessions</h2></div><section class="card">${db.history.slice(0,15).map(h=>`<div class="bar hist"><span>${h.title}<small>${new Date(h.at).toLocaleString('en-GB')}</small></span><b>${h.score} / ${h.max} ${h.exam?h.score>=44?' · Passed':' · Below pass mark':''}</b></div>`).join('')||'Complete your first set to see your scores here.'}</section>`
+}
+function settings(){modal('<h2>Browser storage</h2><p>Progress is saved on this browser only. Resetting removes every answer, saved question, score and current session. This cannot be undone.</p>'+button('Keep progress','dialog.close()','primary')+button('Delete all progress','db=empty();save();home()','text danger'))}
+function setupExam(){modal(`<h2>Mock theory exam</h2><p>Try two warm-up questions before the clock starts. Then answer 52 questions. Two hidden trial questions are excluded from your score.</p><p>You can skip, flag and change answers. You need <b>44 out of 50</b> to pass. Answers appear after submission.</p><div class="stack">${button('Standard · 30 minutes','warm(30)','primary','clock')}${button('Extra time · 45 minutes','warm(45)','outline')}</div>`)}
+function replaceRun(fn){if(!db.run)return false;modal('<h2>Replace your session?</h2><p>Starting a new set ends the current one. Unsubmitted exam answers will be lost.</p>'+button('Resume current set','resume()','primary')+button('Start new set','db.run=null;save();'+fn,'text'));return true}
+let minutes=30
+function warm(m){
+if(replaceRun('warm('+m+')'))return
+minutes=m
+let a=bank.find(q=>q.type==='image'&&q.ans==='B7'),b=bank.find(q=>q.type==='order'&&q.opts.length===2)
+start([a,b],'Warm-up',false,true)
+}
+function startPool(n){let a=[bank,missed(),marked(),bank.filter(q=>!db.seen[q.id])][n];if(!a.length)return modal('<h2>'+['','No mistakes left','No saved questions','All questions practised'][n]+'</h2><p>'+['','Incorrect answers appear here until you answer them correctly.','Use the flag on any question to save it for later.','You can still retry a mixed set.'][n]+'</p>'+button('Quick practice','begin(0,10)','primary'));begin(n,Math.min(20,a.length))}
+function pick(pool,n){
+ const fresh=shuffle(pool.filter(q=>!db.seen[q.id]))
+ const seen=shuffle(pool.filter(q=>db.seen[q.id])).sort((a,b)=>db.seen[a.id].count-db.seen[b.id].count)
+ let groups=new Set(),picked=[]
+ for(let cohort of [fresh,seen]){
+ let rest=[]
+ for(let q of cohort){
+ if(q.group&&groups.has(q.group)){rest.push(q);continue}
+ groups.add(q.group);picked.push(q)
+ if(picked.length===n)return picked
+ }
+ picked.push(...rest.slice(0,n-picked.length))
+ if(picked.length===n)return picked
+ }
+ return picked
+}
+function begin(n,len){
+if(replaceRun('begin('+n+','+len+')'))return
+let pool=[bank,missed(),marked(),bank.filter(q=>!db.seen[q.id])][n]||bank.filter(q=>q.cat===names[n-4])
+let a=pick(pool,len)
+if(!a.length)return home()
+if(n===0&&!done()){let first=bank.find(o=>o.group==='junctionequal');a=[first,...a.filter(o=>o!==first)].slice(0,len)}
+start(a,['Quick practice','Review mistakes','Saved questions','Unseen questions'][n]||names[n-4])
+}
+function exam(){
+let sizes=[7,6,4,3,5,4,4,4,3,3,3,3,3],out=[],except=s?.warm?s.ids:[]
+names.forEach((t,i)=>{let pool=bank.filter(o=>o.cat===t&&!except.includes(o.id))
+let need=t==='Road signs'?['image','choice']:t==='Priority'?[]:t==='Speed limits'?['number']:[]
+let force=need.map(k=>pick(pool.filter(o=>o.type===k),1)[0])
+if(t==='Priority')for(let g of ['triple','crossmulti'])force.push(pick(pool.filter(o=>o.group===g),1)[0])
+if(t==='Speed limits')force.push(pick(pool.filter(o=>o.pair),1)[0])
+if(t==='Hazards')force.push(pick(pool.filter(o=>o.spot),1)[0],pick(pool.filter(o=>o.type==='multi'),1)[0])
+out.push(...force,...pick(pool.filter(o=>!force.some(f=>f.group===o.group)),sizes[i]-force.length))})
+start(shuffle(out),'Mock exam',true)
+}
+function start(list,title,exam=false,warm=false){
+s={title,exam,warm,ids:list.map(q=>q.id),i:0,answers:{},checked:{},flags:{},options:list.map(q=>q.type==='number'?[]:q.type==='order'?q.opts:q.opts.includes('Yes')&&q.opts.includes('No')?['Yes','No']:shuffle(q.opts)),trial:exam?shuffle(list.map(q=>q.id)).slice(0,2):[],end:exam?Date.now()+minutes*60000:null}
+reviewing=false;persist();render()
+}
+function persist(){if(s&&!s.warm&&!reviewing)db.run=s;save()}
+function resume(){s=db.run;reviewing=false;if(s.exam&&s.end<=Date.now())return finish(true);render()}
+const current=()=>bank[s.ids[s.i]],response=q=>s.answers[q.id],complete=q=>{let a=response(q);return q.type==='order'?a?.filter(Boolean).length===q.opts.length:q.type==='multi'?a?.length===2:a!=null&&a!==''}
+function right(q){let a=response(q);if(!complete(q))return false
+if(q.type==='multi')return a.length===q.ans.length&&q.ans.every(x=>a.includes(x))
+if(q.type==='order')return a.every((x,i)=>x===q.ans[i])
+return q.type==='number'?+a===+q.ans:a===q.ans}
+const format=(q,a)=>!a||!a.length?'Unanswered':q.type==='image'?signMap[a][1]:Array.isArray(a)?a.join(q.type==='order'?' → ':' + '):a+(q.unit?' '+q.unit:'')
+function record(q){if(!complete(q)&&!s.exam)return;db.seen[q.id]={last:right(q),count:(db.seen[q.id]?.count||0)+1}}
+function tick(){if(!s?.exam||reviewing)return
+let n=Math.ceil((s.end-Date.now())/1000);if(n<=0)return finish(true)
+if($('time')){$('time').textContent=String(Math.floor(n/60)).padStart(2,'0')+':'+String(n%60).padStart(2,'0');$('time').classList.toggle('danger',n<180)}
+}
+setInterval(tick,400)
+function render(keep=false){
+dialog.close();let q=current(),lastQ=s.i===s.ids.length-1,lock=reviewing||s.checked[q.id],flag=s.exam&&!reviewing?s.flags:db.flags
+$('foot').innerHTML=''
+$('head').innerHTML=`<div class="wrap bar testtop">${button(reviewing?'Results':'Exit',reviewing?'result()':'leave()','text','close')}<b>${reviewing?'Review':s.title}</b>${s.exam&&!reviewing?'<strong class="timer">'+icon('clock',18)+'<span id="time"></span></strong>':'<small>'+ (s.warm?'Practice only':'Untimed')+'</small>'}</div>`
+let a=response(q),hint={image:'Select one sign',order:'Tap each in order or drag each to a numbered slot',choice:'Choose one answer',number:'Enter a number',multi:'Select both correct answers'}[q.type]
+if(q.clip&&q.opts[0].includes(' · '))hint=lock?(q.type==='order'?'Green numbers show the correct order.':'Green letters show the correct answer.'):(q.type==='order'?'Tap the letters in order, or drag each driver to a slot.':q.type==='multi'?'Choose two drivers. Tap the letters or the answers.':'Tap a letter in the picture or select an answer.')
+root.innerHTML=`<div class="quiz">
+<div class="bar status"><b>Question ${s.i+1} <span>of ${s.ids.length}</span></b><div>${button(flag[q.id]?'Flagged':'Flag','flagIt()','text '+(flag[q.id]?'flagged':''),'flag')}${button('Overview','overview()','text','grid')}</div></div>${track(s.i+1,s.ids.length)}
+<div class="card question ${q.art?'hasart':''}">${q.art?`<div class="figure"><div class="scene" id="scene">${q.art(roadInteraction(q,lock))}</div>${q.clip?button('Play approach','play()','clip','play'):''}</div>`:''}
+<section><div class="cap">${s.exam&&!reviewing?'Car theory':q.cat}${reviewing&&s.trial.includes(q.id)?' · Unscored trial':''}</div>
+<h2>${esc(q.q)}</h2><p class="hint">${hint}</p>
+${q.type==='order'?`<div class="slots">${many(q.opts.length,i=>button((i+1)+'. '+(a?.[i]||'…'),'unplace('+i+')','','',`ondragover="event.preventDefault()" ondrop="dropChoice(event,${i})" ${lock?'disabled':''}`))}</div>`:''}
+<div class="options ${q.type}">${q.type==='number'?`<label><input id="number" type="text" inputmode="numeric" pattern="[0-9]*" maxlength="5" autocomplete="off" aria-label="Answer in ${q.unit}" value="${esc(a||'')}" oninput="numberChange(this)" ${lock?'disabled':''}> ${q.unit}</label>`:s.options[s.i].map((x,i)=>{
+let sel=Array.isArray(a)?a.includes(x):a===x,correct=Array.isArray(q.ans)?q.ans.includes(x):q.ans===x
+let state=lock&&q.type!=='order'?(correct?'good':sel?'bad':''):sel?'chosen':''
+return button(`<span class="letter">${q.type==='order'&&sel?a.indexOf(x)+1:q.type==='order'?'○':q.type==='image'?'ABCDEF'[i]:sel?'✓':''}</span>${q.type==='image'?pic(x):esc(x)}`,'choose('+i+')',state,'',`${lock?'disabled':''} aria-pressed="${sel}" ${q.type==='order'&&!lock?'draggable="true" ondragstart="drag='+i+'"':''}`) }).join('')}</div>
+${lock?explain(q):''}</section></div>
+<div class="bar controls">${button('Previous','move(-1)','outline','',s.i===0?'disabled':'')}
+${s.exam&&!reviewing?button('Finish exam','overview()','text'):''}
+${!s.exam&&!lock?button('Check answer','check()','primary','','id="check" '+(complete(q)?'':'disabled')):button(lastQ?reviewing?'Results':s.warm?'Begin timed exam':s.exam?'Review & submit':'View results':'Next question','advance()','primary')}</div></div>`
+if(!keep)window.scrollTo(0,0)
+tick()
+}
+function play(){let el=$('scene');el.classList.remove('animate');void el.offsetWidth;el.classList.add('animate')}
+function numberChange(input){input.value=input.value.replace(/[^0-9]/g,'');s.answers[current().id]=input.value;if($('check'))$('check').disabled=!input.value;persist()}
+function choose(i){
+let q=current(),x=s.options[s.i][i],a=response(q)||[]
+if(reviewing||s.checked[q.id])return
+if(q.type==='order'){
+let slots=[...a],j=slots.indexOf(x)
+if(j>=0)slots[j]=null
+else {let hole=slots.findIndex(v=>!v);slots[hole<0?slots.length:hole]=x}
+s.answers[q.id]=slots
+}else if(q.type==='multi'){
+if(a.length===2&&!a.includes(x))return
+s.answers[q.id]=a.includes(x)?a.filter(y=>y!==x):[...a,x]
+}else s.answers[q.id]=x
+persist();render(true)
+}
+function dropChoice(e,i){e.preventDefault();if(drag==null||reviewing||s.checked[current().id])return
+let q=current(),x=s.options[s.i][drag],a=q.opts.map((_,j)=>response(q)?.[j]||null),old=a.indexOf(x);if(old>=0)a[old]=a[i];a[i]=x;s.answers[q.id]=a;drag=null;persist();render(true)}
+function unplace(i){let q=current(),a=response(q)||[];if(!reviewing&&!s.checked[q.id]&&a[i]){a[i]=null;persist();render(true)}}
+function check(){let q=current();if(!complete(q)||s.checked[q.id])return;s.checked[q.id]=true;if(!s.warm)record(q);persist();render(true);document.querySelector('.feedback')?.scrollIntoView({block:'nearest'})}
+function move(n){s.i+=n;persist();render()}
+function advance(){if(s.i+1<s.ids.length)return move(1)
+if(reviewing)return result()
+if(s.warm){let j=s.ids.findIndex(id=>!s.checked[id]);if(j>=0){s.i=j;return render()}return exam()}
+if(s.exam||s.ids.some(id=>!s.checked[id]))return overview()
+finish(false)}
+function flagIt(){let f=s.exam&&!reviewing?s.flags:db.flags,id=current().id;if(f[id])delete f[id];else f[id]=true;persist();render(true)}
+function overview(){
+let open=s.ids.filter(id=>s.exam?!complete(bank[id]):!s.checked[id]).length
+let flag=s.exam?s.flags:db.flags
+modal(`<h2>Question overview</h2><p>${reviewing?'Green is correct. Red is incorrect or unanswered.':s.exam?open+' unanswered · '+Object.keys(flag).length+' flagged':open+' still to check'} </p><div class="grid">${s.ids.map((id,i)=>button(i+1,'jump('+i+')',(reviewing||s.checked[id]?right(bank[id])?'good':'bad':complete(bank[id])?'chosen':'')+(flag[id]?' marked':'')+(s.i===i?' here':''),'','aria-label="Question '+(i+1)+(flag[id]?', flagged':'')+'"')).join('')}</div>${reviewing?button('Results','result()','primary'):s.exam?button('Submit exam','confirmFinish('+open+')','primary'):!s.warm?button('End practice','confirmFinish('+open+')','outline'):''}`)
+}
+function jump(i){s.i=i;persist();render()}
+function confirmFinish(n){modal('<h2>Finish '+(s.exam?'exam':'practice')+'?</h2><p>'+(n?n+' '+(s.exam?'unanswered. Unanswered scored questions count as incorrect.':'unchecked. Only checked questions count.'):'You have answered all questions.')+'</p>'+button('Go back','dialog.close()','outline')+' '+button('Submit now','finish(false)','primary'))}
+function leave(){if(s.warm)return home();persist();home()}
+function finish(expired){
+dialog.close();if(!s||reviewing)return
+let qs=s.ids.map(id=>bank[id]).filter(q=>s.exam||s.checked[q.id])
+if(!qs.length){db.run=null;save();return home()}
+if(s.exam)for(let q of qs){record(q);if(s.flags[q.id])db.flags[q.id]=true}
+let scored=qs.filter(q=>!s.trial.includes(q.id)),score=scored.filter(right).length
+let summary={title:s.title,exam:s.exam,score,max:scored.length,at:Date.now()}
+db.history.unshift(summary);db.history.length=Math.min(100,db.history.length);db.run=null;save()
+last={...summary,expired,run:{...s,ids:qs.map(q=>q.id),options:qs.map(q=>s.options[s.ids.indexOf(q.id)])}};result()
+}
+function result(){
+nav('progress');s=last.run;reviewing=true
+let {score,max,exam,expired}=last,bad=s.ids.filter(id=>!right(bank[id])),pct=Math.round(score*100/max)
+root.innerHTML=`<div class="intro"><h1>${exam?(score>=44?'Mock exam passed':'Below the pass mark'):'Practice complete'}</h1></div><section class="card report"><div class="ring" style="--pct:${pct}%"><strong>${score} / ${max}</strong></div><div><h2>${pct}% correct</h2><p>${expired?'Time expired. ':''}${exam?'Pass mark 44 / 50. Two trial questions excluded.':'Only checked questions count.'}</p>${button('Review answers','jump(0)','primary')}${bad.length?button('Retry missed','retry()','text','repeat'):''}</div></section>
+${recap()}<div class="heading"><h2>Answer review</h2>${button('Back to practice','home()','text')}</div><div class="card reviewlist">${s.ids.map((id,i)=>{let q=bank[id];return `<button onclick="jump(${i})"><span class="${right(q)?'good':'bad'}">${i+1}</span><div><small>${q.cat}${s.trial.includes(id)?' · Unscored trial':''} ${s.flags[id]?' · Flagged':''}</small>${esc(q.q)}</div>${icon(right(q)?'check':'close')}</button>`}).join('')}</div>`
+}
+function retry(){let a=s.ids.map(id=>bank[id]).filter(q=>!right(q));start(a,'Retry missed')}
+home()
