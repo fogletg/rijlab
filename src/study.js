@@ -12,7 +12,7 @@ function topicsView(){
  const focus=chapterStats(next).wrong.length?next:names.findIndex((t,i)=>!db.studied?.[i])
  root.innerHTML=`<div class="intro"><h1>Study by chapter</h1><span class="tag">${Object.keys(db.studied||{}).length} / 13 read</span></div>
  ${focus>=0?`<div class="resume"><div><b>${chapterStats(focus).wrong.length?'Focus on':'Up next'} · ${names[focus]}</b><small>${lessons[focus][0]}</small></div>${button('Study','chapter('+focus+')','primary','book')}</div>`:''}
- <section class="card lessonfind"><label for="lessonSearch">Find a lesson in English or Dutch</label><input id="lessonSearch" type="search" placeholder="Try fog, trailer, voorrang or parkeren" oninput="lookupUnits()"><small>${courseUnits.length} lessons · ${Object.values(db.units||{}).filter(Boolean).length} read</small><div id="lessonHits" aria-live="polite"></div></section>
+ <section class="card lessonfind"><label for="lessonSearch">Find a lesson in English or Dutch</label><input id="lessonSearch" type="search" placeholder="Try #537, fog, trailer or voorrang" oninput="lookupUnits()"><small>${courseUnits.length} lessons · ${Object.values(db.units||{}).filter(Boolean).length} read</small><div id="lessonHits" aria-live="polite"></div></section>
  ${courseUnits[db.lastUnit]?button('Continue · '+esc(courseUnits[db.lastUnit].title),'chapter('+courseUnits[db.lastUnit].chapterIndex+','+db.lastUnit+')','outline','book'):''}
  <section class="tiles chapters">${names.map((_,i)=>chapterCard(i)).join('')}</section>`
 }
@@ -28,6 +28,7 @@ function chapter(i,selected){
  const {all,tried,wrong,pct}=chapterStats(i)
  root.innerHTML=`<div class="intro"><div><span class="cap">Chapter ${i+1} of 13</span><h1>${names[i]}</h1></div>${button('All chapters','topicsView()','text','grid')}</div>
  <div class="studygrid"><article class="card lesson"><div class="courseContinue"><strong>${unitProgress(i)}</strong>${button('Go to lessons','document.getElementById(&quot;reader&quot;).scrollIntoView()','text','book')}</div>
+ <nav class="chapterMap" aria-label="Lessons in this chapter">${courseByChapter[i].map(u=>button(u.step+'. '+esc(u.situation[0]),'chapter('+i+','+u.index+')','text')).join('')}</nav>
  ${lessonBody(i)}${unitReader(i,selected)}
  <div class="bar lessonend">${button(db.studied?.[i]?'Lesson read':'Mark as read','readLesson('+i+')',db.studied?.[i]?'outline good':'outline','check','id="readBtn"')}${button(i<12?'Next chapter':'All chapters',i<12?'chapter('+(i+1)+')':'topicsView()','text')}</div></article>
  <aside class="card studytools"><h2>Chapter practice</h2><p>${unitProgress(i)}</p><p>${tried.length} of ${all.length} tried${pct===null?'':' · '+pct+'% correct'}</p>${track(tried.length,all.length)}
