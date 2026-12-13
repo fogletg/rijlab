@@ -22,3 +22,16 @@
 @media(max-width:950px){.logo{font-size:1.21rem}.studygrid{grid-template-columns:minmax(0,1fr)}.studytools{position:static}.lang{display:none}}
 @media(max-width:620px){.unitbody{padding:13px}.unit>summary{padding:12px;gap:8px}.unitactions button{width:100%}.casecontrols{gap:4px;font-size:.86rem}.casecontrols button{padding:6px 1px}.examples{padding:6px 10px}.unitbody .worked{padding:14px}.lessonfind input{min-width:0}.logo{letter-spacing:-.6px}.lang{display:none}}
 @media print{header,footer,.studytools,.unitactions,.lessonend,.courseContinue,.lessonfind,.examples,.sources{display:none!important}.studygrid{display:block}.lesson,.unit{border:none;box-shadow:none;padding:0}.unit{break-inside:avoid}.unitbody{padding:8px}.unit>summary:after{display:none}body{background:white}}
+
+.chapterMap{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));gap:4px;margin:12px 0 24px}
+.chapterMap button.text{justify-content:flex-start;text-align:left;background:#f2f6ff;color:#23479d;font-size:.92rem;padding:10px}
+.chapterMap button.text:hover{background:#e2ecff}
+.roadStory{border-left:4px solid #148477;padding:15px 16px;background:#eff9f6;border-radius:4px 12px 12px 4px;margin:18px 0}
+.unitbody .roadStory h3{margin:0 0 8px;font-size:1.13rem;color:#124c44}
+.roadStory .cap{color:#17665b;margin:8px 0 4px}
+.unitbody .roadStory p:last-child,.unitbody .roadEntry p{margin:4px 0}
+.roadEntry{display:grid;grid-template-columns:clamp(54px,13vw,78px) 1fr;gap:14px;padding:14px 0;align-items:center;border-top:1px solid var(--line)}
+.roadEntry svg{width:100%;height:auto}
+.roadCase{border-top:1px solid #c8d6ed;margin:16px 0;padding-top:16px}
+.examples,.examples>div{scroll-margin-top:18px}
+@media print{.chapterMap{display:none}.roadStory,.roadEntry{break-inside:avoid}}
