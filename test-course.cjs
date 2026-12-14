@@ -16,6 +16,17 @@ const scope={assert,TextEncoder,location:{origin:'https://freedrivingtheory.nl',
 vm.runInNewContext(source+`
 assert.equal(courseUnits.length,66)
 assert.equal(courseByChapter.length,13)
+assert.equal(chapterTrips.length,13)
+for(const [i,t] of chapterTrips.entries()){
+ chapter(i)
+ assert(root.innerHTML.includes(esc(t.scene)))
+ assert.equal(t.steps.length,3)
+ for(const step of t.steps){
+  assert.equal(courseUnits[step.unit].chapterIndex,i)
+  assert(step.why.length>75&&root.innerHTML.includes(esc(step.why)))
+  assert(root.innerHTML.includes(esc(step.ask)))
+ }
+}
 const covered=new Set()
 for(const u of courseUnits){
  assert(u.ids.length>=3)
