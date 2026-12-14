@@ -103,7 +103,7 @@ write('about-us/index.html',aboutPage)
 const app=source.replaceAll('https://freedrivingtheory.nl/about-us/','/about-us/').replace('</head>','<link rel="canonical" href="'+base+'/"></head>').replace('</main>',nav+'</main>')
  .replace('// Public website study links',"root.insertAdjacentHTML('beforeend',"+JSON.stringify(nav)+")")
  .replace(/home\(\)\s*<\/script>\s*<\/body>/,`home()
-const entryPoints={'#daily':dailyTools,'#mixed':()=>begin(0,10),'#signs':()=>begin(4,10),'#priority':()=>begin(5,10),'#exam':setupExam,'#guide':guide}
+const entryPoints={'#daily':dailyTools,'#mixed':()=>begin(0,10),'#signs':()=>chapterTest(0,'quick'),'#priority':()=>chapterTest(1,'quick'),'#exam':setupExam,'#guide':guide}
 const dayRoute=location.hash.match(/^#daily-([0-9]{4}-[0-9]{2}-[0-9]{2})$/)
 if(dayRoute){
  const n=Date.parse(dayRoute[1]+'T00:00:00Z')/86400000
