@@ -92,9 +92,20 @@ function checkedBackup(raw){
  const bools=(o,max)=>{let b={};pairs(o,max,(id,v)=>{check(typeof v==='boolean');if(v)b[id]=true});return b}
  y.units=bools(x.units||{},courseUnits.length-1)
  if(x.lastUnit!=null){check(integer(x.lastUnit,courseUnits.length-1));y.lastUnit=x.lastUnit}
+ if(x.lastChapter!=null){check(integer(x.lastChapter,names.length-1));y.lastChapter=x.lastChapter}
  y.flags=bools(x.flags,bank.length-1);y.studied=bools(x.studied||{},names.length-1)
  check(Array.isArray(x.history)&&x.history.length<=100)
- y.history=x.history.map(({title,at,score,max,exam})=>{check(validTitle(title)&&integer(at,8640000000000000)&&integer(max,bank.length)&&max>0&&integer(score,max)&&typeof exam==='boolean');return {title,at,score,max,exam}})
+ y.history=x.history.map(({title,at,score,max,exam,mastery})=>{
+  check(validTitle(title)&&integer(at,8640000000000000)&&integer(max,bank.length)&&max>0&&integer(score,max)&&typeof exam==='boolean')
+  const entry={title,at,score,max,exam}
+  if(mastery!=null){
+   check(object(mastery)&&!exam&&score===max)
+   const {rounds,attempts}=mastery
+   check(integer(rounds,1e8)&&rounds>0&&integer(attempts,max*rounds)&&attempts>=max+rounds-1)
+   entry.mastery={rounds,attempts}
+  }
+  return entry
+ })
  if(x.run){
   const {title,exam,ids,i,answers,checked,flags,options,trial,end}=x.run
   check(validTitle(title)&&typeof exam==='boolean'&&Array.isArray(ids)&&ids.length>0&&ids.length<=bank.length&&ids.every(validId)&&new Set(ids).size===ids.length&&integer(i,ids.length-1))
@@ -111,6 +122,29 @@ function checkedBackup(raw){
    clean[id]=a
   })
   y.run={title,exam,warm:false,ids,i,answers:clean,checked:bools(checked,bank.length-1),flags:bools(flags,bank.length-1),options,trial,end}
+  if(x.run.chapterTest!=null){
+   const test=x.run.chapterTest
+   check(object(test)&&!exam&&integer(test.chapter,names.length-1)&&Object.hasOwn(chapterModes,test.mode))
+   const {chapter,mode}=test
+   const pool=bank.filter(q=>q.cat===names[chapter])
+   const set=new Set(ids)
+   check(ids.every(id=>bank[id].cat===names[chapter])&&Object.keys(y.run.checked).every(id=>set.has(+id)&&completeAnswer(bank[id],clean[id])))
+   check(mode==='mastery'?ids.length===pool.length:mode==='quick'?ids.length===Math.min(10,pool.length):true)
+   y.run.chapterTest={chapter,mode}
+   if(mode==='mastery'){
+    const {round,pending}=test
+    check(integer(round,1e8)&&round>0&&Array.isArray(pending)&&pending.length>0&&pending.length<=ids.length&&pending.includes(ids[i]))
+    const roundIds=new Set(pending),attempts={}
+    check(roundIds.size===pending.length&&pending.every(id=>set.has(id)))
+    pairs(test.attempts,bank.length-1,(id,n)=>{check(set.has(id)&&integer(n,round)&&n>0);attempts[id]=n})
+    for(const id of ids){
+     const checked=y.run.checked[id]
+     if(roundIds.has(id))check((attempts[id]||0)===round-(checked?0:1))
+     else check(round>1&&checked&&isRight(bank[id],clean[id])&&attempts[id]>0&&attempts[id]<round)
+    }
+    Object.assign(y.run.chapterTest,{round,pending,attempts})
+   }
+  }
  }
  return y
 }
