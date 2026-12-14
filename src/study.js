@@ -1,17 +1,60 @@
 function chapterStats(i) {
  const all=bank.filter(q=>q.cat===names[i]), tried=all.filter(q=>db.seen[q.id]), wrong=tried.filter(q=>!db.seen[q.id].last), correct=tried.length-wrong.length
- return {all,tried,wrong,correct,pct:tried.length?Math.round(correct/tried.length*100):null}
+ return {all,tried,wrong,correct}
+}
+const chapterModes={mastery:'Full chapter test',quick:'Random test',weak:'Weak spots'}
+const chapterAttempts=test=>Object.values(test.attempts).reduce((sum,n)=>sum+n,0)
+function masteryCount(run){
+ return run.ids.filter(id=>run.checked[id]&&isRight(bank[id],run.answers[id])).length
+}
+function chapterResume(){
+ const run=db.run
+ if(!run?.chapterTest)return ''
+ const detail=run.chapterTest.mode==='mastery'
+  ? `Round ${run.chapterTest.round} · ${masteryCount(run)} of ${run.ids.length} correct`
+  : `${Object.keys(run.checked).length} of ${run.ids.length} checked`
+ return `<div class="resume"><div><b>${esc(run.title)}</b><small>${detail}</small></div>${button('Resume test','resume()','primary')}</div>`
+}
+function chapterTest(i,mode){
+ const {all,wrong}=chapterStats(i)
+ if(mode==='weak'&&!wrong.length)return chapter(i)
+ if(replaceRun(`chapterTest(${i},&quot;${mode}&quot;)`))return
+ const pool=shuffle(mode==='weak'?wrong:all)
+ const list=mode==='quick'?pool.slice(0,10):pool
+ const test={chapter:i,mode}
+ if(mode==='mastery')Object.assign(test,{round:1,pending:list.map(q=>q.id),attempts:{}})
+ db.lastChapter=i
+ start(list,names[i]+' · '+chapterModes[mode],false,false,test)
+}
+function chapterTestPanel(i,stats){
+ const {all,tried,wrong,correct}=stats
+ const resume=db.run?.chapterTest?.chapter===i?chapterResume():''
+ const weakUnits=courseByChapter[i].map(u=>({u,count:u.ids.filter(id=>db.seen[id]?.last===false).length})).filter(x=>x.count).sort((a,b)=>b.count-a.count)
+ const testButton=(mode,label,cls='outline')=>button(label,`chapterTest(${i},&quot;${mode}&quot;)`,cls)
+ return `<aside class="card studytools" id="chapterTests" aria-labelledby="chapterTestsTitle">
+ <h2 id="chapterTestsTitle">Chapter tests</h2>
+ <p>${correct} of ${all.length} correct on your latest answers</p>${track(correct,all.length)}
+ <small>${all.length-tried.length} unseen · ${wrong.length} to retry</small>
+ ${resume}
+ <div class="chapterModes">
+ <div>${testButton('mastery','Full chapter test','primary')}<small>All ${all.length} questions in random order. Repeat missed questions until every answer is correct.</small></div>
+ <div>${testButton('quick','10 random questions')}<small>A short test with 10 different questions from this chapter.</small></div>
+ <div>${wrong.length?testButton('weak','Test weak spots ('+wrong.length+')'):button('Test weak spots','','outline','','disabled')}<small>${wrong.length?'Practise questions you last answered incorrectly.':'Missed questions will appear here after you practise.'}</small></div>
+ </div>
+ ${weakUnits.length?`<details class="chapterWeak"><summary>Weak spots by lesson</summary><ul>${weakUnits.map(({u,count})=>`<li>${button(esc(u.title)+' · '+count+' to retry',`chapter(${i},${u.index})`,'text')}</li>`).join('')}</ul></details>`:''}
+ ${i===0?button('Open sign guide','guide()','text','book'):''}</aside>`
 }
 function chapterCard(i) {
- const {all,tried,wrong,pct}=chapterStats(i)
- return `<button class="chaptercard" onclick="chapter(${i})">${streetPhoto(teaching[i][0])}<span class="cap">Chapter ${i+1}</span><b>${names[i]}</b><span class="artmark">${pic(lessons[i][1])}</span>${track(tried.length,all.length)}<small>${tried.length} of ${all.length} tried${pct===null?'':' · '+pct+'% correct'}</small><small>${unitProgress(i)}</small><small class="retryline">${wrong.length?wrong.length+' to review':db.studied?.[i]?'Lesson read':'Read lesson'}</small></button>`
+ const {all,tried,wrong,correct}=chapterStats(i)
+ const active=db.run?.chapterTest?.chapter===i
+ return `<button class="chaptercard" onclick="chapter(${i})">${streetPhoto(teaching[i][0])}<span class="cap">Chapter ${i+1}</span><b>${names[i]}</b><span class="artmark">${pic(lessons[i][1])}</span>${track(correct,all.length)}<small>${correct} of ${all.length} correct · ${all.length-tried.length} unseen</small><small>${unitProgress(i)}</small><small class="retryline">${active?'Test in progress':correct===all.length?'All questions correct':wrong.length?wrong.length+' to review':db.lastChapter===i?'Last opened':''}</small></button>`
 }
 function topicsView(){
  nav('topicsView')
  const next=names.map((_,i)=>i).sort((a,b)=>chapterStats(b).wrong.length-chapterStats(a).wrong.length)[0]
- const focus=chapterStats(next).wrong.length?next:names.findIndex((t,i)=>!db.studied?.[i])
+ const focus=db.lastChapter??(chapterStats(next).wrong.length?next:names.findIndex((t,i)=>!db.studied?.[i]))
  root.innerHTML=`<div class="intro"><h1>Study by chapter</h1><span class="tag">${Object.keys(db.studied||{}).length} / 13 read</span></div>
- ${focus>=0?`<div class="resume"><div><b>${chapterStats(focus).wrong.length?'Focus on':'Up next'} · ${names[focus]}</b><small>${lessons[focus][0]}</small></div>${button('Study','chapter('+focus+')','primary','book')}</div>`:''}
+ ${chapterResume()||(focus>=0?`<div class="resume"><div><b>${db.lastChapter===focus?'Last opened':chapterStats(focus).wrong.length?'Focus on':'Up next'} · ${names[focus]}</b><small>${unitProgress(focus)}</small></div>${button('Open chapter','chapter('+focus+')','primary','book')}</div>`:'')}
  <section class="card lessonfind"><label for="lessonSearch">Find a lesson in English or Dutch</label><input id="lessonSearch" type="search" placeholder="Try #537, fog, trailer or voorrang" oninput="lookupUnits()"><small>${courseUnits.length} lessons · ${Object.values(db.units||{}).filter(Boolean).length} read</small><div id="lessonHits" aria-live="polite"></div></section>
  ${courseUnits[db.lastUnit]?button('Continue · '+esc(courseUnits[db.lastUnit].title),'chapter('+courseUnits[db.lastUnit].chapterIndex+','+db.lastUnit+')','outline','book'):''}
  <section class="tiles chapters">${names.map((_,i)=>chapterCard(i)).join('')}</section>`
@@ -25,28 +68,20 @@ function lessonBody(i){
 }
 function chapter(i,selected){
  nav('topicsView')
- const {all,tried,wrong,pct}=chapterStats(i)
+ db.lastChapter=i
+ save()
+ const stats=chapterStats(i)
  root.innerHTML=`<div class="intro"><div><span class="cap">Chapter ${i+1} of 13</span><h1>${names[i]}</h1></div>${button('All chapters','topicsView()','text','grid')}</div>
- <div class="studygrid"><article class="card lesson"><div class="courseContinue"><strong>${unitProgress(i)}</strong>${button('Go to lessons','document.getElementById(&quot;reader&quot;).scrollIntoView()','text','book')}</div>
- <nav class="chapterMap" aria-label="Lessons in this chapter">${courseByChapter[i].map(u=>button(u.step+'. '+esc(u.situation[0]),'chapter('+i+','+u.index+')','text')).join('')}</nav>
+ <div class="studygrid">${chapterTestPanel(i,stats)}<article class="card lesson"><div class="courseContinue"><strong>${unitProgress(i)}</strong>${button('Go to lessons','document.getElementById(&quot;reader&quot;).scrollIntoView()','text','book')}</div>
+  <nav class="chapterMap" aria-label="Lessons in this chapter">${courseByChapter[i].map(u=>button(u.step+'. '+esc(u.title),'chapter('+i+','+u.index+')','text')).join('')}</nav>
  ${lessonBody(i)}${unitReader(i,selected)}
- <div class="bar lessonend">${button(db.studied?.[i]?'Lesson read':'Mark as read','readLesson('+i+')',db.studied?.[i]?'outline good':'outline','check','id="readBtn"')}${button(i<12?'Next chapter':'All chapters',i<12?'chapter('+(i+1)+')':'topicsView()','text')}</div></article>
- <aside class="card studytools"><h2>Chapter practice</h2><p>${unitProgress(i)}</p><p>${tried.length} of ${all.length} tried${pct===null?'':' · '+pct+'% correct'}</p>${track(tried.length,all.length)}
- <small>Choose a set. New questions come first.</small><div class="stack">${[5,10,20].map(n=>button('Practise '+n+' questions','begin('+(i+4)+','+n+')',n===10?'primary':'outline')).join('')}
- ${wrong.length?button('Retry mistakes ('+wrong.length+')','retryChapter('+i+')','text','repeat'):''}
- ${i===0?button('Open sign guide','guide()','text','book'):''}</div></aside></div>`
+ <div class="bar lessonend">${button(db.studied?.[i]?'Lesson read':'Mark as read','readLesson('+i+')',db.studied?.[i]?'outline good':'outline','check','id="readBtn"')}${button(i<12?'Next chapter':'All chapters',i<12?'chapter('+(i+1)+')':'topicsView()','text')}</div></article></div>`
  showAd()
- if(selected!=null)$(selected<0?'reader':'unit'+selected)?.scrollIntoView?.({block:'start'})
+ if(selected!=null)$(selected===-2?'chapterTests':selected<0?'reader':'unit'+selected)?.scrollIntoView?.({block:'start'})
 }
 function readLesson(i){
  db.studied ||= {};db.studied[i]=true;save()
  const el=$('readBtn');el.innerHTML=icon('check')+'Lesson read';el.className='outline good'
-}
-function retryChapter(i){
- if(replaceRun('retryChapter('+i+')'))return
- let pool=chapterStats(i).wrong
- if(pool.length)start(shuffle(pool),names[i]+' · Retry')
- else chapter(i)
 }
 function studyInPlace(i){
  modal('<span class="cap">Chapter '+(i+1)+'</span><h2>'+names[i]+'</h2>'+lessonBody(i)+button('Back to question','dialog.close()','primary'))
