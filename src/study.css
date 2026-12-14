@@ -2,3 +2,18 @@
 @media(max-width:850px){.studygrid{grid-template-columns:1fr}.studytools{position:static}.chapters{grid-template-columns:repeat(2,minmax(0,1fr))}.lessonintro h2{font-size:1.25rem}.studytools .stack{grid-template-columns:repeat(auto-fit,minmax(185px,1fr))}.studytools .stack button{padding-inline:7px}.lang{display:none}nav button{padding:9px 11px}}
 @media(max-width:620px){.chapters{grid-template-columns:1fr}.chaptercard{padding:16px}.chaptercard .track{margin:10px 0 6px}.chaptercard small{display:inline-block;margin:2px 8px 0 0}.lesson,.studytools{padding:16px}.lessonintro{gap:13px;padding:14px}.lessonintro>div{flex:0 0 80px}.lessonintro .sign{width:56px}.lessonintro h2{font-size:1.18rem}.lessonend{flex-wrap:wrap}.intro h1{font-size:1.4rem}.intro .text{font-size:.84rem;flex:none;padding:6px}.testtop b{font-size:.92rem}.bar.status .text{font-size:.83rem}.refs{gap:4px}header .bar:not(.testtop){flex-wrap:wrap;gap:8px;padding:12px 0 8px}.lang{display:flex;order:1}nav{width:100%;order:2;justify-content:space-between}nav button{padding:10px 6px;font-size:.88rem}nav button svg{display:none}.resume .primary{padding:10px 13px}.redo .bar .text{flex:none;padding:4px;font-size:.87rem}.redo .bar .text svg{display:none}.intro .tag{font-size:.78rem}footer .bar{gap:4px}}
 @media(max-width:355px){nav button{font-size:.79rem;padding:9px 3px}}
+.studygrid{grid-template-areas:"lesson tests"}
+.studygrid>.lesson{grid-area:lesson;min-width:0}
+.studytools{grid-area:tests;scroll-margin-top:16px}
+.studytools>p{margin:8px 0}
+.studytools .resume{margin:16px 0;flex-wrap:wrap}
+.chapterModes{display:grid;gap:12px;margin:18px 0}
+.chapterModes>div{border:1px solid var(--line);border-radius:12px;padding:12px}
+.chapterModes button{width:100%;text-align:left;justify-content:flex-start}
+.chapterModes small{display:block;margin:7px 2px 0;line-height:1.45}
+.chapterWeak summary{cursor:pointer;font-weight:600}
+.chapterWeak ul{padding-left:20px;margin:8px 0}
+.chapterWeak .text{text-align:left;padding:7px 0}
+.masteryStatus{font-size:.88rem;margin:0 0 8px;color:#364862}
+.chapterResultActions{display:flex;flex-wrap:wrap;gap:10px;margin:16px 0 24px}
+@media(max-width:850px){.studygrid{grid-template-areas:"tests" "lesson"}}
