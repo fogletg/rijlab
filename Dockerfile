@@ -1,9 +1,9 @@
 FROM node:24-alpine AS builder
 WORKDIR /work
 COPY src/ src/
-COPY index.html Caddyfile headers.cjs build.cjs guides.cjs test-guides.cjs guides.css ./
+COPY index.html Caddyfile headers.cjs audit.cjs test-coach.cjs build.cjs guides.cjs test-guides.cjs guides.css ./
 ARG PUBLIC_ORIGIN=https://freedrivingtheory.nl
-RUN node build.cjs --site && node guides.cjs && mv site/Caddyfile Caddyfile
+RUN node build.cjs --site && node guides.cjs && node test-coach.cjs && mv site/Caddyfile Caddyfile
 
 FROM caddy:2-alpine
 COPY --from=builder /work/site/ /srv/
