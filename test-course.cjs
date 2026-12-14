@@ -16,11 +16,31 @@ const scope={assert,TextEncoder,location:{origin:'https://freedrivingtheory.nl',
 vm.runInNewContext(source+`
 assert.equal(courseUnits.length,66)
 assert.equal(courseByChapter.length,13)
+assert.equal(chapterTrips.length,13)
+for(const [i,t] of chapterTrips.entries()){
+ chapter(i)
+ assert(root.innerHTML.includes(esc(t.scene)))
+ assert.equal(t.steps.length,3)
+ for(const step of t.steps){
+  assert.equal(courseUnits[step.unit].chapterIndex,i)
+  assert(step.why.length>75&&root.innerHTML.includes(esc(step.why)))
+  assert(root.innerHTML.includes(esc(step.ask)))
+ }
+}
 const covered=new Set()
 for(const u of courseUnits){
  assert(u.ids.length>=3)
  for(const field of ['title','terms','rule','change','ask','answer'])assert(u[field]?.length>5,field)
+ assert.equal(u.situation.length,4)
+ assert(u.situation.every(Boolean))
  chapter(u.chapterIndex,u.index)
+ for(const line of u.situation)assert(root.innerHTML.includes(esc(line)))
+ if(u.chapterIndex===0)assert(signReference(u).includes('<svg'))
+ for(let start=0;start<u.ids.length;start+=5){
+  casePage(u.index,start)
+  const group=$('case'+u.index).innerHTML
+  for(const id of u.ids.slice(start,start+5))assert(group.includes(esc(bank[id].why)),id)
+ }
  assert(root.innerHTML.includes(esc(u.title)))
  for(const [j,id] of u.ids.entries()){
   assert(!covered.has(id));covered.add(id)
@@ -44,6 +64,10 @@ assert.equal(Object.keys(db.studied).length,13)
 const copy=checkedBackup(JSON.stringify({format:'rijlab-progress-v1',progress:db}))
 assert.equal(Object.keys(copy.units).length,66)
 assert.equal(copy.lastUnit,db.lastUnit)
+$('lessonSearch').value='#537';lookupUnits()
+assert($('lessonHits').innerHTML.includes('studyExample(536)'))
+studyExample(536)
+assert($('case'+courseByQuestion[536].index).innerHTML.includes('#537 ·'))
 $('lessonSearch').value='kogeldruk';lookupUnits()
 assert($('lessonHits').innerHTML.includes('trailer stability'))
 console.log('Verified six site pages, 66 lesson checks and '+covered.size+' worked examples with practice, topic lookup and restore.')

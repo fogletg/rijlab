@@ -2,8 +2,9 @@
 const fs=require('node:fs'),vm=require('node:vm'),assert=require('node:assert/strict')
 const html=fs.readFileSync('site/index.html','utf8')
 const source=[...html.matchAll(/<script>([\s\S]*?)<\/script>/g)].map(m=>m[1]).join('\n;\n')
-const elem={close(){},insertAdjacentHTML(_,s){this.innerHTML+=s}}
-const scope={assert,TextEncoder,location:{origin:'https://freedrivingtheory.nl',hash:''},setInterval(){},document:{getElementById(){return elem}},window:{scrollTo(){}},localStorage:{getItem(){},setItem(){}},console}
+const elements={}
+const getElementById=id=>elements[id]??={close(){},showModal(){},insertAdjacentHTML(_,s){this.innerHTML+=s}}
+const scope={assert,TextEncoder,location:{origin:'https://freedrivingtheory.nl',hash:''},setInterval(){},document:{getElementById,querySelector(){}},window:{scrollTo(){}},localStorage:{getItem(){},setItem(){}},console}
 vm.runInNewContext(source+`
 assert(root.innerHTML.includes('Daily five'))
 assert(root.innerHTML.includes('Study guides'))
@@ -52,5 +53,72 @@ for(let n=0;n<100;n++){
 }
 assert.equal(roundtrip().history.length,100)
 console.log('Passed 365 daily sets, 30 calendar events, backup round trips and 100 scored exams')
+db=empty()
+for (const [i,name] of names.entries()){
+ db.run=null;chapterTest(i,'quick')
+ assert.equal(s.ids.length,10)
+ assert.equal(new Set(s.ids).size,10)
+ assert(s.ids.every(id=>bank[id].cat===name))
+ roundtrip()
+ db.run=null;chapterTest(i,'mastery')
+ assert.equal(s.ids.length,chapterStats(i).all.length)
+ assert.equal(new Set(s.ids).size,s.ids.length)
+ assert(s.ids.every(id=>bank[id].cat===name))
+ assert.deepEqual(s.chapterTest.pending,s.ids)
+ roundtrip()
+}
+db=empty()
+chapterTest(names.indexOf('Road use'),'mastery')
+const ids=s.ids.slice()
+const wrongIds=ids.filter(id=>bank[id].type==='choice').slice(0,2)
+assert.equal(wrongIds.length,2)
+function submit(id,wrong=false){
+ jump(s.ids.indexOf(id))
+ const q=current()
+ s.answers[id]=wrong?q.opts.find(x=>x!==q.ans):q.type==='number'?String(q.ans):q.ans
+ check()
+}
+const chapterIndex=s.chapterTest.chapter
+ids.forEach(id=>submit(id,wrongIds.includes(id)))
+assert.equal(masteryCount(s),ids.length-2)
+assert.equal(chapterAttempts(s.chapterTest),ids.length)
+assert.equal(chapterStats(chapterIndex).wrong.length,2)
+advance()
+assert(dialog.innerHTML.includes('Round 1 complete'))
+db=roundtrip()
+leave()
+assert(root.innerHTML.includes('Resume test'))
+resume()
+masteryNext()
+assert.equal(s.chapterTest.round,2)
+assert.deepEqual([...activeIds()].sort(),[...wrongIds].sort())
+assert.equal(s.i,ids.indexOf(activeIds()[0]))
+const retryOrder=activeIds().slice()
+submit(retryOrder[0])
+submit(retryOrder[1],true)
+advance();masteryNext()
+assert.deepEqual(activeIds(),[retryOrder[1]])
+assert.equal(s.chapterTest.round,3)
+db=roundtrip();resume()
+submit(retryOrder[1])
+check()
+advance()
+assert.equal(last.score,ids.length)
+assert.equal(last.mastery.attempts,ids.length+3)
+assert.equal(last.mastery.rounds,3)
+assert.equal(chapterStats(chapterIndex).wrong.length,0)
+assert.equal(db.run,null)
+assert.deepEqual(roundtrip().history[0].mastery,last.mastery)
+
+db.seen[wrongIds[0]]={last:false,count:3}
+db.seen[wrongIds[1]]={last:true,count:3}
+chapterTest(chapterIndex,'weak')
+assert.deepEqual(s.ids,[wrongIds[0]])
+submit(wrongIds[0])
+advance()
+assert.equal(chapterStats(chapterIndex).wrong.length,0)
+assert.equal(last.score,1)
+assert.equal(roundtrip().lastChapter,chapterIndex)
+console.log('Passed all 13 chapter pools, mastery retry rounds, answer attempts, resume and targeted mistakes')
 `,scope,{timeout:15000})
 
