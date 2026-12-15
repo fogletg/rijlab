@@ -28,5 +28,6 @@ dialog{padding:30px;width:min(510px,94%);max-height:90dvh;border:0;box-shadow:0 
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
 
 .beta-note{color:#485872;margin:-8px 0 18px;font-size:14px;line-height:1.55}.beta-note b{background:#ffebbe;color:#724607;text-transform:uppercase;letter-spacing:1px;font-size:11px;padding:4px 8px;border-radius:6px;margin-right:5px}
-.daily-card{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;border:1px solid #bddece;background:#ebf9f2;border-radius:18px;padding:17px 22px;margin-top:18px}.daily-card>div:last-child{display:flex;flex-wrap:wrap;gap:7px}.daily-card h2{color:#135e4c}.daily-card p{color:#375d54;font-size:15px}.daily-card .primary{background:#12634f}.daily-card .primary:hover{background:#094438}footer .bar{flex-wrap:wrap}footer a{overflow-wrap:anywhere}dialog input[type=time]{width:auto;margin:8px}dialog input[type=file]{font-size:14px}dialog textarea{font:inherit}dialog h3{margin-top:22px}
-@media(max-width:600px){.daily-card{padding:16px}.daily-card .text{font-size:14px}.daily-card .primary{padding:11px 13px}.intro{flex-wrap:wrap}}
+.resume{flex-wrap:wrap;overflow-wrap:anywhere}.resume>div{flex:1 1 270px}.resume small{margin-top:4px}.tiles+.resume{margin-top:16px}
+@media(max-width:580px){.resume{padding:15px;gap:12px}.resume>button{width:100%}}
+@media(max-width:600px){.intro{flex-wrap:wrap}}
