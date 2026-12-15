@@ -113,7 +113,8 @@ function explain(q){
  return `<aside class="feedback ${ok?'good':'correction'}" aria-live="polite"><b>${ok?'Correct':complete(q)?'Not quite':'Unanswered'}</b>
  ${ok?'':`<dl><dt>Your answer</dt><dd>${complete(q)?esc(format(q,a)):'Incomplete or unanswered'}</dd><dt>Correct answer</dt><dd>${esc(format(q,q.ans))}</dd></dl>`}
  ${!ok?'<strong>Why this answer?</strong>':''}<p>${esc(q.why)}</p>${hint?'<p class="cue">'+esc(hint)+'</p>':''}
- <div class="refs">${button('Review rule · '+esc(courseByQuestion[q.id].title),'focusRule('+q.id+')','text','book')}${button('Chapter summary','studyInPlace('+i+')','text')}${link(q.src,'Check the source')} <a href="https://github.com/fogletg/rijlab/issues/new?title=Free%20Driving%20Theory%20question%20%23${q.id+1}">Report publicly on GitHub · #${q.id+1}</a></div></aside>`
+ <div class="refs">${button('Review rule · '+esc(courseByQuestion[q.id].title),'focusRule('+q.id+')','text','book')}${button('Chapter summary','studyInPlace('+i+')','text')}${link(q.src,'Check the source')}</div>
+ <div class="reportMistake">${link('https://github.com/fogletg/rijlab/issues/new?title=Free%20Driving%20Theory%20question%20%23'+(q.id+1),'Report a mistake in question #'+(q.id+1))}<small>Opens GitHub in a new tab. Reports are public.</small></div></aside>`
 }
 function recap(){
  const ids=s.ids.filter(id=>!s.trial.includes(id))

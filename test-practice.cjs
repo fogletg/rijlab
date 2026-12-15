@@ -21,6 +21,37 @@ assert(calendar.includes('DTSTART:20270101T090000'))
 assert.equal(calendar.match(/BEGIN:VEVENT/g).length,30)
 assert.equal(calendar.match(/DURATION:PT15M/g).length,30)
 assert(calendar.split('\\r\\n').every(l=>new TextEncoder().encode(l).length<=75))
+// Saving a question stays separate from opening its public report link.
+$('bookmark').focus=()=>{}
+$('time').classList={toggle(){}}
+start([bank[58]],'Practice')
+assert(root.innerHTML.includes('Save for later'))
+toggleBookmark()
+assert(db.flags[58])
+assert(root.innerHTML.includes('Saved questions'))
+s.answers[58]=current().ans
+check()
+assert(root.innerHTML.includes('Report a mistake in question #59'))
+assert(root.innerHTML.includes('question%20%2359'))
+assert(root.innerHTML.includes('Reports are public'))
+toggleBookmark()
+assert(!db.flags[58])
+start(bank.slice(0,52),'Exam',true)
+assert(root.innerHTML.includes('Mark for review'))
+toggleBookmark()
+assert(s.flags[0]&&!db.flags[0])
+assert(!root.innerHTML.includes('Report a mistake'))
+finish(false)
+assert(db.flags[0])
+jump(0)
+toggleBookmark()
+overview()
+assert(!dialog.innerHTML.includes('Question 1, saved'))
+assert(!db.flags[0])
+db=empty()
+s=null
+reviewing=false
+last=null
 render=()=>{};result=()=>{}
 function roundtrip(){
  const pack={format:'rijlab-progress-v1',progress:db}
