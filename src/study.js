@@ -58,7 +58,7 @@ function lessonBody(i){
  <p class="references">${link(source,'Read the source')} · ${link(EN,'English traffic guide')}</p>`
 }
 function chapter(i,selected){
- nav('topicsView')
+ nav('topicsView',{page:'chapter',path:'chapters/'+(i+1)+(selected>=0?'/lesson/'+(selected+1):selected===-2?'/tests':''),title:names[i],chapter:i,unit:selected})
  db.lastChapter=i
  save()
  const stats=chapterStats(i)
@@ -75,7 +75,7 @@ function readLesson(i){
  const el=$('readBtn');el.innerHTML=icon('check')+'Lesson read';el.className='outline good'
 }
 function studyInPlace(i){
- modal('<span class="cap">Chapter '+(i+1)+'</span><h2>'+names[i]+'</h2>'+lessonBody(i)+button('Back to question','dialog.close()','primary'))
+ panel('summary','<span class="cap">Chapter '+(i+1)+'</span><h1>'+names[i]+'</h1>'+lessonBody(i)+button('Back to question','closePanel()','primary'))
 }
 function targetedHint(q,a){
  if(!complete(q))return 'No complete answer was submitted. Read the rule and try the question again.'
@@ -112,9 +112,9 @@ function recap(){
  return missedHere.length?`<div class="heading"><h2>What to study next</h2><small>Missed scored questions</small></div><div class="card redo">${missedHere.map(({i,t,n})=>`<div class="bar"><span><b>${t}</b> · ${n} missed</span>${button('Read lesson','reviewLesson('+i+')','text','book')}</div>`).join('')}</div>`:''
 }
 function reviewLesson(i){
- modal('<span class="cap">Chapter '+(i+1)+'</span><h2>'+names[i]+'</h2>'+lessonBody(i)+button('Retry this chapter’s mistakes','retryHere('+i+')','primary')+button('Back to results','dialog.close()','text'))
+ panel('lesson','<span class="cap">Chapter '+(i+1)+'</span><h2>'+names[i]+'</h2>'+lessonBody(i)+button('Retry this chapter’s mistakes','retryHere('+i+')','primary')+button('Back to results','closePanel()','text'),i)
 }
-function retryHere(i){let pool=s.ids.map(id=>bank[id]).filter(q=>q.cat===names[i]&&!right(q));if(pool.length)start(pool,names[i]+' · Retry')}
+function retryHere(i){if(fromPanel())return backOne(()=>{restorePage(history.state);retryHere(i)});let pool=s.ids.map(id=>bank[id]).filter(q=>q.cat===names[i]&&!right(q));if(pool.length)start(pool,names[i]+' · Retry')}
 function privacy(){
  modal('<h2>Privacy & free access</h2><p>All lessons, practice sets and mock exams are free. Free Driving Theory does not require an account.</p><h3>Study data</h3><p>Answers, saved questions, lesson progress and results stay in this browser. You can erase them under Progress, then Storage & reset. Changing browsers or domains starts a separate record.</p><h3>Hosting and advertising</h3><p>When you visit online, the hosting provider receives ordinary web requests, including your IP address. This version does not request ads or send quiz answers to Google. External websites have their own privacy policies.</p>'+link('https://www.hostinger.com/legal/privacy-policy','Hostinger privacy policy'))
 }

@@ -64,7 +64,7 @@ async function copyDaily(day){
 }
 function dailyTools(){
  const day=dayKey(new Date()),body=encodeURIComponent('Try five free Dutch driving theory questions with me. '+dailyLink(day))
- modal(`<h2>Five questions a day</h2><p>Allow ten minutes to answer and five to revisit mistakes. A new set is ready each day.</p>
+ showSetup('dailySetup','daily','Daily five',`<h1>Five questions a day</h1><p>Allow ten minutes to answer and five to revisit mistakes. A new set is ready each day.</p>
  ${button('Practise today','dailyBegin('+day+')','primary')}
  <h3>Set a calendar reminder</h3><p>Import 30 daily sessions with the questions and a practice link. Alerts depend on your calendar settings. No sign-up or email list.</p>
  <label>Local time <input id="practice-time" type="time" required value="09:00"></label>

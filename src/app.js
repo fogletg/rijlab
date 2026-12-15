@@ -24,7 +24,10 @@ function migrateProgress(data){
 try{db=migrateProgress(JSON.parse(localStorage.getItem(key))||db)}catch{storageOK=false}
 function save(){try{localStorage.setItem(key,JSON.stringify(db))}catch{storageOK=false}}
 const missed=()=>bank.filter(q=>db.seen[q.id]?.last===false),marked=()=>bank.filter(q=>db.flags[q.id])
-function nav(v){
+function nav(v,route){
+ const {page,path,title,...data}=route||{page:v,path:v==='home'?'':v==='topicsView'?'chapters':v,title:({topicsView:'Chapters',guide:'Sign guide',progress:'Progress'})[v]}
+ visit(page,path,title,data,page==='results'&&browserNav&&history.state?.page==='practice')
+ root.className=''
 view=v;s=null;reviewing=false;dialog.close();window.scrollTo(0,0)
 $('head').innerHTML=`<div class="wrap bar"><button class="logo" onclick="home()" aria-label="Free Driving Theory home"><span><svg width="26" height="26" viewBox="0 0 32 32"><path d="M4 28 11 4H21L28 28Z" fill="white"/><path d="M16 4V28" stroke="#3158e6" stroke-dasharray="4 4" stroke-width="2.6"/></svg></span>Free Driving Theory</button><nav>${[['Practice','home','home'],['Chapters','topicsView','book'],['Progress','progress','stats'],['Sign guide','guide','sign']].map(([t,id,ic])=>button(t,id+'()',v===id?'active':'',ic)).join('')}</nav><div class="lang"><i></i> English</div></div>`
 $('foot').innerHTML=`<div class="wrap bar"><span>Beta · Guido van de Graaf with AI · Errors possible</span><a href="https://freedrivingtheory.nl/about-us/">About us</a><a href="https://freedrivingtheory.nl/about-us/#contact">Contact Free Driving Theory</a>${button('Privacy','privacy()','text')}${button('Sources & exam format','about()','text','info')}</div>`
@@ -102,7 +105,7 @@ root.innerHTML=`<div class="intro"><h1>Your progress</h1><button class="outline"
 function settings(){modal('<h2>Browser storage</h2><p>Progress is saved on this browser only. Resetting removes all answers, saved questions, scores and unfinished sessions. This cannot be undone.</p>'+button('Keep progress','dialog.close()','primary')+button('Delete all progress','db=empty();save();home()','text danger'))}
 function setupExam(){
  if(db.runs.exam)return resume('exam')
- modal(`<h2>Mock theory exam</h2><p>Try two warm-up questions before the clock starts. Then answer 52 questions. Two hidden trial questions are excluded from your score.</p><p>You can skip, flag and change answers. You need <b>44 out of 50</b> to pass. Answers appear after submission.</p><div class="stack">${button('Standard · 30 minutes','warm(30)','primary','clock')}${button('Extra time · 45 minutes','warm(45)','outline')}</div>`)}
+ showSetup('examSetup','exam','Mock exam',`<h1>Mock theory exam</h1><p>Try two warm-up questions before the clock starts. Then answer 52 questions. Two hidden trial questions are excluded from your score.</p><p>You can skip, flag and change answers. You need <b>44 out of 50</b> to pass. Answers appear after submission.</p><div class="stack">${button('Standard · 30 minutes','warm(30)','primary','clock')}${button('Extra time · 45 minutes','warm(45)','outline')}</div>`)}
 let pendingStart=null
 function replaceRun(slot,next){
  const run=db.runs[slot]
@@ -205,21 +208,23 @@ if($('time')){$('time').textContent=String(Math.floor(n/60)).padStart(2,'0')+':'
 }
 setInterval(tick,400)
 function render(keep=false){
-dialog.close();let q=current(),ids=activeIds(),position=ids.indexOf(q.id),lastQ=position===ids.length-1,lock=reviewing||s.checked[q.id],flag=s.exam&&!reviewing?s.flags:db.flags
+if(!keep)visitSet()
+ root.className='session'
+ dialog.close();let q=current(),ids=activeIds(),position=ids.indexOf(q.id),lastQ=position===ids.length-1,lock=reviewing||s.checked[q.id],flag=s.exam&&!reviewing?s.flags:db.flags
 const mastery=activeMastery(),correct=mastery?masteryCount(s):0,attempts=mastery?chapterAttempts(mastery):0
 const lastLabel=reviewing?'Results':s.warm?'Begin timed exam':s.exam?'Review & submit':ids.some(id=>!s.checked[id])?'Check overview':mastery&&correct<s.ids.length?'Repeat missed questions':'View results'
 $('foot').innerHTML=''
-$('head').innerHTML=`<div class="wrap bar testtop">${button(reviewing?'Results':s.exam?'Exit exam':'Pause',reviewing?'result()':'leave()','text','close')}<b>${reviewing?'Review':esc(s.title)}</b>${s.exam&&!reviewing?'<strong class="timer">'+icon('clock',18)+'<span id="time"></span></strong>':'<small>'+ (s.warm?'Practice only':'Untimed')+'</small>'}</div>`
+$('head').innerHTML=`<div class="wrap bar testtop">${button(reviewing?'Results':s.exam?'Exit exam':'Pause',reviewing?'leaveReview()':'leave()','text','back')}<b>${reviewing?'Review':esc(s.title)}</b>${s.exam&&!reviewing?'<strong class="timer">'+icon('clock',18)+'<span id="time"></span></strong>':'<small>'+ (s.warm?'Practice only':'Untimed')+'</small>'}</div>`
 let a=response(q),hint={image:'Select one sign',order:'Tap each in order or drag each to a numbered slot',choice:'Choose one answer',number:'Enter a number',multi:'Select both correct answers'}[q.type]
 if(q.clip&&q.opts[0].includes(' · '))hint=lock?(q.type==='order'?'Green numbers show the correct order.':'Green letters show the correct answer.'):(q.type==='order'?'Tap the letters in order, or drag each driver to a slot.':q.type==='multi'?'Choose two drivers. Tap the letters or the answers.':'Tap a letter in the picture or select an answer.')
 root.innerHTML=`<div class="quiz">
 <div class="bar status"><b>Question ${position+1} <span>of ${ids.length}</span></b><div>${button(flag[q.id]?'Flagged':'Flag','flagIt()','text '+(flag[q.id]?'flagged':''),'flag')}${button('Overview','overview()','text','grid')}</div></div>
 ${mastery?`<p class="masteryStatus" role="status">Round ${mastery.round} · ${correct} of ${s.ids.length} correct · ${attempts} answer ${attempts===1?'attempt':'attempts'}</p>${track(correct,s.ids.length)}`:track(position+1,ids.length)}
-<div class="card question ${q.art?'hasart':''}">${q.art?`<div class="figure"><div class="scene" id="scene">${q.art(roadInteraction(q,lock))}</div>${q.clip?button('Play approach','play()','clip','play'):''}</div>`:''}
+<div class="question ${q.art?'hasart':''}">${q.art?`<div class="figure"><div class="scene" id="scene">${q.art(roadInteraction(q,lock))}</div>${q.clip?button('Play approach','play()','clip','play'):''}</div>`:''}
 <section><div class="cap">${s.exam&&!reviewing?'Car theory':q.cat}${reviewing&&s.trial.includes(q.id)?' · Unscored trial':''}</div>
-<h2>${esc(q.q)}</h2><p class="hint">${hint}</p>
+<h1 tabindex="-1">${esc(q.q)}</h1><p class="hint">${hint}</p>
 ${q.type==='order'?`<div class="slots">${many(q.opts.length,i=>button((i+1)+'. '+(a?.[i]||'…'),'unplace('+i+')','','',`ondragover="event.preventDefault()" ondrop="dropChoice(event,${i})" ${lock?'disabled':''}`))}</div>`:''}
-<div class="options ${q.type}">${q.type==='number'?`<label><input id="number" type="text" inputmode="numeric" pattern="[0-9]*" maxlength="5" autocomplete="off" aria-label="Answer in ${q.unit}" value="${esc(a||'')}" oninput="numberChange(this)" ${lock?'disabled':''}> ${q.unit}</label>`:s.options[s.i].map((x,i)=>{
+<div class="options ${q.type}">${q.type==='number'?`<label><input id="number" type="text" inputmode="decimal" aria-describedby="numberNote" autocomplete="off" aria-label="Answer in ${q.unit}" value="${esc(a||'')}" oninput="numberChange(this)" ${lock?'disabled':''}> ${q.unit}</label><small id="numberNote" role="status"></small>`:s.options[s.i].map((x,i)=>{
 let sel=Array.isArray(a)?a.includes(x):a===x,correct=Array.isArray(q.ans)?q.ans.includes(x):q.ans===x
 let state=lock&&q.type!=='order'?(correct?'good':sel?'bad':''):sel?'chosen':''
 return button(`<span class="letter">${q.type==='order'&&sel?a.indexOf(x)+1:q.type==='order'?'○':q.type==='image'?'ABCDEF'[i]:sel?'✓':''}</span>${q.type==='image'?pic(x):esc(x)}`,'choose('+i+')',state,'',`${lock?'disabled':''} aria-pressed="${sel}" ${q.type==='order'&&!lock?'draggable="true" ondragstart="drag='+i+'"':''}`) }).join('')}</div>
@@ -227,11 +232,23 @@ ${lock?explain(q):''}</section></div>
 <div class="bar controls">${button('Previous','move(-1)','outline','',position===0?'disabled':'')}
 ${s.exam&&!reviewing?button('Finish exam','overview()','text'):''}
 ${!s.exam&&!lock?button('Check answer','check()','primary','','id="check" '+(complete(q)?'':'disabled')):button(lastQ?lastLabel:'Next question','advance()','primary')}</div></div>`
-if(!keep)window.scrollTo(0,0)
+if(!keep){window.scrollTo(0,0);root.querySelector?.('h1')?.focus({preventScroll:true})}
 tick()
 }
 function play(){let el=$('scene');el.classList.remove('animate');void el.offsetWidth;el.classList.add('animate')}
-function numberChange(input){input.value=input.value.replace(/[^0-9]/g,'');s.answers[current().id]=input.value;if($('check'))$('check').disabled=!input.value;persist()}
+function numberChange(input){
+ const q=current(),raw=input.value.trim()
+ // Preserve the typed value. Save only whole numbers, including equivalents such as 14,0.
+ const match=/^(\d{1,5})(?:[.,]0+)?$/.exec(raw)
+ const invalid=!!raw&&!match
+ s.answers[q.id]=match?match[1]:''
+ input.setAttribute('aria-invalid',String(invalid))
+ $('numberNote').textContent=invalid?(q.unit==='m'&&/^\d+[.,]\d+$/.test(raw)
+  ?'Round to the nearest whole metre, then enter that number.'
+  :'Enter a whole number using up to five digits. Leave out the unit.'):''
+ if($('check'))$('check').disabled=!complete(q)
+ persist()
+}
 function choose(i){
 let q=current(),x=s.options[s.i][i],a=response(q)||[]
 if(reviewing||s.checked[q.id])return
@@ -265,14 +282,15 @@ function move(n){
 function advance(){
  const ids=activeIds()
  if(ids.indexOf(current().id)+1<ids.length)return move(1)
-if(reviewing)return result()
+if(reviewing)return leaveReview()
 if(s.warm){let j=s.ids.findIndex(id=>!s.checked[id]);if(j>=0){s.i=j;return render()}return exam()}
 if(s.exam||ids.some(id=>!s.checked[id]))return overview()
-if(activeMastery()){
- const incorrect=ids.filter(id=>!right(bank[id]))
- if(incorrect.length)return modal(`<h2>Round ${s.chapterTest.round} complete</h2><p>${masteryCount(s)} of ${s.ids.length} correct. Repeat ${incorrect.length} missed ${incorrect.length===1?'question':'questions'} in the next round.</p>${button('Start next round','masteryNext()','primary')}${button('Pause test','leave()','text')}`)
-}
+if(activeMastery()&&ids.some(id=>!right(bank[id])))return roundComplete()
 finish(false)}
+function roundComplete(){
+ const incorrect=activeIds().filter(id=>!right(bank[id]))
+ panel('round',`<h1>Round ${s.chapterTest.round} complete</h1><p>${masteryCount(s)} of ${s.ids.length} correct. Repeat ${incorrect.length} missed ${incorrect.length===1?'question':'questions'} in the next round.</p>${button('Start next round','masteryNext()','primary')}${button('Pause test','leave()','text')}`)
+}
 function masteryNext(){
  const mastery=activeMastery()
  if(!mastery||mastery.pending.some(id=>!s.checked[id]))return
@@ -288,12 +306,26 @@ function overview(){
 const ids=activeIds(),mastery=activeMastery()
 let open=ids.filter(id=>s.exam?!complete(bank[id]):!s.checked[id]).length
 let flag=s.exam?s.flags:db.flags
-modal(`<h2>${mastery?'Round '+mastery.round+' overview':'Question overview'}</h2><p>${reviewing?'Green is correct. Red is incorrect or unanswered.':s.exam?open+' unanswered · '+Object.keys(flag).length+' flagged':open+' still to check'}</p><div class="grid">${ids.map((id,i)=>button(i+1,'jump('+s.ids.indexOf(id)+')',(reviewing||s.checked[id]?right(bank[id])?'good':'bad':complete(bank[id])?'chosen':'')+(flag[id]?' marked':'')+(current().id===id?' here':''),'','aria-label="Question '+(i+1)+(flag[id]?', flagged':'')+'"')).join('')}</div>${reviewing?button('Results','result()','primary'):s.exam?button('Submit exam','confirmFinish('+open+')','primary'):s.chapterTest?button('Pause test','leave()','outline'):!s.warm?button('End practice','confirmFinish('+open+')','outline'):''}`)
+panel('overview',`<h1>${mastery?'Round '+mastery.round+' overview':'Question overview'}</h1><p>${reviewing?'Green is correct. Red is incorrect or unanswered.':s.exam?open+' unanswered · '+Object.keys(flag).length+' flagged':open+' still to check'}</p><div class="grid">${ids.map((id,i)=>button(i+1,'jump('+s.ids.indexOf(id)+')',(reviewing||s.checked[id]?right(bank[id])?'good':'bad':complete(bank[id])?'chosen':'')+(flag[id]?' marked':'')+(current().id===id?' here':''),'','aria-label="Question '+(i+1)+(flag[id]?', flagged':'')+'"')).join('')}</div>${reviewing?button('Results','leaveReview()','primary'):s.exam?button('Submit exam','confirmFinish('+open+')','primary'):s.chapterTest?button('Pause test','leave()','outline'):!s.warm?button('End practice','confirmFinish('+open+')','outline'):''}<section id="submitPrompt"></section>`)
 }
-function jump(i){s.i=i;persist();render()}
-function confirmFinish(n){modal('<h2>Finish '+(s.exam?'exam':'practice')+'?</h2><p>'+(n?n+' '+(s.exam?'unanswered. Unanswered scored questions count as incorrect.':'unchecked. Only checked questions count.'):'You have answered all questions.')+'</p>'+button('Go back','dialog.close()','outline')+' '+button('Submit now','finish(false)','primary'))}
-function leave(){persist();if(s.chapterTest)return chapter(s.chapterTest.chapter,-2);home()}
+function jump(i){
+ s.i=i;persist()
+ if(fromPanel())return backOne(()=>render())
+ render()
+}
+function confirmFinish(n){$('submitPrompt').innerHTML='<h2>Finish '+(s.exam?'exam':'practice')+'?</h2><p>'+(n?n+' '+(s.exam?'unanswered. Unanswered scored questions count as incorrect.':'unchecked. Only checked questions count.'):'You have answered all questions.')+'</p>'+button('Go back','closePanel()','outline')+' '+button('Submit now','finish(false)','primary');$('submitPrompt').scrollIntoView({block:'nearest'})}
+function leaveReview(){
+ if(fromPanel())return backOne(leaveReview)
+ if(browserNav&&history.state?.page==='review')return backOne()
+ result()
+}
+function leave(){
+ persist()
+ if(fromPanel())return backOne(leave)
+ if(browserNav&&history.state?.page==='practice')return backOne()
+ if(s.chapterTest)return chapter(s.chapterTest.chapter,-2);home()}
 function finish(expired){
+if(fromPanel())return backOne(()=>finish(expired))
 dialog.close();if(!s||reviewing)return
 const mastery=activeMastery()
 if(mastery&&masteryCount(s)!==s.ids.length)return
@@ -312,7 +344,7 @@ db.history.unshift(summary);db.history.length=Math.min(100,db.history.length);de
 last={...summary,expired,run:{...s,ids:qs.map(q=>q.id),options:qs.map(q=>s.options[s.ids.indexOf(q.id)])}};result()
 }
 function result(){
-nav('progress');s=last.run;reviewing=true
+nav('progress',{page:'results',path:'results',title:'Results',at:last.at});s=last.run;reviewing=true
 let {score,max,exam,expired,mastery}=last,bad=s.ids.filter(id=>!right(bank[id])),pct=Math.round(score*100/max)
 const test=s.chapterTest
 const firstPass=mastery?Object.values(test.attempts).filter(n=>n===1).length:0
@@ -325,4 +357,4 @@ function retry(){
  if(test)return start(a,names[test.chapter]+' · '+chapterModes.weak,false,false,{chapter:test.chapter,mode:'weak'})
  start(a,'Retry missed')
 }
-home()
+startNavigation()
