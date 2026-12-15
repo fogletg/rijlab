@@ -1,0 +1,42 @@
+.nextLesson .heroCopy{width:47%;padding:38px 3.5%}
+.nextLesson h2{font-size:clamp(1.85rem,3.2vw,2.55rem);line-height:1.1;margin:13px 0}
+.nextLesson p{max-width:38ch;font-size:1.06rem;line-height:1.55}
+.nextLesson .art{left:41%}
+.nextLesson .primary svg,.focusLesson .primary svg{fill:currentColor}
+.saveHint{margin:16px 0 23px;color:var(--muted);font-size:.94rem}
+.otherWays{border:1px solid var(--line);border-radius:16px;background:white;margin:12px 0}
+.otherWays summary,.focusLesson summary{cursor:pointer;color:var(--blue);font-weight:650;padding:16px 20px}
+.otherWays[open]{padding:0 20px 20px}
+.otherWays[open]>summary{margin:0 -20px}
+.otherWays summary:focus-visible,.focusLesson summary:focus-visible{outline:3px solid #db7719;border-radius:12px}
+.otherWays .tile{box-shadow:none;background:var(--bg)}
+.otherWays .tile:hover{background:var(--pale)}
+.otherWays .resume{margin-bottom:10px}
+.otherWays+.beta-note{margin-top:24px;color:var(--muted);background:transparent;border:none;padding:0}
+.focusLesson{margin:30px auto;width:min(100%,720px);padding:clamp(18px,4vw,36px);background:white;border:1px solid var(--line);border-radius:22px;line-height:1.62;font-size:1.06rem}
+.focusLesson h1{font-size:clamp(1.6rem,4vw,2.1rem);letter-spacing:-.03em;line-height:1.15;margin:20px 0}
+.focusLesson h2{font-size:1.35rem;margin:10px 0;letter-spacing:-.025em}
+.focusLesson p{margin:12px 0}
+.focusLesson .worked{margin:20px 0;padding:20px;text-align:left}
+.focusLesson .worked p{color:var(--ink);font-size:1rem}
+.focusLesson summary{padding:9px 0}
+.focusLesson .moreRule{margin-top:18px;border-top:1px solid var(--line);padding-top:6px;font-size:.95rem}
+.compareSigns{background:#f4f7fc;display:flex;gap:12px;padding:18px 10px;border-radius:14px;color:#314565;text-align:center;font-weight:600;font-size:.93rem}
+.compareSigns div{flex:1}
+.compareSigns svg{width:76px;height:76px;margin:0 auto 8px}
+@media (max-width:760px){
+ .nextLesson .heroCopy{width:100%;padding:22px}
+ .nextLesson .art{left:auto;margin-top:-20px}
+ .nextLesson .art svg{width:100%;max-height:180px}
+ .nextLesson .primary,.focusLesson .primary{width:100%}
+ .nextLesson p{font-size:1rem;margin:10px 0 16px}
+ .focusLesson{margin:14px auto;font-size:1rem}
+ .focusLesson .worked{padding:15px}
+ .focusLesson .cap,.nextLesson .cap{font-size:.75rem;letter-spacing:.07em}
+ .otherWays[open]{padding:0 12px 12px}
+ .otherWays[open]>summary{margin:0 -12px}
+}
+body:has(.focusLesson) header nav{display:none}
+.lessonRefs summary{cursor:pointer;padding:8px 0;font-weight:600}
+@media(min-width:761px){.nextLesson .art{mask-image:linear-gradient(to right,transparent,#000 22%),linear-gradient(to bottom,transparent,#000 25%);mask-composite:intersect}}
+@media(min-width:761px) and (max-width:970px){header nav button{padding:9px 10px}.logo{font-size:1.28rem}}

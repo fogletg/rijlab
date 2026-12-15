@@ -92,6 +92,9 @@ function checkedBackup(raw){
  y.units=bools(x.units||{},courseUnits.length-1)
  if(x.lastUnit!=null){check(integer(x.lastUnit,courseUnits.length-1));y.lastUnit=x.lastUnit}
  if(x.lastChapter!=null){check(integer(x.lastChapter,names.length-1));y.lastChapter=x.lastChapter}
+ if(x.retryUnit!=null){check(integer(x.retryUnit,courseUnits.length-1));y.retryUnit=x.retryUnit}
+ if(x.checkpoints)y.checkpoints=bools(x.checkpoints,names.length-1)
+ if(['chapter','lesson','exam','quick','practice','visual','daily','reading'].includes(x.lastSlot))y.lastSlot=x.lastSlot
  y.flags=bools(x.flags,bank.length-1);y.studied=bools(x.studied||{},names.length-1)
  check(Array.isArray(x.history)&&x.history.length<=100)
  y.history=x.history.map(({title,at,score,max,exam,mastery})=>{

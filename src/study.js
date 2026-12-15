@@ -42,12 +42,10 @@ function chapterCard(i) {
 }
 function topicsView(){
  nav('topicsView')
- const next=names.map((_,i)=>i).sort((a,b)=>chapterStats(b).wrong.length-chapterStats(a).wrong.length)[0]
- const focus=db.lastChapter??(chapterStats(next).wrong.length?next:names.findIndex((t,i)=>!db.studied?.[i]))
+ const step=db.runs.lesson?resumeStep('lesson'):courseStep()
  root.innerHTML=`<div class="intro"><h1>Study by chapter</h1><span class="tag">${Object.keys(db.studied||{}).length} / 13 read</span></div>
- ${chapterResume()||(focus>=0?`<div class="resume"><div><b>${db.lastChapter===focus?'Last opened':chapterStats(focus).wrong.length?'Focus on':'Up next'} · ${names[focus]}</b><small>${unitProgress(focus)}</small></div>${button('Open chapter','chapter('+focus+')','primary','book')}</div>`:'')}
+ ${chapterResume()||`<div class="resume"><div><b>${esc(step.cap)}</b><small>${esc(step.title)}</small></div>${stepButton(step)}</div>`}
  <section class="card lessonfind"><label for="lessonSearch">Find a lesson in English or Dutch</label><input id="lessonSearch" type="search" placeholder="Try #537, fog, trailer or voorrang" oninput="lookupUnits()"><small>${courseUnits.length} lessons · ${Object.values(db.units||{}).filter(Boolean).length} read</small><div id="lessonHits" aria-live="polite"></div></section>
- ${courseUnits[db.lastUnit]?button('Continue · '+esc(courseUnits[db.lastUnit].title),'chapter('+courseUnits[db.lastUnit].chapterIndex+','+db.lastUnit+')','outline','book'):''}
  <section class="tiles chapters">${names.map((_,i)=>chapterCard(i)).join('')}</section>`
 }
 function lessonBody(i){
@@ -104,7 +102,7 @@ function explain(q){
  return `<aside class="feedback ${ok?'good':'correction'}" aria-live="polite"><b>${ok?'Correct':complete(q)?'Not quite':'Unanswered'}</b>
  ${ok?'':`<dl><dt>Your answer</dt><dd>${complete(q)?esc(format(q,a)):'Incomplete or unanswered'}</dd><dt>Correct answer</dt><dd>${esc(format(q,q.ans))}</dd></dl>`}
  ${!ok?'<strong>Why this answer?</strong>':''}<p>${esc(q.why)}</p>${hint?'<p class="cue">'+esc(hint)+'</p>':''}
- <div class="refs">${button('Review rule · '+esc(courseByQuestion[q.id].title),'focusRule('+q.id+')','text','book')}${button('Chapter summary','studyInPlace('+i+')','text')}${link(q.src,'Check the source')} <a href="https://github.com/fogletg/rijlab/issues/new?title=Free%20Driving%20Theory%20question%20%23${q.id+1}">Report publicly on GitHub · #${q.id+1}</a></div></aside>`
+ ${lessonOf(s)?'<details class="lessonRefs"><summary>Review rule and sources</summary>':''}<div class="refs">${button('Review rule · '+esc(courseByQuestion[q.id].title),'focusRule('+q.id+')','text','book')}${button('Chapter summary','studyInPlace('+i+')','text')}${link(q.src,'Check the source')} <a href="https://github.com/fogletg/rijlab/issues/new?title=Free%20Driving%20Theory%20question%20%23${q.id+1}">Report publicly on GitHub · #${q.id+1}</a></div>${lessonOf(s)?'</details>':''}</aside>`
 }
 function recap(){
  const ids=s.ids.filter(id=>!s.trial.includes(id))

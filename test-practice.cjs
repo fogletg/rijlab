@@ -172,5 +172,45 @@ assert.equal(last.max,50)
 assert(!db.runs.exam)
 assert.deepEqual(Object.keys(db.runs).sort(),['chapter','daily','lesson','quick'])
 console.log('Passed independent resume, legacy migration, backup validation, warm-up, replacement and exam expiry')
+
+db=empty()
+assert.equal(nextStep().action,'guidedLesson(0)')
+assert(root.innerHTML.includes('More ways to practise'))
+for(const [chapterNo,units] of courseByChapter.entries()){
+ for(const u of units){
+  assert.equal(nextStep().action,'guidedLesson('+u.index+')')
+  guidedLesson(u.index)
+  db=roundtrip()
+  assert.equal(nextStep().label,'Continue lesson')
+  unitPractice(u.index)
+  const first=s.ids[0]
+  db=roundtrip()
+  assert.equal(nextStep().slot,'lesson')
+  resume('lesson')
+  for(const id of s.ids)submit(id,!u.index&&id===first)
+  finish(false)
+  if(!u.index){
+   db=roundtrip()
+   assert.equal(nextStep().action,'retryLesson(0)')
+   assert(!db.units[0])
+   retryLesson(0)
+   assert.deepEqual(s.ids,[first])
+   submit(first)
+   finish(false)
+  }
+  assert(db.units[u.index])
+ }
+ assert(db.studied[chapterNo])
+ if(chapterStats(chapterNo).correct<chapterStats(chapterNo).all.length){
+  assert.equal(nextStep().label,'Start chapter check')
+  chapterTest(chapterNo,'quick')
+  for(const id of s.ids)submit(id)
+  finish(false)
+  db=roundtrip()
+  assert(db.checkpoints[chapterNo])
+ }
+}
+assert.equal(nextStep().action,'setupExam()')
+console.log('Passed guided reading, pause, backup, retry and progression through all lessons and chapters')
 `,scope,{timeout:15000})
 
