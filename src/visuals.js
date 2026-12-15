@@ -1,8 +1,7 @@
 // Street imagery is illustrative. All assessed signs, routes and measurements are separate elements.
 const views=['Open road in the countryside','Brick-paved residential street','Motorway traffic','A ball near a parked van','Cyclist beside the road','Pedestrian near a zebra crossing','Traffic in fog','Cars beside the kerb','Following a blue car','Tyre tread','Tired driver in a parked car','Passenger wearing a seat belt','Car towing a trailer','Rain on a windscreen','Inside a tunnel','Tram in a city street','Approach to a roundabout','Bus at a stop','Level crossing with barriers','Lorry on a motorway','Cyclist in a side mirror','Slow-moving queue','Temporary road markings','Headlights at night','Drink and car keys','Medicine packaging','Phone on a seat','Boxes in a car boot','Ambulance with blue lights','Steering wheel and dashboard','Child seat','Car on the hard shoulder']
 function streetPhoto(n,inside='',cl=''){
- const pos=x=>(((x+.5)*102.5-50)/3.1).toFixed(3)+'%'
- return '<div class="crop '+cl+'"><span role="img" aria-label="'+views[n]+'" class="shot sheet'+Math.floor(n/16)+'" style="--sx:'+pos(n%4)+';--sy:'+pos(Math.floor(n%16/4))+'"></span>'+inside+'</div>'
+ return '<div class="crop '+cl+'">'+roadPlan(n)+inside+'</div>'
 }
 function compareRoads(a,b){
  return '<div class="paired">'+[a,b].map(([n,code,note],i)=>{
@@ -76,9 +75,9 @@ for(let q of bank){
  n=panel.includes('Rain')||panel.includes('rain')?13:panel.includes('Fog')?6:panel.includes('Night')?23:panel.includes('Queue')?21:panel.includes('Snowfall')?29:0
  }
  if(q.group?.startsWith('motor'))n=old().includes('trailer')||old().includes('caravan')?12:2
- if(!old)q.art=()=>streetPhoto(n,'<span class="context">Chapter illustration</span>')
+ if(!old)q.art=()=>streetPhoto(n,'<span class="context">Illustration</span>')
  else if(old().startsWith('<div class="sign">'))q.art=()=>streetPhoto(n,'<div class="inset">'+old()+'</div>','signed')
- else q.art=()=>'<div class="instrument">'+streetPhoto(n)+old()+'</div>'
+ else q.art=()=>'<div class="instrument">'+'<span class="meterArt" aria-hidden="true">'+icon('car',36)+'</span>'+old()+'</div>'
 }
 const spotQuestions=[
  [3,'Hazards','Which detail suggests a child could run into your path next?','The ball beside the parked vehicle','The colour of the van','The width of the street','A moving ball can be followed by a child hidden behind the vehicle. Slow down before you reach the gap.'],

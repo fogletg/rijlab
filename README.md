@@ -6,7 +6,7 @@
 
 Independent study material for the Dutch category B car theory exam. Study 66 lessons across 13 chapters, practise with 1,080 exercises including variations, compare two roads, work out crossing order and review explanations for mistakes. The mock exam gives you 30 minutes for 52 questions. Two are unscored and you need 44 of 50 scored answers.
 
-These are original study exercises. CBR does not supply or endorse them. Some road illustrations are AI generated. Check the linked sources for current rules and the [CBR website](https://www.cbr.nl/) for exam requirements. Please report unclear questions with the exact wording, the conflicting rule and a primary source.
+These are original study exercises. CBR does not supply or endorse them. Road diagrams are simplified, code-drawn illustrations. See the [editorial and rights review](ORIGINS.md). Check the linked sources for current rules and the [CBR website](https://www.cbr.nl/) for exam requirements. Please report unclear questions with the exact wording, the conflicting rule and a primary source.
 
 ## Daily five and saved progress
 
@@ -26,7 +26,7 @@ Use a separate list with confirmed opt-in and a dedicated sender identity verifi
 
 ## Run locally
 
-Run `node build.cjs --site` in a reviewed checkout to regenerate the current standalone edition before opening `index.html` in a modern browser. The checked-in HTML is an older snapshot that supplies the embedded picture sheets. No sign-in or package installation is required. Study history stays in the browser. Opening another copy or clearing site data can disconnect you from that history.
+Run `node build.cjs --site` in a reviewed checkout to regenerate the current standalone edition before opening `index.html` in a modern browser. The build uses editable source files, including the road diagrams. No sign-in or package installation is required. Study history stays in the browser. Opening another copy or clearing site data can disconnect you from that history.
 
 ## Practise with an AI assistant
 
@@ -59,7 +59,7 @@ The website URL cannot be used as a remote MCP endpoint. Check how your AI clien
 
 ## Customise a copy
 
-1. Fork the repository. Use a distinct brand, preserve attribution and keep the original root HTML as input to the build. It holds the two embedded picture sheets.
+1. Fork the repository. Use a distinct brand, preserve attribution and review [content origins](ORIGINS.md).
 2. Edit the lessons, question modules, interface and styles in `src/`. The template in that directory needs to be built. Review any code changes before running them.
 3. Run the following in the root with Node.js 24.
 

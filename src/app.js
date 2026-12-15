@@ -29,10 +29,10 @@ function nav(v,route){
  visit(page,path,title,data,page==='results'&&browserNav&&history.state?.page==='practice')
  root.className=''
 view=v;s=null;reviewing=false;dialog.close();window.scrollTo(0,0)
-$('head').innerHTML=`<div class="wrap bar"><button class="logo" onclick="home()" aria-label="Free Driving Theory home"><span><svg width="26" height="26" viewBox="0 0 32 32"><path d="M4 28 11 4H21L28 28Z" fill="white"/><path d="M16 4V28" stroke="#3158e6" stroke-dasharray="4 4" stroke-width="2.6"/></svg></span>Free Driving Theory</button><nav>${[['Practice','home','home'],['Chapters','topicsView','book'],['Progress','progress','stats'],['Sign guide','guide','sign']].map(([t,id,ic])=>button(t,id+'()',v===id?'active':'',ic)).join('')}</nav><div class="lang"><i></i> English</div></div>`
-$('foot').innerHTML=`<div class="wrap bar"><span>Beta · Guido van de Graaf with AI · Errors possible</span><a href="https://freedrivingtheory.nl/about-us/">About us</a><a href="https://freedrivingtheory.nl/about-us/#contact">Contact Free Driving Theory</a>${button('Privacy','privacy()','text')}${button('Sources & exam format','about()','text','info')}</div>`
+$('head').innerHTML=`<div class="wrap bar"><button class="logo" onclick="home()" aria-label="Free Driving Theory home"><span><svg width="26" height="26" viewBox="0 0 32 32"><path d="M4 28 11 4H21L28 28Z" fill="white"/><path d="M16 4V28" stroke="#00675b" stroke-dasharray="4 4" stroke-width="2.6"/></svg></span>Free Driving Theory</button><nav>${[['Practice','home','home'],['Chapters','topicsView','book'],['Progress','progress','stats'],['Sign guide','guide','sign']].map(([t,id,ic])=>button(t,id+'()',v===id?'active':'',ic)).join('')}</nav><div class="lang"><i></i> English</div></div>`
+$('foot').innerHTML=`<div class="wrap bar"><span>Beta · Guido van de Graaf with AI · Errors possible</span><a href="https://freedrivingtheory.nl/about-us/">About us</a><a href="https://freedrivingtheory.nl/about-us/#contact">Contact Free Driving Theory</a><a href="https://github.com/fogletg/rijlab/blob/main/LICENSE">Free Use Licence</a>${button('Privacy','privacy()','text')}${button('Sources & exam format','about()','text','info')}</div>`
 }
-function about(){modal(`<h2>About Free Driving Theory</h2><p>English practice for the Dutch category B car theory exam. The ${fmt(total)} original questions include variations of similar scenarios. The road photographs are AI-generated illustrations. Use the stated conditions, sign insets and measurements for each problem. Junction diagrams show the intended routes in white. There is no affiliation with CBR or instructor certification.</p><h3>Exam simulation</h3><p>Two warm-ups, then 52 questions, including two randomly placed trial questions. Pass with 44 out of 50. Here the countdown starts after the warm-ups. Topic distribution, illustrations and controls are for practice.</p><p>${link(CBR,'CBR exam rules')} · ${link('https://www.cbr.nl/nl/service/nl/nl/testvragen-in-het-theorie-examen-1','Trial questions')}</p><h3>Check the rules</h3><p>Each explanation links to a source. The current Dutch rules take precedence over translations. Some questions test safe choices or calculation skills rather than a legal requirement.</p><p>${link(RVV,'RVV 1990 and official signs')} · ${link(EN,'English government handbook (2024)')} · ${link(SPEED,'Motorway limits')} · ${link(TOW,'Trailer licences')}</p><p>Progress is stored in this browser on this device. Clearing site data removes it.</p>`)}
+function about(){modal(`<h2>About Free Driving Theory</h2><p>English practice for the Dutch category B car theory exam. The ${fmt(total)} original questions include variations of similar scenarios. The road diagrams are simplified and not to scale. Use the stated conditions, sign insets and measurements for each problem. Junction diagrams show the intended routes in white. There is no affiliation with CBR or instructor certification.</p><h3>Exam simulation</h3><p>Two warm-ups, then 52 questions, including two randomly placed trial questions. Pass with 44 out of 50. Here the countdown starts after the warm-ups. Topic distribution, illustrations and controls are for practice.</p><p>${link(CBR,'CBR exam rules')} · ${link('https://www.cbr.nl/nl/service/nl/nl/testvragen-in-het-theorie-examen-1','Trial questions')}</p><h3>Check the rules</h3><p>Each explanation links to a source. The current Dutch rules take precedence over translations. Some questions test safe choices or calculation skills rather than a legal requirement.</p><p>${link(RVV,'RVV 1990 and official signs')} · ${link(EN,'English government handbook (2024)')} · ${link(SPEED,'Motorway limits')} · ${link(TOW,'Trailer licences')}</p><p>Progress is stored in this browser on this device. Clearing site data removes it.</p>`)}
 function modal(html){dialog.innerHTML=button('','dialog.close()','x','close','aria-label="Close dialog"')+html;if(!dialog.open)dialog.showModal();dialog.scrollTop=0}
 const track=(n,max)=>`<div class="track"><div style="width:${100*n/max}%"></div></div>`
 const tile=(ic,title,line,fn,cl='')=>button(`<span class="tileicon ${cl}">${icon(ic,25)}</span><span><b>${title}</b><small>${line}</small></span>`,fn,'tile')
@@ -80,15 +80,7 @@ function studyActions(){
 }
 function home(){
 nav('home')
-let remaining=total-done()
-root.innerHTML=`${!storageOK?'<p>Browser storage is off. Progress lasts only until you close or reload this page.</p>':''}
-<div class="intro"><h1>Dutch driving theory</h1><span class="tag">${icon('car',18)} Category B</span></div>
-
-<div class="beta-note"><b>Beta</b> Created by Guido van de Graaf with AI assistance. Questions and illustrations may contain mistakes. Independent of CBR. <a href="https://freedrivingtheory.nl/about-us/#contact">Contact Free Driving Theory</a> · <a href="https://freedrivingtheory.nl/about-us/">About us</a></div>${db.runs.exam?'':`<section class="hero"><div class="art">${landscape()}</div><div class="heroCopy"><span class="cap">Free CBR-style practice</span><h2>Mock theory exam</h2><div class="spec">${icon('list',19)}52 questions <i></i>${icon('clock',18)}30 minutes</div><p>Get 44 of 50 scored questions right to pass.</p>${button('Start mock exam','setupExam()','primary','play')}</div></section>`}
-<div class="heading"><h2>Study and practise</h2>${button('All chapters','topicsView()','text','grid')}</div>${studyActions()}
-<div class="tiles">${tile('target','Study by chapter','Choose a lesson or chapter test','topicsView()','green')}${tile('repeat','Review mistakes',missed().length?missed().length+' questions to retry':'No mistakes to review','startPool(1)','orange')}${tile('clock','Daily five','Optional daily challenge · Reminders &amp; AI','dailyTools()')}</div>
-${savedRow('daily','Resume Daily five')}
-<button class="startvisual" onclick="visualPractice()">${streetPhoto(12)}<span><b>Visual practice</b><small>Compare roads and tap vehicles in crossing order · 10 questions</small></span>${icon("play",25)}</button><div class="coverage"><div class="bar"><h3>Question bank</h3><span><strong>${fmt(done())}</strong> / ${fmt(total)} practised</span></div>${track(done(),total)}<div class="bar"><small>${remaining?fmt(remaining)+' questions still to try':'You’ve practised every question.'}</small>${button(remaining?'Practise unseen':'Practise again',remaining?'startPool(3)':'begin(0,10)','text')}</div></div>`
+root.innerHTML=routeHome()
 showAd()
 // Public website study links
 }
@@ -105,7 +97,7 @@ root.innerHTML=`<div class="intro"><h1>Your progress</h1><button class="outline"
 function settings(){modal('<h2>Browser storage</h2><p>Progress is saved on this browser only. Resetting removes all answers, saved questions, scores and unfinished sessions. This cannot be undone.</p>'+button('Keep progress','dialog.close()','primary')+button('Delete all progress','db=empty();save();home()','text danger'))}
 function setupExam(){
  if(db.runs.exam)return resume('exam')
- showSetup('examSetup','exam','Mock exam',`<h1>Mock theory exam</h1><p>Try two warm-up questions before the clock starts. Then answer 52 questions. Two hidden trial questions are excluded from your score.</p><p>You can skip, flag and change answers. You need <b>44 out of 50</b> to pass. Answers appear after submission.</p><div class="stack">${button('Standard · 30 minutes','warm(30)','primary','clock')}${button('Extra time · 45 minutes','warm(45)','outline')}</div>`)}
+ showSetup('examSetup','exam','Mock exam',examBrief())}
 let pendingStart=null
 function replaceRun(slot,next){
  const run=db.runs[slot]
@@ -121,7 +113,7 @@ minutes=m
 let a=bank.find(q=>q.type==='image'&&q.ans==='B7'),b=bank.find(q=>q.type==='order'&&q.opts.length===2)
 start([a,b],'Warm-up',false,true)
 }
-function startPool(n){let a=[bank,missed(),marked(),bank.filter(q=>!db.seen[q.id])][n];if(!a.length)return modal('<h2>'+['','No mistakes left','No saved questions','All questions practised'][n]+'</h2><p>'+['','Incorrect answers appear here until you answer them correctly.','Use the flag on any question to save it for later.','You can still retry a mixed set.'][n]+'</p>'+button('Quick practice','begin(0,10)','primary'));begin(n,Math.min(20,a.length))}
+function startPool(n){let a=[bank,missed(),marked(),bank.filter(q=>!db.seen[q.id])][n];if(!a.length)return modal('<h2>'+['','No mistakes left','No saved questions','All questions practised'][n]+'</h2><p>'+['','Incorrect answers appear here until you answer them correctly.','Use Save question during practice to save it for later.','You can still retry a mixed set.'][n]+'</p>'+button('Quick practice','begin(0,10)','primary'));begin(n,Math.min(20,a.length))}
 function pick(pool,n){
  const fresh=shuffle(pool.filter(q=>!db.seen[q.id]))
  const seen=shuffle(pool.filter(q=>db.seen[q.id])).sort((a,b)=>db.seen[a.id].count-db.seen[b.id].count)
@@ -218,11 +210,11 @@ $('head').innerHTML=`<div class="wrap bar testtop">${button(reviewing?'Results':
 let a=response(q),hint={image:'Select one sign',order:'Tap each in order or drag each to a numbered slot',choice:'Choose one answer',number:'Enter a number',multi:'Select both correct answers'}[q.type]
 if(q.clip&&q.opts[0].includes(' · '))hint=lock?(q.type==='order'?'Green numbers show the correct order.':'Green letters show the correct answer.'):(q.type==='order'?'Tap the letters in order, or drag each driver to a slot.':q.type==='multi'?'Choose two drivers. Tap the letters or the answers.':'Tap a letter in the picture or select an answer.')
 root.innerHTML=`<div class="quiz">
-<div class="bar status"><b>Question ${position+1} <span>of ${ids.length}</span></b><div>${button(flag[q.id]?'Flagged':'Flag','flagIt()','text '+(flag[q.id]?'flagged':''),'flag')}${button('Overview','overview()','text','grid')}</div></div>
+<div class="bar status"><b>Question ${position+1} <span>of ${ids.length}</span></b><div>${button(flag[q.id]?(s.exam&&!reviewing?'Flagged':'Saved'):(s.exam&&!reviewing?'Flag':'Save question'),'flagIt()','text '+(flag[q.id]?'flagged':''),'flag')}${button('Overview','overview()','text','grid')}</div></div>
 ${mastery?`<p class="masteryStatus" role="status">Round ${mastery.round} · ${correct} of ${s.ids.length} correct · ${attempts} answer ${attempts===1?'attempt':'attempts'}</p>${track(correct,s.ids.length)}`:track(position+1,ids.length)}
-<div class="question ${q.art?'hasart':''}">${q.art?`<div class="figure"><div class="scene" id="scene">${q.art(roadInteraction(q,lock))}</div>${q.clip?button('Play approach','play()','clip','play'):''}</div>`:''}
-<section><div class="cap">${s.exam&&!reviewing?'Car theory':q.cat}${reviewing&&s.trial.includes(q.id)?' · Unscored trial':''}</div>
-<h1 tabindex="-1">${esc(q.q)}</h1><p class="hint">${hint}</p>
+<div class="question ${q.art?'hasart':''}"><div class="roadPrompt"><div class="cap">${s.exam&&!reviewing?'Car theory':q.cat}${reviewing&&s.trial.includes(q.id)?' · Unscored trial':''}</div>
+<h1 tabindex="-1">${esc(q.q)}</h1></div>${q.art?`<div class="figure"><div class="scene" id="scene">${q.art(roadInteraction(q,lock))}</div>${q.clip?button('Play approach','play()','clip','play'):''}</div>`:''}
+<section><p class="hint">${hint}</p>
 ${q.type==='order'?`<div class="slots">${many(q.opts.length,i=>button((i+1)+'. '+(a?.[i]||'…'),'unplace('+i+')','','',`ondragover="event.preventDefault()" ondrop="dropChoice(event,${i})" ${lock?'disabled':''}`))}</div>`:''}
 <div class="options ${q.type}">${q.type==='number'?`<label><input id="number" type="text" inputmode="decimal" aria-describedby="numberNote" autocomplete="off" aria-label="Answer in ${q.unit}" value="${esc(a||'')}" oninput="numberChange(this)" ${lock?'disabled':''}> ${q.unit}</label><small id="numberNote" role="status"></small>`:s.options[s.i].map((x,i)=>{
 let sel=Array.isArray(a)?a.includes(x):a===x,correct=Array.isArray(q.ans)?q.ans.includes(x):q.ans===x
