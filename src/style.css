@@ -31,3 +31,31 @@ dialog{padding:30px;width:min(510px,94%);max-height:90dvh;border:0;box-shadow:0 
 .resume{flex-wrap:wrap;overflow-wrap:anywhere}.resume>div{flex:1 1 270px}.resume small{margin-top:4px}.tiles+.resume{margin-top:16px}
 @media(max-width:580px){.resume{padding:15px;gap:12px}.resume>button{width:100%}}
 @media(max-width:600px){.intro{flex-wrap:wrap}}
+
+.bar.status{flex-wrap:wrap}
+.reportLink,.reportThanks{margin-top:12px;min-height:44px;font-size:.95rem}
+.reportLink{margin-left:-8px}
+.reportThanks{display:flex;align-items:center;gap:6px;color:#087350;font-weight:600}
+.reportForm{display:grid;gap:10px}
+.reportForm h2{margin-bottom:0}
+.reportForm p{margin:0;font-size:.92rem}
+.reportContext,.reportForm span,#reportHint{color:var(--muted);font-weight:400}
+.reportForm fieldset{margin:4px 0;padding:0;border:0;min-width:0}
+.reportForm legend,.reportForm>label{font-weight:600;padding:0}
+.reportForm fieldset label{display:flex;align-items:center;gap:10px;padding:8px 10px;min-height:46px;border:1px solid var(--line);border-radius:10px;cursor:pointer;margin-top:6px}
+.reportForm label:has(:checked){background:var(--pale);border-color:var(--blue)}
+.reportForm input{accent-color:var(--blue);width:18px;height:18px;flex-shrink:0;margin:0}
+.reportForm textarea{width:100%;resize:vertical;font:inherit;border:1px solid #8798b0;border-radius:9px;padding:8px}
+.reportActions{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+#reportStatus:empty{display:none}
+#reportStatus{color:#953628;font-weight:600}
+@media(max-width:400px){.reportForm fieldset label{font-size:.94rem}.reportActions .primary{padding:10px 14px}}
+
+@media(max-height:700px),(max-width:350px){
+ dialog:has(.reportForm){padding:18px}
+ .reportForm{gap:7px}
+ .reportForm h2{font-size:1.28rem}
+ .reportContext span{display:none}
+ .reportForm fieldset label{min-height:44px;margin-top:4px;padding-block:6px}
+ .reportForm textarea{height:48px}
+}

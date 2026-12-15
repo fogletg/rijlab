@@ -1,0 +1,71 @@
+// Reports are independent of answers, bookmarks and saved progress.
+const sentReports=new Set()
+function reportLink(q){
+ if(sentReports.has(q.id))return '<div class="reportThanks" role="status">'+icon('check')+'Report sent. Thank you!</div>'
+ return button('Report a mistake','openReport('+q.id+')','text reportLink','flag','id="reportQuestion"')
+}
+
+function openReport(id){
+ const q=id===null?null:bank[id]
+ const title=q?'Report a mistake':'Send feedback'
+ if(location.protocol==='file:'){
+  modal('<h2>'+title+'</h2><p>This copy is offline. '+(q?'Include question #'+(id+1)+' in your message. ':'')+'</p>'+link('https://freedrivingtheory.nl/#feedback','Open online feedback'))
+  return
+ }
+ const options=[['answer','The answer looks wrong'],['picture','The picture looks wrong'],['unclear','The question is confusing'],['explanation','The explanation is unclear']]
+ modal(`<div class="reportForm">
+  <h2 id="reportTitle">${title}</h2>
+  ${q?`<p class="reportContext"><b>Question #${id+1} included</b><span> · ${esc(q.cat)}</span></p>
+  ${s.exam&&!reviewing?'<p class="danger">The exam clock is still running.</p>':''}
+  <fieldset><legend>What’s wrong? <span>(optional)</span></legend>
+   ${options.map(([value,label])=>`<label><input type="radio" name="reason" value="${value}">${label}</label>`).join('')}
+  </fieldset>`:''}
+  <label for="reportNote">${q?'Add a note <span>(optional)</span>':'What would you like us to know?'}</label>
+  <textarea id="reportNote" rows="2" maxlength="400" aria-describedby="reportHint"></textarea>
+  <p id="reportHint">Only our team sees this. Leave out personal details.</p>
+  <p id="reportStatus" role="status"></p>
+  <div class="reportActions">${button(q?'Send report':'Send feedback','','primary','','id="reportSend"')}${button('Cancel','dialog.close()','text')}</div>
+ </div>`)
+ dialog.setAttribute('aria-labelledby','reportTitle')
+ dialog.addEventListener('close',()=>dialog.removeAttribute('aria-labelledby'),{once:true})
+ const send=$('reportSend'),status=$('reportStatus'),note=$('reportNote')
+ // Reuse the token if delivery succeeded but the browser missed the response.
+ let previous,token
+ send.onclick=async()=>{
+  if(send.disabled)return
+  const reason=q?dialog.querySelector('input:checked')?.value||'check':'general'
+  const message=note.value.trim()
+  if(!q&&!message){status.textContent='Write a short note first.';note.focus();return}
+  const key=JSON.stringify([reason,message])
+  if(previous!==key){token=typeof crypto.randomUUID==='function'?crypto.randomUUID():crypto.getRandomValues(new Uint8Array(16)).reduce((str,n,i)=>str+([4,6,8,10].includes(i)?'-':'')+n.toString(16).padStart(2,'0'),'');previous=key}
+  const controls=dialog.querySelectorAll('input,textarea,button')
+  controls.forEach(el=>el.disabled=true)
+  dialog.oncancel=e=>e.preventDefault()
+  status.textContent='Sending…'
+  const controller=new AbortController(),timeout=setTimeout(()=>controller.abort(),10000)
+  try{
+   const response=await fetch('/api/reports',{method:'POST',credentials:'omit',redirect:'error',
+    headers:{'Content-Type':'application/json','X-Report':'1'},signal:controller.signal,
+    body:JSON.stringify({token,question:q?id+1:null,reason,note:message})})
+   if(response.status===429){status.textContent='Too many reports. Try again later.';return}
+   if(!response.ok||(await response.json()).received!==true)throw Error()
+   if(q)sentReports.add(id)
+   if(!send.isConnected||!dialog.open)return
+   if(q){
+    dialog.close()
+    const el=$('reportQuestion')
+    if(el){el.outerHTML=reportLink(q);const thanks=document.querySelector('.reportThanks');thanks.tabIndex=-1;thanks.focus({preventScroll:true})}
+   }else{
+    dialog.removeAttribute('aria-labelledby')
+    modal('<h2>Feedback sent</h2><p>Thank you for helping us improve.</p>'+button('Done','dialog.close()','primary'))
+   }
+  }catch{
+   status.textContent='We couldn’t confirm delivery. Check your connection and try again.'
+   send.textContent='Try again'
+  }finally{
+   clearTimeout(timeout)
+   controls.forEach(el=>el.disabled=false)
+   dialog.oncancel=null
+  }
+ }
+}

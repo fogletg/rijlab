@@ -6,11 +6,11 @@
 
 Independent study material for the Dutch category B car theory exam. Study 66 lessons across 13 chapters, practise with 1,080 exercises including variations, compare two roads, work out crossing order and review explanations for mistakes. The mock exam gives you 30 minutes for 52 questions. Two are unscored and you need 44 of 50 scored answers.
 
-These are original study exercises. CBR does not supply or endorse them. Some road illustrations are AI generated. Check the linked sources for current rules and the [CBR website](https://www.cbr.nl/) for exam requirements. Please report unclear questions with the exact wording, the conflicting rule and a primary source.
+These are original study exercises. CBR does not supply or endorse them. Some road illustrations are AI generated. Check the linked sources for current rules and the [CBR website](https://www.cbr.nl/) for exam requirements. Use **Report a mistake** under the answer choices to flag a question.
 
 ## Daily five and saved progress
 
-Guido van de Graaf built this beta with AI assistance. Errors are possible. Use the report link on an explanation to include the question number in a public GitHub report. Do not include personal data. See [About us and contact](https://freedrivingtheory.nl/about-us/#contact). Forks should replace the contact address and author details before deploying.
+Guido van de Graaf built this beta with AI assistance. Errors are possible. Choose **Report a mistake** and then **Send report**. The question number is included automatically. Picking a reason or writing a note is optional. **Save** bookmarks a question for your own review. See [About us and contact](https://freedrivingtheory.nl/about-us/#contact). Forks should replace the feedback destination for offline copies and author details before deploying.
 
 Open [Daily five](https://freedrivingtheory.nl/#daily) for a 30-day calendar download, a prompt to paste into an AI assistant or a link to share with a study partner. The calendar uses local times and includes the questions and a link for each date. Import once and enable notifications in your calendar. These controls do not enrol you in a mailing list or send automatic messages.
 
@@ -87,6 +87,18 @@ docker compose -f compose.local.yaml up -d --build
 ```
 
 Point a separate HTTPS virtual host at `http://127.0.0.1:18742`. Keep the application port private. Serve only the built site. Check headers and the practice flow after each release. Deploy reviewed revisions and retain a working revision for rollback.
+
+## Private feedback inbox
+
+Both Compose configurations start a Node 24 service on the private network. Keep the Compose project name and the reports_data volume across upgrades. Caddy forwards /api/reports to this service. A static-only host needs the same endpoint for submissions. The offline file offers a link to the public site instead.
+
+After building, run `node test-reports.cjs`. After a Compose rollout send a test from a question, then read the latest 50 reports on the host. For the dedicated host omit `-f compose.local.yaml`.
+
+```sh
+docker compose -f compose.local.yaml exec -T reports node reports.cjs list 50
+```
+
+Reports show UTC time, bank question ID and wording, reason and optional note. A general message has no question. Use the ID in the corresponding release's data files to check the answer and explanation. Review this inbox regularly. No email or GitHub notifications are sent. Treat notes as untrusted text and keep them private.
 
 ## Reuse
 
