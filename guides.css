@@ -1,25 +1,25 @@
 *{box-sizing:border-box}
-body{margin:0;color:#172644;background:#f5f7fb;font:17px/1.53 "Segoe UI",Arial,sans-serif}
+body{margin:0;color:#143e38;background:#f8f6ee;font:17px/1.53 "Segoe UI",Arial,sans-serif}
 header{background:white;border-bottom:1px solid #dce3ed}
 nav,main{width:min(1120px,91%);margin:auto}
 nav,.logo,.start,.choices,label{display:flex;align-items:center}
 nav{justify-content:space-between;padding:18px 0;gap:12px 26px;flex-wrap:wrap}
-a{color:#2246c2;font-weight:650;text-underline-offset:4px}
+a{color:#00675b;font-weight:650;text-underline-offset:4px}
 nav a,.start{text-decoration:none}
 nav a:hover,.extra:hover{text-decoration:underline}
-.logo{gap:9px;font-size:23px;letter-spacing:-.7px;color:#172644}
+.logo{gap:9px;font-size:23px;letter-spacing:-.7px;color:#143e38}
 .hero{display:grid;grid-template-columns:1fr 1.05fr;gap:7%;align-items:center;padding:56px 0}
 h1,h2,h3,p,figure,fieldset{margin:0}
 small,figcaption,.note,footer p{font-size:14px}
-small{font-size:13px;font-weight:750;color:#254bc8;letter-spacing:1.55px;text-transform:uppercase}
+small{font-size:13px;font-weight:750;color:#00675b;letter-spacing:1.55px;text-transform:uppercase}
 h1{font-size:clamp(38px,4.4vw,60px);letter-spacing:-.044em;line-height:1.05;margin:17px 0}
 p,figcaption{color:#465a76}
 .hero section p:first-of-type{font-size:19px;max-width:46ch}
-.start{display:inline-flex;justify-content:center;gap:18px;padding:14px 22px;background:#284fd9;color:white;border-radius:12px;margin:25px 0 8px}
-.start:hover{background:#1838ae}
+.start{display:inline-flex;justify-content:center;gap:18px;padding:14px 22px;background:#00675b;color:white;border-radius:12px;margin:25px 0 8px}
+.start:hover{background:#143e38}
 .extra{display:inline-block;margin-left:12px}
-article{background:white;box-shadow:0 10px 32px #1c3e7710;border:1px solid #dce3ed;padding:14px;border-radius:22px;min-width:0}
-figure{background:#ecf3ff;border-radius:13px;overflow:hidden}
+article{background:white;box-shadow:0 10px 32px #143e3810;border:1px solid #dce3ed;padding:14px;border-radius:22px;min-width:0}
+figure{background:#e2f2e9;border-radius:13px;overflow:hidden}
 figure>svg{display:block;width:100%;height:auto}
 figcaption{padding:9px 14px;font-weight:600}
 .signs{display:flex;justify-content:space-evenly;gap:5%;padding:7% 6%;text-align:center}
@@ -29,8 +29,8 @@ fieldset{border:0;min-width:0;margin:16px 5px 5px;padding:0}
 legend{font-size:19px;line-height:1.35;font-weight:700}
 .choices{flex-wrap:wrap;gap:8px;margin-top:12px}
 label{cursor:pointer;flex:auto;gap:8px;padding:10px;border:1px solid #cad6e5;border-radius:9px;font-weight:600}
-input{accent-color:#284fd9;margin:0;width:17px;height:17px}
-label:hover{background:#eef4ff}
+input{accent-color:#00675b;margin:0;width:17px;height:17px}
+label:hover{background:#e2f2e9}
 label:has(.right:checked){background:#e5f7ec;border-color:#13805d}
 label:has(.miss:checked){background:#fff1e6;border-color:#ac4c12}
 .explain,.yes,.no{display:none}
@@ -49,3 +49,5 @@ footer{margin:0}
 footer nav{padding:0 0 14px;justify-content:flex-start;width:100%}
 :focus-visible{outline:3px solid #9a4f00;outline-offset:3px}
 @media(max-width:800px){.hero,.tips{grid-template-columns:1fr;gap:22px}.hero{padding:32px 0}.start{margin-top:16px}.hero section p:first-of-type{font-size:17px}main{max-width:570px}article{padding:10px}legend{font-size:17px}.choices{font-size:16px}.extra{margin:10px 0 0 5px}.signs strong{font-size:15px}}
+
+header{background:#f8f6ee}h1,h2{font-family:Georgia,serif;font-weight:400}a.start{border-radius:8px;box-shadow:none}

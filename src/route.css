@@ -1,0 +1,137 @@
+:root{--ink:#143e38;--muted:#48635e;--blue:#00675b;--line:#cbd9d1;--bg:#f8f6ee;--pale:#e2f2e9;--orange:#f98148}
+header{background:var(--bg)}
+header .logo span{border-radius:50%;transform:none}
+nav .active,nav button:hover,.text:hover{background:var(--pale)}
+a{text-underline-offset:3px}
+h1,.routeHome h2,.brief h2,.nextRoute .resume b{font-family:Georgia,serif;font-weight:normal;letter-spacing:-.036em}
+.primary,.outline{box-shadow:none;border-radius:8px}
+.primary:hover:not(:disabled),.quiz .controls .primary:hover:not(:disabled){background:#00473e}
+.track>div,.quiz .track>div,.quiz .controls .primary{background:var(--blue)}
+.track,.quiz .track{background:#dbe7df}
+.card,.resume,.signs article,.coverage{border-color:var(--line);border-radius:12px}
+.routeTitle{display:flex;align-items:end;justify-content:space-between;gap:12px;margin:32px 0 25px}
+.routeTitle h1{font-size:clamp(2.4rem,4.7vw,4rem);line-height:1.04;margin-top:8px}
+.routeTitle p{margin:0 0 4px;max-width:29ch}
+.eyebrow,.cap{font:700 .77rem/1.5 "Segoe UI",Arial,sans-serif;letter-spacing:.11em;text-transform:uppercase;color:var(--blue)}
+.workbench{display:grid;grid-template-columns:minmax(0,2.4fr) minmax(270px,1fr);gap:20px}
+#experiment,.nextRoute,.clockChoice{border-radius:18px;overflow:hidden}
+#experiment{display:grid;grid-template-columns:minmax(0,1.08fr) minmax(0,1fr);background:white;border:1px solid var(--line)}
+.fieldMap{position:relative;background:#c6e4cc;display:grid;align-content:center}
+.fieldMap>svg{width:100%;height:auto}
+.signZoom{position:absolute;width:24%;right:8%;top:calc(50% + 6%);padding:2%;border-radius:12px;background:white;box-shadow:0 6px 12px #11232326}
+.signZoom .sign,.signZoom svg{width:100%;height:auto}
+.fieldTask{padding:clamp(20px,2.2vw,34px);align-self:center;overflow-wrap:anywhere}
+.fieldTask h2{font-size:clamp(1.75rem,2.55vw,2.36rem);margin:14px 0}
+.fieldTask h2:focus{outline:none}
+.fieldTask p{color:var(--ink);font-size:1.05rem}
+.fieldChoices{display:flex;gap:10px;margin-bottom:16px}
+.fieldChoices button{flex:1;border:1.5px solid var(--blue);color:var(--blue)}
+.fieldChoices [aria-pressed=true]{background:var(--blue);color:white}
+.fieldTask .reason{padding-left:12px;border-left:4px solid var(--orange);font-size:.98rem}
+.nextRoute{display:flex;flex-direction:column;justify-content:space-between;gap:20px;padding:24px;color:white;background:#123e38;overflow-wrap:anywhere}
+.nextRoute .eyebrow{color:#afe4c3}
+.nextRoute .resume{background:transparent;padding:0;border:none;margin:10px 0 0;gap:14px;box-shadow:none}
+.nextRoute .resume b{font-size:1.65rem;line-height:1.15;display:block;margin:4px 0 9px}
+.nextRoute small,.nextRoute p{color:#e0efe8}
+.nextRoute .primary{background:#b4edc7;color:var(--ink);width:100%}
+.nextRoute .primary:hover:not(:disabled){background:#eaffef}
+.nextRoute .text{color:white;margin-left:-9px}
+.nextRoute .text:hover{background:#265950}
+.nextRoute .track{height:6px;margin:9px 0;background:#477067}
+.nextRoute .track>div{background:var(--orange)}
+.nextRoute strong{font-size:1.48rem;display:block;margin-top:6px}
+.nextRoute strong small{display:inline}
+.log,.reviewNote{border-top:1px solid #477067;padding-top:16px}
+.reviewNote h3{margin-top:8px}
+.reviewNote p{margin:5px 0}
+.routeHome>.resume,.unfinished{margin-top:24px}
+.unfinished h2{margin-bottom:14px}
+.routeHome .heading h2,.unfinished h2{font-size:1.86rem}
+.routeTools{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));column-gap:28px}
+.routeTool{padding:19px 0;border-top:1px solid #aec5b9;justify-content:flex-start;text-align:left;gap:14px}
+.routeTool svg{color:var(--blue)}
+.routeTool b{font-size:1.06rem}
+.routeTool span:last-child{margin-left:auto;font-size:1.25rem}
+.routeTool:hover b{text-decoration:underline;text-underline-offset:5px}
+.routeHome .beta-note{margin-top:23px}
+.stops{margin-top:20px;background:white;border-radius:16px;overflow:hidden;border:1px solid var(--line)}
+.stops .chaptercard{display:grid;grid-template-columns:50px 1.6fr 1fr minmax(135px,.7fr);width:100%;gap:16px;align-items:center;padding:18px 22px;border:none;border-radius:0}
+.stops .chaptercard+.chaptercard{border-top:1px solid var(--line)}
+.stops .chaptercard:hover{background:#eaf6ed;transform:none}
+.stops .chaptercard:focus-visible{outline-offset:-4px}
+.stops .chaptercard b{margin:0 0 4px}
+.stopNo{background:var(--pale);color:var(--blue);width:44px;line-height:44px;border-radius:50%;text-align:center}
+.stops .track{margin:8px 0}
+.stops .retryline{text-align:right;color:var(--blue);margin:0}
+.studyPage.setup:has(.brief){max-width:950px}
+.brief{display:grid;grid-template-columns:1.2fr 1fr;gap:30px;align-items:center;margin-top:5vh}
+.brief h1{font-size:clamp(2rem,4vw,3rem)}
+.brief ol{list-style:none;padding:0;counter-reset:stage}
+.brief li{position:relative;counter-increment:stage;padding:14px 0 14px 54px}
+.brief li:before{content:counter(stage);position:absolute;left:0;top:15px;width:36px;line-height:36px;text-align:center;border-radius:50%;background:#c9e6d5;font-weight:700}
+.clockChoice{padding:28px;background:white;border:1px solid var(--line);border-top:6px solid var(--orange)}
+header:has(.testtop){background:var(--ink)}
+.testtop .text:hover{background:#205c52}
+body:has(.session){background:var(--bg)}
+.quiz .question{min-height:0;align-items:start;gap:20px;padding:10px 0}
+.roadPrompt{grid-column:1/-1;max-width:850px;overflow-wrap:anywhere}
+.roadPrompt h1{font-size:clamp(1.38rem,2.35vw,2rem);line-height:1.24}
+.quiz .hasart section{border:0;padding:0;margin:0 auto}
+.quiz .hint{margin-top:0;color:var(--muted)}
+.quiz .figure{padding:12px;background:#e4efe8;border-radius:14px;align-self:start;overflow:visible}
+.quiz .options button.chosen{background:#daf1e7;border-color:var(--blue)}
+.quiz .options .chosen .letter{background:var(--blue);color:white}
+.session .controls{background:var(--bg)}
+.crop>svg{display:block;width:100%;height:100%;background:#b3decb}
+.crop.signed .inset{inset:10% auto auto 50%;transform:translateX(-50%);width:48%}
+.meterArt{display:grid;place-items:center;padding:15px;background:#d6e8df}
+.scene>.crop,.scene>.crop.spot,.studyview>div>.crop{aspect-ratio:5/4!important}
+.scene>.crop,.scene>.crop.spot{max-width:390px}
+.panel .crop{aspect-ratio:5/4}
+.scene .signed .inset{width:53%}
+.scene .crop.signed>svg{opacity:.5}
+.quiz .question:not(.hasart) section{margin:0}
+.lessonintro,.studyview,.feedback.correction{background:#f1f8f3;border-color:var(--line)}
+@media(max-width:1020px){
+ .workbench{grid-template-columns:1fr}
+ .nextRoute{display:grid;grid-template-columns:1.3fr 1fr;gap:30px}
+ .log,.reviewNote{border:0;border-left:1px solid #477067;padding:0 0 0 24px}
+ .routeTools{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:740px){
+ .routeTitle{display:block;margin:20px 0 16px}
+ .routeTitle p{max-width:none;margin-top:7px;font-size:.95rem}
+ .brief,.nextRoute{grid-template-columns:1fr;gap:14px;margin-top:0}
+ .log,.reviewNote{border:0;border-top:1px solid #477067;padding:14px 0 0}
+ .stops .chaptercard{grid-template-columns:42px 1fr;gap:6px 14px;padding:16px}
+ .routeCount,.stops .retryline{grid-column:2;text-align:left}
+ .quiz .question{gap:12px}
+ .quiz .figure{padding:6px}
+ .quiz .figure .crop:not(.panel .crop){max-width:270px}
+ .quiz .figure .scene>svg.junction{max-width:320px}
+ .quiz .controls{position:static}
+ .routeHome .heading h2{font-size:1.55rem}
+ .routeHome .heading .text{flex-shrink:0}
+}
+@media(max-width:640px){
+ #experiment,.routeTools{grid-template-columns:1fr}
+ .fieldMap>svg{max-width:280px;margin:auto}
+ .fieldMap{background:#c6e4cc;justify-items:center}
+ .signZoom{width:min(22%,68px);right:calc(50% - min(42%,119px))}
+ .fieldTask{padding:18px}
+ .fieldTask h2{margin:6px 0}
+ .fieldTask p{margin:6px 0 14px;font-size:1rem}
+ .fieldChoices{margin-bottom:10px}
+ .nextRoute,.clockChoice{padding:19px}
+ .routeTool{padding:15px 0}
+ .routeHome .heading{align-items:flex-start}
+ .routeHome .heading .text{padding:4px}
+}
+@media(max-width:410px){
+ header nav button{font-size:.82rem;padding:9px 4px}
+ header nav svg{display:none}
+ .quiz .status{align-items:start}
+ .quiz .status>div{display:flex;gap:4px;flex-wrap:wrap}
+ .quiz .status .text{padding:6px 2px}
+ .quiz .controls button{padding:9px 6px}
+}

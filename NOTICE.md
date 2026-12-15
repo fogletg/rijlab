@@ -6,4 +6,4 @@ An example credit for an adaptation is “Based on [Free Driving Theory](https:/
 
 The [previous release](https://github.com/fogletg/rijlab/tree/c5b035ee96330ea38b820dc1f28e6051ca9f7b46) and earlier copies keep their applicable permissions. In that release, MIT covered the software and CC BY 4.0 covered original educational content where rights applied. Earlier notices and licences remain in the corresponding revisions.
 
-Traffic laws, official symbols, source material and third-party marks retain their own legal status. Some road views are AI-generated illustrations. Rights are granted only where they exist and can be licensed. The practice questions are independent of CBR. No rights to another publisher’s ad account are included.
+Traffic laws, official symbols, source material and third-party marks retain their own legal status. This build uses source-drawn road diagrams. AI assisted the development of the course and illustrations. See [origins and review](ORIGINS.md). Rights are granted only where they exist and can be licensed. The practice questions are independent of CBR. No rights to another publisher’s ad account are included.

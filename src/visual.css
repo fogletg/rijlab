@@ -1,5 +1,5 @@
 .crop{display:block;position:relative;overflow:hidden;aspect-ratio:4/3;width:100%;isolation:isolate;background:#d9e8ef}
-.shot{display:block;position:absolute;inset:50% 0 auto;transform:translateY(-50%);width:100%;aspect-ratio:1;background-size:410% 410%;background-repeat:no-repeat;background-position:var(--sx) var(--sy);z-index:-1}
+
 .scene>.crop{max-width:415px;border:4px solid white}
 .scene>.crop.spot{aspect-ratio:1;max-width:350px}
 .studyview>div>.crop{aspect-ratio:1!important;max-width:350px;margin:auto}
@@ -7,7 +7,7 @@
 .inset .sign,.scene .inset .sign{display:block;margin:0;width:100%;height:auto;filter:none}
 .inset .sign svg{display:block;aspect-ratio:1}
 .scene .signed .inset{width:46%;top:7%;right:5%;padding:3%}
-.scene .signed .shot{filter:blur(1.7px) brightness(.84)}
+
 .context{position:absolute;bottom:8px;left:8px;color:white;font-size:.78rem;background:#153646de;border-radius:4px;padding:4px 8px}
 .paired{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px;background:#fff;border:4px solid white;width:100%}
 .panel{display:flex;flex-direction:column;background:#e6edf2;min-width:0}

@@ -1,13 +1,9 @@
 // Run from the repository root with Node 24. Build only reviewed sources.
-// Keep the two image sheets in the standalone file so the repo needs just one copy.
 const fs=require('node:fs'),vm=require('node:vm'),assert=require('node:assert/strict')
 const read=file=>fs.readFileSync(file,'utf8').replace(/\r\n?/g,'\n')
-const original=read('index.html')
-const sheets=original.match(/<style>(\.sheet0\{background-image:[\s\S]*?)<\/style>/)?.[1]
-assert(sheets && sheets.includes('.sheet1{'))
 const ui=read('src/index.html')
 const js=[]
-const web=ui.replace(/<link rel="stylesheet" href="([a-z]+\.css)">/g,(_,n)=>'<style>'+(n==='photos.css'?sheets:read('src/'+n))+'</style>')
+const web=ui.replace(/<link rel="stylesheet" href="([a-z]+\.css)">/g,(_,n)=>'<style>'+read('src/'+n)+'</style>')
  .replace(/<script src="([a-z]+\.js)"><\/script>/g,(_,n)=>{
   const src=read('src/'+n)
   if(n!=='app.js')js.push(src)
@@ -33,7 +29,7 @@ const items=bank.map(q=>{
  assert(q.src.startsWith('https://') && q.why && q.q)
  return {id:q.id+1,chapter:q.cat,type:q.type,question:q.q,scene,choices,unit:q.unit||'',answer:q.ans,explanation:q.why,source:q.src}
 })
-assert(items.length>0)
+require('./test-sources.cjs')(items,web)
 fs.mkdirSync('data',{recursive:true})
 const parts=[]
 for(let n=0;n<items.length;n+=80){
