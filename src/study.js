@@ -7,28 +7,19 @@ const chapterAttempts=test=>Object.values(test.attempts).reduce((sum,n)=>sum+n,0
 function masteryCount(run){
  return run.ids.filter(id=>run.checked[id]&&isRight(bank[id],run.answers[id])).length
 }
-function chapterResume(){
- const run=db.run
- if(!run?.chapterTest)return ''
- const detail=run.chapterTest.mode==='mastery'
-  ? `Round ${run.chapterTest.round} · ${masteryCount(run)} of ${run.ids.length} correct`
-  : `${Object.keys(run.checked).length} of ${run.ids.length} checked`
- return `<div class="resume"><div><b>${esc(run.title)}</b><small>${detail}</small></div>${button('Resume test','resume()','primary')}</div>`
-}
+function chapterResume(){return savedRow('chapter','Resume test')}
 function chapterTest(i,mode){
  const {all,wrong}=chapterStats(i)
  if(mode==='weak'&&!wrong.length)return chapter(i)
- if(replaceRun(`chapterTest(${i},&quot;${mode}&quot;)`))return
  const pool=shuffle(mode==='weak'?wrong:all)
  const list=mode==='quick'?pool.slice(0,10):pool
  const test={chapter:i,mode}
  if(mode==='mastery')Object.assign(test,{round:1,pending:list.map(q=>q.id),attempts:{}})
- db.lastChapter=i
  start(list,names[i]+' · '+chapterModes[mode],false,false,test)
 }
 function chapterTestPanel(i,stats){
  const {all,tried,wrong,correct}=stats
- const resume=db.run?.chapterTest?.chapter===i?chapterResume():''
+ const resume=db.runs.chapter?.chapterTest?.chapter===i?chapterResume():''
  const weakUnits=courseByChapter[i].map(u=>({u,count:u.ids.filter(id=>db.seen[id]?.last===false).length})).filter(x=>x.count).sort((a,b)=>b.count-a.count)
  const testButton=(mode,label,cls='outline')=>button(label,`chapterTest(${i},&quot;${mode}&quot;)`,cls)
  return `<aside class="card studytools" id="chapterTests" aria-labelledby="chapterTestsTitle">
@@ -46,7 +37,7 @@ function chapterTestPanel(i,stats){
 }
 function chapterCard(i) {
  const {all,tried,wrong,correct}=chapterStats(i)
- const active=db.run?.chapterTest?.chapter===i
+ const active=db.runs.chapter?.chapterTest?.chapter===i
  return `<button class="chaptercard" onclick="chapter(${i})">${streetPhoto(teaching[i][0])}<span class="cap">Chapter ${i+1}</span><b>${names[i]}</b><span class="artmark">${pic(lessons[i][1])}</span>${track(correct,all.length)}<small>${correct} of ${all.length} correct · ${all.length-tried.length} unseen</small><small>${unitProgress(i)}</small><small class="retryline">${active?'Test in progress':correct===all.length?'All questions correct':wrong.length?wrong.length+' to review':db.lastChapter===i?'Last opened':''}</small></button>`
 }
 function topicsView(){

@@ -160,7 +160,6 @@ function casePage(n,start){
  target.scrollIntoView?.({block:'start'})
 }
 function unitPractice(n){
- if(replaceRun('unitPractice('+n+')'))return
  const u=courseUnits[n]
  start(pick(u.ids.map(id=>bank[id]),Math.min(5,u.ids.length)),'Lesson '+(n+1)+' · '+names[u.chapterIndex])
 }
