@@ -100,11 +100,12 @@ function targetedHint(q,a){
  return ''
 }
 function explain(q){
+ const sign=quizSign(q)
  const ok=right(q),a=response(q),hint=ok?'':targetedHint(q,a),i=names.indexOf(q.cat)
  return `<aside class="feedback ${ok?'good':'correction'}" aria-live="polite"><b>${ok?'Correct':complete(q)?'Not quite':'Unanswered'}</b>
  ${ok?'':`<dl><dt>Your answer</dt><dd>${complete(q)?esc(format(q,a)):'Incomplete or unanswered'}</dd><dt>Correct answer</dt><dd>${esc(format(q,q.ans))}</dd></dl>`}
- ${!ok?'<strong>Why this answer?</strong>':''}<p>${esc(q.why)}</p>${hint?'<p class="cue">'+esc(hint)+'</p>':''}
- ${!ok&&!s.warm&&!s.trial.includes(q.id)&&db.seen[q.id]?.misses?coachCard(trouble(courseByQuestion[q.id]),!reviewing):''}<div class="refs">${button('Review rule · '+esc(courseByQuestion[q.id].title),'focusRule('+q.id+')','text','book')}${button('Chapter summary','studyInPlace('+i+')','text')}${link(q.src,'Check the source')} <a href="https://github.com/fogletg/rijlab/issues/new?title=Free%20Driving%20Theory%20question%20%23${q.id+1}">Report publicly on GitHub · #${q.id+1}</a></div></aside>`
+ ${!ok?'<strong>Why this answer?</strong>':''}<p>${sign?'<b>Sign '+esc(sign[0])+' · '+esc(sign[1])+'</b><br>'+esc(sign[3]):esc(q.why)}</p>${hint?'<p class="cue">'+esc(hint)+'</p>':''}
+ ${!ok&&!s.warm&&!s.trial.includes(q.id)&&db.seen[q.id]?.misses?coachCard(trouble(courseByQuestion[q.id]),!reviewing):''}<div class="refs">${button('Review rule · '+esc(sign?sign[0]+' · '+sign[1]:courseByQuestion[q.id].title),'focusRule('+q.id+')','text','book')}${button('Chapter summary','studyInPlace('+i+')','text')}${link(q.src,'Check the source')} <a href="https://github.com/fogletg/rijlab/issues/new?title=Free%20Driving%20Theory%20question%20%23${q.id+1}">Report publicly on GitHub · #${q.id+1}</a></div></aside>`
 }
 function recap(){
  const ids=s.ids.filter(id=>!s.trial.includes(id))
