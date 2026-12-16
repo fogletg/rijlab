@@ -102,19 +102,18 @@ fs.mkdirSync('site/about-us',{recursive:true})
 write('about-us/index.html',aboutPage)
 const app=source.replaceAll('https://freedrivingtheory.nl/about-us/','/about-us/').replace('</head>','<link rel="canonical" href="'+base+'/"></head>').replace('</main>',nav+'</main>')
  .replace('// Public website study links',"root.insertAdjacentHTML('beforeend',"+JSON.stringify(nav)+")")
- .replace(/home\(\)\s*<\/script>\s*<\/body>/,`home()
+ .replace('// Public website entry points',`
 const entryPoints={'#daily':dailyTools,'#mixed':()=>begin(0,10),'#signs':()=>chapterTest(0,'quick'),'#priority':()=>chapterTest(1,'quick'),'#exam':setupExam,'#guide':guide}
-const dayRoute=location.hash.match(/^#daily-([0-9]{4}-[0-9]{2}-[0-9]{2})$/)
+const dayRoute=entryHash.match(/^#daily-([0-9]{4}-[0-9]{2}-[0-9]{2})$/)
 if(dayRoute){
  const n=Date.parse(dayRoute[1]+'T00:00:00Z')/86400000
- if(Number.isSafeInteger(n)&&n>=20000&&n<50000)entryPoints[location.hash]=()=>dailyBegin(n)
+ if(Number.isSafeInteger(n)&&n>=20000&&n<50000)entryPoints[entryHash]=()=>dailyBegin(n)
 }
-if(Object.hasOwn(entryPoints,location.hash)){
- const openEntry=entryPoints[location.hash]
- history.replaceState(null,'',location.pathname+location.search)
+if(Object.hasOwn(entryPoints,entryHash)){
+ const openEntry=entryPoints[entryHash]
  openEntry()
 }
-</script></body>`)
+`)
 assert(app.includes('const entryPoints=')&&app.includes('root.insertAdjacentHTML'))
 write('index.html',app)
 write('sitemap.xml','<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'+['/','/about-us/',...pages.map(p=>'/'+p.slug+'/')].map(path=>'<url><loc>'+base+path+'</loc></url>').join('\n')+'</urlset>\n')
