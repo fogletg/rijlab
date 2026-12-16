@@ -2,7 +2,7 @@
 
 [Start practising for free](https://freedrivingtheory.nl/) · [Question data](data/manifest.json) · [Security](SECURITY.md) · [Reuse](NOTICE.md)
 
-**Free reuse only.** Paid courses require written permission. [Read the licence](LICENSE).
+**You’re free to use, modify and share this project’s code and learning materials with credit.** You need written permission before using them in paid courses or charging for access. [Read the licence](LICENSE).
 
 Independent study material for the Dutch category B car theory exam. Study 66 lessons across 13 chapters, practise with 1,080 exercises including variations, compare two roads, work out crossing order and review explanations for mistakes. The mock exam gives you 30 minutes for 52 questions. Two are unscored and you need 44 of 50 scored answers.
 
