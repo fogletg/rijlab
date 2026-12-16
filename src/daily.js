@@ -87,7 +87,7 @@ function checkedBackup(raw){
  const pack=JSON.parse(raw)
  check(['rijlab-progress-v1','rijlab-progress-v2'].includes(pack.format)&&object(pack.progress))
  const x=pack.progress,y=empty()
- pairs(x.seen,bank.length-1,(id,v)=>{check(object(v)&&typeof v.last==='boolean'&&integer(v.count,1e8));y.seen[id]={last:v.last,count:v.count}})
+ pairs(x.seen,bank.length-1,(id,v)=>{check(object(v)&&typeof v.last==='boolean'&&integer(v.count,1e8));check(integer(v.misses??0,v.count));y.seen[id]={last:v.last,count:v.count,misses:v.misses??0}})
  const bools=(o,max)=>{let b={};pairs(o,max,(id,v)=>{check(typeof v==='boolean');if(v)b[id]=true});return b}
  y.units=bools(x.units||{},courseUnits.length-1)
  if(x.lastUnit!=null){check(integer(x.lastUnit,courseUnits.length-1));y.lastUnit=x.lastUnit}
