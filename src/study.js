@@ -93,17 +93,37 @@ function targetedHint(q,a){
  if(q.group==='disc')return 'Check whether the question asks for the arrival time or the end of the allowed stay.'
  if(q.group==='licenceCalc')return 'Check the trailer’s rated mass first. Only then decide whether you need to add the two masses.'
  if(q.group?.startsWith('junction'))return 'Trace the paths from the drivers’ own seats. Check priority markings before applying the right-hand rule.'
- if(q.group?.startsWith('read')&&q.cat==='Road signs'){
- const other=SIGNS.find(x=>x[1]===a)
- if(other)return 'Your answer describes '+other[0]+'. '+other[3]
- }
+
  return ''
 }
+function signFeedback(q,a,ok){
+ if(q.cat!=='Road signs'||!q.group?.startsWith('read'))return ''
+ const code=q.group.slice(4), sign=signMap[code]
+ if(!sign)return ''
+ const chosen=ok||!complete(q)?null:q.type==='image'?signMap[a]:SIGNS.find(x=>x[1]===a)
+ const clues={
+  L9:'Follow the white lines. The red bar ends the branch on the right. You can drive into that side road, but you cannot drive through it. The road straight ahead continues.',
+  L8:'The red bar sits across the top of the white line. This road ends. You can drive in, but you will need to come back the same way.',
+  L2:'Look for a person on crossing stripes inside a white triangle.'
+ }
+ const compare={L9:'L8',L8:'L9'}[code]
+ function row(item,label,main=false){
+  const [id,name,,rule]=item
+  const detail=clues[id]||rule
+  return `<div style="display:flex;align-items:flex-start;gap:12px;margin:12px 0">
+   <div aria-hidden="true" style="flex:0 0 ${main?'30%':'22%'};max-width:${main?100:72}px">${pic(id)}</div>
+   <div style="min-width:0"><small>${label} · ${esc(id)}</small><br><strong>${esc(name)}</strong>
+   <p>${esc(detail)}</p>${main&&id==='L2'?'<p>'+esc(rule)+'</p>':''}</div></div>`
+ }
+ return row(sign,'Sign name',true)+
+  (compare&&chosen?.[0]!==compare?row(signMap[compare],'Compare'):'')+
+  (chosen?row(chosen,chosen[0]===compare?'Compare your answer':'Your answer matches'):'')
+}
 function explain(q){
- const ok=right(q),a=response(q),hint=ok?'':targetedHint(q,a),i=names.indexOf(q.cat)
+ const ok=right(q),a=response(q),signReview=signFeedback(q,a,ok),hint=ok||signReview?'':targetedHint(q,a),i=names.indexOf(q.cat)
  return `<aside class="feedback ${ok?'good':'correction'}" aria-live="polite"><b>${ok?'Correct':complete(q)?'Not quite':'Unanswered'}</b>
- ${ok?'':`<dl><dt>Your answer</dt><dd>${complete(q)?esc(format(q,a)):'Incomplete or unanswered'}</dd><dt>Correct answer</dt><dd>${esc(format(q,q.ans))}</dd></dl>`}
- ${!ok?'<strong>Why this answer?</strong>':''}<p>${esc(q.why)}</p>${hint?'<p class="cue">'+esc(hint)+'</p>':''}
+ ${signReview||` ${ok?'':`<dl><dt>Your answer</dt><dd>${complete(q)?esc(format(q,a)):'Incomplete or unanswered'}</dd><dt>Correct answer</dt><dd>${esc(format(q,q.ans))}</dd></dl>`}
+ ${!ok?'<strong>Why this answer?</strong>':''}<p>${esc(q.why)}</p>${hint?'<p class="cue">'+esc(hint)+'</p>':''}`}
  <div class="refs">${button('Review rule · '+esc(courseByQuestion[q.id].title),'focusRule('+q.id+')','text','book')}${button('Chapter summary','studyInPlace('+i+')','text')}${link(q.src,'Check the source')} <a href="https://github.com/fogletg/rijlab/issues/new?title=Free%20Driving%20Theory%20question%20%23${q.id+1}">Report publicly on GitHub · #${q.id+1}</a></div></aside>`
 }
 function recap(){
