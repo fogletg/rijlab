@@ -53,7 +53,7 @@ for(const u of courseUnits){
   assert.equal(beforeAnswer.split('<div').length,beforeAnswer.split('</div>').length,'Artwork must close before answer '+id)
   focusRule(id);assert(dialog.innerHTML.includes(esc(u.rule)))
  }
- db.run=null;unitPractice(u.index)
+ delete db.runs.lesson;unitPractice(u.index)
  assert(s.ids.length&&s.ids.every(id=>u.ids.includes(id)))
  assert(courseReturn().includes(esc(u.title)))
  finishUnit(u.index)

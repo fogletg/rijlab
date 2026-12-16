@@ -29,8 +29,9 @@ dialog{padding:30px;width:min(510px,94%);max-height:90dvh;border:0;box-shadow:0 
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
 
 .beta-note{color:#485872;margin:-8px 0 18px;font-size:14px;line-height:1.55}.beta-note b{background:#ffebbe;color:#724607;text-transform:uppercase;letter-spacing:1px;font-size:11px;padding:4px 8px;border-radius:6px;margin-right:5px}
-.daily-card{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;border:1px solid #bddece;background:#ebf9f2;border-radius:18px;padding:17px 22px;margin-top:18px}.daily-card>div:last-child{display:flex;flex-wrap:wrap;gap:7px}.daily-card h2{color:#135e4c}.daily-card p{color:#375d54;font-size:15px}.daily-card .primary{background:#12634f}.daily-card .primary:hover{background:#094438}footer .bar{flex-wrap:wrap}footer a{overflow-wrap:anywhere}dialog input[type=time]{width:auto;margin:8px}dialog input[type=file]{font-size:14px}dialog textarea{font:inherit}dialog h3{margin-top:22px}
-@media(max-width:600px){.daily-card{padding:16px}.daily-card .text{font-size:14px}.daily-card .primary{padding:11px 13px}.intro{flex-wrap:wrap}}
+.resume{flex-wrap:wrap;overflow-wrap:anywhere}.resume>div{flex:1 1 270px}.resume small{margin-top:4px}.tiles+.resume{margin-top:16px}
+@media(max-width:580px){.resume{padding:15px;gap:12px}.resume>button{width:100%}}
+@media(max-width:600px){.intro{flex-wrap:wrap}}
 </style><meta name="description" content="Study Dutch category B driving theory in English for free. Learn road signs, practise 13 chapters and take a timed mock exam with answer explanations."><style>.chapters{margin-bottom:28px}.chaptercard{display:block;position:relative;background:#fff;border:1px solid var(--line);border-radius:16px;text-align:left;padding:20px;min-width:0}.chaptercard:hover{border-color:var(--blue);transform:translateY(-2px)}.chaptercard b{font-size:1.13rem;display:block;margin:7px 55px 0 0}.artmark{position:absolute;right:17px;top:18px;width:47px}.retryline{color:#254dcc;margin-top:8px}.studygrid{display:grid;grid-template-columns:1.8fr 1fr;gap:22px;align-items:start}.studytools{position:sticky;top:20px}.studytools .stack{margin-top:20px}.lessonintro{border-radius:14px;background:linear-gradient(120deg,#edf5ff,#def1f9);padding:21px;display:flex;align-items:center;gap:28px;margin-bottom:24px}.lessonintro>div{flex:0 0 108px;text-align:center}.lessonintro .sign{width:72px;margin:0 auto 7px}.lessonintro small{font-size:.82rem}.teach section+section,.redo .bar+.bar{border-top:1px solid var(--line);padding-top:15px}.teach p{line-height:1.62;margin-top:6px;color:#364862}.worked{background:#e8f7f2;border-radius:14px;padding:20px}.worked .cap,.worked summary{color:#11645d}.worked p{color:#234542;margin:9px 0}.worked summary{font-weight:600;cursor:pointer}.references{font-size:.93rem;margin:20px 0}.lessonend{padding-top:14px;border-top:1px solid var(--line)}.lessonend button{padding:10px 12px}.feedback.correction{background:#f5f8ff;border:1px solid #d5e0fc;color:#243456}.feedback dl{margin:8px 0 12px}.feedback dt{font-size:.83rem;color:#596a81}.feedback dd{margin:0 0 5px;color:#087350;font-weight:600}.feedback dd:first-of-type,.correction>b{color:#9e342b}.cue{border-left:3px solid #6686ed;padding-left:9px}.refs{display:flex;align-items:center;gap:8px;flex-wrap:wrap;justify-content:space-between;margin-top:10px}.refs button{padding:6px 0;font-size:.92rem}.refs button:hover{text-decoration:underline;background:none}.redo .bar{padding:8px 0}.adzone{margin:44px auto 28px;text-align:center;max-width:970px}.adzone small{margin-bottom:8px}dialog .lessonintro{gap:12px;padding:15px}dialog .lessonintro h2{padding:0;font-size:1.2rem;margin:0}.lesson h2{font-size:1.5rem}.question:has(.feedback) .figure{height:auto;align-self:start}.testtop .text{white-space:nowrap}footer .bar{flex-wrap:wrap}.studytools h2{font-size:1.25rem}
 @media(max-width:850px){.studygrid{grid-template-columns:1fr}.studytools{position:static}.chapters{grid-template-columns:repeat(2,minmax(0,1fr))}.lessonintro h2{font-size:1.25rem}.studytools .stack{grid-template-columns:repeat(auto-fit,minmax(185px,1fr))}.studytools .stack button{padding-inline:7px}.lang{display:none}nav button{padding:9px 11px}}
 @media(max-width:620px){.chapters{grid-template-columns:1fr}.chaptercard{padding:16px}.chaptercard .track{margin:10px 0 6px}.chaptercard small{display:inline-block;margin:2px 8px 0 0}.lesson,.studytools{padding:16px}.lessonintro{gap:13px;padding:14px}.lessonintro>div{flex:0 0 80px}.lessonintro .sign{width:56px}.lessonintro h2{font-size:1.18rem}.lessonend{flex-wrap:wrap}.intro h1{font-size:1.4rem}.intro .text{font-size:.84rem;flex:none;padding:6px}.testtop b{font-size:.92rem}.bar.status .text{font-size:.83rem}.refs{gap:4px}header .bar:not(.testtop){flex-wrap:wrap;gap:8px;padding:12px 0 8px}.lang{display:flex;order:1}nav{width:100%;order:2;justify-content:space-between}nav button{padding:10px 6px;font-size:.88rem}nav button svg{display:none}.resume .primary{padding:10px 13px}.redo .bar .text{flex:none;padding:4px;font-size:.87rem}.redo .bar .text svg{display:none}.intro .tag{font-size:.78rem}footer .bar{gap:4px}}
@@ -1096,7 +1097,6 @@ function roadInteraction(q,lock){
  }
 }
 function visualPractice(){
- if(replaceRun('visualPractice()'))return
  let take=f=>pick(bank.filter(f),1)[0]
  let list=[bank.find(q=>q.group==='pair0'),take(q=>q.group==='triple'),take(q=>q.group==='crossmulti'),take(q=>q.cat==='Hazards'&&q.spot),take(q=>q.pair&&q.cat==='Road signs'),take(q=>q.group==='junctionturn'),take(q=>q.group==='pair10'||q.group==='pair11'),take(q=>q.group==='junctionequal'),take(q=>q.spot&&q.cat!=='Hazards'),take(q=>q.group==='junctiontram')]
  start(list,'Visual practice')
@@ -1411,7 +1411,6 @@ function casePage(n,start){
  target.scrollIntoView?.({block:'start'})
 }
 function unitPractice(n){
- if(replaceRun('unitPractice('+n+')'))return
  const u=courseUnits[n]
  start(pick(u.ids.map(id=>bank[id]),Math.min(5,u.ids.length)),'Lesson '+(n+1)+' · '+names[u.chapterIndex])
 }
@@ -1492,28 +1491,19 @@ const chapterAttempts=test=>Object.values(test.attempts).reduce((sum,n)=>sum+n,0
 function masteryCount(run){
  return run.ids.filter(id=>run.checked[id]&&isRight(bank[id],run.answers[id])).length
 }
-function chapterResume(){
- const run=db.run
- if(!run?.chapterTest)return ''
- const detail=run.chapterTest.mode==='mastery'
-  ? `Round ${run.chapterTest.round} · ${masteryCount(run)} of ${run.ids.length} correct`
-  : `${Object.keys(run.checked).length} of ${run.ids.length} checked`
- return `<div class="resume"><div><b>${esc(run.title)}</b><small>${detail}</small></div>${button('Resume test','resume()','primary')}</div>`
-}
+function chapterResume(){return savedRow('chapter','Resume test')}
 function chapterTest(i,mode){
  const {all,wrong}=chapterStats(i)
  if(mode==='weak'&&!wrong.length)return chapter(i)
- if(replaceRun(`chapterTest(${i},&quot;${mode}&quot;)`))return
  const pool=shuffle(mode==='weak'?wrong:all)
  const list=mode==='quick'?pool.slice(0,10):pool
  const test={chapter:i,mode}
  if(mode==='mastery')Object.assign(test,{round:1,pending:list.map(q=>q.id),attempts:{}})
- db.lastChapter=i
  start(list,names[i]+' · '+chapterModes[mode],false,false,test)
 }
 function chapterTestPanel(i,stats){
  const {all,tried,wrong,correct}=stats
- const resume=db.run?.chapterTest?.chapter===i?chapterResume():''
+ const resume=db.runs.chapter?.chapterTest?.chapter===i?chapterResume():''
  const weakUnits=courseByChapter[i].map(u=>({u,count:u.ids.filter(id=>db.seen[id]?.last===false).length})).filter(x=>x.count).sort((a,b)=>b.count-a.count)
  const testButton=(mode,label,cls='outline')=>button(label,`chapterTest(${i},&quot;${mode}&quot;)`,cls)
  return `<aside class="card studytools" id="chapterTests" aria-labelledby="chapterTestsTitle">
@@ -1531,7 +1521,7 @@ function chapterTestPanel(i,stats){
 }
 function chapterCard(i) {
  const {all,tried,wrong,correct}=chapterStats(i)
- const active=db.run?.chapterTest?.chapter===i
+ const active=db.runs.chapter?.chapterTest?.chapter===i
  return `<button class="chaptercard" onclick="chapter(${i})">${streetPhoto(teaching[i][0])}<span class="cap">Chapter ${i+1}</span><b>${names[i]}</b><span class="artmark">${pic(lessons[i][1])}</span>${track(correct,all.length)}<small>${correct} of ${all.length} correct · ${all.length-tried.length} unseen</small><small>${unitProgress(i)}</small><small class="retryline">${active?'Test in progress':correct===all.length?'All questions correct':wrong.length?wrong.length+' to review':db.lastChapter===i?'Last opened':''}</small></button>`
 }
 function topicsView(){
@@ -1642,8 +1632,7 @@ function dailySet(n){
 }
 function dailyBegin(day){
  const title='Daily five · '+dayText(day)
- if(db.run?.title===title)return resume()
- if(replaceRun('dailyBegin('+day+')'))return
+ if(db.runs.daily?.title===title)return resume('daily')
  start(dailySet(day),title)
 }
 function dailyPrompt(day){
@@ -1702,7 +1691,7 @@ function dailyTools(){
  <h3>Invite a study partner</h3><p><a href="https://wa.me/?text=${body}" target="_blank" rel="noopener noreferrer">Share on WhatsApp</a> · <a href="mailto:?subject=Daily%20five&amp;body=${body}">Share by email</a></p><p>Review the draft and choose who receives it.</p>`)
 }
 function exportProgress(){
- saveLocal('rijlab-progress-'+dayText(dayKey(new Date()))+'.json','application/json',JSON.stringify({format:'rijlab-progress-v1',progress:db}))
+ saveLocal('rijlab-progress-'+dayText(dayKey(new Date()))+'.json','application/json',JSON.stringify({format:'rijlab-progress-v2',progress:db}))
 }
 function checkedBackup(raw){
  const check=ok=>{if(!ok)throw Error('Invalid study backup')}
@@ -1713,7 +1702,7 @@ function checkedBackup(raw){
  const pairs=(o,max,fn)=>{check(object(o));for(const [k,v] of Object.entries(o)){check(String(+k)===k&&integer(+k,max));fn(+k,v)}}
  check(raw.length<1500000)
  const pack=JSON.parse(raw)
- check(pack.format==='rijlab-progress-v1'&&object(pack.progress))
+ check(['rijlab-progress-v1','rijlab-progress-v2'].includes(pack.format)&&object(pack.progress))
  const x=pack.progress,y=empty()
  pairs(x.seen,bank.length-1,(id,v)=>{check(object(v)&&typeof v.last==='boolean'&&integer(v.count,1e8));check(integer(v.misses??0,v.count));y.seen[id]={last:v.last,count:v.count,misses:v.misses??0}})
  const bools=(o,max)=>{let b={};pairs(o,max,(id,v)=>{check(typeof v==='boolean');if(v)b[id]=true});return b}
@@ -1733,8 +1722,8 @@ function checkedBackup(raw){
   }
   return entry
  })
- if(x.run){
-  const {title,exam,ids,i,answers,checked,flags,options,trial,end}=x.run
+ function checkedRun(run){
+  const {title,exam,ids,i,answers,checked,flags,options,trial,end}=run
   check(validTitle(title)&&typeof exam==='boolean'&&Array.isArray(ids)&&ids.length>0&&ids.length<=bank.length&&ids.every(validId)&&new Set(ids).size===ids.length&&integer(i,ids.length-1))
   check(Array.isArray(trial)&&trial.length===(exam?2:0)&&new Set(trial).size===trial.length&&trial.every(k=>ids.includes(k)))
   check(exam?ids.length===52&&integer(end,8640000000000000):end===null)
@@ -1748,16 +1737,21 @@ function checkedBackup(raw){
    else check(q.opts.includes(a))
    clean[id]=a
   })
-  y.run={title,exam,warm:false,ids,i,answers:clean,checked:bools(checked,bank.length-1),flags:bools(flags,bank.length-1),options,trial,end}
-  if(x.run.chapterTest!=null){
-   const test=x.run.chapterTest
+  const safe={title,exam,warm:false,ids,i,answers:clean,checked:bools(checked,bank.length-1),flags:bools(flags,bank.length-1),options,trial,end}
+  if(run.warm){
+   check(!exam&&!run.chapterTest&&ids.length===2&&[30,45].includes(run.minutes))
+   safe.warm=true;safe.minutes=run.minutes
+  }
+  check(!exam||Object.keys(safe.checked).length===0)
+  if(run.chapterTest!=null){
+   const test=run.chapterTest
    check(object(test)&&!exam&&integer(test.chapter,names.length-1)&&Object.hasOwn(chapterModes,test.mode))
    const {chapter,mode}=test
    const pool=bank.filter(q=>q.cat===names[chapter])
    const set=new Set(ids)
-   check(ids.every(id=>bank[id].cat===names[chapter])&&Object.keys(y.run.checked).every(id=>set.has(+id)&&completeAnswer(bank[id],clean[id])))
+   check(ids.every(id=>bank[id].cat===names[chapter])&&Object.keys(safe.checked).every(id=>set.has(+id)&&completeAnswer(bank[id],clean[id])))
    check(mode==='mastery'?ids.length===pool.length:mode==='quick'?ids.length===Math.min(10,pool.length):true)
-   y.run.chapterTest={chapter,mode}
+   safe.chapterTest={chapter,mode}
    if(mode==='mastery'){
     const {round,pending}=test
     check(integer(round,1e8)&&round>0&&Array.isArray(pending)&&pending.length>0&&pending.length<=ids.length&&pending.includes(ids[i]))
@@ -1765,12 +1759,26 @@ function checkedBackup(raw){
     check(roundIds.size===pending.length&&pending.every(id=>set.has(id)))
     pairs(test.attempts,bank.length-1,(id,n)=>{check(set.has(id)&&integer(n,round)&&n>0);attempts[id]=n})
     for(const id of ids){
-     const checked=y.run.checked[id]
+     const checked=safe.checked[id]
      if(roundIds.has(id))check((attempts[id]||0)===round-(checked?0:1))
      else check(round>1&&checked&&isRight(bank[id],clean[id])&&attempts[id]>0&&attempts[id]<round)
     }
-    Object.assign(y.run.chapterTest,{round,pending,attempts})
+    Object.assign(safe.chapterTest,{round,pending,attempts})
    }
+  }
+  return safe
+ }
+ if(pack.format==='rijlab-progress-v1'){
+  if(x.run){
+   const run=checkedRun(x.run)
+   y.runs[runSlot(run)]=run
+  }
+ }else{
+  check(object(x.runs))
+  for(const [slot,run] of Object.entries(x.runs)){
+   const clean=checkedRun(run)
+   check(runSlot(clean)===slot)
+   y.runs[slot]=clean
   }
  }
  return y
@@ -1781,7 +1789,7 @@ async function restorePreview(file){
  try{
   if(file.size>1500000)throw Error()
   pendingBackup=checkedBackup(await file.text())
-  modal('<h2>Restore this backup?</h2><p>'+Object.keys(pendingBackup.seen).length+' questions practised · '+pendingBackup.history.length+' completed sessions.</p><p>This replaces progress in this browser, including any unfinished set. Download your current backup first if you need it.</p>'+button('Download current backup','exportProgress()','outline')+button('Replace progress','restoreNow()','primary')+button('Cancel','pendingBackup=null;dialog.close()','text'))
+  modal('<h2>Restore this backup?</h2><p>'+Object.keys(pendingBackup.seen).length+' questions practised · '+pendingBackup.history.length+' completed sessions.</p><p>This replaces progress in this browser, including all unfinished sets. Download your current backup first if you need it.</p>'+button('Download current backup','exportProgress()','outline')+button('Replace progress','restoreNow()','primary')+button('Cancel','pendingBackup=null;dialog.close()','text'))
  }catch{pendingBackup=null;modal('<h2>Could not open this backup</h2><p>Choose an original Free Driving Theory progress JSON file. Your progress has not changed.</p>')}
 }
 function restoreNow(){
@@ -1790,7 +1798,7 @@ function restoreNow(){
  catch{modal('<h2>Storage unavailable</h2><p>Allow browser storage before importing a backup.</p>')}
 }
 function backupTools(){
- modal('<h2>Move your progress</h2><p>Resume your current set and see up to 100 recent scores on this browser. Progress is local. Clearing site data or changing devices or domains starts a separate history.</p><p>Download a backup, then restore it on the other device or domain. Keep it private. There is no automatic cloud sync.</p>'+button('Download backup','exportProgress()','primary')+'<p><label>Restore a backup <input style="width:100%" type="file" accept=".json,application/json" onchange="restorePreview(this.files[0])"></label></p>')
+ modal('<h2>Move your progress</h2><p>Resume your saved activities and see up to 100 recent scores on this browser. Progress is local. Clearing site data or changing devices or domains starts a separate history.</p><p>Download a backup, then restore it on the other device or domain. Keep it private. There is no automatic cloud sync.</p>'+button('Download backup','exportProgress()','primary')+'<p><label>Restore a backup <input style="width:100%" type="file" accept=".json,application/json" onchange="restorePreview(this.files[0])"></label></p>')
 }
 </script><script>const crossingCases=[
  ['Equal roads','equal','Both roads are paved. There are no signs or signals.'],
@@ -1849,7 +1857,7 @@ function trouble(u){
  return count>=2?{u,missed,count}:null
 }
 function coachCard(topic,inline=false){
- if(!topic||db.run?.exam)return ''
+ if(!topic||s?.exam&&!reviewing)return ''
  const {u,missed,count}=topic
  return `<section class="coach"><span class="cap">Personal practice</span><h3>${esc(u.title)}</h3>
  <small>${count} mistakes across ${missed.length} ${missed.length===1?'question':'questions'} still to review</small>
@@ -1859,12 +1867,11 @@ function coachCard(topic,inline=false){
  </section>`
 }
 function coachSummary(ids){
- if(db.run?.exam)return ''
+ if(s?.exam&&!reviewing)return ''
  const topics=courseUnits.filter(u=>!ids||u.ids.some(id=>ids.includes(id)&&db.seen[id]?.misses)).map(trouble).filter(Boolean).sort((a,b)=>b.count-a.count)
  return topics.map((topic,i)=>i?'<details><summary>'+esc(topic.u.title)+' ('+topic.count+')</summary>'+coachCard(topic)+'</details>':coachCard(topic)).join('')
 }
 function coachPractice(n){
- if(replaceRun('coachPractice('+n+')'))return
  const u=courseUnits[n],topic=trouble(u)
  if(!topic)return progress()
  const ids=shuffle(topic.missed).sort((a,b)=>db.seen[b].misses-db.seen[a].misses)
@@ -1879,9 +1886,24 @@ const topics={'Road signs':'sign','Priority':'cross','Speed limits':'speed','Haz
 const names=Object.keys(topics),total=bank.length,fmt=n=>n.toLocaleString('en-GB'),esc=s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;')
 const button=(txt,fn,cls='',ic='',extra='')=>`<button type="button" class="${cls}" onclick="${fn}" ${extra}>${ic?icon(ic):''}${txt}</button>`
 const link=(url,txt)=>`<a href="${esc(url)}" target="_blank" rel="noopener noreferrer">${txt}</a>`
-const empty=()=>({seen:{},history:[],flags:{},run:null})
+const empty=()=>({seen:{},history:[],flags:{},runs:{}})
 let db=empty(),storageOK=true,s=null,last=null,reviewing=false,view='home',filter='',size=10,drag=null
-try{db=JSON.parse(localStorage.getItem(key))||db}catch{storageOK=false}
+function runSlot(run){
+ if(run.exam||run.warm)return 'exam'
+ if(run.chapterTest)return 'chapter'
+ if(run.title.startsWith('Lesson '))return 'lesson'
+ if(run.title.startsWith('Daily five'))return 'daily'
+ if(run.title==='Quick practice')return 'quick'
+ if(run.title==='Visual practice')return 'visual'
+ return 'practice'
+}
+function migrateProgress(data){
+ data.runs??={}
+ if(data.run)data.runs[runSlot(data.run)]??=data.run
+ delete data.run
+ return data
+}
+try{db=migrateProgress(JSON.parse(localStorage.getItem(key))||db)}catch{storageOK=false}
 function save(){try{localStorage.setItem(key,JSON.stringify(db))}catch{storageOK=false}}
 const missed=()=>bank.filter(q=>db.seen[q.id]?.last===false),marked=()=>bank.filter(q=>db.flags[q.id])
 function nav(v){
@@ -1894,15 +1916,57 @@ function modal(html){dialog.innerHTML=button('','dialog.close()','x','close','ar
 const track=(n,max)=>`<div class="track"><div style="width:${100*n/max}%"></div></div>`
 const tile=(ic,title,line,fn,cl='')=>button(`<span class="tileicon ${cl}">${icon(ic,25)}</span><span><b>${title}</b><small>${line}</small></span>`,fn,'tile')
 const done=()=>Object.keys(db.seen).length
+function resumeAction(slot){return "resume('"+slot+"')"}
+function savedRow(slot,label){
+ const run=db.runs[slot]
+ if(!run)return ''
+ const test=run.chapterTest
+ const ids=test?.pending||run.ids
+ const pos=ids.indexOf(run.ids[run.i])+1
+ let detail='Question '+pos+' of '+ids.length
+ if(run.exam){
+  const answered=run.ids.filter(id=>completeAnswer(bank[id],run.answers[id])).length
+  detail+=' · '+answered+' answered'
+  if(run.end<=Date.now()){detail+=' · Time expired';label='See exam result'}
+  else detail+=' · <span id="examDeadline">Clock runs until '+new Date(run.end).toLocaleTimeString('en-GB',{hour:'2-digit',minute:'2-digit'})+'</span>'
+ }else if(run.warm)detail+=' · '+run.minutes+' minutes after warm-up'
+ else if(test?.mode==='mastery')detail='Round '+test.round+' · '+detail+' · '+masteryCount(run)+' of '+run.ids.length+' correct'
+ else detail+=' · '+Object.keys(run.checked).length+' checked'
+ let title=esc(run.title)
+ if(test)title='Guided learning · '+title
+ if(run.warm)title='Mock exam · Warm-up'
+ if(slot==='lesson')title='Guided learning · '+title
+ if(slot==='quick')title+=' · '+run.ids.length+' random questions'
+ return '<div class="resume"><div><b>'+title+'</b><small>'+detail+'</small></div>'+button(label,resumeAction(slot),'primary','',run.exam?'id="examResume"':'')+'</div>'
+}
+function guidedRow(){
+ if(db.runs.chapter)return savedRow('chapter','Resume guided learning')
+ if(db.runs.lesson)return savedRow('lesson','Resume guided learning')
+ const i=db.lastChapter??courseUnits[db.lastUnit]?.chapterIndex??0
+ const {correct,all}=chapterStats(i)
+ const u=courseUnits[db.lastUnit]
+ const active=db.lastChapter!=null||!!u
+ const read=u?.chapterIndex===i&&!db.units?.[u.index]
+ const detail=active?'Chapter '+(i+1)+' of '+names.length+' · '+names[i]+' · '+unitProgress(i)+' · '+correct+' of '+all.length+' correct':'Learn one chapter at a time and test your progress across all '+names.length+' chapters.'
+ const ready=completedIn(i)===courseByChapter[i].length
+ const action=read?'chapter('+i+','+u.index+')':ready?'chapter('+i+',-2)':'chapter('+i+')'
+ return '<div class="resume"><div><b>Guided learning</b><small>'+detail+'</small></div>'+button(active?'Resume guided learning':'Start guided learning',action,'primary','book')+'</div>'
+}
+function studyActions(){
+ const quick=savedRow('quick','Resume quick practice')||'<div class="resume"><div><b>Quick practice</b><small>10 random questions from across the course. No timer.</small></div>'+button('Start 10 questions','begin(0,10)','outline','bolt')+'</div>'
+ return '<section aria-label="Study options">'+savedRow('exam','Resume mock exam')+guidedRow()+quick+
+  (db.runs.chapter?savedRow('lesson','Resume lesson practice'):'')+savedRow('visual','Resume visual practice')+savedRow('practice','Resume practice')+'</section>'
+}
 function home(){
 nav('home')
-let r=db.run,remaining=total-done()
+let remaining=total-done()
 root.innerHTML=`${!storageOK?'<p>Browser storage is off. Progress lasts only until you close or reload this page.</p>':''}
 <div class="intro"><h1>Dutch driving theory</h1><span class="tag">${icon('car',18)} Category B</span></div>
-${chapterResume()||(r?`<div class="resume"><div><b>${r.exam?'Mock exam':'Practice'} in progress</b><small>${r.exam?'The clock keeps running while you are away.':esc(r.title)+' · '+Object.keys(r.checked).length+' of '+r.ids.length+' checked'}</small></div>${button(r.exam&&r.end<Date.now()?'See result':'Resume','resume()','primary')}</div>`:db.lastChapter!=null?`<div class="resume"><div><b>Continue studying ${names[db.lastChapter]}</b><small>${unitProgress(db.lastChapter)}</small></div>${button('Open chapter','chapter('+db.lastChapter+')','primary')}</div>`:'')}
-<div class="beta-note"><b>Beta</b> Created by Guido van de Graaf with AI assistance. Questions and illustrations may contain mistakes. Independent of CBR. <a href="https://freedrivingtheory.nl/about-us/#contact">Contact Free Driving Theory</a> · <a href="https://freedrivingtheory.nl/about-us/">About us</a></div><section class="hero"><div class="art">${landscape()}</div><div class="heroCopy"><span class="cap">Free CBR-style practice</span><h2>Mock theory exam</h2><div class="spec">${icon('list',19)}52 questions <i></i>${icon('clock',18)}30 minutes</div><p>Get 44 of 50 scored questions right to pass.</p>${button('Start mock exam','setupExam()','primary','play')}</div></section>
-<section class="daily-card"><div><h2>Daily five</h2><p>5 questions · 15 minutes · A fresh set every day</p></div><div><button class="primary" onclick="dailyBegin(dayKey(new Date()))">Start five</button><button class="text" onclick="dailyTools()">Reminders &amp; AI</button></div></section><div class="heading"><h2>Practice your way</h2>${button('All chapters','topicsView()','text','grid')}</div>
-<div class="tiles">${tile('bolt','Quick practice','10 mixed questions','begin(0,10)')}${tile('target','Study by chapter','66 lessons with practice sets','topicsView()','green')}${tile('repeat','Review mistakes',missed().length?missed().length+' questions to retry':'No mistakes to review','startPool(1)','orange')}</div>
+
+<div class="beta-note"><b>Beta</b> Created by Guido van de Graaf with AI assistance. Questions and illustrations may contain mistakes. Independent of CBR. <a href="https://freedrivingtheory.nl/about-us/#contact">Contact Free Driving Theory</a> · <a href="https://freedrivingtheory.nl/about-us/">About us</a></div>${db.runs.exam?'':`<section class="hero"><div class="art">${landscape()}</div><div class="heroCopy"><span class="cap">Free CBR-style practice</span><h2>Mock theory exam</h2><div class="spec">${icon('list',19)}52 questions <i></i>${icon('clock',18)}30 minutes</div><p>Get 44 of 50 scored questions right to pass.</p>${button('Start mock exam','setupExam()','primary','play')}</div></section>`}
+<div class="heading"><h2>Study and practise</h2>${button('All chapters','topicsView()','text','grid')}</div>${studyActions()}
+<div class="tiles">${tile('target','Study by chapter','Choose a lesson or chapter test','topicsView()','green')}${tile('repeat','Review mistakes',missed().length?missed().length+' questions to retry':'No mistakes to review','startPool(1)','orange')}${tile('clock','Daily five','Optional daily challenge · Reminders &amp; AI','dailyTools()')}</div>
+${savedRow('daily','Resume Daily five')}
 <button class="startvisual" onclick="visualPractice()">${streetPhoto(12)}<span><b>Visual practice</b><small>Compare roads and tap vehicles in crossing order · 10 questions</small></span>${icon("play",25)}</button><div class="coverage"><div class="bar"><h3>Question bank</h3><span><strong>${fmt(done())}</strong> / ${fmt(total)} practised</span></div>${track(done(),total)}<div class="bar"><small>${remaining?fmt(remaining)+' questions still to try':'You’ve practised every question.'}</small>${button(remaining?'Practise unseen':'Practise again',remaining?'startPool(3)':'begin(0,10)','text')}</div></div>`
 showAd()
 // Public website study links
@@ -1913,21 +1977,25 @@ nav('guide');root.innerHTML=`<div class="intro"><h1>Sign guide</h1>${button('Pra
 function showSigns(q){$('signs').innerHTML=SIGNS.filter(([c,n,,w])=>[c,n,w].join(' ').toLowerCase().includes(q.trim().toLowerCase())).map(([c,n,,w])=>`<article>${pic(c)}<small>${c}</small><b>${n}</b><p>${w}</p></article>`).join('')||'<p>No matching signs. Try a different word.</p>'}
 function progress(){
 nav('progress');let hist=db.history.filter(h=>h.exam),passed=hist.filter(h=>h.score>=44).length
-root.innerHTML=`<div class="intro"><h1>Your progress</h1><button class="outline" onclick="backupTools()">Backup &amp; restore</button>${button('Storage & reset','settings()','text')}</div>${chapterResume()}${coachSummary()}<div class="tiles">${tile('stats','Mock exams',passed+' of '+hist.length+' passed','setupExam()')}${tile('repeat','Review mistakes',missed().length+' questions','startPool(1)','orange')}${tile('flag','Saved questions',marked().length+' bookmarked','startPool(2)','green')}</div>
+root.innerHTML=`<div class="intro"><h1>Your progress</h1><button class="outline" onclick="backupTools()">Backup &amp; restore</button>${button('Storage & reset','settings()','text')}</div>${studyActions()}${savedRow('daily','Resume Daily five')}${coachSummary()}<div class="tiles">${tile('stats','Mock exams',passed+' of '+hist.length+' passed','setupExam()')}${tile('repeat','Review mistakes',missed().length+' questions','startPool(1)','orange')}${tile('flag','Saved questions',marked().length+' bookmarked','startPool(2)','green')}</div>
 <div class="heading"><h2>By chapter</h2><small>Based on your latest answer</small></div><section class="card rows">${names.map((t,i)=>{const {all,tried,wrong,correct}=chapterStats(i);return `<button onclick="chapter(${i})"><b>${t}</b>${track(correct,all.length)}<span>${correct} / ${all.length} correct</span><span>${wrong.length?wrong.length+' to retry':all.length-tried.length+' unseen'}</span></button>`}).join('')}</section>
 <div class="heading"><h2>Recent sessions</h2><small>Last 100 on this browser</small></div><section class="card">${db.history.slice(0,100).map(h=>`<div class="bar hist"><span>${esc(h.title)}<small>${new Date(h.at).toLocaleString('en-GB')}${h.mastery?' · '+attemptSummary(h.mastery.rounds,h.mastery.attempts):''}</small></span><b>${h.score} / ${h.max} ${h.exam?h.score>=44?' · Passed':' · Below pass mark':''}</b></div>`).join('')||'Complete your first set to see your scores here.'}</section>`
 }
-function settings(){modal('<h2>Browser storage</h2><p>Progress is saved on this browser only. Resetting removes every answer, saved question, score and current session. This cannot be undone.</p>'+button('Keep progress','dialog.close()','primary')+button('Delete all progress','db=empty();save();home()','text danger'))}
-function setupExam(){modal(`<h2>Mock theory exam</h2><p>Try two warm-up questions before the clock starts. Then answer 52 questions. Two hidden trial questions are excluded from your score.</p><p>You can skip, flag and change answers. You need <b>44 out of 50</b> to pass. Answers appear after submission.</p><div class="stack">${button('Standard · 30 minutes','warm(30)','primary','clock')}${button('Extra time · 45 minutes','warm(45)','outline')}</div>`)}
-function replaceRun(fn){
- if(!db.run)return false
- const detail=db.run.exam?'Unsubmitted exam answers will be lost.':'Checked answers still count towards your progress.'
- modal('<h2>Replace your session?</h2><p>Starting a new set ends the current one. '+detail+'</p>'+button('Resume current set','resume()','primary')+button('Start new set','db.run=null;save();'+fn,'text'))
+function settings(){modal('<h2>Browser storage</h2><p>Progress is saved on this browser only. Resetting removes all answers, saved questions, scores and unfinished sessions. This cannot be undone.</p>'+button('Keep progress','dialog.close()','primary')+button('Delete all progress','db=empty();save();home()','text danger'))}
+function setupExam(){
+ if(db.runs.exam)return resume('exam')
+ modal(`<h2>Mock theory exam</h2><p>Try two warm-up questions before the clock starts. Then answer 52 questions. Two hidden trial questions are excluded from your score.</p><p>You can skip, flag and change answers. You need <b>44 out of 50</b> to pass. Answers appear after submission.</p><div class="stack">${button('Standard · 30 minutes','warm(30)','primary','clock')}${button('Extra time · 45 minutes','warm(45)','outline')}</div>`)}
+let pendingStart=null
+function replaceRun(slot,next){
+ const run=db.runs[slot]
+ if(!run)return false
+ pendingStart=next
+ modal('<h2>Replace '+esc(run.title)+'?</h2><p>Only this unfinished set will be replaced. Checked answers still count towards your progress.</p>'+button('Continue '+esc(run.title),resumeAction(slot),'primary')+button('Start new set','pendingStart()','text'))
  return true
 }
 let minutes=30
 function warm(m){
-if(replaceRun('warm('+m+')'))return
+if(db.runs.exam)return resume('exam')
 minutes=m
 let a=bank.find(q=>q.type==='image'&&q.ans==='B7'),b=bank.find(q=>q.type==='order'&&q.opts.length===2)
 start([a,b],'Warm-up',false,true)
@@ -1950,11 +2018,10 @@ function pick(pool,n){
  return picked
 }
 function begin(n,len){
-if(replaceRun('begin('+n+','+len+')'))return
+if(n===0&&db.runs.quick)return resume('quick')
 let pool=[bank,missed(),marked(),bank.filter(q=>!db.seen[q.id])][n]||bank.filter(q=>q.cat===names[n-4])
 let a=pick(pool,len)
 if(!a.length)return home()
-if(n===0&&!done()){let first=bank.find(o=>o.group==='junctionequal');a=[first,...a.filter(o=>o!==first)].slice(0,len)}
 start(a,['Quick practice','Review mistakes','Saved questions','Unseen questions'][n]||names[n-4])
 }
 function exam(){
@@ -1969,12 +2036,29 @@ out.push(...force,...pick(pool.filter(o=>!force.some(f=>f.group===o.group)),size
 start(shuffle(out),'Mock exam',true)
 }
 function start(list,title,exam=false,warm=false,chapterTest){
-s={title,exam,warm,ids:list.map(q=>q.id),i:0,answers:{},checked:{},flags:{},options:list.map(q=>q.type==='number'?[]:q.type==='order'?q.opts:q.opts.includes('Yes')&&q.opts.includes('No')?['Yes','No']:shuffle(q.opts)),trial:exam?shuffle(list.map(q=>q.id)).slice(0,2):[],end:exam?Date.now()+minutes*60000:null}
-if(chapterTest)s.chapterTest=chapterTest
-reviewing=false;persist();render()
+const next={title,exam,warm,ids:list.map(q=>q.id),i:0,answers:{},checked:{},flags:{},options:list.map(q=>q.type==='number'?[]:q.type==='order'?q.opts:q.opts.includes('Yes')&&q.opts.includes('No')?['Yes','No']:shuffle(q.opts)),trial:exam?shuffle(list.map(q=>q.id)).slice(0,2):[],end:exam?Date.now()+minutes*60000:null}
+if(chapterTest)next.chapterTest=chapterTest
+if(warm)next.minutes=minutes
+const slot=runSlot(next)
+function activate(){
+ pendingStart=null
+ s=next
+ if(chapterTest)db.lastChapter=chapterTest.chapter
+ reviewing=false;persist();render()
 }
-function persist(){if(s&&!s.warm&&!reviewing)db.run=s;save()}
-function resume(){s=db.run;reviewing=false;if(s.exam&&s.end<=Date.now())return finish(true);render()}
+if(slot!=='exam'&&replaceRun(slot,activate))return
+activate()
+}
+function persist(){if(s&&!reviewing)db.runs[runSlot(s)]=s;save()}
+function resume(slot){
+ const run=db.runs[slot]
+ if(!run)return home()
+ pendingStart=null
+ s=run;reviewing=false
+ if(s.warm)minutes=s.minutes
+ if(s.exam&&s.end<=Date.now())return finish(true)
+ render()
+}
 const current=()=>bank[s.ids[s.i]],response=q=>s.answers[q.id]
 const completeAnswer=(q,a)=>q.type==='order'?a?.filter(Boolean).length===q.opts.length:q.type==='multi'?a?.length===2:a!=null&&a!==''
 const complete=q=>completeAnswer(q,response(q)),right=q=>isRight(q,response(q))
@@ -1989,7 +2073,17 @@ const attemptSummary=(rounds,attempts)=>`${rounds} ${rounds===1?'round':'rounds'
 function record(q){if(!complete(q)&&!s.exam)return;const prev=db.seen[q.id],last=right(q)
  const misses=s.trial.includes(q.id)||!complete(q)?prev?.misses||0:last?0:(prev?.misses||0)+1
  db.seen[q.id]={last,count:(prev?.count||0)+1,misses}}
-function tick(){if(!s?.exam||reviewing)return
+function tick(){
+ if(!s){
+  const run=db.runs.exam
+  if(run?.exam&&run.end<=Date.now()&&$('examDeadline')&&$('examResume')){
+   $('examResume').textContent='See exam result'
+   $('examResume').removeAttribute('id')
+   $('examDeadline').textContent='Time expired'
+  }
+  return
+ }
+ if(!s.exam||reviewing)return
 let n=Math.ceil((s.end-Date.now())/1000);if(n<=0)return finish(true)
 if($('time')){$('time').textContent=String(Math.floor(n/60)).padStart(2,'0')+':'+String(n%60).padStart(2,'0');$('time').classList.toggle('danger',n<180)}
 }
@@ -1999,7 +2093,7 @@ dialog.close();let q=current(),ids=activeIds(),position=ids.indexOf(q.id),lastQ=
 const mastery=activeMastery(),correct=mastery?masteryCount(s):0,attempts=mastery?chapterAttempts(mastery):0
 const lastLabel=reviewing?'Results':s.warm?'Begin timed exam':s.exam?'Review & submit':ids.some(id=>!s.checked[id])?'Check overview':mastery&&correct<s.ids.length?'Repeat missed questions':'View results'
 $('foot').innerHTML=''
-$('head').innerHTML=`<div class="wrap bar testtop">${button(reviewing?'Results':s.chapterTest?'Pause':'Exit',reviewing?'result()':'leave()','text','close')}<b>${reviewing?'Review':esc(s.title)}</b>${s.exam&&!reviewing?'<strong class="timer">'+icon('clock',18)+'<span id="time"></span></strong>':'<small>'+ (s.warm?'Practice only':'Untimed')+'</small>'}</div>`
+$('head').innerHTML=`<div class="wrap bar testtop">${button(reviewing?'Results':s.exam?'Exit exam':'Pause',reviewing?'result()':'leave()','text','close')}<b>${reviewing?'Review':esc(s.title)}</b>${s.exam&&!reviewing?'<strong class="timer">'+icon('clock',18)+'<span id="time"></span></strong>':'<small>'+ (s.warm?'Practice only':'Untimed')+'</small>'}</div>`
 let a=response(q),hint={image:'Select one sign',order:'Tap each in order or drag each to a numbered slot',choice:'Choose one answer',number:'Enter a number',multi:'Select both correct answers'}[q.type]
 if(q.clip&&q.opts[0].includes(' · '))hint=lock?(q.type==='order'?'Green numbers show the correct order.':'Green letters show the correct answer.'):(q.type==='order'?'Tap the letters in order, or drag each driver to a slot.':q.type==='multi'?'Choose two drivers. Tap the letters or the answers.':'Tap a letter in the picture or select an answer.')
 root.innerHTML=`<div class="quiz">
@@ -2082,19 +2176,23 @@ modal(`<h2>${mastery?'Round '+mastery.round+' overview':'Question overview'}</h2
 }
 function jump(i){s.i=i;persist();render()}
 function confirmFinish(n){modal('<h2>Finish '+(s.exam?'exam':'practice')+'?</h2><p>'+(n?n+' '+(s.exam?'unanswered. Unanswered scored questions count as incorrect.':'unchecked. Only checked questions count.'):'You have answered all questions.')+'</p>'+button('Go back','dialog.close()','outline')+' '+button('Submit now','finish(false)','primary'))}
-function leave(){if(s.warm)return home();persist();if(s.chapterTest)return chapter(s.chapterTest.chapter,-2);home()}
+function leave(){persist();if(s.chapterTest)return chapter(s.chapterTest.chapter,-2);home()}
 function finish(expired){
 dialog.close();if(!s||reviewing)return
 const mastery=activeMastery()
 if(mastery&&masteryCount(s)!==s.ids.length)return
 if(s.chapterTest&&s.ids.some(id=>!s.checked[id]))return
 let qs=s.ids.map(id=>bank[id]).filter(q=>s.exam||s.checked[q.id])
-if(!qs.length){db.run=null;save();return home()}
+if(!qs.length){delete db.runs[runSlot(s)];save();return home()}
 if(s.exam)for(let q of qs){record(q);if(s.flags[q.id])db.flags[q.id]=true}
 let scored=qs.filter(q=>!s.trial.includes(q.id)),score=scored.filter(right).length
 let summary={title:s.title,exam:s.exam,score,max:scored.length,at:Date.now()}
+if(mastery&&s.chapterTest.chapter<names.length-1){
+ db.lastChapter=s.chapterTest.chapter+1
+ db.lastUnit=courseByChapter[db.lastChapter][0].index
+}
 if(mastery)summary.mastery={rounds:mastery.round,attempts:chapterAttempts(mastery)}
-db.history.unshift(summary);db.history.length=Math.min(100,db.history.length);db.run=null;save()
+db.history.unshift(summary);db.history.length=Math.min(100,db.history.length);delete db.runs[runSlot(s)];save()
 last={...summary,expired,run:{...s,ids:qs.map(q=>q.id),options:qs.map(q=>s.options[s.ids.indexOf(q.id)])}};result()
 }
 function result(){

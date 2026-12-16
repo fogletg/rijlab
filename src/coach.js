@@ -55,7 +55,7 @@ function trouble(u){
  return count>=2?{u,missed,count}:null
 }
 function coachCard(topic,inline=false){
- if(!topic||db.run?.exam)return ''
+ if(!topic||s?.exam&&!reviewing)return ''
  const {u,missed,count}=topic
  return `<section class="coach"><span class="cap">Personal practice</span><h3>${esc(u.title)}</h3>
  <small>${count} mistakes across ${missed.length} ${missed.length===1?'question':'questions'} still to review</small>
@@ -65,12 +65,11 @@ function coachCard(topic,inline=false){
  </section>`
 }
 function coachSummary(ids){
- if(db.run?.exam)return ''
+ if(s?.exam&&!reviewing)return ''
  const topics=courseUnits.filter(u=>!ids||u.ids.some(id=>ids.includes(id)&&db.seen[id]?.misses)).map(trouble).filter(Boolean).sort((a,b)=>b.count-a.count)
  return topics.map((topic,i)=>i?'<details><summary>'+esc(topic.u.title)+' ('+topic.count+')</summary>'+coachCard(topic)+'</details>':coachCard(topic)).join('')
 }
 function coachPractice(n){
- if(replaceRun('coachPractice('+n+')'))return
  const u=courseUnits[n],topic=trouble(u)
  if(!topic)return progress()
  const ids=shuffle(topic.missed).sort((a,b)=>db.seen[b].misses-db.seen[a].misses)

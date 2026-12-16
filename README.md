@@ -2,7 +2,7 @@
 
 [Start practising for free](https://freedrivingtheory.nl/) · [Question data](data/manifest.json) · [Security](SECURITY.md) · [Reuse](NOTICE.md)
 
-**Free reuse only.** Paid courses require written permission. [Read the licence](LICENSE).
+**You’re free to use, modify and share this project’s code and learning materials with credit.** You need written permission before using them in paid courses or charging for access. [Read the licence](LICENSE).
 
 Independent study material for the Dutch category B car theory exam. Study 66 lessons across 13 chapters, practise with 1,080 exercises including variations, compare two roads, work out crossing order and review explanations for mistakes. The mock exam gives you 30 minutes for 52 questions. Two are unscored and you need 44 of 50 scored answers.
 
@@ -14,7 +14,7 @@ Guido van de Graaf built this beta with AI assistance. Errors are possible. Use 
 
 Open [Daily five](https://freedrivingtheory.nl/#daily) for a 30-day calendar download, a prompt to paste into an AI assistant or a link to share with a study partner. The calendar uses local times and includes the questions and a link for each date. Import once and enable notifications in your calendar. These controls do not enrol you in a mailing list or send automatic messages.
 
-Progress includes the active session and the 100 most recent results. Use **Progress → Backup & restore** to transfer a private file between browsers. Importing replaces local progress after confirmation. The countdown on a timed exam keeps its original deadline. Only import backups you trust.
+Progress saves the mock exam, guided chapter test, lesson practice, 10 random questions, visual practice, Daily five and other practice separately, plus the 100 most recent results. Practice and Progress show a separate resume action for each unfinished activity. Previous single-session saves and backups are supported. Use **Progress → Backup & restore** to transfer a private file between browsers. Importing replaces local progress after confirmation. The countdown on a timed exam keeps its original deadline. Only import backups you trust.
 
 After generating the site, run `node test-course.cjs` for all examples and `node test-practice.cjs` to check daily sets, calendar structure, scoring and progress restoration.
 
