@@ -91,11 +91,22 @@ for(const p of pages){
  write(p.slug+'/index.html',page)
 }
 const nav='<nav aria-label="Study guides" style="display:flex;gap:12px 24px;flex-wrap:wrap;margin:26px auto;font-weight:600">'+links()+'</nav>'
+// The same two road users appear in both questions. Highlight the deciding clue
+// in the junction's 900 x 600 viewBox only once the learner selects an answer.
+function aboutDiagram(id,answer,ring){
+ const q=byId(id), svg=diagram(id)
+ assert.equal(q.ans,answer)
+ assert(svg.includes('A car from below going straight, B cyclist from the right going straight'))
+ assert.equal(svg.includes('Triangular yield markings on left and right approaches'),id===585)
+ // Each embedded SVG needs its own gradient IDs.
+ return svg.replace(/(id="|url\(#)([\w-]+)/g,'$1q'+id+'-$2')
+  .replace('</svg>','<ellipse aria-hidden="true" class="clue" '+ring+'/></svg>')
+}
 const aboutPage=read('src/about.html')
  .replace('{{origin}}',base).replace('{{origin}}',base)
  .replace('{{css}}',()=>css)
- .replace('{{diagram}}',()=>pages[0].visual)
- .replace('{{answer}}',()=>pages[0].why)
+ .replace('{{diagram}}',()=>aboutDiagram(537,'B · cyclist','cx="644" cy="241" rx="57" ry="42"'))
+ .replace('{{markedDiagram}}',()=>aboutDiagram(585,'A · car','cx="571" cy="262" rx="29" ry="52"'))
  .replace('{{links}}',()=>links())
 assert(!aboutPage.includes('{{')&&aboutPage.includes('id="contact"'))
 fs.mkdirSync('site/about-us',{recursive:true})
