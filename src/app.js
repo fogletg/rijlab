@@ -6,7 +6,49 @@ const button=(txt,fn,cls='',ic='',extra='')=>`<button type="button" class="${cls
 const link=(url,txt)=>`<a href="${esc(url)}" target="_blank" rel="noopener noreferrer">${txt}</a>`
 const empty=()=>({seen:{},history:[],flags:{},runs:{}})
 let db=empty(),storageOK=true,s=null,last=null,reviewing=false,view='home',filter='',size=10,drag=null
+// Published item numbers are one-based. Start with the cyclist on the right.
+const startingItems=[537,321,1072,729,1,125,43,87,943,610,234,157,184,307,271,1073]
+const startingTitle='Find your starting point'
+function startCheck(){
+ start(startingItems.map(n=>bank[n-1]),startingTitle)
+}
+function startingPanel(){
+ if(db.runs.placement)return savedRow('placement','Resume your starting check')
+ if(db.startingPlan)return '<section class="resume"><div><b>Your starting check</b><small>'+db.startingPlan.score+' / 16 correct</small></div>'+button('See study plan','showPlan()','outline')+'</section>'
+ return `<section class="card" style="padding:20px;margin-bottom:18px">
+ <h2>What should I study first?</h2>
+ <p>At a junction with no signs, a cyclist comes from your right. Does going straight mean you go first?</p>
+ <p>Already have a foreign licence? ${link('https://www.rdw.nl/en/driving-licence/foreign-driving-licence','Check with RDW')} to see if you can use or exchange it before planning an exam.</p>
+ <p>Try 16 untimed questions across all 13 chapters. See which topics to practise first.</p>
+ ${button('Start free 16-question check','startCheck()','primary')}
+ ${button('Try 10 free visual questions',db.runs.visual?resumeAction('visual'):'visualPractice()','text')}
+ </section>`
+}
+function makePlan(qs,score){
+ const counts=new Map()
+ for(const q of qs){
+  if(!counts.has(q.cat))counts.set(q.cat,{topic:q.cat,misses:0,total:0})
+  const row=counts.get(q.cat)
+  row.total++
+  if(!right(q))row.misses++
+ }
+ // Keep the order of the check for ties, starting with priority.
+ return {score,focus:[...counts.values()].filter(r=>r.misses).sort((a,b)=>b.misses-a.misses).slice(0,3)}
+}
+function planCard(){
+ const {focus}=db.startingPlan
+ return `<section class="card" style="padding:20px;margin-bottom:18px">
+ <h2>${focus.length?'What to study first':'You got all 16 right'}</h2>
+ <p>This short sample helps you choose a chapter. It cannot predict your exam result.</p>
+ ${focus.length?focus.map(({topic,misses,total},i)=>`<div class="resume"><div><b>${i+1}. ${esc(topic)}</b><small>${misses} of ${total} missed</small></div>${button(i?'View chapter':'Start here','chapter('+names.indexOf(topic)+')',i?'outline':'primary')}</div>`).join(''):button('Try a full mock exam','setupExam()','primary')}
+ </section>`
+}
+function showPlan(){
+ nav('progress')
+ root.innerHTML='<div class="intro"><h1>Your starting check</h1></div>'+planCard()+button('Retake the check','startCheck()','outline')+button('Back to practice','home()','text')
+}
 function runSlot(run){
+ if(run.title===startingTitle)return 'placement'
  if(run.exam||run.warm)return 'exam'
  if(run.chapterTest)return 'chapter'
  if(run.title.startsWith('Lesson '))return 'lesson'
@@ -81,7 +123,7 @@ let remaining=total-done()
 root.innerHTML=`${!storageOK?'<p>Browser storage is off. Progress lasts only until you close or reload this page.</p>':''}
 <div class="intro"><h1>Dutch driving theory</h1><span class="tag">${icon('car',18)} Category B</span></div>
 
-<div class="beta-note"><b>Beta</b> Created by Guido van de Graaf with AI assistance. Questions and illustrations may contain mistakes. Independent of CBR. <a href="https://freedrivingtheory.nl/about-us/#contact">Contact Free Driving Theory</a> · <a href="https://freedrivingtheory.nl/about-us/">About us</a></div>${db.runs.exam?'':`<section class="hero"><div class="art">${landscape()}</div><div class="heroCopy"><span class="cap">Free CBR-style practice</span><h2>Mock theory exam</h2><div class="spec">${icon('list',19)}52 questions <i></i>${icon('clock',18)}30 minutes</div><p>Get 44 of 50 scored questions right to pass.</p>${button('Start mock exam','setupExam()','primary','play')}</div></section>`}
+<div class="beta-note"><b>Beta</b> Created by Guido van de Graaf with AI assistance. Questions and illustrations may contain mistakes. Independent of CBR. <a href="https://freedrivingtheory.nl/about-us/#contact">Contact Free Driving Theory</a> · <a href="https://freedrivingtheory.nl/about-us/">About us</a></div>${startingPanel()}${db.runs.exam?'':`<section class="hero"><div class="art">${landscape()}</div><div class="heroCopy"><span class="cap">Free CBR-style practice</span><h2>Mock theory exam</h2><div class="spec">${icon('list',19)}52 questions <i></i>${icon('clock',18)}30 minutes</div><p>Get 44 of 50 scored questions right to pass.</p>${button('Start mock exam','setupExam()','primary','play')}</div></section>`}
 <div class="heading"><h2>Study and practise</h2>${button('All chapters','topicsView()','text','grid')}</div>${studyActions()}
 <div class="tiles">${tile('target','Study by chapter','Choose a lesson or chapter test','topicsView()','green')}${tile('repeat','Review mistakes',missed().length?missed().length+' questions to retry':'No mistakes to review','startPool(1)','orange')}${tile('clock','Daily five','Optional daily challenge · Reminders &amp; AI','dailyTools()')}</div>
 ${savedRow('daily','Resume Daily five')}
@@ -288,7 +330,7 @@ function overview(){
 const ids=activeIds(),mastery=activeMastery()
 let open=ids.filter(id=>s.exam?!complete(bank[id]):!s.checked[id]).length
 let flag=s.exam?s.flags:db.flags
-modal(`<h2>${mastery?'Round '+mastery.round+' overview':'Question overview'}</h2><p>${reviewing?'Green is correct. Red is incorrect or unanswered.':s.exam?open+' unanswered · '+Object.keys(flag).length+' flagged':open+' still to check'}</p><div class="grid">${ids.map((id,i)=>button(i+1,'jump('+s.ids.indexOf(id)+')',(reviewing||s.checked[id]?right(bank[id])?'good':'bad':complete(bank[id])?'chosen':'')+(flag[id]?' marked':'')+(current().id===id?' here':''),'','aria-label="Question '+(i+1)+(flag[id]?', flagged':'')+'"')).join('')}</div>${reviewing?button('Results','result()','primary'):s.exam?button('Submit exam','confirmFinish('+open+')','primary'):s.chapterTest?button('Pause test','leave()','outline'):!s.warm?button('End practice','confirmFinish('+open+')','outline'):''}`)
+modal(`<h2>${mastery?'Round '+mastery.round+' overview':'Question overview'}</h2><p>${reviewing?'Green is correct. Red is incorrect or unanswered.':s.exam?open+' unanswered · '+Object.keys(flag).length+' flagged':open+' still to check'}</p><div class="grid">${ids.map((id,i)=>button(i+1,'jump('+s.ids.indexOf(id)+')',(reviewing||s.checked[id]?right(bank[id])?'good':'bad':complete(bank[id])?'chosen':'')+(flag[id]?' marked':'')+(current().id===id?' here':''),'','aria-label="Question '+(i+1)+(flag[id]?', flagged':'')+'"')).join('')}</div>${reviewing?button('Results','result()','primary'):s.exam?button('Submit exam','confirmFinish('+open+')','primary'):(s.chapterTest||s.title===startingTitle)?button('Pause test','leave()','outline'):!s.warm?button('End practice','confirmFinish('+open+')','outline'):''}`)
 }
 function jump(i){s.i=i;persist();render()}
 function confirmFinish(n){modal('<h2>Finish '+(s.exam?'exam':'practice')+'?</h2><p>'+(n?n+' '+(s.exam?'unanswered. Unanswered scored questions count as incorrect.':'unchecked. Only checked questions count.'):'You have answered all questions.')+'</p>'+button('Go back','dialog.close()','outline')+' '+button('Submit now','finish(false)','primary'))}
@@ -297,6 +339,10 @@ function finish(expired){
 dialog.close();if(!s||reviewing)return
 const mastery=activeMastery()
 if(mastery&&masteryCount(s)!==s.ids.length)return
+if(s.title===startingTitle){
+ const open=s.ids.findIndex(id=>!s.checked[id])
+ if(open>=0)return jump(open)
+}
 if(s.chapterTest&&s.ids.some(id=>!s.checked[id]))return
 let qs=s.ids.map(id=>bank[id]).filter(q=>s.exam||s.checked[q.id])
 if(!qs.length){delete db.runs[runSlot(s)];save();return home()}
@@ -308,6 +354,7 @@ if(mastery&&s.chapterTest.chapter<names.length-1){
  db.lastUnit=courseByChapter[db.lastChapter][0].index
 }
 if(mastery)summary.mastery={rounds:mastery.round,attempts:chapterAttempts(mastery)}
+if(s.title===startingTitle)db.startingPlan=makePlan(qs,score)
 db.history.unshift(summary);db.history.length=Math.min(100,db.history.length);delete db.runs[runSlot(s)];save()
 last={...summary,expired,run:{...s,ids:qs.map(q=>q.id),options:qs.map(q=>s.options[s.ids.indexOf(q.id)])}};result()
 }
@@ -316,8 +363,8 @@ nav('progress');s=last.run;reviewing=true
 let {score,max,exam,expired,mastery}=last,bad=s.ids.filter(id=>!right(bank[id])),pct=Math.round(score*100/max)
 const test=s.chapterTest
 const firstPass=mastery?Object.values(test.attempts).filter(n=>n===1).length:0
-root.innerHTML=`<div class="intro"><h1>${exam?(score>=44?'Mock exam passed':'Below the pass mark'):mastery?'Chapter test complete':test?'Chapter test results':'Practice complete'}</h1></div><section class="card report"><div class="ring" style="--pct:${pct}%"><strong>${score} / ${max}</strong></div><div><h2>${mastery?'Every question correct':pct+'% correct'}</h2><p>${expired?'Time expired. ':''}${exam?'Pass mark 44 / 50. Two trial questions excluded.':mastery?attemptSummary(mastery.rounds,mastery.attempts)+'. '+firstPass+' of '+max+' correct on the first attempt.':test?esc(s.title):'Only checked questions count.'}</p>${button('Review answers','jump(0)','primary')}${bad.length?button('Retry missed','retry()','text','repeat'):''}</div></section>
-${test?`<div class="chapterResultActions">${button('Back to '+names[test.chapter],'chapter('+test.chapter+',-2)','outline')}${mastery&&test.chapter<names.length-1?button('Next chapter','chapter('+(test.chapter+1)+')','primary'):''}</div>`:courseReturn()}${recap()}<div class="heading"><h2>Answer review</h2>${test?'':button('Back to practice','home()','text')}</div><div class="card reviewlist">${s.ids.map((id,i)=>{let q=bank[id],attempts=mastery?test.attempts[id]:0;return `<button onclick="jump(${i})"><span class="${right(q)?'good':'bad'}">${i+1}</span><div><small>${q.cat}${s.trial.includes(id)?' · Unscored trial':''}${s.flags[id]?' · Flagged':''}${attempts>1?' · '+attempts+' attempts':''}</small>${esc(q.q)}</div>${icon(right(q)?'check':'close')}</button>`}).join('')}</div>`
+root.innerHTML=`<div class="intro"><h1>${exam?(score>=44?'Mock exam passed':'Below the pass mark'):mastery?'Chapter test complete':test?'Chapter test results':s.title===startingTitle?'Starting check complete':'Practice complete'}</h1></div>${s.title===startingTitle?planCard():''}<section class="card report"><div class="ring" style="--pct:${pct}%"><strong>${score} / ${max}</strong></div><div><h2>${mastery?'Every question correct':pct+'% correct'}</h2><p>${expired?'Time expired. ':''}${exam?'Pass mark 44 / 50. Two trial questions excluded.':mastery?attemptSummary(mastery.rounds,mastery.attempts)+'. '+firstPass+' of '+max+' correct on the first attempt.':test?esc(s.title):'Only checked questions count.'}</p>${button('Review answers','jump(0)','primary')}${bad.length?button('Retry missed','retry()','text','repeat'):''}</div></section>
+${test?`<div class="chapterResultActions">${button('Back to '+names[test.chapter],'chapter('+test.chapter+',-2)','outline')}${mastery&&test.chapter<names.length-1?button('Next chapter','chapter('+(test.chapter+1)+')','primary'):''}</div>`:s.title===startingTitle?'':courseReturn()}${s.title===startingTitle?'':recap()}<div class="heading"><h2>Answer review</h2>${test?'':button('Back to practice','home()','text')}</div><div class="card reviewlist">${s.ids.map((id,i)=>{let q=bank[id],attempts=mastery?test.attempts[id]:0;return `<button onclick="jump(${i})"><span class="${right(q)?'good':'bad'}">${i+1}</span><div><small>${q.cat}${s.trial.includes(id)?' · Unscored trial':''}${s.flags[id]?' · Flagged':''}${attempts>1?' · '+attempts+' attempts':''}</small>${esc(q.q)}</div>${icon(right(q)?'check':'close')}</button>`}).join('')}</div>`
 }
 function retry(){
  const a=shuffle(s.ids.map(id=>bank[id]).filter(q=>!right(q)))
