@@ -5,7 +5,8 @@ const read=file=>fs.readFileSync(file,'utf8').replace(/\r\n?/g,'\n')
 const original=read('index.html')
 const sheets=original.match(/<style>(\.sheet0\{background-image:[\s\S]*?)<\/style>/)?.[1]
 assert(sheets && sheets.includes('.sheet1{'))
-const ui=read('src/index.html')
+const online=process.argv.includes('--progress')
+const ui=read('src/index.html').replace('<script src="app.js">',(online?'<script src="sync.js"></script>':'')+'<script src="app.js">')
 const js=[]
 const web=ui.replace(/<link rel="stylesheet" href="([a-z]+\.css)">/g,(_,n)=>'<style>'+(n==='photos.css'?sheets:read('src/'+n))+'</style>')
  .replace(/<script src="([a-z]+\.js)"><\/script>/g,(_,n)=>{
@@ -45,6 +46,7 @@ fs.writeFileSync('data/manifest.json',JSON.stringify({count:items.length,parts},
 if(process.argv.includes('--site')){
  fs.writeFileSync('index.html',web)
  fs.writeFileSync('ads.txt','# No ads configured for this build.\n')
+ if(online)fs.writeFileSync('Caddyfile',read('Caddyfile').replace("connect-src 'none'","connect-src 'self'").replace('    @site path','    handle /progress {\n        reverse_proxy progress:3090\n    }\n    @site path'))
  require('./headers.cjs')
 }
 console.log('Exported',items.length,'practice questions.')

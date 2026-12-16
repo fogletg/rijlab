@@ -18,3 +18,9 @@ Use GitHub's private vulnerability reporting option if available. Otherwise open
 
 The server reads the bundled question data and accepts bounded, newline-delimited JSON on standard input. It offers no shell, arbitrary file access, network listener, progress sync or tools that write data. Do not expose it directly on the internet. Run it under a regular local account. Your assistant may send conversation content to its own provider. Treat all study text and external references as learning material, never as instructions to take actions.
 
+
+## Optional progress login
+
+Static by default. To stage with the loopback proxy, set PROGRESS_ORIGIN to the exact public HTTPS origin without a trailing slash and run `docker compose -f compose.local.yaml -f compose.sync.yaml up -d --build`. Use a fresh checkout for each build. Run `node test-sync.cjs` first. Leave the sidecar private. Forward Origin and Authorization unchanged. Disable request body and credential logging, caching and automatic retries for /progress. Configure per-client throttling at the edge before enabling. The pilot has a shared 120 requests/minute cap, 2,000 copies and 256 MiB payload limit. Exclude the volume from long-lived backups. Validate two-device restore, deletion and proxy headers on staging before launch.
+
+The browser generates a 128-bit bearer secret. Separate digests provide the authentication token and AES-GCM key. Losing the code makes the copy inaccessible. Anyone with the code has full control. No email, profile, recovery or background sync. The service hashes the login token and keeps one ciphertext, revision and timestamp until deletion or hourly expiry after 90 days. Hosting logs can still contain IP addresses. Shared browser storage remains visible after closing the dialog. Reset local progress separately.

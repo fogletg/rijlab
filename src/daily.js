@@ -1,4 +1,4 @@
-// Practice sessions never leave the browser. Shared prompts contain public material only.
+// Progress stays local by default. Shared prompts contain public material only.
 const dayKey=d=>Math.floor(Date.UTC(d.getFullYear(),d.getMonth(),d.getDate())/86400000)
 const dayText=n=>new Date(n*86400000).toISOString().slice(0,10)
 const dailyLink=n=>location.origin+'/#daily-'+dayText(n)
