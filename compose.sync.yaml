@@ -1,0 +1,22 @@
+services:
+  practice:
+    build:
+      args:
+        PROGRESS_FLAG: --progress
+    depends_on: [progress]
+  progress:
+    build:
+      context: .
+      target: progress
+    environment:
+      PROGRESS_ORIGIN: ${PROGRESS_ORIGIN:?Set the exact public HTTPS origin}
+    volumes:
+      - copies:/data
+    read_only: true
+    cap_drop: [ALL]
+    security_opt: ["no-new-privileges:true"]
+    restart: unless-stopped
+    mem_limit: 192m
+    pids_limit: 50
+volumes:
+  copies:

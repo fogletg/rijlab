@@ -3,7 +3,14 @@ WORKDIR /work
 COPY src/ src/
 COPY index.html Caddyfile headers.cjs build.cjs guides.cjs test-guides.cjs guides.css ./
 ARG PUBLIC_ORIGIN=https://freedrivingtheory.nl
-RUN node build.cjs --site && node guides.cjs && mv site/Caddyfile Caddyfile
+ARG PROGRESS_FLAG=""
+RUN node build.cjs --site ${PROGRESS_FLAG} && node guides.cjs && mv site/Caddyfile Caddyfile
+
+FROM node:24-alpine AS progress
+RUN mkdir /data && chown node:node /data
+COPY sync.cjs /sync.cjs
+USER node
+CMD ["node","/sync.cjs"]
 
 FROM caddy:2-alpine
 COPY --from=builder /work/site/ /srv/

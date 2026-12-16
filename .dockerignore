@@ -13,3 +13,5 @@
 !test-guides.cjs
 !guides.css
 !build.cjs
+
+!sync.cjs
