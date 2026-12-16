@@ -7,10 +7,10 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v6
         with:
           persist-credentials: false
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-node@v6
         with:
           node-version: 24
       - run: node test-selfhost.cjs
@@ -23,7 +23,7 @@ jobs:
           docker run -d --name practice -p 127.0.0.1:18742:8080 practice-test
           trap 'docker logs practice; docker rm -f practice' EXIT
           url=http://127.0.0.1:18742
-          curl --retry 8 --retry-connrefused -fsS "$url/" -o home.html
+          curl --retry 8 --retry-all-errors --retry-delay 1 -fsS "$url/" -o home.html
           grep -q noindex home.html
           curl -fsS "$url/ads.txt" | grep -Fx '# No ads configured for this build.'
           curl -fsS "$url/robots.txt" | grep -F 'Disallow: /'
