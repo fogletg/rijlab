@@ -2,6 +2,7 @@ const RVV='https://wetten.overheid.nl/BWBR0004825/',EN='https://www.government.n
 const bank=[], add=o=>bank.push({id:bank.length,type:'choice',src:RVV,...o}),shuffle=a=>{a=[...a];for(let i=a.length-1;i>0;i--){let j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
 const signMap=Object.fromEntries(SIGNS.map(s=>[s[0],s]))
 const pic=code=>'<div class="sign">'+signMap[code][2]+'</div>'
+const quizSign=code=>'<div class="sign">'+signMap[code][2]+'<small class="signCode">Sign '+code+'</small></div>'
 const meter=(a,b,c,d,ico='car')=>`<div class="meter">${icon(ico,42)}<div><small>${a}</small><strong>${b}</strong></div><div><small>${c}</small><strong>${d}</strong></div></div>`
 const limit=(v,e=false)=>`<div class="limit ${e?'led':''}"><b>${v}</b></div>`
 const yn=(cat,q,correct,why,art,group,src=RVV)=>add({cat,q,opts:['Yes','No'],ans:correct?'Yes':'No',why,art,group,src})
@@ -11,7 +12,7 @@ SIGNS.forEach(([code,name,art,why],i)=>{
 let peers=SIGNS.filter(s=>s[0]!==code&&s[0][0]===code[0]&&s[1]!==name)
 if(peers.length<2)peers=SIGNS.filter(s=>s[0]!==code&&s[1]!==name)
 let others=[peers[i%peers.length],peers[(i+1)%peers.length]]
-add({cat:'Road signs',q:'What does this sign mean?',art:()=>pic(code),opts:[name,...others.map(s=>s[1])],ans:name,why:code+' · '+why,src:EN,group:'read'+code})
+add({cat:'Road signs',q:'What does this sign mean?',art:()=>quizSign(code),opts:[name,...others.map(s=>s[1])],ans:name,why:code+' · '+why,src:EN,group:'read'+code})
 add({cat:'Road signs',q:'Select the sign that means “'+name+'”.',type:'image',opts:[code,...others.map(s=>s[0])],ans:code,why:code+' · '+why,src:EN,group:'read'+code})
 })
 addJunctions()

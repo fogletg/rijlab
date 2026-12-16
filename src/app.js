@@ -229,7 +229,7 @@ ${q.type==='order'?`<div class="slots">${many(q.opts.length,i=>button((i+1)+'. '
 <div class="options ${q.type}">${q.type==='number'?`<label><input id="number" type="text" inputmode="decimal" aria-describedby="numberNote" autocomplete="off" aria-label="Answer in ${q.unit}" value="${esc(a||'')}" oninput="numberChange(this)" ${lock?'disabled':''}> ${q.unit}</label><small id="numberNote" role="status"></small>`:s.options[s.i].map((x,i)=>{
 let sel=Array.isArray(a)?a.includes(x):a===x,correct=Array.isArray(q.ans)?q.ans.includes(x):q.ans===x
 let state=lock&&q.type!=='order'?(correct?'good':sel?'bad':''):sel?'chosen':''
-return button(`<span class="letter">${q.type==='order'&&sel?a.indexOf(x)+1:q.type==='order'?'○':q.type==='image'?'ABCDEF'[i]:sel?'✓':''}</span>${q.type==='image'?pic(x):esc(x)}`,'choose('+i+')',state,'',`${lock?'disabled':''} aria-pressed="${sel}" ${q.type==='order'&&!lock?'draggable="true" ondragstart="drag='+i+'"':''}`) }).join('')}</div>
+return button(`<span class="letter">${q.type==='order'&&sel?a.indexOf(x)+1:q.type==='order'?'○':q.type==='image'?'ABCDEF'[i]:sel?'✓':''}</span>${q.type==='image'?quizSign(x):esc(x)}`,'choose('+i+')',state,'',`${lock?'disabled':''} aria-pressed="${sel}" ${q.type==='order'&&!lock?'draggable="true" ondragstart="drag='+i+'"':''}`) }).join('')}</div>
 ${lock?explain(q):''}</section></div>
 <div class="bar controls">${button('Previous','move(-1)','outline','',position===0?'disabled':'')}
 ${s.exam&&!reviewing?button('Finish exam','overview()','text'):''}

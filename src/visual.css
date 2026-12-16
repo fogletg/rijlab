@@ -73,3 +73,11 @@ header:has(.testtop){background:#306185;border:none}
 @media(max-width:760px){.quiz .question{min-height:auto;gap:13px}.quiz .question h2{padding:12px;font-size:1.09rem;margin-top:4px}.quiz .figure{width:100%;max-width:470px;margin:auto}.scene>.crop{aspect-ratio:1.7;max-width:360px}.scene .signed .inset{width:45%}.scene .instrument .crop{aspect-ratio:3.5}.instrument .meter,.instrument .speedpanel{padding:6px;gap:6px}.quiz .clip{margin:0}.quiz .options.order{grid-template-columns:repeat(auto-fit,minmax(83px,1fr));gap:5px}.quiz .options.order button{font-size:.84rem;flex-direction:column}.quiz .options button{min-height:42px}.quiz .controls{margin-top:9px}.quiz .controls button{min-height:46px}.startvisual{gap:12px;padding-right:10px}.startvisual>.crop{width:86px;aspect-ratio:1}.startvisual small{font-size:.83rem;line-height:1.3}.startvisual b{font-size:1rem}}
 @media(max-width:620px){.chaptercard>.crop{width:calc(100% + 32px);margin:0 -16px 13px}.studyview{grid-template-columns:1fr}.studyview .crop:not(.panel .crop){aspect-ratio:1.5}.quiz .controls button{font-size:.83rem;padding:9px}.quiz .question{padding:10px}.quiz .controls{gap:0}.quiz .controls .text{padding:4px}.quiz .options.order .letter{height:20px;width:20px}.quiz .slots button{font-size:.8rem}.quiz .figure{gap:5px}}
 @media(prefers-reduced-motion:no-preference){.animate .approach{animation:rollin 1.65s ease-out both}@keyframes rollin{from{transform:translate(var(--dx),var(--dy))}to{transform:translate(0,0)}}}
+
+.signCode{display:block;text-align:center;font:600 .8rem/1.35 system-ui;color:#243456;background:white;border-radius:4px;padding:2px 0}
+.sign:has(>.signCode) svg{display:block;width:100%;height:auto;aspect-ratio:1}
+.scene .signed .inset:has(.signCode){aspect-ratio:auto}
+.signReview{display:grid;grid-template-columns:min(30%,92px) minmax(0,1fr);gap:12px;margin:14px 0;align-items:start}
+.signReview .sign{margin:0;width:100%;height:auto}
+.signReview small{font-weight:600}
+.feedback summary{cursor:pointer;padding:8px 0}
