@@ -102,7 +102,6 @@ function roadInteraction(q,lock){
  }
 }
 function visualPractice(){
- if(replaceRun('visualPractice()'))return
  let take=f=>pick(bank.filter(f),1)[0]
  let list=[bank.find(q=>q.group==='pair0'),take(q=>q.group==='triple'),take(q=>q.group==='crossmulti'),take(q=>q.cat==='Hazards'&&q.spot),take(q=>q.pair&&q.cat==='Road signs'),take(q=>q.group==='junctionturn'),take(q=>q.group==='pair10'||q.group==='pair11'),take(q=>q.group==='junctionequal'),take(q=>q.spot&&q.cat!=='Hazards'),take(q=>q.group==='junctiontram')]
  start(list,'Visual practice')

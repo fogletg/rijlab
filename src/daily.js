@@ -15,8 +15,7 @@ function dailySet(n){
 }
 function dailyBegin(day){
  const title='Daily five · '+dayText(day)
- if(db.run?.title===title)return resume()
- if(replaceRun('dailyBegin('+day+')'))return
+ if(db.runs.daily?.title===title)return resume('daily')
  start(dailySet(day),title)
 }
 function dailyPrompt(day){
@@ -65,7 +64,7 @@ async function copyDaily(day){
 }
 function dailyTools(){
  const day=dayKey(new Date()),body=encodeURIComponent('Try five free Dutch driving theory questions with me. '+dailyLink(day))
- modal(`<h2>Five questions a day</h2><p>Allow ten minutes to answer and five to revisit mistakes. A new set is ready each day.</p>
+ showSetup('dailySetup','daily','Daily five',`<h1>Five questions a day</h1><p>Allow ten minutes to answer and five to revisit mistakes. A new set is ready each day.</p>
  ${button('Practise today','dailyBegin('+day+')','primary')}
  <h3>Set a calendar reminder</h3><p>Import 30 daily sessions with the questions and a practice link. Alerts depend on your calendar settings. No sign-up or email list.</p>
  <label>Local time <input id="practice-time" type="time" required value="09:00"></label>
@@ -75,7 +74,7 @@ function dailyTools(){
  <h3>Invite a study partner</h3><p><a href="https://wa.me/?text=${body}" target="_blank" rel="noopener noreferrer">Share on WhatsApp</a> · <a href="mailto:?subject=Daily%20five&amp;body=${body}">Share by email</a></p><p>Review the draft and choose who receives it.</p>`)
 }
 function exportProgress(){
- saveLocal('rijlab-progress-'+dayText(dayKey(new Date()))+'.json','application/json',JSON.stringify({format:'rijlab-progress-v1',progress:db}))
+ saveLocal('rijlab-progress-'+dayText(dayKey(new Date()))+'.json','application/json',JSON.stringify({format:'rijlab-progress-v2',progress:db}))
 }
 function checkedBackup(raw){
  const check=ok=>{if(!ok)throw Error('Invalid study backup')}
@@ -86,9 +85,9 @@ function checkedBackup(raw){
  const pairs=(o,max,fn)=>{check(object(o));for(const [k,v] of Object.entries(o)){check(String(+k)===k&&integer(+k,max));fn(+k,v)}}
  check(raw.length<1500000)
  const pack=JSON.parse(raw)
- check(pack.format==='rijlab-progress-v1'&&object(pack.progress))
+ check(['rijlab-progress-v1','rijlab-progress-v2'].includes(pack.format)&&object(pack.progress))
  const x=pack.progress,y=empty()
- pairs(x.seen,bank.length-1,(id,v)=>{check(object(v)&&typeof v.last==='boolean'&&integer(v.count,1e8));y.seen[id]={last:v.last,count:v.count}})
+ pairs(x.seen,bank.length-1,(id,v)=>{check(object(v)&&typeof v.last==='boolean'&&integer(v.count,1e8));check(integer(v.misses??0,v.count));y.seen[id]={last:v.last,count:v.count,misses:v.misses??0}})
  const bools=(o,max)=>{let b={};pairs(o,max,(id,v)=>{check(typeof v==='boolean');if(v)b[id]=true});return b}
  y.units=bools(x.units||{},courseUnits.length-1)
  if(x.lastUnit!=null){check(integer(x.lastUnit,courseUnits.length-1));y.lastUnit=x.lastUnit}
@@ -106,8 +105,8 @@ function checkedBackup(raw){
   }
   return entry
  })
- if(x.run){
-  const {title,exam,ids,i,answers,checked,flags,options,trial,end}=x.run
+ function checkedRun(run){
+  const {title,exam,ids,i,answers,checked,flags,options,trial,end}=run
   check(validTitle(title)&&typeof exam==='boolean'&&Array.isArray(ids)&&ids.length>0&&ids.length<=bank.length&&ids.every(validId)&&new Set(ids).size===ids.length&&integer(i,ids.length-1))
   check(Array.isArray(trial)&&trial.length===(exam?2:0)&&new Set(trial).size===trial.length&&trial.every(k=>ids.includes(k)))
   check(exam?ids.length===52&&integer(end,8640000000000000):end===null)
@@ -121,16 +120,21 @@ function checkedBackup(raw){
    else check(q.opts.includes(a))
    clean[id]=a
   })
-  y.run={title,exam,warm:false,ids,i,answers:clean,checked:bools(checked,bank.length-1),flags:bools(flags,bank.length-1),options,trial,end}
-  if(x.run.chapterTest!=null){
-   const test=x.run.chapterTest
+  const safe={title,exam,warm:false,ids,i,answers:clean,checked:bools(checked,bank.length-1),flags:bools(flags,bank.length-1),options,trial,end}
+  if(run.warm){
+   check(!exam&&!run.chapterTest&&ids.length===2&&[30,45].includes(run.minutes))
+   safe.warm=true;safe.minutes=run.minutes
+  }
+  check(!exam||Object.keys(safe.checked).length===0)
+  if(run.chapterTest!=null){
+   const test=run.chapterTest
    check(object(test)&&!exam&&integer(test.chapter,names.length-1)&&Object.hasOwn(chapterModes,test.mode))
    const {chapter,mode}=test
    const pool=bank.filter(q=>q.cat===names[chapter])
    const set=new Set(ids)
-   check(ids.every(id=>bank[id].cat===names[chapter])&&Object.keys(y.run.checked).every(id=>set.has(+id)&&completeAnswer(bank[id],clean[id])))
+   check(ids.every(id=>bank[id].cat===names[chapter])&&Object.keys(safe.checked).every(id=>set.has(+id)&&completeAnswer(bank[id],clean[id])))
    check(mode==='mastery'?ids.length===pool.length:mode==='quick'?ids.length===Math.min(10,pool.length):true)
-   y.run.chapterTest={chapter,mode}
+   safe.chapterTest={chapter,mode}
    if(mode==='mastery'){
     const {round,pending}=test
     check(integer(round,1e8)&&round>0&&Array.isArray(pending)&&pending.length>0&&pending.length<=ids.length&&pending.includes(ids[i]))
@@ -138,12 +142,26 @@ function checkedBackup(raw){
     check(roundIds.size===pending.length&&pending.every(id=>set.has(id)))
     pairs(test.attempts,bank.length-1,(id,n)=>{check(set.has(id)&&integer(n,round)&&n>0);attempts[id]=n})
     for(const id of ids){
-     const checked=y.run.checked[id]
+     const checked=safe.checked[id]
      if(roundIds.has(id))check((attempts[id]||0)===round-(checked?0:1))
      else check(round>1&&checked&&isRight(bank[id],clean[id])&&attempts[id]>0&&attempts[id]<round)
     }
-    Object.assign(y.run.chapterTest,{round,pending,attempts})
+    Object.assign(safe.chapterTest,{round,pending,attempts})
    }
+  }
+  return safe
+ }
+ if(pack.format==='rijlab-progress-v1'){
+  if(x.run){
+   const run=checkedRun(x.run)
+   y.runs[runSlot(run)]=run
+  }
+ }else{
+  check(object(x.runs))
+  for(const [slot,run] of Object.entries(x.runs)){
+   const clean=checkedRun(run)
+   check(runSlot(clean)===slot)
+   y.runs[slot]=clean
   }
  }
  return y
@@ -154,7 +172,7 @@ async function restorePreview(file){
  try{
   if(file.size>1500000)throw Error()
   pendingBackup=checkedBackup(await file.text())
-  modal('<h2>Restore this backup?</h2><p>'+Object.keys(pendingBackup.seen).length+' questions practised · '+pendingBackup.history.length+' completed sessions.</p><p>This replaces progress in this browser, including any unfinished set. Download your current backup first if you need it.</p>'+button('Download current backup','exportProgress()','outline')+button('Replace progress','restoreNow()','primary')+button('Cancel','pendingBackup=null;dialog.close()','text'))
+  modal('<h2>Restore this backup?</h2><p>'+Object.keys(pendingBackup.seen).length+' questions practised · '+pendingBackup.history.length+' completed sessions.</p><p>This replaces progress in this browser, including all unfinished sets. Download your current backup first if you need it.</p>'+button('Download current backup','exportProgress()','outline')+button('Replace progress','restoreNow()','primary')+button('Cancel','pendingBackup=null;dialog.close()','text'))
  }catch{pendingBackup=null;modal('<h2>Could not open this backup</h2><p>Choose an original Free Driving Theory progress JSON file. Your progress has not changed.</p>')}
 }
 function restoreNow(){
@@ -163,5 +181,5 @@ function restoreNow(){
  catch{modal('<h2>Storage unavailable</h2><p>Allow browser storage before importing a backup.</p>')}
 }
 function backupTools(){
- modal('<h2>Move your progress</h2><p>Resume your current set and see up to 100 recent scores on this browser. Progress is local. Clearing site data or changing devices or domains starts a separate history.</p><p>Download a backup, then restore it on the other device or domain. Keep it private. There is no automatic cloud sync.</p>'+button('Download backup','exportProgress()','primary')+'<p><label>Restore a backup <input style="width:100%" type="file" accept=".json,application/json" onchange="restorePreview(this.files[0])"></label></p>')
+ modal('<h2>Move your progress</h2><p>Resume your saved activities and see up to 100 recent scores on this browser. Progress is local. Clearing site data or changing devices or domains starts a separate history.</p><p>Download a backup, then restore it on the other device or domain. Keep it private. There is no automatic cloud sync.</p>'+button('Download backup','exportProgress()','primary')+'<p><label>Restore a backup <input style="width:100%" type="file" accept=".json,application/json" onchange="restorePreview(this.files[0])"></label></p>')
 }

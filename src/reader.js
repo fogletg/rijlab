@@ -160,7 +160,6 @@ function casePage(n,start){
  target.scrollIntoView?.({block:'start'})
 }
 function unitPractice(n){
- if(replaceRun('unitPractice('+n+')'))return
  const u=courseUnits[n]
  start(pick(u.ids.map(id=>bank[id]),Math.min(5,u.ids.length)),'Lesson '+(n+1)+' · '+names[u.chapterIndex])
 }
@@ -224,7 +223,7 @@ function unitReader(i,selected){
 }
 function focusRule(id){
  const u=courseByQuestion[id]
- modal('<span class="cap">'+names[u.chapterIndex]+' · Lesson '+u.step+'</span><h2>'+esc(u.title)+'</h2>'+unitPanel(u,true)+button('Back to question','dialog.close()','primary'))
+ panel('rule','<span class="cap">'+names[u.chapterIndex]+' · Lesson '+u.step+'</span><h2>'+esc(u.title)+'</h2>'+unitPanel(u,true)+button('Back to question','closePanel()','primary'))
 }
 function courseReturn(){
  const u=courseByQuestion[s.ids[0]]

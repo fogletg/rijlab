@@ -1256,7 +1256,7 @@
   "choices": [],
   "unit": "km/h",
   "answer": "50",
-  "explanation": "The default here is 50 km/h.",
+  "explanation": "H1 identifies the road setting. The default on an ordinary street inside a built-up area is 50 km/h.",
   "source": "https://wetten.overheid.nl/BWBR0004825/"
  },
  {
@@ -1268,7 +1268,7 @@
   "choices": [],
   "unit": "km/h",
   "answer": "50",
-  "explanation": "The default here is 50 km/h. The 90 km/h trailer cap can only reduce it.",
+  "explanation": "H1 identifies the road setting. The default on an ordinary street inside a built-up area is 50 km/h. Compare that with the 90 km/h trailer cap. Use the lower value, 50 km/h.",
   "source": "https://wetten.overheid.nl/BWBR0004825/"
  },
  {
@@ -1280,7 +1280,7 @@
   "choices": [],
   "unit": "km/h",
   "answer": "50",
-  "explanation": "The default here is 50 km/h. A bike rack does not count as a trailer.",
+  "explanation": "H1 identifies the road setting. The default on an ordinary street inside a built-up area is 50 km/h. A bike rack does not count as a trailer.",
   "source": "https://wetten.overheid.nl/BWBR0004825/"
  },
  {
@@ -1292,7 +1292,7 @@
   "choices": [],
   "unit": "km/h",
   "answer": "50",
-  "explanation": "The default here is 50 km/h.",
+  "explanation": "H1 identifies the road setting. The default on an ordinary street inside a built-up area is 50 km/h.",
   "source": "https://wetten.overheid.nl/BWBR0004825/"
  },
  {
@@ -1304,7 +1304,7 @@
   "choices": [],
   "unit": "km/h",
   "answer": "80",
-  "explanation": "The default here is 80 km/h.",
+  "explanation": "H2 identifies the road setting. The default on an ordinary rural road outside a built-up area is 80 km/h.",
   "source": "https://wetten.overheid.nl/BWBR0004825/"
  },
  {
@@ -1316,7 +1316,7 @@
   "choices": [],
   "unit": "km/h",
   "answer": "80",
-  "explanation": "The default here is 80 km/h. The 90 km/h trailer cap can only reduce it.",
+  "explanation": "H2 identifies the road setting. The default on an ordinary rural road outside a built-up area is 80 km/h. Compare that with the 90 km/h trailer cap. Use the lower value, 80 km/h.",
   "source": "https://wetten.overheid.nl/BWBR0004825/"
  },
  {
@@ -1328,7 +1328,7 @@
   "choices": [],
   "unit": "km/h",
   "answer": "80",
-  "explanation": "The default here is 80 km/h. A bike rack does not count as a trailer.",
+  "explanation": "H2 identifies the road setting. The default on an ordinary rural road outside a built-up area is 80 km/h. A bike rack does not count as a trailer.",
   "source": "https://wetten.overheid.nl/BWBR0004825/"
  },
  {
@@ -1340,7 +1340,7 @@
   "choices": [],
   "unit": "km/h",
   "answer": "80",
-  "explanation": "The default here is 80 km/h.",
+  "explanation": "H2 identifies the road setting. The default on an ordinary rural road outside a built-up area is 80 km/h.",
   "source": "https://wetten.overheid.nl/BWBR0004825/"
  }
 ]
