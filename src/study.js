@@ -45,7 +45,7 @@ function topicsView(){
  const next=names.map((_,i)=>i).sort((a,b)=>chapterStats(b).wrong.length-chapterStats(a).wrong.length)[0]
  const focus=db.lastChapter??(chapterStats(next).wrong.length?next:names.findIndex((t,i)=>!db.studied?.[i]))
  root.innerHTML=`<div class="intro"><h1>Study by chapter</h1><span class="tag">${Object.keys(db.studied||{}).length} / 13 read</span></div>
- ${chapterResume()||(focus>=0?`<div class="resume"><div><b>${db.lastChapter===focus?'Last opened':chapterStats(focus).wrong.length?'Focus on':'Up next'} · ${names[focus]}</b><small>${unitProgress(focus)}</small></div>${button('Open chapter','chapter('+focus+')','primary','book')}</div>`:'')}
+ ${button('How to learn','howToLearn(-1)','text','book')}${chapterResume()||(focus>=0?`<div class="resume"><div><b>${db.lastChapter===focus?'Last opened':chapterStats(focus).wrong.length?'Focus on':'Up next'} · ${names[focus]}</b><small>${unitProgress(focus)}</small></div>${button('Open chapter','chapter('+focus+')','primary','book')}</div>`:'')}
  <section class="card lessonfind"><label for="lessonSearch">Find a lesson in English or Dutch</label><input id="lessonSearch" type="search" placeholder="Try #537, fog, trailer or voorrang" oninput="lookupUnits()"><small>${courseUnits.length} lessons · ${Object.values(db.units||{}).filter(Boolean).length} read</small><div id="lessonHits" aria-live="polite"></div></section>
  ${courseUnits[db.lastUnit]?button('Continue · '+esc(courseUnits[db.lastUnit].title),'chapter('+courseUnits[db.lastUnit].chapterIndex+','+db.lastUnit+')','outline','book'):''}
  <section class="tiles chapters">${names.map((_,i)=>chapterCard(i)).join('')}</section>`
@@ -63,7 +63,7 @@ function chapter(i,selected){
  save()
  const stats=chapterStats(i)
  root.innerHTML=`<div class="intro"><div><span class="cap">Chapter ${i+1} of 13</span><h1>${names[i]}</h1></div>${button('All chapters','topicsView()','text','grid')}</div>
- <div class="studygrid">${chapterTestPanel(i,stats)}<article class="card lesson"><div class="courseContinue"><strong>${unitProgress(i)}</strong>${button('Go to lessons','document.getElementById(&quot;reader&quot;).scrollIntoView()','text','book')}</div>
+ ${chapterStart(i)}<div class="studygrid">${chapterTestPanel(i,stats)}<article class="card lesson"><div class="courseContinue"><strong>${unitProgress(i)}</strong>${button('Go to lessons','document.getElementById(&quot;reader&quot;).scrollIntoView()','text','book')}</div>
   <nav class="chapterMap" aria-label="Lessons in this chapter">${courseByChapter[i].map(u=>button(u.step+'. '+esc(u.title),'chapter('+i+','+u.index+')','text')).join('')}</nav>
  ${i===1?junctionLab():''}${lessonBody(i)}${unitReader(i,selected)}
  <div class="bar lessonend">${button(db.studied?.[i]?'Lesson read':'Mark as read','readLesson('+i+')',db.studied?.[i]?'outline good':'outline','check','id="readBtn"')}${button(i<12?'Next chapter':'All chapters',i<12?'chapter('+(i+1)+')':'topicsView()','text')}</div></article></div>`
@@ -130,4 +130,40 @@ function showAd(){
  const js=document.createElement('script');js.id='googleAds';js.async=true;js.crossOrigin='anonymous';js.src='https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client='+publisher;document.head.appendChild(js)
  }
  ;(window.adsbygoogle=window.adsbygoogle||[]).push({})
+}
+
+function learningPlan(i){
+ const units=courseByChapter[i], {wrong,all,correct}=chapterStats(i)
+ const u=units.find(x=>x.index===db.lastUnit&&!db.units?.[x.index])||units.find(x=>!db.units?.[x.index])||units[0]
+ const read='chapter('+i+','+u.index+')'
+ const test=m=>'chapterTest('+i+',&quot;'+m+'&quot;)'
+ const next=db.runs.chapter?.chapterTest?.chapter===i?['Resume test',resumeAction('chapter')]:
+ wrong.length?['Retry weak spots ('+wrong.length+')',test('weak')]:
+ correct===all.length?['Review 10 questions',test('quick')]:
+ completedIn(i)===units.length?['Take the full test',test('mastery')]:
+ ['Open lesson '+u.step,read]
+ return {u,read,test,wrong,all,next}
+}
+function chapterStart(i,inGuide=false){
+ const {next,read,test,wrong}=learningPlan(i)
+ const choices=[['Lessons',read],['10 questions',test('quick')],['Full test',test('mastery')]]
+ if(wrong.length)choices.push(['Weak spots',test('weak')])
+ return '<section class="studyStart" aria-label="Ways to learn"><div><b>How to study this chapter</b><p>Learn one rule at a time, try 10 questions or take the full test. Retry mistakes in Weak spots.</p></div>'+
+ button(...next,'primary')+'<div class="studyLinks">'+choices.filter(x=>x[1]!==next[1]).map(x=>button(...x,'text')).join('')+ (inGuide?'':button('How to learn','howToLearn('+i+')','text','book')) +'</div></section>'
+}
+function howToLearn(from){
+ const i=from>=0?from:nextStudy().i
+ const {u,read,test,wrong,all}=learningPlan(i)
+ nav('topicsView',{page:'learn',path:'how-to-learn',title:'How to learn',from})
+ const step=(n,title,body,label,action)=>'<li><span>'+n+'</span><div><h2>'+title+'</h2><p>'+body+'</p>'+button(label,action,'text')+'</div></li>'
+ root.innerHTML='<div class="intro"><h1 tabindex="-1">How to learn</h1>'+button(from>=0?'Back to chapter':from===-1?'All chapters':'Home',from>=0?'chapter('+i+')':from===-1?'topicsView()':'home()','text')+'</div>'+
+ (from>=0?chapterStart(i,true):guidedRow(true))+
+ '<ol class="studySteps card">'+
+ step(1,'Spot the clue','Read a lesson. Before revealing the answer, say what you would do and which detail helped you decide.',esc(u.title),read)+
+ step(2,'Try it from memory','Close the lesson and answer up to five questions. Even if you guessed correctly, check the explanation.','Practise lesson '+u.step,'unitPractice('+u.index+')')+
+ step(3,'Work on mistakes',wrong.length?'You have '+wrong.length+' to retry. Explain what you missed before choosing again.':'Try 10 questions across this chapter. Any you miss will appear under Weak spots.',wrong.length?'Retry weak spots':'Try 10 questions',test(wrong.length?'weak':'quick'))+
+ step(4,'Check the whole chapter','Work through all '+all.length+' questions in random order. Pause anytime. Missed questions come back until you get each one right.','Full chapter test',test('mastery'))+
+ step(5,'Come back tomorrow','Try 10 questions without reading first. Can you still explain why? After several chapters, mix topics. When you have covered the course, try a timed mock exam.','10 mixed questions','begin(0,10)')+
+ '</ol><p>Keep using this browser on this device to pick up where you left off.</p>'
+ root.querySelector?.('h1')?.focus()
 }
