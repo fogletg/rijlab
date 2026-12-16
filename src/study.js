@@ -58,14 +58,14 @@ function lessonBody(i){
  <p class="references">${link(source,'Read the source')} · ${link(EN,'English traffic guide')}</p>`
 }
 function chapter(i,selected){
- nav('topicsView')
+ nav('topicsView',{page:'chapter',path:'chapters/'+(i+1)+(selected>=0?'/lesson/'+(selected+1):selected===-2?'/tests':''),title:names[i],chapter:i,unit:selected})
  db.lastChapter=i
  save()
  const stats=chapterStats(i)
  root.innerHTML=`<div class="intro"><div><span class="cap">Chapter ${i+1} of 13</span><h1>${names[i]}</h1></div>${button('All chapters','topicsView()','text','grid')}</div>
  <div class="studygrid">${chapterTestPanel(i,stats)}<article class="card lesson"><div class="courseContinue"><strong>${unitProgress(i)}</strong>${button('Go to lessons','document.getElementById(&quot;reader&quot;).scrollIntoView()','text','book')}</div>
   <nav class="chapterMap" aria-label="Lessons in this chapter">${courseByChapter[i].map(u=>button(u.step+'. '+esc(u.title),'chapter('+i+','+u.index+')','text')).join('')}</nav>
- ${lessonBody(i)}${unitReader(i,selected)}
+ ${i===1?junctionLab():''}${lessonBody(i)}${unitReader(i,selected)}
  <div class="bar lessonend">${button(db.studied?.[i]?'Lesson read':'Mark as read','readLesson('+i+')',db.studied?.[i]?'outline good':'outline','check','id="readBtn"')}${button(i<12?'Next chapter':'All chapters',i<12?'chapter('+(i+1)+')':'topicsView()','text')}</div></article></div>`
  showAd()
  if(selected!=null)$(selected===-2?'chapterTests':selected<0?'reader':'unit'+selected)?.scrollIntoView?.({block:'start'})
@@ -75,7 +75,7 @@ function readLesson(i){
  const el=$('readBtn');el.innerHTML=icon('check')+'Lesson read';el.className='outline good'
 }
 function studyInPlace(i){
- modal('<span class="cap">Chapter '+(i+1)+'</span><h2>'+names[i]+'</h2>'+lessonBody(i)+button('Back to question','dialog.close()','primary'))
+ panel('summary','<span class="cap">Chapter '+(i+1)+'</span><h1>'+names[i]+'</h1>'+lessonBody(i)+button('Back to question','closePanel()','primary'))
 }
 function targetedHint(q,a){
  if(!complete(q))return 'No complete answer was submitted. Read the rule and try the question again.'
@@ -104,7 +104,7 @@ function explain(q){
  return `<aside class="feedback ${ok?'good':'correction'}" aria-live="polite"><b>${ok?'Correct':complete(q)?'Not quite':'Unanswered'}</b>
  ${ok?'':`<dl><dt>Your answer</dt><dd>${complete(q)?esc(format(q,a)):'Incomplete or unanswered'}</dd><dt>Correct answer</dt><dd>${esc(format(q,q.ans))}</dd></dl>`}
  ${!ok?'<strong>Why this answer?</strong>':''}<p>${esc(q.why)}</p>${hint?'<p class="cue">'+esc(hint)+'</p>':''}
- <div class="refs">${button('Review rule · '+esc(courseByQuestion[q.id].title),'focusRule('+q.id+')','text','book')}${button('Chapter summary','studyInPlace('+i+')','text')}${link(q.src,'Check the source')}</div></aside>`
+ ${!ok&&!s.warm&&!s.trial.includes(q.id)&&db.seen[q.id]?.misses?coachCard(trouble(courseByQuestion[q.id]),!reviewing):''}<div class="refs">${button('Review rule · '+esc(courseByQuestion[q.id].title),'focusRule('+q.id+')','text','book')}${button('Chapter summary','studyInPlace('+i+')','text')}${link(q.src,'Check the source')}</div></aside>`
 }
 function recap(){
  const ids=s.ids.filter(id=>!s.trial.includes(id))
@@ -112,11 +112,11 @@ function recap(){
  return missedHere.length?`<div class="heading"><h2>What to study next</h2><small>Missed scored questions</small></div><div class="card redo">${missedHere.map(({i,t,n})=>`<div class="bar"><span><b>${t}</b> · ${n} missed</span>${button('Read lesson','reviewLesson('+i+')','text','book')}</div>`).join('')}</div>`:''
 }
 function reviewLesson(i){
- modal('<span class="cap">Chapter '+(i+1)+'</span><h2>'+names[i]+'</h2>'+lessonBody(i)+button('Retry this chapter’s mistakes','retryHere('+i+')','primary')+button('Back to results','dialog.close()','text'))
+ panel('lesson','<span class="cap">Chapter '+(i+1)+'</span><h2>'+names[i]+'</h2>'+lessonBody(i)+button('Retry this chapter’s mistakes','retryHere('+i+')','primary')+button('Back to results','closePanel()','text'),i)
 }
-function retryHere(i){let pool=s.ids.map(id=>bank[id]).filter(q=>q.cat===names[i]&&!right(q));if(pool.length)start(pool,names[i]+' · Retry')}
+function retryHere(i){if(fromPanel())return backOne(()=>{restorePage(history.state);retryHere(i)});let pool=s.ids.map(id=>bank[id]).filter(q=>q.cat===names[i]&&!right(q));if(pool.length)start(pool,names[i]+' · Retry')}
 function privacy(){
- modal('<h2>Privacy & free access</h2><p>All lessons, practice sets and mock exams are free. Free Driving Theory does not require an account.</p><h3>Study data</h3><p>Answers, saved questions, lesson progress and results stay in this browser. You can erase them under Progress, then Storage & reset. Changing browsers or domains starts a separate record.</p><h3>Private reports</h3><p>When you send a report, the site stores the question number (if any), issue type, note, time and a random report ID for up to 90 days. Only the site team can read reports. Leave out personal details.</p><h3>Hosting and advertising</h3><p>When you visit online, the hosting provider receives ordinary web requests, including your IP address. This version does not request ads or send quiz answers to Google. External websites have their own privacy policies.</p>'+link('https://www.hostinger.com/legal/privacy-policy','Hostinger privacy policy'))
+ modal('<h2>Privacy & free access</h2><p>All lessons, practice sets and mock exams are free. Free Driving Theory does not require an account.</p><h3>Study data</h3><p>Answers, saved questions, lesson progress and results stay in this browser. You can erase them under Progress, then Storage & reset. Changing browsers or domains starts a separate record.</p><h3>Private reports</h3><p>We store the question number, reason, optional note, time and a random report ID for up to 90 days. No answers or progress are included. Leave out personal details.</p>'+(officialReports?'<p>Supabase receives the report. Our team uses ChatGPT to check feedback against official sources. Reports are private.</p>':'')+'<h3>Hosting and advertising</h3><p>When you visit online, the hosting provider receives ordinary web requests, including your IP address. This version does not request ads or send quiz answers to Google. External websites have their own privacy policies.</p>'+link('https://www.hostinger.com/legal/privacy-policy','Hostinger privacy policy'))
 }
 function showAd(){
  if(typeof adConfig==='undefined'||!adConfig.enabled||!adConfig.slot||!adConfig.domain||!adConfig.consentReady||!['home','topicsView'].includes(view)||location.protocol!=='https:'||location.hostname!==adConfig.domain)return

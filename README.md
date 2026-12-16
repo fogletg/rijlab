@@ -2,7 +2,7 @@
 
 [Start practising for free](https://freedrivingtheory.nl/) · [Question data](data/manifest.json) · [Security](SECURITY.md) · [Reuse](NOTICE.md)
 
-**Free reuse only.** Paid courses require written permission. [Read the licence](LICENSE).
+**You’re free to use, modify and share this project’s code and learning materials with credit.** You need written permission before using them in paid courses or charging for access. [Read the licence](LICENSE).
 
 Independent study material for the Dutch category B car theory exam. Study 66 lessons across 13 chapters, practise with 1,080 exercises including variations, compare two roads, work out crossing order and review explanations for mistakes. The mock exam gives you 30 minutes for 52 questions. Two are unscored and you need 44 of 50 scored answers.
 
@@ -10,7 +10,7 @@ These are original study exercises. CBR does not supply or endorse them. Some ro
 
 ## Daily five and saved progress
 
-Guido van de Graaf built this beta with AI assistance. Errors are possible. Choose **Report a mistake** and then **Send report**. The question number is included automatically. Picking a reason or writing a note is optional. **Save** bookmarks a question for your own review. See [About us and contact](https://freedrivingtheory.nl/about-us/#contact). Forks should replace the feedback destination for offline copies and author details before deploying.
+Guido van de Graaf built this beta with AI assistance. Errors are possible. Choose **Report a mistake** and then **Send report**. The question number is included automatically. Picking a reason or writing a note is optional. **Save for later** bookmarks a question for your own review. See [About us and contact](https://freedrivingtheory.nl/about-us/#contact). Forks should replace the author details before deploying.
 
 Open [Daily five](https://freedrivingtheory.nl/#daily) for a 30-day calendar download, a prompt to paste into an AI assistant or a link to share with a study partner. The calendar uses local times and includes the questions and a link for each date. Import once and enable notifications in your calendar. These controls do not enrol you in a mailing list or send automatic messages.
 
@@ -90,7 +90,7 @@ Point a separate HTTPS virtual host at `http://127.0.0.1:18742`. Keep the applic
 
 ## Private feedback inbox
 
-Both Compose configurations start a Node 24 service on the private network. Keep the Compose project name and the reports_data volume across upgrades. Caddy forwards /api/reports to this service. A static-only host needs the same endpoint for submissions. The offline file offers a link to the public site instead.
+Both Compose configurations start a Node 24 service on the private network. Keep the Compose project name and the reports_data volume across upgrades. Caddy forwards /api/reports to this service. A static-only host needs the same endpoint for submissions. Offline copies do not send reports. Only https://freedrivingtheory.nl uses the managed write-only endpoint and private daily AI review. Other origins submit to their own /api/reports. Self-hosted reports stay with the operator.
 
 After building, run `node test-reports.cjs`. After a Compose rollout send a test from a question, then read the latest 50 reports on the host. For the dedicated host omit `-f compose.local.yaml`.
 

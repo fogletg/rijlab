@@ -1,4 +1,6 @@
 // Reports are independent of answers, bookmarks and saved progress.
+const officialReports=typeof location!=='undefined'&&location.origin==='https://freedrivingtheory.nl'
+const reportEndpoint=officialReports?'https://irsdzfyfuvlxmlxtwxbi.supabase.co/functions/v1/rijlab-feedback':'/api/reports'
 const sentReports=new Set()
 function reportLink(q){
  if(sentReports.has(q.id))return '<div class="reportThanks" role="status">'+icon('check')+'Report sent. Thank you!</div>'
@@ -9,7 +11,7 @@ function openReport(id){
  const q=id===null?null:bank[id]
  const title=q?'Report a mistake':'Send feedback'
  if(location.protocol==='file:'){
-  modal('<h2>'+title+'</h2><p>This copy is offline. '+(q?'Include question #'+(id+1)+' in your message. ':'')+'</p>'+link('https://freedrivingtheory.nl/#feedback','Open online feedback'))
+  modal('<h2>'+title+'</h2><p>This copy is offline. Open the online version of your course to send feedback.'+(q?' Include question #'+(id+1)+'.':'')+'</p>')
   return
  }
  const options=[['answer','The answer looks wrong'],['picture','The picture looks wrong'],['unclear','The question is confusing'],['explanation','The explanation is unclear']]
@@ -22,7 +24,7 @@ function openReport(id){
   </fieldset>`:''}
   <label for="reportNote">${q?'Add a note <span>(optional)</span>':'What would you like us to know?'}</label>
   <textarea id="reportNote" rows="2" maxlength="400" aria-describedby="reportHint"></textarea>
-  <p id="reportHint">Only our team sees this. Leave out personal details.</p>
+  <p id="reportHint">${officialReports?'Private report. Our team uses AI to check it.':'Private report.'} Leave out personal details.</p>
   <p id="reportStatus" role="status"></p>
   <div class="reportActions">${button(q?'Send report':'Send feedback','','primary','','id="reportSend"')}${button('Cancel','dialog.close()','text')}</div>
  </div>`)
@@ -44,7 +46,7 @@ function openReport(id){
   status.textContent='Sending…'
   const controller=new AbortController(),timeout=setTimeout(()=>controller.abort(),10000)
   try{
-   const response=await fetch('/api/reports',{method:'POST',credentials:'omit',redirect:'error',
+   const response=await fetch(reportEndpoint,{method:'POST',credentials:'omit',redirect:'error',
     headers:{'Content-Type':'application/json','X-Report':'1'},signal:controller.signal,
     body:JSON.stringify({token,question:q?id+1:null,reason,note:message})})
    if(response.status===429){status.textContent='Too many reports. Try again later.';return}
@@ -54,7 +56,7 @@ function openReport(id){
    if(q){
     dialog.close()
     const el=$('reportQuestion')
-    if(el){el.outerHTML=reportLink(q);const thanks=document.querySelector('.reportThanks');thanks.tabIndex=-1;thanks.focus({preventScroll:true})}
+    if(el&&current()?.id===id){el.outerHTML=reportLink(q);const thanks=document.querySelector('.reportThanks');thanks.tabIndex=-1;thanks.focus({preventScroll:true})}
    }else{
     dialog.removeAttribute('aria-labelledby')
     modal('<h2>Feedback sent</h2><p>Thank you for helping us improve.</p>'+button('Done','dialog.close()','primary'))
