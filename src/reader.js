@@ -221,7 +221,35 @@ function unitReader(i,selected){
  ${completedIn(i)===units.length?'<div class="worked"><b>All lessons read</b><p>Test the whole chapter or focus on missed questions.</p>'+button('Choose a chapter test','chapter('+i+',-2)','primary')+'</div>':''}
  </section>`
 }
+function quizSign(q){
+ return q.cat==='Road signs' && q.group?.startsWith('read') && signMap[q.group.slice(4)]
+}
+function signReview(q,sign){
+ const a=response(q)
+ const other=q.type==='image'?signMap[a]:SIGNS.find(x=>x[1]===a)
+ function card([code,name,svg,note],label){
+  return `<section class="reviewSign"><strong>${label}</strong>${svg}<b>${esc(code)} · ${esc(name)}</b><p>${esc(note)}</p></section>`
+ }
+ const lanes=sign[0]==='L5'?`<section class="laneGuide">
+ <svg viewBox="0 0 160 170" role="img" aria-label="The left lane narrows into the right lane. The right lane continues straight.">
+ <rect width="160" height="170" rx="12" fill="#d9eddf"/>
+ <path d="M13 170V137C13 90 80 80 80 26V0H147V170" fill="#394959"/>
+ <path d="M18 170V137C18 90 85 80 85 26V0M142 0V170" stroke="white" fill="none" stroke-width="3"/>
+ <path d="M80 170V63" stroke="white" stroke-width="2" stroke-dasharray="9 6"/>
+ <path d="M46 151V131Q46 118 68 102" fill="none" stroke="#ffdb70" stroke-width="7"/>
+ <path d="M55 99L79 92L70 115Z" fill="#ffdb70"/>
+ <path d="M109 151V49H99L114 23L129 49H119V151Z" fill="white"/></svg>
+ <div><h3>Follow the arrows</h3><p><b>Bent arrow</b><br>The left lane ends. Look for a safe gap on your right.</p>
+ <p><b>Straight arrow</b><br>The right lane continues.</p></div></section>`:''
+ return '<div class="signReview">'+card(sign,'Correct sign')+(other&&other!==sign?card(other,'Your choice'):'')+'</div>'+lanes
+}
 function focusRule(id){
+ const q=bank[id],sign=quizSign(q)
+ if(sign){
+  const lesson=courseByQuestion[id]
+  return panel('rule','<span class="cap">Road signs · '+esc(sign[0])+'</span><h2>'+esc(sign[1])+'</h2>'+signReview(q,sign)+
+   button('Back to question','closePanel()','primary')+'<details class="moreSigns"><summary>Full lesson · '+esc(lesson.title)+'</summary>'+unitPanel(lesson,true)+'</details>')
+ }
  const u=courseByQuestion[id]
  panel('rule','<span class="cap">'+names[u.chapterIndex]+' · Lesson '+u.step+'</span><h2>'+esc(u.title)+'</h2>'+unitPanel(u,true)+button('Back to question','closePanel()','primary'))
 }
