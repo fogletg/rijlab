@@ -171,6 +171,26 @@ assert(last.expired)
 assert.equal(last.max,50)
 assert(!db.runs.exam)
 assert.deepEqual(Object.keys(db.runs).sort(),['chapter','daily','lesson','quick'])
+assert.equal(nextStudy().action,resumeAction('chapter'))
+delete db.runs.chapter
+assert.equal(nextStudy().action,resumeAction('lesson'))
+db=empty()
+assert(nextStudy().fresh)
+assert.equal(nextStudy().action,'chapter(0,0)')
+db.lastChapter=1
+const units=courseByChapter[1]
+db.units={[units[0].index]:true}
+assert.equal(nextStudy().action,'chapter(1,'+units[1].index+')')
+db.seen[units[0].ids[0]]={last:false,count:1,misses:1}
+assert.equal(nextStudy().action,"chapterTest(1,'weak')")
+db.seen={}
+for(const u of units)db.units[u.index]=true
+assert.equal(nextStudy().action,"chapterTest(1,'mastery')")
+for(const q of chapterStats(1).all)db.seen[q.id]={last:true,count:1}
+assert.equal(nextStudy().i,2)
+for(const q of bank)db.seen[q.id]={last:true,count:1}
+assert.equal(nextStudy().action,'begin(0,10)')
+console.log('Passed guided recommendations')
 console.log('Passed independent resume, legacy migration, backup validation, warm-up, replacement and exam expiry')
 `,scope,{timeout:15000})
 
