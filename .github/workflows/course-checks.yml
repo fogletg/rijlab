@@ -1,0 +1,29 @@
+name: Course checks
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - run: |
+          docker run --rm --network none -v "$PWD:/source:ro" node:24-alpine sh -ec '
+            cp -R /source /tmp/project
+            cd /tmp/project
+            node build.cjs --site
+            node guides.cjs
+            node test-course.cjs
+            node test-practice.cjs
+            node test-coach.cjs
+            node test-mcp.cjs
+          '
+      - run: docker build --build-arg PUBLIC_ORIGIN=https://freedrivingtheory.nl .
