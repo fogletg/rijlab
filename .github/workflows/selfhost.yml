@@ -1,0 +1,30 @@
+name: Self-hosting
+on: [pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v6
+        with:
+          node-version: 24
+      - run: node test-selfhost.cjs
+      - name: Verify Docker and Compose defaults
+        run: |
+          set -eu
+          SITE_DOMAIN=school.example docker compose config | grep -F https://school.example
+          docker compose -f compose.local.yaml config --quiet
+          docker build -t practice-test .
+          docker run -d --name practice -p 127.0.0.1:18742:8080 practice-test
+          trap 'docker logs practice; docker rm -f practice' EXIT
+          url=http://127.0.0.1:18742
+          curl --retry 8 --retry-all-errors --retry-delay 1 -fsS "$url/" -o home.html
+          grep -q noindex home.html
+          curl -fsS "$url/ads.txt" | grep -Fx '# No ads configured for this build.'
+          curl -fsS "$url/robots.txt" | grep -F 'Disallow: /'
+          test "$(curl -s -o /dev/null -w '%{http_code}' "$url/sitemap.xml")" = 404

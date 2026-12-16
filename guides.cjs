@@ -2,8 +2,15 @@
 'use strict'
 const fs=require('node:fs'),vm=require('node:vm'),assert=require('node:assert/strict')
 const read=file=>fs.readFileSync(file,'utf8').replace(/\r\n?/g,'\n')
-const base=process.env.PUBLIC_ORIGIN||'https://freedrivingtheory.nl'
-assert(/^https:\/\/[a-z0-9.-]+$/.test(base))
+const base=process.env.PUBLIC_ORIGIN||''
+const publisher=process.env.ADS_PUBLISHER_ID||''
+const repo=process.env.REPORT_REPO||''
+if(base){
+ assert(/^https:\/\/[a-z0-9.-]+(:\d+)?$/.test(base)&&new URL(base).origin===base,'Use a lowercase HTTPS origin without a trailing slash')
+ assert(new URL(base).hostname.split('.').every(s=>/^[a-z0-9](?:[a-z0-9-]{0,61}[a-z0-9])?$/.test(s)),'Invalid hostname')
+}
+assert(!publisher||(base&&/^pub-\d{16}$/.test(publisher)),'Publisher requires HTTPS origin and pub- followed by 16 digits')
+assert(!repo||/^[\w-]+\/[\w-][\w.-]*$/.test(repo),'Use owner/repository for REPORT_REPO')
 const source=read('index.html')
 const modules=[...source.matchAll(/<script>([\s\S]*?)<\/script>/g)].map(m=>m[1])
 const {bank,signMap,landscape,CBR,EN}=vm.runInNewContext(modules.slice(0,-1).join('\n;\n')+'\n;({bank,signMap,landscape,CBR,EN})',{}, {timeout:3000})
@@ -66,8 +73,14 @@ const pages=[
 ]
 require('./test-guides.cjs')(bank,pages)
 const links=skip=>pages.filter(p=>p!==skip).map(p=>'<a href="/'+p.slug+'/">'+p.short+'</a>').join('')
-const write=(path,data)=>fs.writeFileSync('site/'+path,data)
+function write(path,data){
+ if(!base && path.endsWith('.html'))data=data
+  .replace(/<link rel="canonical" href="[^"]*">|<meta property="og:url" content="[^"]*">/g,'')
+  .replace('</head>','<meta name="robots" content="noindex"></head>')
+ fs.writeFileSync('site/'+path,data)
+}
 fs.mkdirSync('site',{recursive:true})
+write('ads.txt',publisher?'google.com, '+publisher+', DIRECT, f08c47fec0942fa0\n':'# No ads configured for this build.\n')
 const css=read('guides.css')
 for(const p of pages){
  const url=base+'/'+p.slug+'/'
@@ -86,13 +99,14 @@ for(const p of pages){
 <section class="study"><h2>${p.heading}</h2><div class="tips">${p.tips.map(([title,line],i)=>'<section><small>0'+(i+1)+'</small><h3>'+title+'</h3><p>'+line+'</p></section>').join('')}</div>
 <p class="more">${p.more}</p>${cta} ${p.go==='signs'?'<a class="extra" href="/#guide">Open the sign guide</a>':''}</section>
 <aside><h2>Check the sources</h2>${p.refs.map(([href,t])=>'<a rel="noreferrer" href="'+href+'">'+t+' ↗</a>').join('')}</aside>
-<footer><nav aria-label="Related practice"><a href="/about-us/">About us</a>${links(p)}</nav><p>Free Driving Theory is independent of CBR. Progress stays in this browser. <a href="/about-us/#contact">Contact Free Driving Theory</a></p></footer></main></body></html>`
+<footer><nav aria-label="Related practice"><a href="/about-us/">About us</a>${links(p)}</nav><p>Free Driving Theory is independent of CBR. Progress stays in this browser. <a href="/about-us/#contact">Feedback</a></p></footer></main></body></html>`
  fs.mkdirSync('site/'+p.slug,{recursive:true})
  write(p.slug+'/index.html',page)
 }
 const nav='<nav aria-label="Study guides" style="display:flex;gap:12px 24px;flex-wrap:wrap;margin:26px auto;font-weight:600">'+links()+'</nav>'
 const aboutPage=read('src/about.html')
  .replace('{{origin}}',base).replace('{{origin}}',base)
+ .replace('{{report}}',repo?'<a class="start" href="https://github.com/'+repo+'/issues/new">Open a public GitHub report</a>':'<p>Share your feedback with the person or school that provided this copy.</p>')
  .replace('{{css}}',()=>css)
  .replace('{{diagram}}',()=>pages[0].visual)
  .replace('{{answer}}',()=>pages[0].why)
@@ -100,7 +114,9 @@ const aboutPage=read('src/about.html')
 assert(!aboutPage.includes('{{')&&aboutPage.includes('id="contact"'))
 fs.mkdirSync('site/about-us',{recursive:true})
 write('about-us/index.html',aboutPage)
-const app=source.replaceAll('https://freedrivingtheory.nl/about-us/','/about-us/').replace('</head>','<link rel="canonical" href="'+base+'/"></head>').replace('</main>',nav+'</main>')
+const app=source.replace('<a href="/about-us/#contact">Report a mistake',repo?
+ '<a href="https://github.com/'+repo+'/issues/new?title=Question%20%23${q.id+1}">Report publicly on GitHub':
+ '<a href="/about-us/#contact">Report a mistake').replace('</head>','<link rel="canonical" href="'+base+'/"></head>').replace('</main>',nav+'</main>')
  .replace('// Public website study links',"root.insertAdjacentHTML('beforeend',"+JSON.stringify(nav)+")")
  .replace(/home\(\)\s*<\/script>\s*<\/body>/,`home()
 const entryPoints={'#daily':dailyTools,'#mixed':()=>begin(0,10),'#signs':()=>chapterTest(0,'quick'),'#priority':()=>chapterTest(1,'quick'),'#exam':setupExam,'#guide':guide}
@@ -117,11 +133,12 @@ if(Object.hasOwn(entryPoints,location.hash)){
 </script></body>`)
 assert(app.includes('const entryPoints=')&&app.includes('root.insertAdjacentHTML'))
 write('index.html',app)
-write('sitemap.xml','<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'+['/','/about-us/',...pages.map(p=>'/'+p.slug+'/')].map(path=>'<url><loc>'+base+path+'</loc></url>').join('\n')+'</urlset>\n')
-write('robots.txt','User-agent: *\nAllow: /\nSitemap: '+base+'/sitemap.xml\n')
+if(base)write('sitemap.xml','<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'+['/','/about-us/',...pages.map(p=>'/'+p.slug+'/')].map(path=>'<url><loc>'+base+path+'</loc></url>').join('\n')+'</urlset>\n')
+else fs.rmSync('site/sitemap.xml',{force:true})
+write('robots.txt',!base?'User-agent: *\nDisallow: /\n':'User-agent: *\nAllow: /\nSitemap: '+base+'/sitemap.xml\n')
 fs.copyFileSync('Caddyfile','site/Caddyfile')
 process.chdir('site')
 delete require.cache[require.resolve('./headers.cjs')]
 require('./headers.cjs')
-console.log('Built six pages for '+base)
+console.log('Built six pages for '+(base||'private preview'))
 

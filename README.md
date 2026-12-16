@@ -10,7 +10,7 @@ These are original study exercises. CBR does not supply or endorse them. Some ro
 
 ## Daily five and saved progress
 
-Guido van de Graaf built this beta with AI assistance. Errors are possible. Use the report link on an explanation to include the question number in a public GitHub report. Do not include personal data. See [About us and contact](https://freedrivingtheory.nl/about-us/#contact). Forks should replace the contact address and author details before deploying.
+Guido van de Graaf built this beta with AI assistance. Errors are possible. Use the report link on an explanation to include the question number in a public GitHub report. Do not include personal data. See [About us and contact](https://freedrivingtheory.nl/about-us/#contact). Self-hosted copies keep credit and use local feedback instructions unless a report repository is configured.
 
 Open [Daily five](https://freedrivingtheory.nl/#daily) for a 30-day calendar download, a prompt to paste into an AI assistant or a link to share with a study partner. The calendar uses local times and includes the questions and a link for each date. Import once and enable notifications in your calendar. These controls do not enrol you in a mailing list or send automatic messages.
 
@@ -20,13 +20,13 @@ After generating the site, run `node test-course.cjs` for all examples and `node
 
 ## Optional listmonk email series
 
-The [first 30 drafts](email-drafts-2026-12-13.json) contain the questions and the dated link for each practice day. To refresh them, run `node draft-emails.cjs YYYY-MM-DD` after building the study pages. Use a start date matching the local dates of your audience. It creates a JSON file for review. The script runs offline and has no access to subscribers. The JSON is editorial material, not an API submission.
+The [original campaign](email-drafts-2026-12-13.json) is an upstream example only. Generate fresh drafts for your own host. To refresh them, run `node draft-emails.cjs YYYY-MM-DD` after building the study pages. Use a start date matching the local dates of your audience. It creates a JSON file for review. The script runs offline and has no access to subscribers. The JSON is editorial material, not an API submission.
 
 Use a separate list with confirmed opt-in and a dedicated sender identity verified in your sending region. Do not import contacts from other projects. In listmonk, use the subject and HTML body for each day, select only that practice list and leave tracking off. Use the HTML editor so the unsubscribe template expression remains intact. Preview with a test subscriber, check the question IDs and unsubscribe flow, then schedule only approved campaigns. Keep SMTP credentials, API tokens and subscriber data out of this project. Changing the question selection algorithm requires regenerating unsent drafts.
 
 ## Run locally
 
-Run `node build.cjs --site` in a reviewed checkout to regenerate the current standalone edition before opening `index.html` in a modern browser. The checked-in HTML is an older snapshot that supplies the embedded picture sheets. No sign-in or package installation is required. Study history stays in the browser. Opening another copy or clearing site data can disconnect you from that history.
+Run `node build.cjs --site` in a reviewed checkout to regenerate the current standalone edition before opening `index.html` in a modern browser. The checked-in HTML supplies the embedded picture sheets. No sign-in or package installation is required. Study history stays in the browser. Opening another copy or clearing site data can disconnect you from that history.
 
 ## Practise with an AI assistant
 
@@ -74,19 +74,38 @@ This regenerates the HTML, JSON data, disabled ads file and script hashes for Ca
 
 Try [English practice](https://freedrivingtheory.nl/english-driving-theory/), [road signs](https://freedrivingtheory.nl/dutch-road-signs/), [priority](https://freedrivingtheory.nl/dutch-priority-rules/) and the [mock exam](https://freedrivingtheory.nl/dutch-theory-mock-exam/). Each page includes a sample question and source links.
 
-After building the standalone file, run `node guides.cjs` to generate the linked version, sitemap, robots file and CSP in `site/`. Docker builds these automatically. For a fork, set the Docker build argument `PUBLIC_ORIGIN` to your own HTTPS origin without a trailing slash. The default is `https://freedrivingtheory.nl`. The top-level HTML remains the standalone edition.
+After building the standalone file, run `node guides.cjs` to generate the linked version and CSP in `site/`. Set `PUBLIC_ORIGIN` to your own HTTPS origin to generate canonical links, a sitemap and share metadata. Without it, pages request no indexing and email generation is disabled. Run `node test-selfhost.cjs` to verify the build in a temporary directory.
 
 The guide build checks all 188 junction exercises against the vehicle positions and markings in their scene descriptions. This checks internal consistency. It cannot certify legal accuracy or the appearance of an illustration. The [CBR format](https://www.cbr.nl/nl/veelgestelde-vragen/hoe-gaat-het-theorie-examen-voor-de-auto) and [government traffic guide](https://www.government.nl/documents/2024/02/09/road-traffic-signs-and-regulations-in-the-netherlands) inform the scoring and examples. External practice sites and videos are supplementary comparisons only.
 
 ## Host a copy
 
-Run the customisation build first to remove the original publisher details. For a dedicated host with free ports 80 and 443, point a hostname at the server, set `SITE_DOMAIN` to that hostname and run `docker compose up -d --build`. Retain the TLS volume. On a shared host with an existing reverse proxy, use [the loopback configuration](compose.local.yaml) instead.
+Every build starts without a publisher or feedback destination. The project name and creator credit remain. Identify your own operator and review the privacy text and licence before publishing. Use a separate hostname for each installation because browser progress is scoped to the origin.
+
+**Local preview** with Docker
 
 ```sh
-docker compose -f compose.local.yaml up -d --build
+docker build -t rijlab-preview .
+docker run --rm -p 127.0.0.1:18742:8080 rijlab-preview
 ```
 
-Point a separate HTTPS virtual host at `http://127.0.0.1:18742`. Keep the application port private. Serve only the built site. Check headers and the practice flow after each release. Deploy reviewed revisions and retain a working revision for rollback.
+Open http://127.0.0.1:18742. The noindex setting is not access control.
+
+**Dedicated server** with DNS pointing to it and ports 80 and 443 free
+
+Set `SITE_DOMAIN=practice.example.org` in a local ignored `.env` file, substituting your hostname. Run `docker compose up -d --build`. Compose derives the HTTPS origin and Caddy uses the same hostname. Retain the TLS volume.
+
+**Existing reverse proxy**
+
+Set `PUBLIC_ORIGIN=https://practice.example.org` in `.env` and run `docker compose -f compose.local.yaml up -d --build`. Point the HTTPS virtual host at `http://127.0.0.1:18742`. Keep the application port private.
+
+**Build settings and upgrades**
+
+Use lowercase HTTPS origins without a trailing slash. Compose passes the values at build time. For plain Docker use `--build-arg PUBLIC_ORIGIN=https://practice.example.org` and the same flag for optional settings. Rebuild whenever the domain or publisher changes. Runtime variables alone cannot rewrite static pages. For Node builds export the variables in your shell before running `node guides.cjs`.
+
+* Set `REPORT_REPO=owner/repository` only for an issue tracker you manage. Reports are public.
+* Set `ADS_PUBLISHER_ID` only for your own verified Google publisher (pub- plus 16 digits). This writes a DIRECT declaration in the generated ads.txt only. It does not enable ads or load scripts.
+* Existing deployments including the original site must set their own origin, publisher and report destination before rebuilding to retain them. Check /ads.txt, /robots.txt, /sitemap.xml and a question report link after rollout. Replace any previously generated email drafts. Serve only the built site. Check headers and the practice flow after each release. Deploy reviewed revisions and retain a working revision for rollback.
 
 ## Reuse
 
