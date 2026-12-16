@@ -29,6 +29,10 @@ const url=require('node:url').pathToFileURL(require('node:path').resolve('site/i
    await checkPage('.question h1')
    await answer()
    await page.locator('.feedback button').first().click()
+   if(await page.locator('.studyPage .signReview').count()){
+    await checkPage('.studyPage .reviewSign')
+    await page.locator('.moreSigns>summary').click()
+   }
    await checkPage('.studyPage .unitbody')
    await page.goBack()
    await checkPage('.feedback')
