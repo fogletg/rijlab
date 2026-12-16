@@ -35,3 +35,15 @@
 .roadCase{border-top:1px solid #c8d6ed;margin:16px 0;padding-top:16px}
 .examples,.examples>div{scroll-margin-top:18px}
 @media print{.chapterMap{display:none}.roadStory,.roadEntry{break-inside:avoid}}
+.lab,.coach{background:#eef5ff;color:#142d50;border:1px solid #cbdbf4;border-radius:18px;padding:clamp(12px,3vw,24px);margin:18px 0;line-height:1.55;overflow-wrap:anywhere}
+.lab h2,.coach h3{margin:5px 0;font-weight:750;color:#142d50}
+.labTools{display:flex;gap:10px;flex-wrap:wrap}
+.labTools label,.labTools button{flex:1 1 105px;min-width:0;font-size:14px;font-weight:650}
+.labTools label:first-child{flex-basis:190px}
+.labTools select{display:block;width:100%;margin-top:5px;border:1px solid #9db4cf;background:white;border-radius:10px;min-height:44px;padding:7px;color:#142d50;font-size:16px}
+.labTools select:disabled{opacity:.7}
+.labRoad svg.junction{width:100%;height:auto;max-height:none;display:block;margin:16px auto 0;border-radius:12px}
+.labAnswer p,.coach details{padding:12px;border-radius:12px;background:white;margin:12px 0}
+.lab small{display:block;margin-top:12px}
+.coach summary{cursor:pointer;font-weight:650}
+.coach p,.lab p{color:#223954}

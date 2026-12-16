@@ -19,13 +19,13 @@ const sp='Speed limits',ld='Licence & load',pk='Stopping & parking',li='Lights &
 for(let [road,v,code] of [['on an ordinary street inside a built-up area',50,'H1'],['on an ordinary rural road outside a built-up area',80,'H2'],['on an autoweg outside a built-up area',100,'G3'],['in an erf (residential zone)',15,'G5']]){
 for(let [vehicle,cap] of [['a car',130],['a car towing a 1,200 kg caravan',90],['a car with a bike rack',130],['a motorcycle',130]]){
 let max=Math.min(v,cap)
-num(sp,'You are driving '+vehicle+' '+road+'. No separate speed signs apply. What is the legal maximum?',max,'km/h','The default here is '+v+' km/h.'+(cap===90?' The 90 km/h trailer cap can only reduce it.':vehicle.includes('rack')?' A bike rack does not count as a trailer.':''),signMap[code]?()=>pic(code):null,'road'+code)
+num(sp,'You are driving '+vehicle+' '+road+'. No separate speed signs apply. What is the legal maximum?',max,'km/h',code+' identifies the road setting. The default '+road+' is '+v+' km/h.'+(cap===90?' Compare that with the 90 km/h trailer cap. Use the lower value, '+max+' km/h.':vehicle.includes('rack')?' A bike rack does not count as a trailer.':''),signMap[code]?()=>pic(code):null,'road'+code)
 }}
 for(let [vehicle,cap] of [['Car',130],['Car + bike rack',130],['Car + 750 kg trailer',90],['Car + 1,400 kg caravan',90]]){
 for(let [i,[day,night,time,matrix]] of [[100,130,'06:15',0],[100,120,'21:00',0],[100,130,'18:45',70],[100,100,'23:30',90],[100,120,'05:50',0],[100,130,'19:15',0],[100,130,'11:00',50],[100,120,'13:00',0],[100,130,'22:20',100],[80,80,'14:20',0],[130,130,'12:10',0],[100,100,'20:30',70]].entries()){
 let base=+time.slice(0,2)>=6&&+time.slice(0,2)<19?day:night,max=Math.min(base,cap,matrix||130)
 let art=()=>`<div class="speedpanel"><div class="vehicle">${icon(cap===90?'load':'car',26)} ${vehicle} · ${time}</div><div class="limits">${limit(day)}<small>${day===night?'All day':'06–19 h'}</small>${day===night?'':limit(night)+'<small>19–06 h</small>'}${matrix?limit(matrix,true)+'<small>Overhead</small>':''}</div></div>`
-let why='At '+time+' the roadside limit is '+base+' km/h.'+(matrix?' The overhead limit of '+matrix+' km/h applies now.':'')+(cap===90?' The towing limit of 90 km/h also applies. Use the lowest applicable limit.':vehicle.includes('rack')?' A bike rack does not change the limit.':'')
+let why=(day===night?'The sign applies all day. ':base===day?'Read the 06:00 to 19:00 panel. ':'Use the overnight panel, from 19:00 until 06:00. ')+'At '+time+' the roadside limit is '+base+' km/h.'+(matrix?' The lower overhead limit of '+matrix+' km/h replaces the roadside limit for this lane.':'')+(cap===90?' The towing limit of 90 km/h also applies. Use the lowest applicable limit.':vehicle.includes('rack')?' A bike rack does not change the limit.':'')
 if(i%3===0){let speed=[100,110,60,90][i/3];yn(sp,'On this motorway, would driving at '+speed+' km/h exceed your limit?',speed>max,why,art,'motor'+i,SPEED)}
 else num(sp,'What is your maximum legal speed on this motorway?',max,'km/h',why,art,'motor'+i,SPEED)
 }}
