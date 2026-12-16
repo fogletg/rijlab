@@ -40,24 +40,63 @@ for(let i=0;i<12;i++){
  add({cat:'Priority',q:'You drive car A straight ahead. Everyone arrives together. Which two drivers must you give way to?',type:'multi',opts,ans:opts.slice(0,2),why:'The shark teeth point towards A. Give way to '+opts[0]+' from your left and '+opts[1]+' from your right. The oncoming '+cars[3][0]+' continues straight on a separate lane.',art:interact=>junction(cars,'yieldA',-1,interact),group:'crossmulti',clip:true})
 }
 const teaching=[
- [16,'Which clue decides priority here?','Read the triangles at your approach. Their points face the drivers who must yield. A roundabout sign alone does not settle priority.'],
- [15,'Which road user goes first?','C goes straight on the through road. B turns left across C and must wait. A faces shark teeth and goes last.'],
- [12,'Could this combination travel at 90 km/h on both roads?','With a 1,200 kg trailer and no lower posted limit, the ordinary rural road allows 80. On the autoweg the trailer caps you at 90 km/h.'],
- [3,'What could appear from behind the van?','A child may follow the ball. Ease off, cover the brake and leave room to stop before the hidden area.'],
- [22,'Which lines guide you through roadworks?','Follow temporary markings where they conflict with the usual markings. Slow down early and watch for workers.'],
+ [16,'Which clue decides priority here?','The white triangles point towards you. Give way to drivers, including cyclists, on the road you are crossing.'],
+ [15,'Which road user goes first?','Cyclist C goes straight on the through road. Lorry B turns left across C and must wait. Car A faces white triangles and goes last.'],
+ [12,'Your trailer has a permitted maximum mass of 1,200 kg. Can you drive at 90 km/h on both roads?','Only on B. The blue car sign marks an autoweg. Your trailer limits you to 90 km/h there. On ordinary road A outside town, the limit is 80 km/h.'],
+ [3,'What could appear from behind the van?','Look at the ball beside the van. A child may follow it. Ease off, cover the brake and leave room to stop before the hidden area.'],
+ [22,'Which line marks the right edge of your lane here?','<strong>Follow the dashed yellow line.</strong> It runs just to the left of the red and white barriers. Stay to its left.</p><p>When temporary markings and the usual white lines indicate different routes, follow the temporary markings.'],
  [20,'What could disappear from this mirror?','A cyclist can move into the blind spot. Before turning right, check the mirror and look over your shoulder. Let cyclists continuing straight on the same road pass.'],
- [6,'Can you switch on the rear fog light in either scene?','Heavy rain alone never qualifies. In fog or snow, visibility must be below 50 metres for the rear fog light.'],
- [7,'Which sign allows an immediate pick-up?','A prohibits parking. You may stop briefly for someone to get in immediately if safe and otherwise allowed. B also prohibits that stop.'],
+ [6,'Can you switch on the rear fog light in either scene?','Only in B. Heavy rain alone never qualifies. In fog or snow, visibility must be below 50 metres for the rear fog light.'],
+ [7,'Which sign allows an immediate pick-up?','A has one red slash and prohibits parking. You may stop briefly for someone to get in immediately if safe and otherwise allowed. The red cross on B also prohibits that stop.'],
  [8,'How can you measure your gap without a ruler?','Pick a roadside object. Count from the moment the car ahead passes it until you reach it. Aim for at least two seconds in good conditions and allow more in poor conditions.'],
  [9,'Can you tell from the picture whether this tyre is legal?','Measure the main grooves and check for damage. A picture alone cannot establish the remaining depth. The minimum for car tyres is 1.6 mm.'],
- [10,'Would opening a window solve this problem?','Fresh air may briefly feel helpful. If you feel sleepy, stop somewhere safe and rest before continuing.'],
- [30,'What must you check before setting off?','Select an approved restraint for the child’s size, follow both manuals and secure the harness. Never use a rear-facing seat in front of an active front airbag.'],
+ [10,'Would opening a window solve this problem?','Heavy eyelids can mean you are about to fall asleep. If you feel sleepy, stop somewhere safe and rest before continuing.'],
+ [30,'What must you check before setting off?','Check the shoulder straps and buckle. Use an approved seat suited to the child’s size and follow both manuals to fit it and adjust the harness.'],
  [27,'What happens to these boxes in an emergency stop?','Loose objects keep moving forward. Put heavy items low against the seat backs and secure the load before driving.']
 ]
+// Square crop coordinates, exception, transfer question, choices, correct index and feedback.
+const sceneChecks=[
+ [[58,75,31,5],'The blue roundabout sign alone does not decide priority.','At another junction, the triangles face a cyclist approaching your road on a crossing cycle path. Who gives way?',['The cyclist','You'],0,'The triangle points face the cyclist. Check that they actually slow down.'],
+ [null,'Even on a priority road, turning drivers must let oncoming traffic going straight pass first.','You turn left while an oncoming scooter continues straight on the same road. Who goes first?',['You','The scooter'],1,'Your turn crosses the scooter’s path. Let it pass.'],
+ [null,'A lower posted limit still applies.','You tow the same trailer on a motorway with a temporary 70 km/h limit. How fast may you go?',['70 km/h','90 km/h'],0,'The temporary limit is lower than the trailer limit.'],
+ [[42,79,6,6],'A parked vehicle can hide a child even when there is no ball.','A school bag appears between two parked cars. What do you do?',['Wait until you see someone','Slow down now'],1,'The cars block your view. Leave enough room to stop if a child steps out.'],
+ ['arrow','Temporary markings can also be white, for example on a road awaiting resurfacing.','At the next bend, temporary yellow lines lead right while the old white lines go straight. Which route do you take?',['Follow the bend right','Continue straight'],0,'The temporary lines show the open route. Here they lead right.'],
+ [[72,55,9,18],'A clear mirror alone does not mean the path is clear.','Before you turn into a driveway, a cyclist disappears from your mirror. What now?',['Turn immediately','Wait and check the blind spot'],1,'Locate the cyclist before turning. Enter the driveway only when it is safe.'],
+ [null,'Exactly 50 metres is outside the permitted range.','Snow reduces visibility to 45 metres. May you use the rear fog light?',['Yes','No'],0,'Snow qualifies and 45 metres is below 50. Using it is optional.'],
+ [null,'Waiting for someone still inside a building counts as parking.','Under sign A, can you wait two minutes while your friend finishes shopping?',['Yes, with the engine running','No, that counts as parking'],1,'Your friend is not boarding immediately. Running the engine makes no difference.'],
+ [[60,51,20,16],'Two seconds is a guide. Always keep enough room to stop safely.','It starts raining and you are two seconds behind a van. What should you do?',['Keep the same gap','Increase the gap'],1,'Wet roads can increase stopping distance. Ease off gradually.'],
+ [[29,48,8,24],'Adequate tread alone does not rule out damage such as bulges.','A main groove measures 1.4 mm at one point and 2 mm elsewhere. Is the tread legal?',['No','Yes, the average is enough'],0,'The shallowest reading is below 1.6 mm. An average cannot cancel it out.'],
+ [[60,40,12,10],'Music and fresh air cannot replace sleep.','You struggle to keep your eyes open ten minutes from home. What do you do?',['Stop somewhere safe and rest','Turn up the music and continue'],0,'Even a short distance is dangerous if you are struggling to stay awake.'],
+ [[51,58,14,19],'Never put a rear-facing seat in front of an active passenger airbag.','The front passenger airbag cannot be switched off. Where should a rear-facing seat go?',['On the front seat pushed back','In a compatible rear seat'],1,'Moving the front seat back still leaves the airbag active. Check the car and seat manuals.'],
+ [[29,59,17,19],'Even a short trip can involve an emergency stop.','A heavy toolbox sits low in the boot but can slide sideways. Is it ready to transport?',['No, secure it first','Yes, it is low enough'],0,'Low placement helps stability. Restrain the box so it cannot slide or tip.']
+]
 function chapterScene(i){
- let [n,ask,answer]=teaching[i],pair={2:0,6:10,7:9}[i]
- let art=i===1?junction([['car',0,0],['lorry',90,1],['cyclist',-90,2]],'yieldA',1):pair!=null?compareRoads(pairs[pair][1],pairs[pair][2]):streetPhoto(n)
- return '<section class="studyview"><div>'+art+'</div><div><span class="cap">Read the scene</span><h3>'+ask+'</h3><details><summary>Reveal the clue</summary><p>'+answer+'</p></details></div></section>'
+ const [n,ask,answer]=teaching[i],pair={2:0,6:10,7:9}[i]
+ const [spot,note,question,options]=sceneChecks[i]
+ let art
+ if(i===1){
+  art='<div class="clueJunction">'+junction([['car',0,0],['lorry',90,1],['cyclist',-90,2]],'yieldA',1)+'<span class="clueRing" aria-hidden="true"></span></div>'
+ }else if(pair!=null){
+  art=compareRoads(pairs[pair][1],pairs[pair][2])
+ }else{
+  const shape=spot==='arrow'?'<path d="M12 84 L31 77 L29 73 L41 76 L34 86 L33 82 L14 89 Z" fill="white"/>':
+   `<ellipse cx="${spot[0]}" cy="${spot[1]}" rx="${spot[2]}" ry="${spot[3]}"/>`
+  art=streetPhoto(n,`<svg class="clueMark" aria-hidden="true" viewBox="0 0 100 100" fill="none" stroke="#102248" stroke-width="2.5" stroke-linejoin="round">${shape}<g stroke="white" stroke-width="1.1">${shape}</g></svg>`)
+ }
+ return `<section class="studyview"><div>${art}</div><div><span class="cap">Read the scene</span>
+ <h3>${ask}</h3><details><summary>Reveal the clue</summary>
+ <p>${answer}</p><p class="clueNote">${note}</p>
+ <div class="clueCheck"><span class="cap">Try another situation</span>
+ <fieldset><legend>${question}</legend>
+ ${options.map((label,k)=>`<button type="button" aria-pressed="false" onclick="answerScene(this,${i},${k})">${label}</button>`).join('')}
+ </fieldset><div role="status" aria-live="polite"></div></div></details></div></section>`
+}
+function answerScene(button,i,k){
+ const check=button.closest('.clueCheck')
+ const correct=sceneChecks[i][4]===k
+ for(const option of check.querySelectorAll('button'))option.setAttribute('aria-pressed',String(option===button))
+ check.dataset.result=correct?'right':'retry'
+ check.querySelector('[role=status]').textContent=(correct?'Correct. ':'Try again. ')+sceneChecks[i][5]
 }
 const visualKeys=[
  [/trailer|towing|caravan/,12],[/ambulance|emergency vehicle|blue flashing/,28],[/medicine|medication|drug/,25],[/alcohol|drink/,24],[/tyre|tread/,9],[/child seat|restraint|airbag|child.*tall/,30],[/belt/,11],[/mobile|phone|device/,26],[/level crossing|railway/,18],[/bus stop|bus .*stop/,17],[/zebra|pedestrian crossing/,5],[/tram/,15],[/blind spot|mirror/,20],[/cycl|bicycle/,4],[/lorry|truck/,19],[/roundabout/,16],[/tunnel/,14],[/roadworks|temporary marking/,22],[/motorway shoulder|breakdown|hard shoulder/,31],[/traffic jam|queue/,21],[/heavy rain|rain alone|aquaplan/,13],[/fog/,6],[/dark|night|beam|headlight/,23],[/tired|sleep|fatigue/,10],[/motorway|autosnelweg/,2],[/autoweg|rural|outside a built/,0],[/load|luggage|cargo/,27],[/park/,7],[/residential|built-up|erf\b/,1],[/brak|gap|follow/,8]]
