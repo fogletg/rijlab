@@ -60,22 +60,37 @@ function savedRow(slot,label){
  if(slot==='quick')title+=' · '+run.ids.length+' random questions'
  return '<div class="resume"><div><b>'+title+'</b><small>'+detail+'</small></div>'+button(label,resumeAction(slot),'primary','',run.exam?'id="examResume"':'')+'</div>'
 }
-function guidedRow(){
- if(db.runs.chapter)return savedRow('chapter','Resume guided learning')
- if(db.runs.lesson)return savedRow('lesson','Resume guided learning')
- const i=db.lastChapter??courseUnits[db.lastUnit]?.chapterIndex??0
- const {correct,all}=chapterStats(i)
- const u=courseUnits[db.lastUnit]
- const active=db.lastChapter!=null||!!u
- const read=u?.chapterIndex===i&&!db.units?.[u.index]
- const detail=active?'Chapter '+(i+1)+' of '+names.length+' · '+names[i]+' · '+unitProgress(i)+' · '+correct+' of '+all.length+' correct':'Learn one chapter at a time and test your progress across all '+names.length+' chapters.'
- const ready=completedIn(i)===courseByChapter[i].length
- const action=read?'chapter('+i+','+u.index+')':ready?'chapter('+i+',-2)':'chapter('+i+')'
- return '<div class="resume"><div><b>Guided learning</b><small>'+detail+'</small></div>'+button(active?'Resume guided learning':'Start guided learning',action,'primary','book')+'</div>'
+function nextStudy(){
+ const slot=db.runs.chapter?'chapter':db.runs.lesson?'lesson':null
+ if(slot){
+  const run=db.runs[slot]
+  const i=run.chapterTest?.chapter??courseByQuestion[run.ids[0]].chapterIndex
+  return {i,title:'Resume guided learning',detail:run.title+' · '+Object.keys(run.checked).length+' of '+run.ids.length+' checked',action:resumeAction(slot)}
+ }
+ const lastIndex=db.lastChapter??courseUnits[db.lastUnit]?.chapterIndex
+ const stats=names.map((_,i)=>chapterStats(i))
+ const incomplete=i=>stats[i].correct<stats[i].all.length
+ const weak=stats.map((x,i)=>i).sort((a,b)=>stats[b].wrong.length-stats[a].wrong.length)[0]
+ const start=lastIndex??0
+ const i=lastIndex!=null&&incomplete(start)?start:stats[weak].wrong.length?weak:
+  names.map((_,n)=>(start+n)%names.length).find(incomplete)
+ if(i==null)return {i:start,title:'Review the course',detail:'All questions correct on your latest attempts. Try 10 mixed questions from memory.',action:'begin(0,10)'}
+ const {wrong,all}=stats[i],title='Chapter '+(i+1)+' · '+names[i]
+ if(wrong.length)return {i,title,detail:'Retry '+wrong.length+' question'+(wrong.length===1?'':'s')+' you missed on your last attempt.',action:"chapterTest("+i+",'weak')"}
+ const units=courseByChapter[i]
+ const u=units.find(x=>x.index===db.lastUnit&&!db.units?.[x.index])||units.find(x=>!db.units?.[x.index])
+ if(u)return {i,title,detail:'Lesson '+u.step+' of '+units.length+' · '+u.title,action:'chapter('+i+','+u.index+')',fresh:lastIndex==null&&!done()&&!Object.keys(db.units||{}).length}
+ return {i,title,detail:'All lessons read. Try the full test with '+all.length+' questions. Pause whenever you like.',action:"chapterTest("+i+",'mastery')"}
 }
-function studyActions(){
+function guidedRow(inGuide=false){
+ const plan=nextStudy()
+ return '<section class="studyStart" aria-label="Guided learning"><div><span class="cap">Your next step</span><h2>'+esc(plan.title)+'</h2><p>'+esc(plan.detail)+'</p></div>'+
+ button(plan.fresh?'Start guided learning':'Continue learning',plan.action,'primary','book')+
+ '<div class="studyLinks">'+ (inGuide?'':button('How to learn','howToLearn()','text')) +button('All chapters','topicsView()','text','grid')+'</div></section>'
+}
+function studyActions(onHome=false){
  const quick=savedRow('quick','Resume quick practice')||'<div class="resume"><div><b>Quick practice</b><small>10 random questions from across the course. No timer.</small></div>'+button('Start 10 questions','begin(0,10)','outline','bolt')+'</div>'
- return '<section aria-label="Study options">'+savedRow('exam','Resume mock exam')+guidedRow()+quick+
+ return '<section aria-label="Study options">'+savedRow('exam','Resume mock exam')+(onHome?'':guidedRow())+quick+
   (db.runs.chapter?savedRow('lesson','Resume lesson practice'):'')+savedRow('visual','Resume visual practice')+savedRow('practice','Resume practice')+'</section>'
 }
 function home(){
@@ -84,8 +99,8 @@ let remaining=total-done()
 root.innerHTML=`${!storageOK?'<p>Browser storage is off. Progress lasts only until you close or reload this page.</p>':''}
 <div class="intro"><h1>Dutch driving theory</h1><span class="tag">${icon('car',18)} Category B</span></div>
 
-<div class="beta-note"><b>Beta</b> Created by Guido van de Graaf with AI assistance. Questions and illustrations may contain mistakes. Independent of CBR. <a href="https://freedrivingtheory.nl/about-us/#contact">Contact Free Driving Theory</a> · <a href="https://freedrivingtheory.nl/about-us/">About us</a></div>${db.runs.exam?'':`<section class="hero"><div class="art">${landscape()}</div><div class="heroCopy"><span class="cap">Free CBR-style practice</span><h2>Mock theory exam</h2><div class="spec">${icon('list',19)}52 questions <i></i>${icon('clock',18)}30 minutes</div><p>Get 44 of 50 scored questions right to pass.</p>${button('Start mock exam','setupExam()','primary','play')}</div></section>`}
-<div class="heading"><h2>Study and practise</h2>${button('All chapters','topicsView()','text','grid')}</div>${studyActions()}
+${guidedRow()}<div class="beta-note"><b>Beta</b> Created by Guido van de Graaf with AI assistance. Questions and illustrations may contain mistakes. Independent of CBR. <a href="https://freedrivingtheory.nl/about-us/#contact">Contact Free Driving Theory</a> · <a href="https://freedrivingtheory.nl/about-us/">About us</a></div>${db.runs.exam?'':`<section class="hero"><div class="art">${landscape()}</div><div class="heroCopy"><span class="cap">Free CBR-style practice</span><h2>Mock theory exam</h2><div class="spec">${icon('list',19)}52 questions <i></i>${icon('clock',18)}30 minutes</div><p>Get 44 of 50 scored questions right to pass.</p>${button('Start mock exam','setupExam()','primary','play')}</div></section>`}
+<div class="heading"><h2>Other ways to practise</h2></div>${studyActions(true)}
 <div class="tiles">${tile('target','Study by chapter','Choose a lesson or chapter test','topicsView()','green')}${tile('repeat','Review mistakes',missed().length?missed().length+' questions to retry':'No mistakes to review','startPool(1)','orange')}${tile('clock','Daily five','Optional daily challenge · Reminders &amp; AI','dailyTools()')}</div>
 ${savedRow('daily','Resume Daily five')}
 <button class="startvisual" onclick="visualPractice()">${streetPhoto(12)}<span><b>Visual practice</b><small>Compare roads and tap vehicles in crossing order · 10 questions</small></span>${icon("play",25)}</button><div class="coverage"><div class="bar"><h3>Question bank</h3><span><strong>${fmt(done())}</strong> / ${fmt(total)} practised</span></div>${track(done(),total)}<div class="bar"><small>${remaining?fmt(remaining)+' questions still to try':'You’ve practised every question.'}</small>${button(remaining?'Practise unseen':'Practise again',remaining?'startPool(3)':'begin(0,10)','text')}</div></div>`
