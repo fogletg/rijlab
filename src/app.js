@@ -98,14 +98,14 @@ nav('guide');root.innerHTML=`<div class="intro"><h1>Sign guide</h1>${button('Pra
 function showSigns(q){$('signs').innerHTML=SIGNS.filter(([c,n,,w])=>[c,n,w].join(' ').toLowerCase().includes(q.trim().toLowerCase())).map(([c,n,,w])=>`<article>${pic(c)}<small>${c}</small><b>${n}</b><p>${w}</p></article>`).join('')||'<p>No matching signs. Try a different word.</p>'}
 function progress(){
 nav('progress');let hist=db.history.filter(h=>h.exam),passed=hist.filter(h=>h.score>=44).length
-root.innerHTML=`<div class="intro"><h1>Your progress</h1><button class="outline" onclick="backupTools()">Backup &amp; restore</button>${button('Storage & reset','settings()','text')}</div>${studyActions()}${savedRow('daily','Resume Daily five')}${coachSummary()}<div class="tiles">${tile('stats','Mock exams',passed+' of '+hist.length+' passed','setupExam()')}${tile('repeat','Review mistakes',missed().length+' questions','startPool(1)','orange')}${tile('flag','Saved questions',marked().length+' bookmarked','startPool(2)','green')}</div>
+root.innerHTML=`<div class="intro"><h1>Your progress</h1><button class="outline" onclick="backupTools()">Backup &amp; restore</button>${button('Storage & reset','settings()','text')}</div>${studyActions()}${savedRow('daily','Resume Daily five')}${coachSummary()}<div class="tiles">${tile('stats','Mock exams',passed+' of '+hist.length+' passed','setupExam()')}${tile('repeat','Review mistakes',missed().length+' questions','startPool(1)','orange')}${tile('bookmark','Saved questions',marked().length+' bookmarked','startPool(2)','green')}</div>
 <div class="heading"><h2>By chapter</h2><small>Based on your latest answer</small></div><section class="card rows">${names.map((t,i)=>{const {all,tried,wrong,correct}=chapterStats(i);return `<button onclick="chapter(${i})"><b>${t}</b>${track(correct,all.length)}<span>${correct} / ${all.length} correct</span><span>${wrong.length?wrong.length+' to retry':all.length-tried.length+' unseen'}</span></button>`}).join('')}</section>
 <div class="heading"><h2>Recent sessions</h2><small>Last 100 on this browser</small></div><section class="card">${db.history.slice(0,100).map(h=>`<div class="bar hist"><span>${esc(h.title)}<small>${new Date(h.at).toLocaleString('en-GB')}${h.mastery?' · '+attemptSummary(h.mastery.rounds,h.mastery.attempts):''}</small></span><b>${h.score} / ${h.max} ${h.exam?h.score>=44?' · Passed':' · Below pass mark':''}</b></div>`).join('')||'Complete your first set to see your scores here.'}</section>`
 }
 function settings(){modal('<h2>Browser storage</h2><p>Progress is saved on this browser only. Resetting removes all answers, saved questions, scores and unfinished sessions. This cannot be undone.</p>'+button('Keep progress','dialog.close()','primary')+button('Delete all progress','db=empty();save();home()','text danger'))}
 function setupExam(){
  if(db.runs.exam)return resume('exam')
- showSetup('examSetup','exam','Mock exam',`<h1>Mock theory exam</h1><p>Try two warm-up questions before the clock starts. Then answer 52 questions. Two hidden trial questions are excluded from your score.</p><p>You can skip, flag and change answers. You need <b>44 out of 50</b> to pass. Answers appear after submission.</p><div class="stack">${button('Standard · 30 minutes','warm(30)','primary','clock')}${button('Extra time · 45 minutes','warm(45)','outline')}</div>`)}
+ showSetup('examSetup','exam','Mock exam',`<h1>Mock theory exam</h1><p>Try two warm-up questions before the clock starts. Then answer 52 questions. Two hidden trial questions are excluded from your score.</p><p>You can skip questions and change answers. Choose <b>Mark for review</b> to find a question in Overview. Marked questions are saved when you submit. You need <b>44 out of 50</b> to pass. Answers appear after submission.</p><div class="stack">${button('Standard · 30 minutes','warm(30)','primary','clock')}${button('Extra time · 45 minutes','warm(45)','outline')}</div>`)}
 let pendingStart=null
 function replaceRun(slot,next){
  const run=db.runs[slot]
@@ -121,7 +121,7 @@ minutes=m
 let a=bank.find(q=>q.type==='image'&&q.ans==='B7'),b=bank.find(q=>q.type==='order'&&q.opts.length===2)
 start([a,b],'Warm-up',false,true)
 }
-function startPool(n){let a=[bank,missed(),marked(),bank.filter(q=>!db.seen[q.id])][n];if(!a.length)return modal('<h2>'+['','No mistakes left','No saved questions','All questions practised'][n]+'</h2><p>'+['','Incorrect answers appear here until you answer them correctly.','Use the flag on any question to save it for later.','You can still retry a mixed set.'][n]+'</p>'+button('Quick practice','begin(0,10)','primary'));begin(n,Math.min(20,a.length))}
+function startPool(n){let a=[bank,missed(),marked(),bank.filter(q=>!db.seen[q.id])][n];if(!a.length)return modal('<h2>'+['','No mistakes left','No saved questions','All questions practised'][n]+'</h2><p>'+['','Incorrect answers appear here until you answer them correctly.','Choose <b>Save for later</b> on a practice question to find it here.','You can still retry a mixed set.'][n]+'</p>'+button('Quick practice','begin(0,10)','primary'));begin(n,Math.min(20,a.length))}
 function pick(pool,n){
  const fresh=shuffle(pool.filter(q=>!db.seen[q.id]))
  const seen=shuffle(pool.filter(q=>db.seen[q.id])).sort((a,b)=>db.seen[a.id].count-db.seen[b.id].count)
@@ -212,7 +212,7 @@ setInterval(tick,400)
 function render(keep=false){
 if(!keep)visitSet()
  root.className='session'
- dialog.close();let q=current(),ids=activeIds(),position=ids.indexOf(q.id),lastQ=position===ids.length-1,lock=reviewing||s.checked[q.id],flag=s.exam&&!reviewing?s.flags:db.flags
+ dialog.close();let q=current(),ids=activeIds(),position=ids.indexOf(q.id),lastQ=position===ids.length-1,lock=reviewing||s.checked[q.id],examReview=s.exam&&!reviewing,selected=!!questionMarks()[q.id]
 const mastery=activeMastery(),correct=mastery?masteryCount(s):0,attempts=mastery?chapterAttempts(mastery):0
 const lastLabel=reviewing?'Results':s.warm?'Begin timed exam':s.exam?'Review & submit':ids.some(id=>!s.checked[id])?'Check overview':mastery&&correct<s.ids.length?'Repeat missed questions':'View results'
 $('foot').innerHTML=''
@@ -220,7 +220,8 @@ $('head').innerHTML=`<div class="wrap bar testtop">${button(reviewing?'Results':
 let a=response(q),hint={image:'Select one sign',order:'Tap each in order or drag each to a numbered slot',choice:'Choose one answer',number:'Enter a number',multi:'Select both correct answers'}[q.type]
 if(q.clip&&q.opts[0].includes(' · '))hint=lock?(q.type==='order'?'Green numbers show the correct order.':'Green letters show the correct answer.'):(q.type==='order'?'Tap the letters in order, or drag each driver to a slot.':q.type==='multi'?'Choose two drivers. Tap the letters or the answers.':'Tap a letter in the picture or select an answer.')
 root.innerHTML=`<div class="quiz">
-<div class="bar status"><b>Question ${position+1} <span>of ${ids.length}</span></b><div>${button(flag[q.id]?'Flagged':'Flag','flagIt()','text '+(flag[q.id]?'flagged':''),'flag')}${button('Overview','overview()','text','grid')}</div></div>
+<div class="bar status"><b>Question ${position+1} <span>of ${ids.length}</span></b><div>${button(examReview?(selected?'Marked for review':'Mark for review'):(selected?'Saved':'Save for later'),'toggleBookmark()','text bookmark','bookmark','id="bookmark" aria-pressed="'+selected+'"')}${button('Overview','overview()','text','grid')}</div></div>
+${selected?'<p class="bookmarkHint">'+(examReview?'Find this question in Overview. It will be saved when you submit.':'Find it in Progress &rsaquo; Saved questions. Select Saved again to remove it.')+'</p>':''}
 ${mastery?`<p class="masteryStatus" role="status">Round ${mastery.round} · ${correct} of ${s.ids.length} correct · ${attempts} answer ${attempts===1?'attempt':'attempts'}</p>${track(correct,s.ids.length)}`:track(position+1,ids.length)}
 <div class="question ${q.art?'hasart':''}">${q.art?`<div class="figure"><div class="scene" id="scene">${q.art(roadInteraction(q,lock))}</div>${q.clip?button('Play approach','play()','clip','play'):''}</div>`:''}
 <section><div class="cap">${s.exam&&!reviewing?'Car theory':q.cat}${reviewing&&s.trial.includes(q.id)?' · Unscored trial':''}</div>
@@ -230,6 +231,7 @@ ${q.type==='order'?`<div class="slots">${many(q.opts.length,i=>button((i+1)+'. '
 let sel=Array.isArray(a)?a.includes(x):a===x,correct=Array.isArray(q.ans)?q.ans.includes(x):q.ans===x
 let state=lock&&q.type!=='order'?(correct?'good':sel?'bad':''):sel?'chosen':''
 return button(`<span class="letter">${q.type==='order'&&sel?a.indexOf(x)+1:q.type==='order'?'○':q.type==='image'?'ABCDEF'[i]:sel?'✓':''}</span>${q.type==='image'?pic(x):esc(x)}`,'choose('+i+')',state,'',`${lock?'disabled':''} aria-pressed="${sel}" ${q.type==='order'&&!lock?'draggable="true" ondragstart="drag='+i+'"':''}`) }).join('')}</div>
+${reportLink(q)}
 ${lock?explain(q):''}</section></div>
 <div class="bar controls">${button('Previous','move(-1)','outline','',position===0?'disabled':'')}
 ${s.exam&&!reviewing?button('Finish exam','overview()','text'):''}
@@ -303,12 +305,20 @@ function masteryNext(){
  for(const id of incorrect){delete s.answers[id];delete s.checked[id]}
  jump(s.ids.indexOf(mastery.pending[0]))
 }
-function flagIt(){let f=s.exam&&!reviewing?s.flags:db.flags,id=current().id;if(f[id])delete f[id];else f[id]=true;persist();render(true)}
+function questionMarks(){return s.exam&&!reviewing?s.flags:db.flags}
+function toggleBookmark(){
+ const marks=questionMarks(),id=current().id
+ if(marks[id])delete marks[id]
+ else marks[id]=true
+ persist()
+ render(true)
+ $('bookmark')?.focus({preventScroll:true})
+}
 function overview(){
 const ids=activeIds(),mastery=activeMastery()
 let open=ids.filter(id=>s.exam?!complete(bank[id]):!s.checked[id]).length
-let flag=s.exam?s.flags:db.flags
-panel('overview',`<h1>${mastery?'Round '+mastery.round+' overview':'Question overview'}</h1><p>${reviewing?'Green is correct. Red is incorrect or unanswered.':s.exam?open+' unanswered · '+Object.keys(flag).length+' flagged':open+' still to check'}</p><div class="grid">${ids.map((id,i)=>button(i+1,'jump('+s.ids.indexOf(id)+')',(reviewing||s.checked[id]?right(bank[id])?'good':'bad':complete(bank[id])?'chosen':'')+(flag[id]?' marked':'')+(current().id===id?' here':''),'','aria-label="Question '+(i+1)+(flag[id]?', flagged':'')+'"')).join('')}</div>${reviewing?button('Results','leaveReview()','primary'):s.exam?button('Submit exam','confirmFinish('+open+')','primary'):s.chapterTest?button('Pause test','leave()','outline'):!s.warm?button('End practice','confirmFinish('+open+')','outline'):''}<section id="submitPrompt"></section>`)
+const flag=questionMarks(),label=s.exam&&!reviewing?'marked for review':'saved'
+panel('overview',`<h1>${mastery?'Round '+mastery.round+' overview':'Question overview'}</h1><p>${reviewing?'Green is correct. Red is incorrect or unanswered.':s.exam?open+' unanswered · '+Object.keys(flag).length+' marked for review':open+' still to check'}</p>${ids.some(id=>flag[id])?'<p>Orange markers show questions you '+label+'.</p>':''}<div class="grid">${ids.map((id,i)=>button(i+1,'jump('+s.ids.indexOf(id)+')',(reviewing||s.checked[id]?right(bank[id])?'good':'bad':complete(bank[id])?'chosen':'')+(flag[id]?' marked':'')+(current().id===id?' here':''),'','aria-label="Question '+(i+1)+(flag[id]?', '+label:'')+'"')).join('')}</div>${reviewing?button('Results','leaveReview()','primary'):s.exam?button('Submit exam','confirmFinish('+open+')','primary'):s.chapterTest?button('Pause test','leave()','outline'):!s.warm?button('End practice','confirmFinish('+open+')','outline'):''}<section id="submitPrompt"></section>`)
 }
 function jump(i){
  s.i=i;persist()
@@ -351,7 +361,7 @@ let {score,max,exam,expired,mastery}=last,bad=s.ids.filter(id=>!right(bank[id]))
 const test=s.chapterTest
 const firstPass=mastery?Object.values(test.attempts).filter(n=>n===1).length:0
 root.innerHTML=`<div class="intro"><h1>${exam?(score>=44?'Mock exam passed':'Below the pass mark'):mastery?'Chapter test complete':test?'Chapter test results':'Practice complete'}</h1></div><section class="card report"><div class="ring" style="--pct:${pct}%"><strong>${score} / ${max}</strong></div><div><h2>${mastery?'Every question correct':pct+'% correct'}</h2><p>${expired?'Time expired. ':''}${exam?'Pass mark 44 / 50. Two trial questions excluded.':mastery?attemptSummary(mastery.rounds,mastery.attempts)+'. '+firstPass+' of '+max+' correct on the first attempt.':test?esc(s.title):'Only checked questions count.'}</p>${button('Review answers','jump(0)','primary')}${bad.length?button('Retry missed','retry()','text','repeat'):''}</div></section>
-${test?`<div class="chapterResultActions">${button('Back to '+names[test.chapter],'chapter('+test.chapter+',-2)','outline')}${mastery&&test.chapter<names.length-1?button('Next chapter','chapter('+(test.chapter+1)+')','primary'):''}</div>`:courseReturn()}${coachSummary(bad.filter(id=>!s.trial.includes(id)))}${recap()}<div class="heading"><h2>Answer review</h2>${test?'':button('Back to practice','home()','text')}</div><div class="card reviewlist">${s.ids.map((id,i)=>{let q=bank[id],attempts=mastery?test.attempts[id]:0;return `<button onclick="jump(${i})"><span class="${right(q)?'good':'bad'}">${i+1}</span><div><small>${q.cat}${s.trial.includes(id)?' · Unscored trial':''}${s.flags[id]?' · Flagged':''}${attempts>1?' · '+attempts+' attempts':''}</small>${esc(q.q)}</div>${icon(right(q)?'check':'close')}</button>`}).join('')}</div>`
+${test?`<div class="chapterResultActions">${button('Back to '+names[test.chapter],'chapter('+test.chapter+',-2)','outline')}${mastery&&test.chapter<names.length-1?button('Next chapter','chapter('+(test.chapter+1)+')','primary'):''}</div>`:courseReturn()}${coachSummary(bad.filter(id=>!s.trial.includes(id)))}${recap()}<div class="heading"><h2>Answer review</h2>${test?'':button('Back to practice','home()','text')}</div><div class="card reviewlist">${s.ids.map((id,i)=>{let q=bank[id],attempts=mastery?test.attempts[id]:0;return `<button onclick="jump(${i})"><span class="${right(q)?'good':'bad'}">${i+1}</span><div><small>${q.cat}${s.trial.includes(id)?' · Unscored trial':''}${db.flags[id]?' · Saved':''}${attempts>1?' · '+attempts+' attempts':''}</small>${esc(q.q)}</div>${icon(right(q)?'check':'close')}</button>`}).join('')}</div>`
 }
 function retry(){
  const a=shuffle(s.ids.map(id=>bank[id]).filter(q=>!right(q)))

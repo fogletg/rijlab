@@ -5,6 +5,14 @@ COPY index.html Caddyfile headers.cjs audit.cjs test-coach.cjs build.cjs guides.
 ARG PUBLIC_ORIGIN=https://freedrivingtheory.nl
 RUN node build.cjs --site && node guides.cjs && node test-coach.cjs && mv site/Caddyfile Caddyfile
 
+FROM node:24-alpine AS reports
+WORKDIR /app
+COPY --from=builder /work/data/ data/
+COPY reports.cjs ./
+RUN mkdir -m 700 /inbox && chown node:node /inbox
+USER node
+CMD ["node","reports.cjs"]
+
 FROM caddy:2-alpine
 COPY --from=builder /work/site/ /srv/
 COPY ads.txt /srv/

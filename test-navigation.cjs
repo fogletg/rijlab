@@ -63,7 +63,7 @@ const url=require('node:url').pathToFileURL(require('node:path').resolve('site/i
    await checkPage('#time')
    const end=await page.evaluate(()=>s.end)
    await click('Next question')
-   await click('Flag')
+   await click('Mark for review')
    await click('Overview')
    await page.goBack()
    await checkPage('.question')
