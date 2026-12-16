@@ -143,7 +143,7 @@ warn(38,'Speed hump',path('M23 77C35 77 35 62 50 62S65 77 77 77Z'),'Reduce speed
 warn(39,'Retractable bollard',box(43,48,14,29,K,3)+box(43,52,14,4,W)+line('M26 77H74',3)+at(arrow(K),36,66,.22)+at(arrow(K),64,66,.22,180),'Do not tailgate another vehicle through the access point. The bollard may rise.');
 add('L1','Underpass clearance of 4.1 metres',plate(box(15,16,70,7,W)+box(15,77,70,7,W)+at(vertical.replaceAll(K,W),50,50,.77)+txt('4,1m',59,23,W,50,51)),'Check your height including any load before entering.');
 add('L2','Pedestrian crossing here',plate(path('M50 13L90 83H10Z',W)+zebra()+at(walk(),50,49,.55)),'Let pedestrians who are crossing or clearly about to cross go first.');
-add('L5','Lane ends ahead',plate(at(arrow(),65,50,.92)+line('M30 81V52L49 32',6,W)+path('M34 32L53 28L49 47Z',W)),'Check mirrors and blind spots. A driver changing lanes must let other traffic go first.');
+add('L5','Lane ends ahead',plate(at(arrow(),65,50,.92)+line('M30 81V52L49 32',6,W)+path('M34 32L53 28L49 47Z',W)),'The left arrow bends right because the left lane ends. If you change lanes, check your mirrors and blind spot, signal and let other traffic go first.');
 add('L7','Number of continuing lanes',plate(at(arrow(),28,50,.78)+at(arrow(),72,50,.78)+line('M50 20V37M50 44V58M50 65V81',3,W,'butt')),'Here both lanes continue. Keep right when possible.');
 add('L8','Dead end',plate(box(43,33,14,53,W)+box(24,16,52,21,W)+box(26,18,48,17,R)),'This road has no through route for cars. Access may still be possible.');
 add('L9','Dead-end side road ahead',plate(box(25,18,10,64,W)+box(35,44,33,11,W)+box(63,32,14,35,W)+box(65,34,10,31,R)),'The indicated side road has no through route for cars.');
