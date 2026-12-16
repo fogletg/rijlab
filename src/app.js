@@ -6,9 +6,13 @@ const button=(txt,fn,cls='',ic='',extra='')=>`<button type="button" class="${cls
 const link=(url,txt)=>`<a href="${esc(url)}" target="_blank" rel="noopener noreferrer">${txt}</a>`
 const empty=()=>({seen:{},history:[],flags:{},runs:{}})
 let db=empty(),storageOK=true,s=null,last=null,reviewing=false,view='home',filter='',size=10,drag=null
+const chapterSlot=i=>'chapter:'+i
+function pausedChapters(){
+ return names.map((_,i)=>i).filter(i=>db.runs[chapterSlot(i)])
+}
 function runSlot(run){
  if(run.exam||run.warm)return 'exam'
- if(run.chapterTest)return 'chapter'
+ if(run.chapterTest)return chapterSlot(run.chapterTest.chapter)
  if(run.title.startsWith('Lesson '))return 'lesson'
  if(run.title.startsWith('Daily five'))return 'daily'
  if(run.title==='Quick practice')return 'quick'
@@ -17,11 +21,20 @@ function runSlot(run){
 }
 function migrateProgress(data){
  data.runs??={}
+ if(data.runs.chapter?.chapterTest){
+  data.runs[runSlot(data.runs.chapter)]??=data.runs.chapter
+  delete data.runs.chapter
+ }
  if(data.run)data.runs[runSlot(data.run)]??=data.run
  delete data.run
  return data
 }
 try{db=migrateProgress(JSON.parse(localStorage.getItem(key))||db)}catch{storageOK=false}
+// Pick up progress from other tabs without interrupting the question on screen.
+window.addEventListener?.('storage',event=>{
+ if(event.key!==key)return
+ try{db=migrateProgress(JSON.parse(localStorage.getItem(key))||empty())}catch{storageOK=false}
+})
 function save(){try{localStorage.setItem(key,JSON.stringify(db))}catch{storageOK=false}}
 const missed=()=>bank.filter(q=>db.seen[q.id]?.last===false),marked=()=>bank.filter(q=>db.flags[q.id])
 function nav(v){
@@ -58,7 +71,7 @@ function savedRow(slot,label){
  return '<div class="resume"><div><b>'+title+'</b><small>'+detail+'</small></div>'+button(label,resumeAction(slot),'primary','',run.exam?'id="examResume"':'')+'</div>'
 }
 function guidedRow(){
- if(db.runs.chapter)return savedRow('chapter','Resume guided learning')
+ if(pausedChapters().length)return chapterResume()
  if(db.runs.lesson)return savedRow('lesson','Resume guided learning')
  const i=db.lastChapter??courseUnits[db.lastUnit]?.chapterIndex??0
  const {correct,all}=chapterStats(i)
@@ -73,7 +86,7 @@ function guidedRow(){
 function studyActions(){
  const quick=savedRow('quick','Resume quick practice')||'<div class="resume"><div><b>Quick practice</b><small>10 random questions from across the course. No timer.</small></div>'+button('Start 10 questions','begin(0,10)','outline','bolt')+'</div>'
  return '<section aria-label="Study options">'+savedRow('exam','Resume mock exam')+guidedRow()+quick+
-  (db.runs.chapter?savedRow('lesson','Resume lesson practice'):'')+savedRow('visual','Resume visual practice')+savedRow('practice','Resume practice')+'</section>'
+  (pausedChapters().length?savedRow('lesson','Resume lesson practice'):'')+savedRow('visual','Resume visual practice')+savedRow('practice','Resume practice')+'</section>'
 }
 function home(){
 nav('home')
@@ -173,6 +186,7 @@ function resume(slot){
  if(!run)return home()
  pendingStart=null
  s=run;reviewing=false
+ if(run.chapterTest)db.lastChapter=run.chapterTest.chapter
  if(s.warm)minutes=s.minutes
  if(s.exam&&s.end<=Date.now())return finish(true)
  render()
