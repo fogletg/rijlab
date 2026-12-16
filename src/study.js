@@ -46,7 +46,7 @@ function topicsView(){
  const focus=db.lastChapter??(chapterStats(next).wrong.length?next:names.findIndex((t,i)=>!db.studied?.[i]))
  root.innerHTML=`<div class="intro"><h1>Study by chapter</h1><span class="tag">${Object.keys(db.studied||{}).length} / 13 read</span></div>
  ${chapterResume()||(focus>=0?`<div class="resume"><div><b>${db.lastChapter===focus?'Last opened':chapterStats(focus).wrong.length?'Focus on':'Up next'} · ${names[focus]}</b><small>${unitProgress(focus)}</small></div>${button('Open chapter','chapter('+focus+')','primary','book')}</div>`:'')}
- <section class="card lessonfind"><label for="lessonSearch">Find a lesson in English or Dutch</label><input id="lessonSearch" type="search" placeholder="Try #537, fog, trailer or voorrang" oninput="lookupUnits()"><small>${courseUnits.length} lessons · ${Object.values(db.units||{}).filter(Boolean).length} read</small><div id="lessonHits" aria-live="polite"></div></section>
+ <section class="card lessonfind"><label for="lessonSearch">Find a lesson</label><input id="lessonSearch" type="search" placeholder="Try fog, priority or #537" oninput="lookupUnits()"><small>${courseUnits.length} lessons · ${Object.values(db.units||{}).filter(Boolean).length} read</small><div id="lessonHits" aria-live="polite"></div></section>
  ${courseUnits[db.lastUnit]?button('Continue · '+esc(courseUnits[db.lastUnit].title),'chapter('+courseUnits[db.lastUnit].chapterIndex+','+db.lastUnit+')','outline','book'):''}
  <section class="tiles chapters">${names.map((_,i)=>chapterCard(i)).join('')}</section>`
 }
