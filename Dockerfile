@@ -2,12 +2,14 @@ FROM node:24-alpine AS builder
 WORKDIR /work
 COPY src/ src/
 COPY index.html Caddyfile headers.cjs build.cjs guides.cjs test-guides.cjs guides.css ./
-ARG PUBLIC_ORIGIN=https://freedrivingtheory.nl
+ARG PUBLIC_ORIGIN=""
+ARG ADS_PUBLISHER_ID=""
+ARG REPORT_REPO=""
 RUN node build.cjs --site && node guides.cjs && mv site/Caddyfile Caddyfile
 
 FROM caddy:2-alpine
+ENV SITE_DOMAIN=:8080
 COPY --from=builder /work/site/ /srv/
-COPY ads.txt /srv/
 COPY --from=builder /work/Caddyfile /etc/caddy/Caddyfile
 RUN mkdir -p /data/caddy /config/caddy && chown -R 1000:1000 /data /config && chmod 644 /srv/index.html /srv/ads.txt
 USER 1000:1000

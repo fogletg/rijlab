@@ -1,6 +1,11 @@
 services:
   practice:
-    build: .
+    build:
+      context: .
+      args:
+        PUBLIC_ORIGIN: "https://${SITE_DOMAIN:?Set SITE_DOMAIN}"
+        ADS_PUBLISHER_ID: "${ADS_PUBLISHER_ID:-}"
+        REPORT_REPO: "${REPORT_REPO:-}"
     environment:
       SITE_DOMAIN: ${SITE_DOMAIN:?Set SITE_DOMAIN to a hostname resolving to this server}
     ports:

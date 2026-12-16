@@ -1,7 +1,7 @@
 // Practice sessions never leave the browser. Shared prompts contain public material only.
 const dayKey=d=>Math.floor(Date.UTC(d.getFullYear(),d.getMonth(),d.getDate())/86400000)
 const dayText=n=>new Date(n*86400000).toISOString().slice(0,10)
-const dailyLink=n=>location.origin+'/#daily-'+dayText(n)
+const dailyLink=n=>(location.protocol==='file:'?'Open Daily five for ':location.origin+'/#daily-')+dayText(n)
 const dailyPool=bank.filter(q=>q.id<264&&q.type==='choice'&&!q.clip&&!q.pair&&!q.spot&&!/\b(this|shown|here|pictured|above|below|illustration|these|picture|diagram|sign shown)\b/i.test(q.q))
 function dailySet(n){
  const out=[bank[536+n%152]],topics=new Set(['Priority'])
@@ -25,7 +25,7 @@ function dailyPrompt(day){
   const scene=q.clip?q.art().match(/aria-label="([^"]+)"/)[1]+' · ':''
   text+='\n'+(i+1)+'. '+scene+q.q+'\n'+shuffle(q.opts).join(' / ')+'\n'
  }
- return text+'\nAnswer key for the coach\n'+set.map((q,i)=>(i+1)+'. '+[q.ans].flat().join(' → ')+'. '+q.why+' '+q.src).join('\n')+'\nFreeDrivingTheory.nl · '+dailyLink(day)
+ return text+'\nAnswer key for the coach\n'+set.map((q,i)=>(i+1)+'. '+[q.ans].flat().join(' → ')+'. '+q.why+' '+q.src).join('\n')+'\nDaily five · '+dailyLink(day)
 }
 function saveLocal(name,type,data){
  const el=document.createElement('a'),url=URL.createObjectURL(new Blob([data],{type}))
@@ -41,7 +41,7 @@ function calendarData(now,time){
  for(let n=first;n<first+30;n++){
   let when=dayText(n).replaceAll('-','')+'T'+time.replace(':','')+'00'
   const note=dailyLink(n)+'\nOpen the link to see the picture, choices and explanations.\n\n'+dailySet(n).map((q,i)=>(i+1)+'. '+(q.clip?q.art().match(/aria-label="([^"]+)"/)[1]+'. ':'')+q.q).join('\n')
-  lines.push('BEGIN:VEVENT','UID:daily-five-'+n+'@freedrivingtheory.nl','DTSTAMP:'+stamp,'DTSTART:'+when,'DURATION:PT15M','SUMMARY:Dutch driving theory · Daily five','TRANSP:TRANSPARENT','URL:'+dailyLink(n),'DESCRIPTION:'+escIcs(note),'BEGIN:VALARM','TRIGGER:PT0S','ACTION:DISPLAY','DESCRIPTION:Time for five driving theory questions','END:VALARM','END:VEVENT')
+  lines.push('BEGIN:VEVENT','UID:daily-five-'+n+'@'+(location.host||'localhost'),'DTSTAMP:'+stamp,'DTSTART:'+when,'DURATION:PT15M','SUMMARY:Dutch driving theory · Daily five','TRANSP:TRANSPARENT',...(location.protocol==='file:'?[]:['URL:'+dailyLink(n)]),'DESCRIPTION:'+escIcs(note),'BEGIN:VALARM','TRIGGER:PT0S','ACTION:DISPLAY','DESCRIPTION:Time for five driving theory questions','END:VALARM','END:VEVENT')
  }
  lines.push('END:VCALENDAR')
  return lines.map(line=>{

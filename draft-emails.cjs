@@ -6,6 +6,8 @@ assert(/^20\d\d-\d\d-\d\d$/.test(iso)&&new Date(iso).toISOString().startsWith(is
 const start=Date.parse(iso+'T00:00:00Z')/86400000
 assert(start>=20000)
 const code=fs.readFileSync('site/index.html','utf8')
+const origin=code.match(/<link rel="canonical" href="(https:\/\/[a-z0-9.:-]+)\/">/)?.[1]
+assert(origin,'Build guides with PUBLIC_ORIGIN before drafting email')
 const lib=Array.from(code.matchAll(/<script>([\s\S]*?)<\/script>/g),m=>m[1]).slice(0,-1).join('\n;\n')
 const {dailySet,dayText}=vm.runInNewContext(lib+'\n;({dailySet,dayText})',{}, {timeout:3000})
 const data=require('./data/manifest.json').parts.flatMap(f=>require('./data/'+f))
@@ -13,7 +15,7 @@ const escape=s=>s.replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>',
 const drafts=[]
 for(let day=start;day<start+30;day++){
  const date=dayText(day), questions=dailySet(day).map(q=>data[q.id])
- const url='https://freedrivingtheory.nl/#daily-'+date
+ const url=origin+'/#daily-'+date
  const subject='Daily five · '+questions[1].chapter+' and 4 more Dutch driving questions · '+date
  const item=(q,i)=>{
   const choices=q.choices.slice()
@@ -27,8 +29,8 @@ for(let day=start;day<start+30;day++){
  '<p>Take ten minutes for the five questions and five minutes to review your mistakes. Open the quiz for the junction drawing and explanations.</p>'+
  '<p><a style="display:inline-block;background:#284fd9;color:white;padding:12px 20px;border-radius:8px" href="'+url+'">Start today’s five questions →</a></p>'+
  '<ol>'+questions.map(item).join('')+'</ol><p>Choose by meaning. Answer order can change when you open the quiz.</p>'+
- '<p style="font-size:13px">Independent beta by Guido van de Graaf with AI assistance. Errors are possible. <a href="https://github.com/fogletg/rijlab/issues/new?title=Daily%20five%20'+date+'">Report publicly on GitHub</a>.</p>'+
- '<p style="font-size:13px">You signed up for Daily five at FreeDrivingTheory.nl. <a href="{{ UnsubscribeURL }}">Unsubscribe or change preferences</a>.</p></div>'
+ '<p style="font-size:13px">Independent beta by Guido van de Graaf with AI assistance. Errors are possible. <a href="'+origin+'/about-us/#contact">Report a mistake</a>.</p>'+
+ '<p style="font-size:13px">You signed up for Daily five at '+origin+'. <a href="{{ UnsubscribeURL }}">Unsubscribe or change preferences</a>.</p></div>'
  assert.equal((body.match(/<li /g)||[]).length,5)
  assert(body.includes('{{ UnsubscribeURL }}')&&!body.includes('<script'))
  drafts.push({date,subject,questionIds:questions.map(q=>q.id),body})
