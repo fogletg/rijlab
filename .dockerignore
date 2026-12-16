@@ -13,3 +13,5 @@
 !test-guides.cjs
 !guides.css
 !build.cjs
+!audit.cjs
+!test-coach.cjs

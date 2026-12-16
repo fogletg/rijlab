@@ -2,6 +2,7 @@
 // Keep the two image sheets in the standalone file so the repo needs just one copy.
 const fs=require('node:fs'),vm=require('node:vm'),assert=require('node:assert/strict')
 const read=file=>fs.readFileSync(file,'utf8').replace(/\r\n?/g,'\n')
+require('./audit.cjs')
 const original=read('index.html')
 const sheets=original.match(/<style>(\.sheet0\{background-image:[\s\S]*?)<\/style>/)?.[1]
 assert(sheets && sheets.includes('.sheet1{'))

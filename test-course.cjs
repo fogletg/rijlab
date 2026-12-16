@@ -51,7 +51,7 @@ for(const u of courseUnits){
   assert(out.includes(esc(bank[id].why))&&!out.includes('undefined'),id)
   const beforeAnswer=out.split('<details>')[0]
   assert.equal(beforeAnswer.split('<div').length,beforeAnswer.split('</div>').length,'Artwork must close before answer '+id)
-  focusRule(id);assert(dialog.innerHTML.includes(esc(u.rule)))
+  focusRule(id);assert(root.innerHTML.includes(esc(u.rule)))
  }
  delete db.runs.lesson;unitPractice(u.index)
  assert(s.ids.length&&s.ids.every(id=>u.ids.includes(id)))

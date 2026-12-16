@@ -31,3 +31,22 @@ dialog{padding:30px;width:min(510px,94%);max-height:90dvh;border:0;box-shadow:0 
 .resume{flex-wrap:wrap;overflow-wrap:anywhere}.resume>div{flex:1 1 270px}.resume small{margin-top:4px}.tiles+.resume{margin-top:16px}
 @media(max-width:580px){.resume{padding:15px;gap:12px}.resume>button{width:100%}}
 @media(max-width:600px){.intro{flex-wrap:wrap}}
+body:has(.session){background:white;min-height:100dvh}
+.studyPage>.text:first-child{color:var(--blue)}
+.session h1[tabindex="-1"],.studyPage [tabindex="-1"]{outline:none}
+.testtop b{overflow-wrap:anywhere}
+.question h1{font-size:clamp(1.2rem,2.1vw,1.58rem);line-height:1.32;margin:8px 0;letter-spacing:-.02em}
+.session .controls{background:white;border-top:1px solid var(--line);padding-top:16px}
+.studyPage{max-width:760px;margin:20px auto 60px;overflow-wrap:anywhere}
+.studyPage>.text:first-child{display:flex;margin:0 0 20px -10px}
+.studyPage h1,.studyPage h2{margin:8px 0 16px}
+.studyPage .unitbody{padding:0}
+.studyPage .grid{grid-template-columns:repeat(auto-fill,minmax(46px,1fr));gap:10px}
+.studyPage .grid button{min-height:46px}
+.studyPage.setup{max-width:620px}
+.studyPage.setup h3,#submitPrompt:not(:empty){border-top:1px solid var(--line);padding-top:20px;margin-top:24px}
+@media(max-width:520px){
+ .session .bar.status{flex-wrap:wrap;gap:4px}
+ .session .controls{padding-bottom:max(10px,env(safe-area-inset-bottom));flex-wrap:wrap}
+ .studyPage .grid{gap:8px;grid-template-columns:repeat(auto-fill,minmax(42px,1fr))}
+}

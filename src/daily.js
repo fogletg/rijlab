@@ -64,7 +64,7 @@ async function copyDaily(day){
 }
 function dailyTools(){
  const day=dayKey(new Date()),body=encodeURIComponent('Try five free Dutch driving theory questions with me. '+dailyLink(day))
- modal(`<h2>Five questions a day</h2><p>Allow ten minutes to answer and five to revisit mistakes. A new set is ready each day.</p>
+ showSetup('dailySetup','daily','Daily five',`<h1>Five questions a day</h1><p>Allow ten minutes to answer and five to revisit mistakes. A new set is ready each day.</p>
  ${button('Practise today','dailyBegin('+day+')','primary')}
  <h3>Set a calendar reminder</h3><p>Import 30 daily sessions with the questions and a practice link. Alerts depend on your calendar settings. No sign-up or email list.</p>
  <label>Local time <input id="practice-time" type="time" required value="09:00"></label>
@@ -87,7 +87,7 @@ function checkedBackup(raw){
  const pack=JSON.parse(raw)
  check(['rijlab-progress-v1','rijlab-progress-v2'].includes(pack.format)&&object(pack.progress))
  const x=pack.progress,y=empty()
- pairs(x.seen,bank.length-1,(id,v)=>{check(object(v)&&typeof v.last==='boolean'&&integer(v.count,1e8));y.seen[id]={last:v.last,count:v.count}})
+ pairs(x.seen,bank.length-1,(id,v)=>{check(object(v)&&typeof v.last==='boolean'&&integer(v.count,1e8));check(integer(v.misses??0,v.count));y.seen[id]={last:v.last,count:v.count,misses:v.misses??0}})
  const bools=(o,max)=>{let b={};pairs(o,max,(id,v)=>{check(typeof v==='boolean');if(v)b[id]=true});return b}
  y.units=bools(x.units||{},courseUnits.length-1)
  if(x.lastUnit!=null){check(integer(x.lastUnit,courseUnits.length-1));y.lastUnit=x.lastUnit}

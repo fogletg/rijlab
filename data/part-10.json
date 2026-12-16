@@ -8,7 +8,7 @@
   "choices": [],
   "unit": "km/h",
   "answer": "100",
-  "explanation": "The default here is 100 km/h.",
+  "explanation": "G3 identifies the road setting. The default on an autoweg outside a built-up area is 100 km/h.",
   "source": "https://wetten.overheid.nl/BWBR0004825/"
  },
  {
@@ -20,7 +20,7 @@
   "choices": [],
   "unit": "km/h",
   "answer": "90",
-  "explanation": "The default here is 100 km/h. The 90 km/h trailer cap can only reduce it.",
+  "explanation": "G3 identifies the road setting. The default on an autoweg outside a built-up area is 100 km/h. Compare that with the 90 km/h trailer cap. Use the lower value, 90 km/h.",
   "source": "https://wetten.overheid.nl/BWBR0004825/"
  },
  {
@@ -32,7 +32,7 @@
   "choices": [],
   "unit": "km/h",
   "answer": "100",
-  "explanation": "The default here is 100 km/h. A bike rack does not count as a trailer.",
+  "explanation": "G3 identifies the road setting. The default on an autoweg outside a built-up area is 100 km/h. A bike rack does not count as a trailer.",
   "source": "https://wetten.overheid.nl/BWBR0004825/"
  },
  {
@@ -44,7 +44,7 @@
   "choices": [],
   "unit": "km/h",
   "answer": "100",
-  "explanation": "The default here is 100 km/h.",
+  "explanation": "G3 identifies the road setting. The default on an autoweg outside a built-up area is 100 km/h.",
   "source": "https://wetten.overheid.nl/BWBR0004825/"
  },
  {
@@ -56,7 +56,7 @@
   "choices": [],
   "unit": "km/h",
   "answer": "15",
-  "explanation": "The default here is 15 km/h.",
+  "explanation": "G5 identifies the road setting. The default in an erf (residential zone) is 15 km/h.",
   "source": "https://wetten.overheid.nl/BWBR0004825/"
  },
  {
@@ -68,7 +68,7 @@
   "choices": [],
   "unit": "km/h",
   "answer": "15",
-  "explanation": "The default here is 15 km/h. The 90 km/h trailer cap can only reduce it.",
+  "explanation": "G5 identifies the road setting. The default in an erf (residential zone) is 15 km/h. Compare that with the 90 km/h trailer cap. Use the lower value, 15 km/h.",
   "source": "https://wetten.overheid.nl/BWBR0004825/"
  },
  {
@@ -80,7 +80,7 @@
   "choices": [],
   "unit": "km/h",
   "answer": "15",
-  "explanation": "The default here is 15 km/h. A bike rack does not count as a trailer.",
+  "explanation": "G5 identifies the road setting. The default in an erf (residential zone) is 15 km/h. A bike rack does not count as a trailer.",
   "source": "https://wetten.overheid.nl/BWBR0004825/"
  },
  {
@@ -92,7 +92,7 @@
   "choices": [],
   "unit": "km/h",
   "answer": "15",
-  "explanation": "The default here is 15 km/h.",
+  "explanation": "G5 identifies the road setting. The default in an erf (residential zone) is 15 km/h.",
   "source": "https://wetten.overheid.nl/BWBR0004825/"
  },
  {
@@ -107,7 +107,7 @@
   ],
   "unit": "",
   "answer": "No",
-  "explanation": "At 06:15 the roadside limit is 100 km/h.",
+  "explanation": "Read the 06:00 to 19:00 panel. At 06:15 the roadside limit is 100 km/h.",
   "source": "https://www.rijksoverheid.nl/themas/verkeer-en-vervoer/verkeersveiligheid/vraag-en-antwoord/verkeersveiligheid/wat-is-de-maximumsnelheid-voor-auto-s-op-de-snelweg"
  },
  {
@@ -119,7 +119,7 @@
   "choices": [],
   "unit": "km/h",
   "answer": "120",
-  "explanation": "At 21:00 the roadside limit is 120 km/h.",
+  "explanation": "Use the overnight panel, from 19:00 until 06:00. At 21:00 the roadside limit is 120 km/h.",
   "source": "https://www.rijksoverheid.nl/themas/verkeer-en-vervoer/verkeersveiligheid/vraag-en-antwoord/verkeersveiligheid/wat-is-de-maximumsnelheid-voor-auto-s-op-de-snelweg"
  },
  {
@@ -131,7 +131,7 @@
   "choices": [],
   "unit": "km/h",
   "answer": "70",
-  "explanation": "At 18:45 the roadside limit is 100 km/h. The overhead limit of 70 km/h applies now.",
+  "explanation": "Read the 06:00 to 19:00 panel. At 18:45 the roadside limit is 100 km/h. The lower overhead limit of 70 km/h replaces the roadside limit for this lane.",
   "source": "https://www.rijksoverheid.nl/themas/verkeer-en-vervoer/verkeersveiligheid/vraag-en-antwoord/verkeersveiligheid/wat-is-de-maximumsnelheid-voor-auto-s-op-de-snelweg"
  },
  {
@@ -146,7 +146,7 @@
   ],
   "unit": "",
   "answer": "Yes",
-  "explanation": "At 23:30 the roadside limit is 100 km/h. The overhead limit of 90 km/h applies now.",
+  "explanation": "The sign applies all day. At 23:30 the roadside limit is 100 km/h. The lower overhead limit of 90 km/h replaces the roadside limit for this lane.",
   "source": "https://www.rijksoverheid.nl/themas/verkeer-en-vervoer/verkeersveiligheid/vraag-en-antwoord/verkeersveiligheid/wat-is-de-maximumsnelheid-voor-auto-s-op-de-snelweg"
  },
  {
@@ -158,7 +158,7 @@
   "choices": [],
   "unit": "km/h",
   "answer": "120",
-  "explanation": "At 05:50 the roadside limit is 120 km/h.",
+  "explanation": "Use the overnight panel, from 19:00 until 06:00. At 05:50 the roadside limit is 120 km/h.",
   "source": "https://www.rijksoverheid.nl/themas/verkeer-en-vervoer/verkeersveiligheid/vraag-en-antwoord/verkeersveiligheid/wat-is-de-maximumsnelheid-voor-auto-s-op-de-snelweg"
  },
  {
@@ -170,7 +170,7 @@
   "choices": [],
   "unit": "km/h",
   "answer": "130",
-  "explanation": "At 19:15 the roadside limit is 130 km/h.",
+  "explanation": "Use the overnight panel, from 19:00 until 06:00. At 19:15 the roadside limit is 130 km/h.",
   "source": "https://www.rijksoverheid.nl/themas/verkeer-en-vervoer/verkeersveiligheid/vraag-en-antwoord/verkeersveiligheid/wat-is-de-maximumsnelheid-voor-auto-s-op-de-snelweg"
  },
  {
@@ -185,7 +185,7 @@
   ],
   "unit": "",
   "answer": "Yes",
-  "explanation": "At 11:00 the roadside limit is 100 km/h. The overhead limit of 50 km/h applies now.",
+  "explanation": "Read the 06:00 to 19:00 panel. At 11:00 the roadside limit is 100 km/h. The lower overhead limit of 50 km/h replaces the roadside limit for this lane.",
   "source": "https://www.rijksoverheid.nl/themas/verkeer-en-vervoer/verkeersveiligheid/vraag-en-antwoord/verkeersveiligheid/wat-is-de-maximumsnelheid-voor-auto-s-op-de-snelweg"
  },
  {
@@ -197,7 +197,7 @@
   "choices": [],
   "unit": "km/h",
   "answer": "100",
-  "explanation": "At 13:00 the roadside limit is 100 km/h.",
+  "explanation": "Read the 06:00 to 19:00 panel. At 13:00 the roadside limit is 100 km/h.",
   "source": "https://www.rijksoverheid.nl/themas/verkeer-en-vervoer/verkeersveiligheid/vraag-en-antwoord/verkeersveiligheid/wat-is-de-maximumsnelheid-voor-auto-s-op-de-snelweg"
  },
  {
@@ -209,7 +209,7 @@
   "choices": [],
   "unit": "km/h",
   "answer": "100",
-  "explanation": "At 22:20 the roadside limit is 130 km/h. The overhead limit of 100 km/h applies now.",
+  "explanation": "Use the overnight panel, from 19:00 until 06:00. At 22:20 the roadside limit is 130 km/h. The lower overhead limit of 100 km/h replaces the roadside limit for this lane.",
   "source": "https://www.rijksoverheid.nl/themas/verkeer-en-vervoer/verkeersveiligheid/vraag-en-antwoord/verkeersveiligheid/wat-is-de-maximumsnelheid-voor-auto-s-op-de-snelweg"
  },
  {
@@ -224,7 +224,7 @@
   ],
   "unit": "",
   "answer": "Yes",
-  "explanation": "At 14:20 the roadside limit is 80 km/h.",
+  "explanation": "The sign applies all day. At 14:20 the roadside limit is 80 km/h.",
   "source": "https://www.rijksoverheid.nl/themas/verkeer-en-vervoer/verkeersveiligheid/vraag-en-antwoord/verkeersveiligheid/wat-is-de-maximumsnelheid-voor-auto-s-op-de-snelweg"
  },
  {
@@ -236,7 +236,7 @@
   "choices": [],
   "unit": "km/h",
   "answer": "130",
-  "explanation": "At 12:10 the roadside limit is 130 km/h.",
+  "explanation": "The sign applies all day. At 12:10 the roadside limit is 130 km/h.",
   "source": "https://www.rijksoverheid.nl/themas/verkeer-en-vervoer/verkeersveiligheid/vraag-en-antwoord/verkeersveiligheid/wat-is-de-maximumsnelheid-voor-auto-s-op-de-snelweg"
  },
  {
@@ -248,7 +248,7 @@
   "choices": [],
   "unit": "km/h",
   "answer": "70",
-  "explanation": "At 20:30 the roadside limit is 100 km/h. The overhead limit of 70 km/h applies now.",
+  "explanation": "The sign applies all day. At 20:30 the roadside limit is 100 km/h. The lower overhead limit of 70 km/h replaces the roadside limit for this lane.",
   "source": "https://www.rijksoverheid.nl/themas/verkeer-en-vervoer/verkeersveiligheid/vraag-en-antwoord/verkeersveiligheid/wat-is-de-maximumsnelheid-voor-auto-s-op-de-snelweg"
  },
  {
@@ -263,7 +263,7 @@
   ],
   "unit": "",
   "answer": "No",
-  "explanation": "At 06:15 the roadside limit is 100 km/h. A bike rack does not change the limit.",
+  "explanation": "Read the 06:00 to 19:00 panel. At 06:15 the roadside limit is 100 km/h. A bike rack does not change the limit.",
   "source": "https://www.rijksoverheid.nl/themas/verkeer-en-vervoer/verkeersveiligheid/vraag-en-antwoord/verkeersveiligheid/wat-is-de-maximumsnelheid-voor-auto-s-op-de-snelweg"
  },
  {
@@ -275,7 +275,7 @@
   "choices": [],
   "unit": "km/h",
   "answer": "120",
-  "explanation": "At 21:00 the roadside limit is 120 km/h. A bike rack does not change the limit.",
+  "explanation": "Use the overnight panel, from 19:00 until 06:00. At 21:00 the roadside limit is 120 km/h. A bike rack does not change the limit.",
   "source": "https://www.rijksoverheid.nl/themas/verkeer-en-vervoer/verkeersveiligheid/vraag-en-antwoord/verkeersveiligheid/wat-is-de-maximumsnelheid-voor-auto-s-op-de-snelweg"
  },
  {
@@ -287,7 +287,7 @@
   "choices": [],
   "unit": "km/h",
   "answer": "70",
-  "explanation": "At 18:45 the roadside limit is 100 km/h. The overhead limit of 70 km/h applies now. A bike rack does not change the limit.",
+  "explanation": "Read the 06:00 to 19:00 panel. At 18:45 the roadside limit is 100 km/h. The lower overhead limit of 70 km/h replaces the roadside limit for this lane. A bike rack does not change the limit.",
   "source": "https://www.rijksoverheid.nl/themas/verkeer-en-vervoer/verkeersveiligheid/vraag-en-antwoord/verkeersveiligheid/wat-is-de-maximumsnelheid-voor-auto-s-op-de-snelweg"
  },
  {
@@ -302,7 +302,7 @@
   ],
   "unit": "",
   "answer": "Yes",
-  "explanation": "At 23:30 the roadside limit is 100 km/h. The overhead limit of 90 km/h applies now. A bike rack does not change the limit.",
+  "explanation": "The sign applies all day. At 23:30 the roadside limit is 100 km/h. The lower overhead limit of 90 km/h replaces the roadside limit for this lane. A bike rack does not change the limit.",
   "source": "https://www.rijksoverheid.nl/themas/verkeer-en-vervoer/verkeersveiligheid/vraag-en-antwoord/verkeersveiligheid/wat-is-de-maximumsnelheid-voor-auto-s-op-de-snelweg"
  },
  {
@@ -314,7 +314,7 @@
   "choices": [],
   "unit": "km/h",
   "answer": "120",
-  "explanation": "At 05:50 the roadside limit is 120 km/h. A bike rack does not change the limit.",
+  "explanation": "Use the overnight panel, from 19:00 until 06:00. At 05:50 the roadside limit is 120 km/h. A bike rack does not change the limit.",
   "source": "https://www.rijksoverheid.nl/themas/verkeer-en-vervoer/verkeersveiligheid/vraag-en-antwoord/verkeersveiligheid/wat-is-de-maximumsnelheid-voor-auto-s-op-de-snelweg"
  },
  {
@@ -326,7 +326,7 @@
   "choices": [],
   "unit": "km/h",
   "answer": "130",
-  "explanation": "At 19:15 the roadside limit is 130 km/h. A bike rack does not change the limit.",
+  "explanation": "Use the overnight panel, from 19:00 until 06:00. At 19:15 the roadside limit is 130 km/h. A bike rack does not change the limit.",
   "source": "https://www.rijksoverheid.nl/themas/verkeer-en-vervoer/verkeersveiligheid/vraag-en-antwoord/verkeersveiligheid/wat-is-de-maximumsnelheid-voor-auto-s-op-de-snelweg"
  },
  {
@@ -341,7 +341,7 @@
   ],
   "unit": "",
   "answer": "Yes",
-  "explanation": "At 11:00 the roadside limit is 100 km/h. The overhead limit of 50 km/h applies now. A bike rack does not change the limit.",
+  "explanation": "Read the 06:00 to 19:00 panel. At 11:00 the roadside limit is 100 km/h. The lower overhead limit of 50 km/h replaces the roadside limit for this lane. A bike rack does not change the limit.",
   "source": "https://www.rijksoverheid.nl/themas/verkeer-en-vervoer/verkeersveiligheid/vraag-en-antwoord/verkeersveiligheid/wat-is-de-maximumsnelheid-voor-auto-s-op-de-snelweg"
  },
  {
@@ -353,7 +353,7 @@
   "choices": [],
   "unit": "km/h",
   "answer": "100",
-  "explanation": "At 13:00 the roadside limit is 100 km/h. A bike rack does not change the limit.",
+  "explanation": "Read the 06:00 to 19:00 panel. At 13:00 the roadside limit is 100 km/h. A bike rack does not change the limit.",
   "source": "https://www.rijksoverheid.nl/themas/verkeer-en-vervoer/verkeersveiligheid/vraag-en-antwoord/verkeersveiligheid/wat-is-de-maximumsnelheid-voor-auto-s-op-de-snelweg"
  },
  {
@@ -365,7 +365,7 @@
   "choices": [],
   "unit": "km/h",
   "answer": "100",
-  "explanation": "At 22:20 the roadside limit is 130 km/h. The overhead limit of 100 km/h applies now. A bike rack does not change the limit.",
+  "explanation": "Use the overnight panel, from 19:00 until 06:00. At 22:20 the roadside limit is 130 km/h. The lower overhead limit of 100 km/h replaces the roadside limit for this lane. A bike rack does not change the limit.",
   "source": "https://www.rijksoverheid.nl/themas/verkeer-en-vervoer/verkeersveiligheid/vraag-en-antwoord/verkeersveiligheid/wat-is-de-maximumsnelheid-voor-auto-s-op-de-snelweg"
  },
  {
@@ -380,7 +380,7 @@
   ],
   "unit": "",
   "answer": "Yes",
-  "explanation": "At 14:20 the roadside limit is 80 km/h. A bike rack does not change the limit.",
+  "explanation": "The sign applies all day. At 14:20 the roadside limit is 80 km/h. A bike rack does not change the limit.",
   "source": "https://www.rijksoverheid.nl/themas/verkeer-en-vervoer/verkeersveiligheid/vraag-en-antwoord/verkeersveiligheid/wat-is-de-maximumsnelheid-voor-auto-s-op-de-snelweg"
  },
  {
@@ -392,7 +392,7 @@
   "choices": [],
   "unit": "km/h",
   "answer": "130",
-  "explanation": "At 12:10 the roadside limit is 130 km/h. A bike rack does not change the limit.",
+  "explanation": "The sign applies all day. At 12:10 the roadside limit is 130 km/h. A bike rack does not change the limit.",
   "source": "https://www.rijksoverheid.nl/themas/verkeer-en-vervoer/verkeersveiligheid/vraag-en-antwoord/verkeersveiligheid/wat-is-de-maximumsnelheid-voor-auto-s-op-de-snelweg"
  },
  {
@@ -404,7 +404,7 @@
   "choices": [],
   "unit": "km/h",
   "answer": "70",
-  "explanation": "At 20:30 the roadside limit is 100 km/h. The overhead limit of 70 km/h applies now. A bike rack does not change the limit.",
+  "explanation": "The sign applies all day. At 20:30 the roadside limit is 100 km/h. The lower overhead limit of 70 km/h replaces the roadside limit for this lane. A bike rack does not change the limit.",
   "source": "https://www.rijksoverheid.nl/themas/verkeer-en-vervoer/verkeersveiligheid/vraag-en-antwoord/verkeersveiligheid/wat-is-de-maximumsnelheid-voor-auto-s-op-de-snelweg"
  },
  {
@@ -419,7 +419,7 @@
   ],
   "unit": "",
   "answer": "Yes",
-  "explanation": "At 06:15 the roadside limit is 100 km/h. The towing limit of 90 km/h also applies. Use the lowest applicable limit.",
+  "explanation": "Read the 06:00 to 19:00 panel. At 06:15 the roadside limit is 100 km/h. The towing limit of 90 km/h also applies. Use the lowest applicable limit.",
   "source": "https://www.rijksoverheid.nl/themas/verkeer-en-vervoer/verkeersveiligheid/vraag-en-antwoord/verkeersveiligheid/wat-is-de-maximumsnelheid-voor-auto-s-op-de-snelweg"
  },
  {
@@ -431,7 +431,7 @@
   "choices": [],
   "unit": "km/h",
   "answer": "90",
-  "explanation": "At 21:00 the roadside limit is 120 km/h. The towing limit of 90 km/h also applies. Use the lowest applicable limit.",
+  "explanation": "Use the overnight panel, from 19:00 until 06:00. At 21:00 the roadside limit is 120 km/h. The towing limit of 90 km/h also applies. Use the lowest applicable limit.",
   "source": "https://www.rijksoverheid.nl/themas/verkeer-en-vervoer/verkeersveiligheid/vraag-en-antwoord/verkeersveiligheid/wat-is-de-maximumsnelheid-voor-auto-s-op-de-snelweg"
  },
  {
@@ -443,7 +443,7 @@
   "choices": [],
   "unit": "km/h",
   "answer": "70",
-  "explanation": "At 18:45 the roadside limit is 100 km/h. The overhead limit of 70 km/h applies now. The towing limit of 90 km/h also applies. Use the lowest applicable limit.",
+  "explanation": "Read the 06:00 to 19:00 panel. At 18:45 the roadside limit is 100 km/h. The lower overhead limit of 70 km/h replaces the roadside limit for this lane. The towing limit of 90 km/h also applies. Use the lowest applicable limit.",
   "source": "https://www.rijksoverheid.nl/themas/verkeer-en-vervoer/verkeersveiligheid/vraag-en-antwoord/verkeersveiligheid/wat-is-de-maximumsnelheid-voor-auto-s-op-de-snelweg"
  },
  {
@@ -458,7 +458,7 @@
   ],
   "unit": "",
   "answer": "Yes",
-  "explanation": "At 23:30 the roadside limit is 100 km/h. The overhead limit of 90 km/h applies now. The towing limit of 90 km/h also applies. Use the lowest applicable limit.",
+  "explanation": "The sign applies all day. At 23:30 the roadside limit is 100 km/h. The lower overhead limit of 90 km/h replaces the roadside limit for this lane. The towing limit of 90 km/h also applies. Use the lowest applicable limit.",
   "source": "https://www.rijksoverheid.nl/themas/verkeer-en-vervoer/verkeersveiligheid/vraag-en-antwoord/verkeersveiligheid/wat-is-de-maximumsnelheid-voor-auto-s-op-de-snelweg"
  },
  {
@@ -470,7 +470,7 @@
   "choices": [],
   "unit": "km/h",
   "answer": "90",
-  "explanation": "At 05:50 the roadside limit is 120 km/h. The towing limit of 90 km/h also applies. Use the lowest applicable limit.",
+  "explanation": "Use the overnight panel, from 19:00 until 06:00. At 05:50 the roadside limit is 120 km/h. The towing limit of 90 km/h also applies. Use the lowest applicable limit.",
   "source": "https://www.rijksoverheid.nl/themas/verkeer-en-vervoer/verkeersveiligheid/vraag-en-antwoord/verkeersveiligheid/wat-is-de-maximumsnelheid-voor-auto-s-op-de-snelweg"
  },
  {
@@ -482,7 +482,7 @@
   "choices": [],
   "unit": "km/h",
   "answer": "90",
-  "explanation": "At 19:15 the roadside limit is 130 km/h. The towing limit of 90 km/h also applies. Use the lowest applicable limit.",
+  "explanation": "Use the overnight panel, from 19:00 until 06:00. At 19:15 the roadside limit is 130 km/h. The towing limit of 90 km/h also applies. Use the lowest applicable limit.",
   "source": "https://www.rijksoverheid.nl/themas/verkeer-en-vervoer/verkeersveiligheid/vraag-en-antwoord/verkeersveiligheid/wat-is-de-maximumsnelheid-voor-auto-s-op-de-snelweg"
  },
  {
@@ -497,7 +497,7 @@
   ],
   "unit": "",
   "answer": "Yes",
-  "explanation": "At 11:00 the roadside limit is 100 km/h. The overhead limit of 50 km/h applies now. The towing limit of 90 km/h also applies. Use the lowest applicable limit.",
+  "explanation": "Read the 06:00 to 19:00 panel. At 11:00 the roadside limit is 100 km/h. The lower overhead limit of 50 km/h replaces the roadside limit for this lane. The towing limit of 90 km/h also applies. Use the lowest applicable limit.",
   "source": "https://www.rijksoverheid.nl/themas/verkeer-en-vervoer/verkeersveiligheid/vraag-en-antwoord/verkeersveiligheid/wat-is-de-maximumsnelheid-voor-auto-s-op-de-snelweg"
  },
  {
@@ -509,7 +509,7 @@
   "choices": [],
   "unit": "km/h",
   "answer": "90",
-  "explanation": "At 13:00 the roadside limit is 100 km/h. The towing limit of 90 km/h also applies. Use the lowest applicable limit.",
+  "explanation": "Read the 06:00 to 19:00 panel. At 13:00 the roadside limit is 100 km/h. The towing limit of 90 km/h also applies. Use the lowest applicable limit.",
   "source": "https://www.rijksoverheid.nl/themas/verkeer-en-vervoer/verkeersveiligheid/vraag-en-antwoord/verkeersveiligheid/wat-is-de-maximumsnelheid-voor-auto-s-op-de-snelweg"
  },
  {
@@ -521,7 +521,7 @@
   "choices": [],
   "unit": "km/h",
   "answer": "90",
-  "explanation": "At 22:20 the roadside limit is 130 km/h. The overhead limit of 100 km/h applies now. The towing limit of 90 km/h also applies. Use the lowest applicable limit.",
+  "explanation": "Use the overnight panel, from 19:00 until 06:00. At 22:20 the roadside limit is 130 km/h. The lower overhead limit of 100 km/h replaces the roadside limit for this lane. The towing limit of 90 km/h also applies. Use the lowest applicable limit.",
   "source": "https://www.rijksoverheid.nl/themas/verkeer-en-vervoer/verkeersveiligheid/vraag-en-antwoord/verkeersveiligheid/wat-is-de-maximumsnelheid-voor-auto-s-op-de-snelweg"
  },
  {
@@ -536,7 +536,7 @@
   ],
   "unit": "",
   "answer": "Yes",
-  "explanation": "At 14:20 the roadside limit is 80 km/h. The towing limit of 90 km/h also applies. Use the lowest applicable limit.",
+  "explanation": "The sign applies all day. At 14:20 the roadside limit is 80 km/h. The towing limit of 90 km/h also applies. Use the lowest applicable limit.",
   "source": "https://www.rijksoverheid.nl/themas/verkeer-en-vervoer/verkeersveiligheid/vraag-en-antwoord/verkeersveiligheid/wat-is-de-maximumsnelheid-voor-auto-s-op-de-snelweg"
  },
  {
@@ -548,7 +548,7 @@
   "choices": [],
   "unit": "km/h",
   "answer": "90",
-  "explanation": "At 12:10 the roadside limit is 130 km/h. The towing limit of 90 km/h also applies. Use the lowest applicable limit.",
+  "explanation": "The sign applies all day. At 12:10 the roadside limit is 130 km/h. The towing limit of 90 km/h also applies. Use the lowest applicable limit.",
   "source": "https://www.rijksoverheid.nl/themas/verkeer-en-vervoer/verkeersveiligheid/vraag-en-antwoord/verkeersveiligheid/wat-is-de-maximumsnelheid-voor-auto-s-op-de-snelweg"
  },
  {
@@ -560,7 +560,7 @@
   "choices": [],
   "unit": "km/h",
   "answer": "70",
-  "explanation": "At 20:30 the roadside limit is 100 km/h. The overhead limit of 70 km/h applies now. The towing limit of 90 km/h also applies. Use the lowest applicable limit.",
+  "explanation": "The sign applies all day. At 20:30 the roadside limit is 100 km/h. The lower overhead limit of 70 km/h replaces the roadside limit for this lane. The towing limit of 90 km/h also applies. Use the lowest applicable limit.",
   "source": "https://www.rijksoverheid.nl/themas/verkeer-en-vervoer/verkeersveiligheid/vraag-en-antwoord/verkeersveiligheid/wat-is-de-maximumsnelheid-voor-auto-s-op-de-snelweg"
  },
  {
@@ -575,7 +575,7 @@
   ],
   "unit": "",
   "answer": "Yes",
-  "explanation": "At 06:15 the roadside limit is 100 km/h. The towing limit of 90 km/h also applies. Use the lowest applicable limit.",
+  "explanation": "Read the 06:00 to 19:00 panel. At 06:15 the roadside limit is 100 km/h. The towing limit of 90 km/h also applies. Use the lowest applicable limit.",
   "source": "https://www.rijksoverheid.nl/themas/verkeer-en-vervoer/verkeersveiligheid/vraag-en-antwoord/verkeersveiligheid/wat-is-de-maximumsnelheid-voor-auto-s-op-de-snelweg"
  },
  {
@@ -587,7 +587,7 @@
   "choices": [],
   "unit": "km/h",
   "answer": "90",
-  "explanation": "At 21:00 the roadside limit is 120 km/h. The towing limit of 90 km/h also applies. Use the lowest applicable limit.",
+  "explanation": "Use the overnight panel, from 19:00 until 06:00. At 21:00 the roadside limit is 120 km/h. The towing limit of 90 km/h also applies. Use the lowest applicable limit.",
   "source": "https://www.rijksoverheid.nl/themas/verkeer-en-vervoer/verkeersveiligheid/vraag-en-antwoord/verkeersveiligheid/wat-is-de-maximumsnelheid-voor-auto-s-op-de-snelweg"
  },
  {
@@ -599,7 +599,7 @@
   "choices": [],
   "unit": "km/h",
   "answer": "70",
-  "explanation": "At 18:45 the roadside limit is 100 km/h. The overhead limit of 70 km/h applies now. The towing limit of 90 km/h also applies. Use the lowest applicable limit.",
+  "explanation": "Read the 06:00 to 19:00 panel. At 18:45 the roadside limit is 100 km/h. The lower overhead limit of 70 km/h replaces the roadside limit for this lane. The towing limit of 90 km/h also applies. Use the lowest applicable limit.",
   "source": "https://www.rijksoverheid.nl/themas/verkeer-en-vervoer/verkeersveiligheid/vraag-en-antwoord/verkeersveiligheid/wat-is-de-maximumsnelheid-voor-auto-s-op-de-snelweg"
  },
  {
@@ -614,7 +614,7 @@
   ],
   "unit": "",
   "answer": "Yes",
-  "explanation": "At 23:30 the roadside limit is 100 km/h. The overhead limit of 90 km/h applies now. The towing limit of 90 km/h also applies. Use the lowest applicable limit.",
+  "explanation": "The sign applies all day. At 23:30 the roadside limit is 100 km/h. The lower overhead limit of 90 km/h replaces the roadside limit for this lane. The towing limit of 90 km/h also applies. Use the lowest applicable limit.",
   "source": "https://www.rijksoverheid.nl/themas/verkeer-en-vervoer/verkeersveiligheid/vraag-en-antwoord/verkeersveiligheid/wat-is-de-maximumsnelheid-voor-auto-s-op-de-snelweg"
  },
  {
@@ -626,7 +626,7 @@
   "choices": [],
   "unit": "km/h",
   "answer": "90",
-  "explanation": "At 05:50 the roadside limit is 120 km/h. The towing limit of 90 km/h also applies. Use the lowest applicable limit.",
+  "explanation": "Use the overnight panel, from 19:00 until 06:00. At 05:50 the roadside limit is 120 km/h. The towing limit of 90 km/h also applies. Use the lowest applicable limit.",
   "source": "https://www.rijksoverheid.nl/themas/verkeer-en-vervoer/verkeersveiligheid/vraag-en-antwoord/verkeersveiligheid/wat-is-de-maximumsnelheid-voor-auto-s-op-de-snelweg"
  },
  {
@@ -638,7 +638,7 @@
   "choices": [],
   "unit": "km/h",
   "answer": "90",
-  "explanation": "At 19:15 the roadside limit is 130 km/h. The towing limit of 90 km/h also applies. Use the lowest applicable limit.",
+  "explanation": "Use the overnight panel, from 19:00 until 06:00. At 19:15 the roadside limit is 130 km/h. The towing limit of 90 km/h also applies. Use the lowest applicable limit.",
   "source": "https://www.rijksoverheid.nl/themas/verkeer-en-vervoer/verkeersveiligheid/vraag-en-antwoord/verkeersveiligheid/wat-is-de-maximumsnelheid-voor-auto-s-op-de-snelweg"
  },
  {
@@ -653,7 +653,7 @@
   ],
   "unit": "",
   "answer": "Yes",
-  "explanation": "At 11:00 the roadside limit is 100 km/h. The overhead limit of 50 km/h applies now. The towing limit of 90 km/h also applies. Use the lowest applicable limit.",
+  "explanation": "Read the 06:00 to 19:00 panel. At 11:00 the roadside limit is 100 km/h. The lower overhead limit of 50 km/h replaces the roadside limit for this lane. The towing limit of 90 km/h also applies. Use the lowest applicable limit.",
   "source": "https://www.rijksoverheid.nl/themas/verkeer-en-vervoer/verkeersveiligheid/vraag-en-antwoord/verkeersveiligheid/wat-is-de-maximumsnelheid-voor-auto-s-op-de-snelweg"
  },
  {
@@ -665,7 +665,7 @@
   "choices": [],
   "unit": "km/h",
   "answer": "90",
-  "explanation": "At 13:00 the roadside limit is 100 km/h. The towing limit of 90 km/h also applies. Use the lowest applicable limit.",
+  "explanation": "Read the 06:00 to 19:00 panel. At 13:00 the roadside limit is 100 km/h. The towing limit of 90 km/h also applies. Use the lowest applicable limit.",
   "source": "https://www.rijksoverheid.nl/themas/verkeer-en-vervoer/verkeersveiligheid/vraag-en-antwoord/verkeersveiligheid/wat-is-de-maximumsnelheid-voor-auto-s-op-de-snelweg"
  },
  {
@@ -677,7 +677,7 @@
   "choices": [],
   "unit": "km/h",
   "answer": "90",
-  "explanation": "At 22:20 the roadside limit is 130 km/h. The overhead limit of 100 km/h applies now. The towing limit of 90 km/h also applies. Use the lowest applicable limit.",
+  "explanation": "Use the overnight panel, from 19:00 until 06:00. At 22:20 the roadside limit is 130 km/h. The lower overhead limit of 100 km/h replaces the roadside limit for this lane. The towing limit of 90 km/h also applies. Use the lowest applicable limit.",
   "source": "https://www.rijksoverheid.nl/themas/verkeer-en-vervoer/verkeersveiligheid/vraag-en-antwoord/verkeersveiligheid/wat-is-de-maximumsnelheid-voor-auto-s-op-de-snelweg"
  },
  {
@@ -692,7 +692,7 @@
   ],
   "unit": "",
   "answer": "Yes",
-  "explanation": "At 14:20 the roadside limit is 80 km/h. The towing limit of 90 km/h also applies. Use the lowest applicable limit.",
+  "explanation": "The sign applies all day. At 14:20 the roadside limit is 80 km/h. The towing limit of 90 km/h also applies. Use the lowest applicable limit.",
   "source": "https://www.rijksoverheid.nl/themas/verkeer-en-vervoer/verkeersveiligheid/vraag-en-antwoord/verkeersveiligheid/wat-is-de-maximumsnelheid-voor-auto-s-op-de-snelweg"
  },
  {
@@ -704,7 +704,7 @@
   "choices": [],
   "unit": "km/h",
   "answer": "90",
-  "explanation": "At 12:10 the roadside limit is 130 km/h. The towing limit of 90 km/h also applies. Use the lowest applicable limit.",
+  "explanation": "The sign applies all day. At 12:10 the roadside limit is 130 km/h. The towing limit of 90 km/h also applies. Use the lowest applicable limit.",
   "source": "https://www.rijksoverheid.nl/themas/verkeer-en-vervoer/verkeersveiligheid/vraag-en-antwoord/verkeersveiligheid/wat-is-de-maximumsnelheid-voor-auto-s-op-de-snelweg"
  },
  {
@@ -716,7 +716,7 @@
   "choices": [],
   "unit": "km/h",
   "answer": "70",
-  "explanation": "At 20:30 the roadside limit is 100 km/h. The overhead limit of 70 km/h applies now. The towing limit of 90 km/h also applies. Use the lowest applicable limit.",
+  "explanation": "The sign applies all day. At 20:30 the roadside limit is 100 km/h. The lower overhead limit of 70 km/h replaces the roadside limit for this lane. The towing limit of 90 km/h also applies. Use the lowest applicable limit.",
   "source": "https://www.rijksoverheid.nl/themas/verkeer-en-vervoer/verkeersveiligheid/vraag-en-antwoord/verkeersveiligheid/wat-is-de-maximumsnelheid-voor-auto-s-op-de-snelweg"
  },
  {
