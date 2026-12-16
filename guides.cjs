@@ -73,7 +73,15 @@ const pages=[
 ]
 require('./test-guides.cjs')(bank,pages)
 const links=skip=>pages.filter(p=>p!==skip).map(p=>'<a href="/'+p.slug+'/">'+p.short+'</a>').join('')
+// Keep the project credit outside the app's replaceable navigation footer.
+const credit=source.match(/<div id="project-credit"[^]*?<\/div>/)?.[0]
+assert(credit,'Run node build.cjs --site before generating guides')
+const official=['https://freedrivingtheory.nl','https://www.freedrivingtheory.nl'].includes(base)
 function write(path,data){
+ if(path.endsWith('.html')){
+  if(official)data=data.replace(credit,'')
+  else if(!data.includes(credit))data=data.replace('</body>',()=>credit+'</body>')
+ }
  if(!base && path.endsWith('.html'))data=data
   .replace(/<link rel="canonical" href="[^"]*">|<meta property="og:url" content="[^"]*">/g,'')
   .replace('</head>','<meta name="robots" content="noindex"></head>')
