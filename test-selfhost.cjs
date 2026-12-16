@@ -9,24 +9,43 @@ function run(script,env={},fail=false){
  assert.equal(r.status===0,!fail,r.stderr.slice(0,500))
 }
 const leaks=/freedrivingtheory\.nl|pub-\d{16}|hostinger\.com|github\.com\/fogletg\/rijlab\/issues/i
+const creditLink='<a href="https://freedrivingtheory.nl/" rel="noreferrer">Free Driving Theory</a>'
+function checkCredit(html){
+ assert.equal(html.split('id="project-credit"').length,2)
+ assert(html.includes('Powered by '+creditLink+' · Independently operated · '))
+ assert(html.includes('href="https://github.com/fogletg/rijlab" rel="noreferrer">Get your own free copy</a>'))
+ assert(html.includes('href="https://github.com/fogletg/rijlab/blob/main/LICENSE"'))
+}
 try{
  for(const f of ['src','index.html','ads.txt','Caddyfile','build.cjs','headers.cjs','guides.cjs','guides.css','draft-emails.cjs','test-guides.cjs','Dockerfile'])
   fs.cpSync(f,path.join(cwd,f),{recursive:true})
  assert.doesNotMatch(read('Dockerfile'),/COPY ads\.txt|freedrivingtheory\.nl/)
- for(const f of ['ads.txt','index.html'])assert(!leaks.test(read(f)),f)
+ for(const f of ['ads.txt','index.html'])assert(!leaks.test(read(f).replace(creditLink,'')),f)
  run('build.cjs --site')
+ checkCredit(read('index.html'))
  function preview(){
   run('guides.cjs')
   assert(!fs.existsSync(path.join(cwd,'site/sitemap.xml')))
   for(const f of fs.readdirSync(path.join(cwd,'site'),{recursive:true})){
    if(!fs.statSync(path.join(cwd,'site',f)).isFile())continue
    const body=read('site/'+f)
-   assert(!leaks.test(body),f)
+   if(f.endsWith('.html'))checkCredit(body)
+   assert(!leaks.test(body.replace(creditLink,'')),f)
    if(f.endsWith('.html'))assert(body.includes('noindex')&&!body.includes('rel="canonical"'),f)
   }
   run('draft-emails.cjs 2027-01-01',{},true)
  }
  preview()
+ for(const PUBLIC_ORIGIN of ['https://freedrivingtheory.nl','https://www.freedrivingtheory.nl','https://freedrivingtheory.nl.example']){
+  run('guides.cjs',{PUBLIC_ORIGIN})
+  const files=fs.readdirSync(path.join(cwd,'site'),{recursive:true}).filter(f=>f.endsWith('.html'))
+  assert(files.length>=6)
+  for(const f of files){
+   const html=read('site/'+f)
+   if(PUBLIC_ORIGIN.endsWith('.example'))checkCredit(html)
+   else assert(!html.includes('Independently operated'),f)
+  }
+ }
  const origin='https://school.example'
  run('guides.cjs',{PUBLIC_ORIGIN:origin})
  assert(!read('site/ads.txt').includes('pub-'))
@@ -39,6 +58,7 @@ try{
  run('guides.cjs',{PUBLIC_ORIGIN:origin,ADS_PUBLISHER_ID:publisher,REPORT_REPO:'school/course'})
  assert(read('site/ads.txt').includes(publisher))
  const html=read('site/index.html')
+ checkCredit(html)
  assert(html.includes('github.com/school/course/issues/new')&&!html.includes(publisher))
  for(const m of html.matchAll(/<script>([\s\S]*?)<\/script>/g))new Function(m[1])
  preview()
