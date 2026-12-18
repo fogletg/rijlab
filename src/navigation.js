@@ -69,6 +69,7 @@ function restorePage(state){
    if(route.all)flipBook($('bookToggle'))
    if(route.units)for(const el of root.querySelectorAll('details.unit'))el.open=route.units.includes(el.id)
   }else if(page==='topicsView')topicsView()
+  else if(page==='learn')howToLearn(route.from)
   else if(page==='guide')guide()
   else if(page==='progress')progress()
   else if(page==='examSetup'&&!db.runs.exam)setupExam()

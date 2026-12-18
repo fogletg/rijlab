@@ -17,3 +17,15 @@
 .masteryStatus{font-size:.88rem;margin:0 0 8px;color:#364862}
 .chapterResultActions{display:flex;flex-wrap:wrap;gap:10px;margin:16px 0 24px}
 @media(max-width:850px){.studygrid{grid-template-areas:"tests" "lesson"}}
+
+.studyStart{display:grid;grid-template-columns:1fr auto;align-items:center;gap:8px 20px;background:#e9f0ff;border:1px solid #d2dffb;border-radius:16px;padding:18px 22px 10px;margin-bottom:20px}
+.studyStart p,.studySteps p{margin:5px 0;color:#415574;max-width:68ch}
+.studyStart b,.studySteps h2{font-size:1.15rem}
+.studyLinks{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:0 10px;margin-left:-8px}
+.studyLinks .text,.studySteps .text{min-height:44px;padding:7px 8px;text-align:left}
+.studySteps{list-style:none;padding:0 22px}
+.studySteps li{display:flex;gap:16px;padding:22px 0 12px}
+.studySteps li+li{border-top:1px solid var(--line)}
+.studySteps li>span{display:grid;place-items:center;flex:none;width:32px;height:32px;background:var(--pale);color:var(--blue);font-weight:bold;border-radius:50%}
+.studySteps .text{margin-left:-8px}
+@media(max-width:680px){.studyStart{grid-template-columns:1fr;padding:14px 15px 6px}.studyLinks{gap:0 3px}.studySteps{padding:0 14px}.studySteps li{gap:10px}}
