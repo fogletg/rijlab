@@ -13,7 +13,7 @@ const signs=(...ids)=>'<div class="signs">'+ids.map((k,i)=>'<div>'+signMap[k][2]
 const pages=[
  {
  slug:'english-driving-theory',short:'English practice',title:'Free Dutch driving theory practice in English',button:'Start 10 mixed questions',go:'mixed',
- description:'Study for your Dutch car driving licence in English. Try a sample question, learn Dutch road terms and practise 13 chapters with explanations.',
+ description:'Study for your Dutch car driving licence in English. Try a sample question, learn Dutch road terms and practise 8 chapters with explanations.',
  intro:'Start with a junction you might meet on your first driving lesson. Try it here, then practise ten questions at your own pace.',
  visual:diagram(537),caption:'Equal junction · No signs or traffic lights',
  question:'You drive car A. A cyclist approaches from your right. Who goes first?',
@@ -114,7 +114,7 @@ write('about-us/index.html',aboutPage)
 const app=source.replaceAll('https://freedrivingtheory.nl/about-us/','/about-us/').replace('</head>','<link rel="canonical" href="'+base+'/"></head>').replace('</main>',nav+'</main>')
  .replace('// Public website study links',";(root.querySelector?.('#morePractice')||root).insertAdjacentHTML('beforeend',"+JSON.stringify(nav)+")")
  .replace('// Public website entry points',`
-const entryPoints={'#feedback':()=>openReport(null),'#daily':dailyTools,'#mixed':()=>begin(0,10),'#signs':()=>chapterTest(0,'quick'),'#priority':()=>chapterTest(1,'quick'),'#exam':setupExam,'#guide':guide}
+const entryPoints={'#feedback':()=>openReport(null),'#daily':dailyTools,'#mixed':()=>begin(0,10),'#signs':()=>chapterTest(6,'quick'),'#priority':()=>chapterTest(3,'quick'),'#exam':setupExam,'#guide':guide}
 const dayRoute=entryHash.match(/^#daily-([0-9]{4}-[0-9]{2}-[0-9]{2})$/)
 if(dayRoute){
  const n=Date.parse(dayRoute[1]+'T00:00:00Z')/86400000

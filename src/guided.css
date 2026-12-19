@@ -1,3 +1,15 @@
+.ageSteps{display:grid;grid-template-columns:repeat(auto-fit,minmax(115px,1fr));gap:6px;list-style:none;padding:0}
+.ageSteps li{font-size:.92rem;line-height:1.35;background:#edf3ff;color:#203969;padding:12px;border-radius:12px}
+.ageSteps strong{display:block;color:#204ac5;font-size:1.5rem;margin-bottom:4px}
+.routeStart{margin:12px 0 20px;gap:14px}
+.routeStart>div{max-width:65ch}
+.routeStart .primary{flex-shrink:0}
+.studytools>summary,.ruleList summary,.lesson .moreRule summary{font-weight:700;color:var(--blue);cursor:pointer;padding:6px 0}
+.ruleList details{padding:10px 0;border-bottom:1px solid var(--line)}
+.ruleList p{line-height:1.55}
+.focusLesson .moreRule a{overflow-wrap:anywhere}
+@media(min-width:980px){.chapters .chaptercard>b{min-height:3em;display:block}}
+@media(max-width:650px){.routeStart{flex-direction:column;align-items:stretch}.routeStart>div{flex:auto}.routeStart .primary{width:100%}}
 .nextLesson .heroCopy{width:47%;padding:38px 3.5%}
 .nextLesson h2{font-size:clamp(1.85rem,3.2vw,2.55rem);line-height:1.1;margin:13px 0}
 .nextLesson p{max-width:38ch;font-size:1.06rem;line-height:1.55}

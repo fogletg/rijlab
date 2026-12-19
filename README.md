@@ -4,13 +4,13 @@
 
 **You’re free to use, modify and share this project’s code and learning materials with credit.** You need written permission before using them in paid courses or charging for access. [Read the licence](LICENSE).
 
-Independent study material for the Dutch category B car theory exam. Study 66 lessons across 13 chapters, practise with 1,080 exercises including variations, compare two roads, work out crossing order and review explanations for mistakes. The mock exam gives you 30 minutes for 52 questions. Two are unscored and you need 44 of 50 scored answers.
+Independent study material for the Dutch category B car theory exam. Study 68 lessons across 8 chapters, practise with 1,090 exercises including variations, compare two roads, work out crossing order and review explanations for mistakes. The mock exam gives you 30 minutes for 52 questions. Two are unscored and you need 44 of 50 scored answers.
 
 These are original study exercises. CBR does not supply or endorse them. Some road illustrations are AI generated. Check the linked sources for current rules and the [CBR website](https://www.cbr.nl/) for exam requirements. Use **Report a mistake** under the answer choices to flag a question.
 
 ## Guided study
 
-Open the first lesson, read one rule and try up to five questions. Retry missed questions before continuing. Finishing a lesson set correctly marks the lesson read. After the last lesson in a chapter, check your progress with ten questions and revisit mistakes. This is a sample of the chapter. The full chapter test is available under Chapters. Completing this path does not guarantee an exam pass.
+Open the first lesson, read one rule and try up to five questions. Retry missed questions before continuing. Finishing a lesson set correctly marks the lesson read. After the last lesson, review missed questions and take the full chapter check. Pause as often as you need. Chapters also offers a ten-question sample or a test of your weak spots. See the [course map and audit](Curriculum.md) for the eight subjects and review limits. Completing this path does not guarantee an exam pass.
 
 ## Daily five and saved progress
 
@@ -57,7 +57,7 @@ Restart the client and try this prompt.
 | `practice_question` | Optional `id`, `chapter` or `type` | One question with shuffled choices and no answer key |
 | `explain_answer` | Integer `id` from the previous result | Answer, explanation and source |
 
-Use IDs 1 to 1080 and chapter names exactly as returned. Types are `choice`, `multi`, `order`, `image` and `number`. The text interface uses scene descriptions and Dutch sign codes. Use the website for visual recognition. The assistant controls when it requests the answer. This is a study aid with a public answer key.
+Use IDs 1 to 1090 and chapter names exactly as returned. Types are `choice`, `multi`, `order`, `image` and `number`. The text interface uses scene descriptions and Dutch sign codes. Use the website for visual recognition. The assistant controls when it requests the answer. This is a study aid with a public answer key.
 
 The website URL cannot be used as a remote MCP endpoint. Check how your AI client handles conversation data before sharing personal information.
 

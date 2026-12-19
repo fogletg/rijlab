@@ -16,7 +16,7 @@ const web=ui.replace(/<link rel="stylesheet" href="([a-z]+\.css)">/g,(_,n)=>'<st
  })
 assert(!web.includes('<script src=') && !/ca-pub-[0-9]{10}/.test(web))
 // The build evaluates local source modules only. The MCP runtime reads plain JSON.
-const {bank,pairs}=vm.runInNewContext(js.join('\n;\n')+'\n;({bank,pairs})',{}, {timeout:3000})
+const {bank,pairs,names}=vm.runInNewContext(js.join('\n;\n')+'\n;({bank,pairs,names})',{}, {timeout:3000})
 function context(q){
  const h=q.art?.()||''
  if(q.clip)return h.match(/aria-label="([^"]+)"/)[1]+(q.group==='junctiondirtA'?'. Vertical road unpaved.':q.group==='junctiondirtB'?'. Horizontal road unpaved.':'')
@@ -32,7 +32,7 @@ const items=bank.map(q=>{
  if(q.clip||q.spot||q.pair||q.group?.startsWith('measure'))assert(scene)
  if(q.type!=='number')for(const a of [q.ans].flat())assert(choices.includes(a))
  assert(q.src.startsWith('https://') && q.why && q.q)
- return {id:q.id+1,chapter:q.cat,type:q.type,question:q.q,scene,choices,unit:q.unit||'',answer:q.ans,explanation:q.why,source:q.src}
+ return {id:q.id+1,chapter:q.chapter,type:q.type,question:q.q,scene,choices,unit:q.unit||'',answer:q.ans,explanation:q.why,source:q.src}
 })
 assert(items.length>0)
 fs.mkdirSync('data',{recursive:true})
@@ -42,7 +42,7 @@ for(let n=0;n<items.length;n+=80){
  fs.writeFileSync('data/'+name,JSON.stringify(items.slice(n,n+80),null,1)+'\n')
  parts.push(name)
 }
-fs.writeFileSync('data/manifest.json',JSON.stringify({count:items.length,parts},null,2)+'\n')
+fs.writeFileSync('data/manifest.json',JSON.stringify({count:items.length,chapters:names,parts},null,2)+'\n')
 if(process.argv.includes('--site')){
  fs.writeFileSync('index.html',web)
  fs.writeFileSync('ads.txt','# No ads configured for this build.\n')

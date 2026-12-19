@@ -1,7 +1,7 @@
 [
  {
   "id": 161,
-  "chapter": "Driver fitness",
+  "chapter": "Driving laws and responsibilities",
   "type": "choice",
   "question": "Which method makes your liver break down alcohol faster?",
   "scene": "",
@@ -17,7 +17,7 @@
  },
  {
   "id": 162,
-  "chapter": "Driver fitness",
+  "chapter": "Driving laws and responsibilities",
   "type": "choice",
   "question": "Your blood alcohol has returned to zero but you feel dizzy and exhausted. Should you drive?",
   "scene": "",
@@ -32,7 +32,7 @@
  },
  {
   "id": 163,
-  "chapter": "Driver fitness",
+  "chapter": "Driving laws and responsibilities",
   "type": "choice",
   "question": "You used cannabis and then drank a small beer. Can you rely on the usual alcohol limit to decide whether to drive?",
   "scene": "",
@@ -47,7 +47,7 @@
  },
  {
   "id": 164,
-  "chapter": "Driver fitness",
+  "chapter": "Driving laws and responsibilities",
   "type": "choice",
   "question": "Two recreational drugs were taken together in small amounts. May the driver apply the separate limits for each drug?",
   "scene": "",
@@ -62,7 +62,7 @@
  },
  {
   "id": 165,
-  "chapter": "Driver fitness",
+  "chapter": "Driving laws and responsibilities",
   "type": "choice",
   "question": "Which roadside test can police use to screen for drug use?",
   "scene": "",
@@ -78,7 +78,7 @@
  },
  {
   "id": 166,
-  "chapter": "Driver fitness",
+  "chapter": "Driving laws and responsibilities",
   "type": "choice",
   "question": "A prescribed painkiller makes your vision blurry. What should you do about the journey?",
   "scene": "",
@@ -94,7 +94,7 @@
  },
  {
   "id": 167,
-  "chapter": "Driver fitness",
+  "chapter": "Driving laws and responsibilities",
   "type": "choice",
   "question": "Can medicine slow your reactions even if you do not feel sleepy?",
   "scene": "",
@@ -109,7 +109,7 @@
  },
  {
   "id": 168,
-  "chapter": "Driver fitness",
+  "chapter": "Driving laws and responsibilities",
   "type": "choice",
   "question": "You take two medicines that can cause drowsiness. What can happen when they are combined?",
   "scene": "",
@@ -125,7 +125,7 @@
  },
  {
   "id": 169,
-  "chapter": "Driver fitness",
+  "chapter": "Driving laws and responsibilities",
   "type": "choice",
   "question": "You are about to take a new hay fever tablet before a long trip. What is the safest check?",
   "scene": "",
@@ -141,7 +141,7 @@
  },
  {
   "id": 170,
-  "chapter": "Driver fitness",
+  "chapter": "Driving laws and responsibilities",
   "type": "choice",
   "question": "Does a doctor's prescription automatically make it lawful to drive while impaired by that medicine?",
   "scene": "",
@@ -156,7 +156,7 @@
  },
  {
   "id": 171,
-  "chapter": "Driver fitness",
+  "chapter": "Driving safely and emergencies",
   "type": "choice",
   "question": "You hold a phone only to follow a map while the car is moving. Is that allowed?",
   "scene": "",
@@ -171,7 +171,7 @@
  },
  {
   "id": 172,
-  "chapter": "Driver fitness",
+  "chapter": "Driving safely and emergencies",
   "type": "choice",
   "question": "May you hold a small music player to change tracks while driving?",
   "scene": "",
@@ -186,7 +186,7 @@
  },
  {
   "id": 173,
-  "chapter": "Driver fitness",
+  "chapter": "Driving safely and emergencies",
   "type": "choice",
   "question": "Your car is fully stationary at a red light. Does the specific ban on holding a phone apply at that moment?",
   "scene": "",
@@ -201,7 +201,7 @@
  },
  {
   "id": 174,
-  "chapter": "Driver fitness",
+  "chapter": "Driving safely and emergencies",
   "type": "choice",
   "question": "Traffic is crawling at walking pace. May you pick up your phone to read a message?",
   "scene": "",
@@ -216,7 +216,7 @@
  },
  {
   "id": 175,
-  "chapter": "Driver fitness",
+  "chapter": "Driving safely and emergencies",
   "type": "choice",
   "question": "Which way of taking a call is permitted while driving, provided you stay in control?",
   "scene": "",
@@ -232,7 +232,7 @@
  },
  {
   "id": 176,
-  "chapter": "Driver fitness",
+  "chapter": "Driving safely and emergencies",
   "type": "choice",
   "question": "May you follow directions on a phone secured in a dashboard holder?",
   "scene": "",
@@ -247,7 +247,7 @@
  },
  {
   "id": 177,
-  "chapter": "Driver fitness",
+  "chapter": "Driving safely and emergencies",
   "type": "choice",
   "question": "What is sensible when listening to music through earphones in the car?",
   "scene": "",
@@ -263,7 +263,7 @@
  },
  {
   "id": 178,
-  "chapter": "Driver fitness",
+  "chapter": "Recognising risks and responsible driving",
   "type": "choice",
   "question": "You keep yawning and drifting towards the lane marking. What is the best response?",
   "scene": "",
@@ -279,7 +279,7 @@
  },
  {
   "id": 179,
-  "chapter": "Driver fitness",
+  "chapter": "Recognising risks and responsible driving",
   "type": "choice",
   "question": "Which change is a likely effect of fatigue at the wheel?",
   "scene": "",
@@ -295,7 +295,7 @@
  },
  {
   "id": 180,
-  "chapter": "Driver fitness",
+  "chapter": "Recognising risks and responsible driving",
   "type": "choice",
   "question": "You are planning a long private car trip. What rest schedule does ANWB recommend as a guide?",
   "scene": "",
@@ -311,7 +311,7 @@
  },
  {
   "id": 181,
-  "chapter": "Driver fitness",
+  "chapter": "Recognising risks and responsible driving",
   "type": "choice",
   "question": "Which is usually more effective when you are struggling to stay awake?",
   "scene": "",
@@ -327,7 +327,7 @@
  },
  {
   "id": 182,
-  "chapter": "Driver fitness",
+  "chapter": "Recognising risks and responsible driving",
   "type": "choice",
   "question": "You have only ten minutes left to drive and your eyelids are closing. Does the short distance make it safe to continue?",
   "scene": "",
@@ -342,7 +342,7 @@
  },
  {
   "id": 183,
-  "chapter": "Driver fitness",
+  "chapter": "Recognising risks and responsible driving",
   "type": "choice",
   "question": "When planning a long trip, why avoid driving through the night if possible?",
   "scene": "",
@@ -358,7 +358,7 @@
  },
  {
   "id": 184,
-  "chapter": "Safety",
+  "chapter": "Driving safely and emergencies",
   "type": "choice",
   "question": "Your engine loses power on a motorway. You can still safely reach a refuge bay ahead. What should you do?",
   "scene": "",
@@ -374,7 +374,7 @@
  },
  {
   "id": 185,
-  "chapter": "Safety",
+  "chapter": "Driving safely and emergencies",
   "type": "choice",
   "question": "You must stop beside the right-hand motorway barrier. How should you position the car?",
   "scene": "",
@@ -390,7 +390,7 @@
  },
  {
   "id": 186,
-  "chapter": "Safety",
+  "chapter": "Driving safely and emergencies",
   "type": "choice",
   "question": "Your car has broken down beside the right-hand crash barrier. Which way should the front wheels point?",
   "scene": "",
@@ -406,7 +406,7 @@
  },
  {
   "id": 187,
-  "chapter": "Safety",
+  "chapter": "Driving safely and emergencies",
   "type": "choice",
   "question": "Your car has stopped on the right shoulder of a busy motorway. Which exit is preferable if clear?",
   "scene": "",
@@ -422,7 +422,7 @@
  },
  {
   "id": 188,
-  "chapter": "Safety",
+  "chapter": "Driving safely and emergencies",
   "type": "choice",
   "question": "Where should passengers wait after a breakdown on a motorway with an accessible barrier?",
   "scene": "",
@@ -438,7 +438,7 @@
  },
  {
   "id": 189,
-  "chapter": "Safety",
+  "chapter": "Driving safely and emergencies",
   "type": "choice",
   "question": "You are stranded on a rush-hour lane that is open to traffic. Which number should you call as soon as safely possible?",
   "scene": "",
@@ -454,7 +454,7 @@
  },
  {
   "id": 190,
-  "chapter": "Safety",
+  "chapter": "Driving safely and emergencies",
   "type": "choice",
   "question": "Your motorway breakdown is causing an unsafe situation without immediate danger. Which number reaches Rijkswaterstaat?",
   "scene": "",
@@ -470,7 +470,7 @@
  },
  {
   "id": 191,
-  "chapter": "Safety",
+  "chapter": "Driving safely and emergencies",
   "type": "choice",
   "question": "A green roadside marker reads A27, Re, 57.5. What should you tell the dispatcher?",
   "scene": "",
@@ -486,7 +486,7 @@
  },
  {
   "id": 192,
-  "chapter": "Safety",
+  "chapter": "Driving safely and emergencies",
   "type": "choice",
   "question": "You are safely off the motorway at a service area with a flat battery. There is no danger. Who should you normally call for help starting the car?",
   "scene": "",
@@ -502,7 +502,7 @@
  },
  {
   "id": 193,
-  "chapter": "Safety",
+  "chapter": "Driving safely and emergencies",
   "type": "choice",
   "question": "Traffic suddenly queues inside a tunnel. What should you do as you approach the tail of the queue?",
   "scene": "",
@@ -518,7 +518,7 @@
  },
  {
   "id": 194,
-  "chapter": "Safety",
+  "chapter": "Driving safely and emergencies",
   "type": "choice",
   "question": "During a tunnel queue, which radio setting can help you hear messages from the tunnel operator?",
   "scene": "",
@@ -534,7 +534,7 @@
  },
  {
   "id": 195,
-  "chapter": "Safety",
+  "chapter": "Driving safely and emergencies",
   "type": "choice",
   "question": "You are stationary in a tunnel queue without smoke or fire. What is useful to locate before an evacuation is ordered?",
   "scene": "",
@@ -550,7 +550,7 @@
  },
  {
   "id": 196,
-  "chapter": "Safety",
+  "chapter": "Driving safely and emergencies",
   "type": "choice",
   "question": "Your car develops a fault in a tunnel. You can safely drive the short distance to the exit. Where should you stop?",
   "scene": "",
@@ -566,7 +566,7 @@
  },
  {
   "id": 197,
-  "chapter": "Safety",
+  "chapter": "Driving safely and emergencies",
   "type": "choice",
   "question": "You cannot get your broken-down car out of a tunnel. Where should you stop?",
   "scene": "",
@@ -582,7 +582,7 @@
  },
  {
   "id": 198,
-  "chapter": "Safety",
+  "chapter": "Driving safely and emergencies",
   "type": "choice",
   "question": "You must leave a broken-down car in a tunnel. What should you do with a conventional ignition key?",
   "scene": "",
@@ -598,7 +598,7 @@
  },
  {
   "id": 199,
-  "chapter": "Safety",
+  "chapter": "Driving safely and emergencies",
   "type": "choice",
   "question": "Your car has broken down in a tunnel without fire. An emergency phone is directly across the traffic lanes. Should you walk across to it?",
   "scene": "",
@@ -613,7 +613,7 @@
  },
  {
   "id": 200,
-  "chapter": "Safety",
+  "chapter": "Driving safely and emergencies",
   "type": "choice",
   "question": "Which device in a tunnel emergency cabinet connects you with traffic control?",
   "scene": "",
@@ -629,7 +629,7 @@
  },
  {
   "id": 201,
-  "chapter": "Safety",
+  "chapter": "Driving safely and emergencies",
   "type": "choice",
   "question": "After a breakdown in a tunnel without smoke or fire, where does Rijkswaterstaat advise passengers to wait?",
   "scene": "",
@@ -645,7 +645,7 @@
  },
  {
   "id": 202,
-  "chapter": "Safety",
+  "chapter": "Driving safely and emergencies",
   "type": "choice",
   "question": "Another vehicle is burning ahead in a tunnel. May you turn around or reverse to the entrance?",
   "scene": "",
@@ -660,7 +660,7 @@
  },
  {
   "id": 203,
-  "chapter": "Safety",
+  "chapter": "Driving safely and emergencies",
   "type": "choice",
   "question": "Smoke is spreading from a burning vehicle in the tunnel. What should everyone do once you have stopped safely?",
   "scene": "",
@@ -676,7 +676,7 @@
  },
  {
   "id": 204,
-  "chapter": "Safety",
+  "chapter": "Driving safely and emergencies",
   "type": "choice",
   "question": "A cyclist is injured in a collision. What is the priority after making sure it is safe to help?",
   "scene": "",
@@ -692,7 +692,7 @@
  },
  {
   "id": 205,
-  "chapter": "Safety",
+  "chapter": "Driving safely and emergencies",
   "type": "choice",
   "question": "An injured driver is in a safe position and breathing normally. Should you move them just to clear the road?",
   "scene": "",
@@ -707,7 +707,7 @@
  },
  {
   "id": 206,
-  "chapter": "Safety",
+  "chapter": "Driving safely and emergencies",
   "type": "choice",
   "question": "Two cars have minor damage after a collision. Nobody is hurt and both cars can move safely. What should you normally do?",
   "scene": "",
@@ -723,7 +723,7 @@
  },
  {
   "id": 207,
-  "chapter": "Safety",
+  "chapter": "Driving safely and emergencies",
   "type": "choice",
   "question": "Which document can both drivers use to record a minor collision for their insurers?",
   "scene": "",
@@ -739,7 +739,7 @@
  },
  {
   "id": 208,
-  "chapter": "Safety",
+  "chapter": "Driving safely and emergencies",
   "type": "choice",
   "question": "You want photographs of minor crash damage. When is it appropriate to take them?",
   "scene": "",
@@ -755,7 +755,7 @@
  },
  {
   "id": 209,
-  "chapter": "Safety",
+  "chapter": "Driving safely and emergencies",
   "type": "choice",
   "question": "You think the other driver caused a collision with damage. May you leave without giving them a chance to establish your identity?",
   "scene": "",
@@ -770,7 +770,7 @@
  },
  {
   "id": 210,
-  "chapter": "Safety",
+  "chapter": "Driving safely and emergencies",
   "type": "choice",
   "question": "You are travelling in the back seat of an ordinary car with seat belts. Must you buckle up?",
   "scene": "",
@@ -785,7 +785,7 @@
  },
  {
   "id": 211,
-  "chapter": "Safety",
+  "chapter": "Driving safely and emergencies",
   "type": "choice",
   "question": "A car has five seats, each with its own belt. May the driver take five adult passengers?",
   "scene": "",
@@ -800,7 +800,7 @@
  },
  {
   "id": 212,
-  "chapter": "Safety",
+  "chapter": "Driving safely and emergencies",
   "type": "choice",
   "question": "Two children are each 1.45 m tall. May they share one rear seat belt?",
   "scene": "",
@@ -815,7 +815,7 @@
  },
  {
   "id": 213,
-  "chapter": "Safety",
+  "chapter": "Driving safely and emergencies",
   "type": "choice",
   "question": "An adult passenger is 1.32 m tall. Does the Dutch child restraint rule apply to this adult?",
   "scene": "",
@@ -830,7 +830,7 @@
  },
  {
   "id": 214,
-  "chapter": "Safety",
+  "chapter": "Driving safely and emergencies",
   "type": "choice",
   "question": "You drive your 8-year-old child without the required restraint. Who can receive the fine?",
   "scene": "",
@@ -846,7 +846,7 @@
  },
  {
   "id": 215,
-  "chapter": "Safety",
+  "chapter": "Driving safely and emergencies",
   "type": "choice",
   "question": "Below which height does a child normally need an approved child restraint in a Dutch family car?",
   "scene": "",
@@ -862,7 +862,7 @@
  },
  {
   "id": 216,
-  "chapter": "Safety",
+  "chapter": "Driving safely and emergencies",
   "type": "choice",
   "question": "Your child is 1.29 m tall and travels in the rear of your car every day. Is an ordinary belt alone enough?",
   "scene": "",
@@ -877,7 +877,7 @@
  },
  {
   "id": 217,
-  "chapter": "Safety",
+  "chapter": "Driving safely and emergencies",
   "type": "choice",
   "question": "Can you fit a rear-facing baby seat on the front passenger seat with the frontal airbag active?",
   "scene": "",
@@ -892,7 +892,7 @@
  },
  {
   "id": 218,
-  "chapter": "Safety",
+  "chapter": "Driving safely and emergencies",
   "type": "choice",
   "question": "What should guide the choice of a child seat in addition to approval?",
   "scene": "",
@@ -908,7 +908,7 @@
  },
  {
   "id": 219,
-  "chapter": "Safety",
+  "chapter": "Driving safely and emergencies",
   "type": "choice",
   "question": "A used child seat looks intact but was involved in a crash. Is its appearance enough to establish that it is safe?",
   "scene": "",
@@ -923,7 +923,7 @@
  },
  {
   "id": 220,
-  "chapter": "Safety",
+  "chapter": "Driving safely and emergencies",
   "type": "choice",
   "question": "Which approval should you look for when buying a newly marketed child car seat in the Netherlands?",
   "scene": "",
@@ -939,7 +939,7 @@
  },
  {
   "id": 221,
-  "chapter": "Safety",
+  "chapter": "Recognising risks and responsible driving",
   "type": "choice",
   "question": "On standing water your steering suddenly feels very light. What can cause this?",
   "scene": "",
@@ -955,7 +955,7 @@
  },
  {
   "id": 222,
-  "chapter": "Safety",
+  "chapter": "Recognising risks and responsible driving",
   "type": "choice",
   "question": "How can you most directly reduce the risk of aquaplaning as heavy rain begins?",
   "scene": "",
@@ -971,7 +971,7 @@
  },
  {
   "id": 223,
-  "chapter": "Safety",
+  "chapter": "Recognising risks and responsible driving",
   "type": "choice",
   "question": "Your automatic car starts aquaplaning on a straight road. What should you do?",
   "scene": "",
@@ -987,7 +987,7 @@
  },
  {
   "id": 224,
-  "chapter": "Safety",
+  "chapter": "Recognising risks and responsible driving",
   "type": "choice",
   "question": "Why should you avoid deep wheel ruts in heavy rain when it is safe to do so?",
   "scene": "",
@@ -1003,7 +1003,7 @@
  },
  {
   "id": 225,
-  "chapter": "Safety",
+  "chapter": "Recognising risks and responsible driving",
   "type": "choice",
   "question": "A flooded underpass is ahead and you cannot judge the water depth. Which choice is safest?",
   "scene": "",
@@ -1019,7 +1019,7 @@
  },
  {
   "id": 226,
-  "chapter": "Safety",
+  "chapter": "Recognising risks and responsible driving",
   "type": "choice",
   "question": "The road is icy. How should you adapt your normal following distance?",
   "scene": "",
@@ -1035,7 +1035,7 @@
  },
  {
   "id": 227,
-  "chapter": "Safety",
+  "chapter": "Recognising risks and responsible driving",
   "type": "choice",
   "question": "You are setting off on packed snow in a manual car. Which technique reduces wheelspin?",
   "scene": "",
@@ -1051,7 +1051,7 @@
  },
  {
   "id": 228,
-  "chapter": "Safety",
+  "chapter": "Recognising risks and responsible driving",
   "type": "choice",
   "question": "An emergency stop is needed in a car with working ABS. How should you use the brake pedal?",
   "scene": "",
@@ -1067,7 +1067,7 @@
  },
  {
   "id": 229,
-  "chapter": "Safety",
+  "chapter": "Recognising risks and responsible driving",
   "type": "choice",
   "question": "What is the main advantage of ABS during hard braking?",
   "scene": "",
@@ -1083,7 +1083,7 @@
  },
  {
   "id": 230,
-  "chapter": "Safety",
+  "chapter": "Recognising risks and responsible driving",
   "type": "choice",
   "question": "Should you reduce tyre pressure below the recommended value for extra grip on ice?",
   "scene": "",
@@ -1098,7 +1098,7 @@
  },
  {
   "id": 231,
-  "chapter": "Safety",
+  "chapter": "Recognising risks and responsible driving",
   "type": "choice",
   "question": "You have winter tyres fitted. Can you rely on dry-road stopping distances on snow?",
   "scene": "",
@@ -1113,7 +1113,7 @@
  },
  {
   "id": 232,
-  "chapter": "Safety",
+  "chapter": "Recognising risks and responsible driving",
   "type": "choice",
   "question": "Which vehicle is likely to be most affected by a strong side wind?",
   "scene": "",
@@ -1129,7 +1129,7 @@
  },
  {
   "id": 233,
-  "chapter": "Safety",
+  "chapter": "Recognising risks and responsible driving",
   "type": "choice",
   "question": "You approach an exposed bridge in gusty weather. What should you do before crossing?",
   "scene": "",
@@ -1145,7 +1145,7 @@
  },
  {
   "id": 234,
-  "chapter": "Vehicle",
+  "chapter": "Know your vehicle",
   "type": "choice",
   "question": "What is the Dutch legal minimum tread depth for ordinary car tyres?",
   "scene": "",
@@ -1161,7 +1161,7 @@
  },
  {
   "id": 235,
-  "chapter": "Vehicle",
+  "chapter": "Know your vehicle",
   "type": "choice",
   "question": "Your winter tyres have 3 mm of tread. Are they below the Dutch legal minimum solely because they are winter tyres?",
   "scene": "",
@@ -1176,7 +1176,7 @@
  },
  {
   "id": 236,
-  "chapter": "Vehicle",
+  "chapter": "Know your vehicle",
   "type": "choice",
   "question": "Where do you place a tread depth gauge on a car tyre?",
   "scene": "",
@@ -1192,7 +1192,7 @@
  },
  {
   "id": 237,
-  "chapter": "Vehicle",
+  "chapter": "Know your vehicle",
   "type": "choice",
   "question": "A tyre has plenty of tread at the centre. Why check other parts of the tread as well?",
   "scene": "",
@@ -1208,7 +1208,7 @@
  },
  {
   "id": 238,
-  "chapter": "Vehicle",
+  "chapter": "Know your vehicle",
   "type": "choice",
   "question": "Where can you find the recommended tyre pressure for your particular car?",
   "scene": "",
@@ -1224,7 +1224,7 @@
  },
  {
   "id": 239,
-  "chapter": "Vehicle",
+  "chapter": "Know your vehicle",
   "type": "choice",
   "question": "Must the recommended tyre pressure be identical at the front and rear?",
   "scene": "",
@@ -1239,7 +1239,7 @@
  },
  {
   "id": 240,
-  "chapter": "Vehicle",
+  "chapter": "Know your vehicle",
   "type": "choice",
   "question": "The car is full of passengers and luggage. Which tyre pressure setting should you choose?",
   "scene": "",

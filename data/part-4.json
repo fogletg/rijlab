@@ -1,7 +1,7 @@
 [
  {
   "id": 241,
-  "chapter": "Vehicle",
+  "chapter": "Know your vehicle",
   "type": "choice",
   "question": "On the same wet road, how does worn tread affect aquaplaning risk?",
   "scene": "",
@@ -17,7 +17,7 @@
  },
  {
   "id": 242,
-  "chapter": "Vehicle",
+  "chapter": "Know your vehicle",
   "type": "choice",
   "question": "A red oil-can symbol lights up while the engine is running. What does it usually mean?",
   "scene": "",
@@ -33,7 +33,7 @@
  },
  {
   "id": 243,
-  "chapter": "Vehicle",
+  "chapter": "Know your vehicle",
   "type": "choice",
   "question": "The red oil-pressure light stays on even though the oil level is correct. May you continue normally?",
   "scene": "",
@@ -48,7 +48,7 @@
  },
  {
   "id": 244,
-  "chapter": "Vehicle",
+  "chapter": "Know your vehicle",
   "type": "choice",
   "question": "A red thermometer above wavy lines lights up while driving. Which system is involved?",
   "scene": "",
@@ -64,7 +64,7 @@
  },
  {
   "id": 245,
-  "chapter": "Vehicle",
+  "chapter": "Know your vehicle",
   "type": "choice",
   "question": "The red battery symbol remains lit after the engine starts. What might be wrong?",
   "scene": "",
@@ -80,7 +80,7 @@
  },
  {
   "id": 246,
-  "chapter": "Vehicle",
+  "chapter": "Know your vehicle",
   "type": "choice",
   "question": "A red brake warning light stays on with the parking brake fully released. What is the safest response?",
   "scene": "",
@@ -96,7 +96,7 @@
  },
  {
   "id": 247,
-  "chapter": "Vehicle",
+  "chapter": "Know your vehicle",
   "type": "choice",
   "question": "A yellow tyre-shaped symbol with an exclamation mark appears. What should you check first once safely parked?",
   "scene": "",
@@ -112,7 +112,7 @@
  },
  {
   "id": 248,
-  "chapter": "Vehicle",
+  "chapter": "Know your vehicle",
   "type": "choice",
   "question": "An amber engine-shaped warning starts flashing. How should you respond?",
   "scene": "",
@@ -128,7 +128,7 @@
  },
  {
   "id": 249,
-  "chapter": "Vehicle",
+  "chapter": "Know your vehicle",
   "type": "choice",
   "question": "An airbag warning stays on after start-up. What could be affected?",
   "scene": "",
@@ -144,7 +144,7 @@
  },
  {
   "id": 250,
-  "chapter": "Vehicle",
+  "chapter": "Know your vehicle",
   "type": "choice",
   "question": "The steering wheel warning appears and parking now takes much more effort. Which system may have failed?",
   "scene": "",
@@ -160,7 +160,7 @@
  },
  {
   "id": 251,
-  "chapter": "Vehicle",
+  "chapter": "Know your vehicle",
   "type": "choice",
   "question": "Your dashboard reports a faulty exterior bulb. Both headlights work. What else should you check?",
   "scene": "",
@@ -176,7 +176,7 @@
  },
  {
   "id": 252,
-  "chapter": "Vehicle",
+  "chapter": "Know your vehicle",
   "type": "choice",
   "question": "Where should you park to obtain a reliable engine oil reading with a dipstick?",
   "scene": "",
@@ -192,7 +192,7 @@
  },
  {
   "id": 253,
-  "chapter": "Vehicle",
+  "chapter": "Know your vehicle",
   "type": "choice",
   "question": "When checking oil with a conventional dipstick, what comes after pulling it out and wiping it clean?",
   "scene": "",
@@ -208,7 +208,7 @@
  },
  {
   "id": 254,
-  "chapter": "Vehicle",
+  "chapter": "Know your vehicle",
   "type": "choice",
   "question": "A reliable dipstick reading is below MIN. What should you do before continuing?",
   "scene": "",
@@ -224,7 +224,7 @@
  },
  {
   "id": 255,
-  "chapter": "Vehicle",
+  "chapter": "Know your vehicle",
   "type": "choice",
   "question": "Why should you never open the coolant reservoir cap while the engine is hot?",
   "scene": "",
@@ -240,7 +240,7 @@
  },
  {
   "id": 256,
-  "chapter": "Vehicle",
+  "chapter": "Know your vehicle",
   "type": "choice",
   "question": "Should you fill a cold coolant reservoir above the MAX mark before a long trip?",
   "scene": "",
@@ -255,7 +255,7 @@
  },
  {
   "id": 257,
-  "chapter": "Vehicle",
+  "chapter": "Recognising risks and responsible driving",
   "type": "choice",
   "question": "You see a red light well ahead on a level road. How can you slow a modern manual petrol car economically?",
   "scene": "",
@@ -271,7 +271,7 @@
  },
  {
   "id": 258,
-  "chapter": "Vehicle",
+  "chapter": "Recognising risks and responsible driving",
   "type": "choice",
   "question": "On a clear, level road, which driving pattern usually saves fuel?",
   "scene": "",
@@ -287,7 +287,7 @@
  },
  {
   "id": 259,
-  "chapter": "Vehicle",
+  "chapter": "Recognising risks and responsible driving",
   "type": "choice",
   "question": "The engine runs smoothly in a higher gear. What is normally the economical choice in a manual petrol car?",
   "scene": "",
@@ -303,7 +303,7 @@
  },
  {
   "id": 260,
-  "chapter": "Vehicle",
+  "chapter": "Recognising risks and responsible driving",
   "type": "choice",
   "question": "Which setting is generally most economical in a modern automatic car under ordinary conditions?",
   "scene": "",
@@ -319,7 +319,7 @@
  },
  {
   "id": 261,
-  "chapter": "Vehicle",
+  "chapter": "Recognising risks and responsible driving",
   "type": "choice",
   "question": "Both speeds are permitted and conditions are good. Which motorway speed generally uses less fuel per kilometre in the same petrol car?",
   "scene": "",
@@ -335,7 +335,7 @@
  },
  {
   "id": 262,
-  "chapter": "Vehicle",
+  "chapter": "Recognising risks and responsible driving",
   "type": "choice",
   "question": "On a cold morning the windows are clear. Should you idle a petrol engine for several minutes just to warm it up before leaving?",
   "scene": "",
@@ -350,7 +350,7 @@
  },
  {
   "id": 263,
-  "chapter": "Vehicle",
+  "chapter": "Recognising risks and responsible driving",
   "type": "choice",
   "question": "What is the main fuel-saving function of an automatic start-stop system?",
   "scene": "",
@@ -366,7 +366,7 @@
  },
  {
   "id": 264,
-  "chapter": "Vehicle",
+  "chapter": "Recognising risks and responsible driving",
   "type": "choice",
   "question": "What is the likely effect of driving with tyres below their recommended pressure?",
   "scene": "",
@@ -382,7 +382,7 @@
  },
  {
   "id": 265,
-  "chapter": "Vehicle",
+  "chapter": "Recognising risks and responsible driving",
   "type": "choice",
   "question": "Which feature helps maintain a steady speed on a quiet, dry, level motorway?",
   "scene": "",
@@ -398,7 +398,7 @@
  },
  {
   "id": 266,
-  "chapter": "Vehicle",
+  "chapter": "Recognising risks and responsible driving",
   "type": "choice",
   "question": "Why can urban stop-start driving consume more petrol per kilometre than steady driving?",
   "scene": "",
@@ -414,7 +414,7 @@
  },
  {
   "id": 267,
-  "chapter": "Vehicle",
+  "chapter": "Know your vehicle",
   "type": "choice",
   "question": "When is the first periodic inspection (APK) normally due for a new private petrol car under 3,500 kg?",
   "scene": "",
@@ -430,7 +430,7 @@
  },
  {
   "id": 268,
-  "chapter": "Vehicle",
+  "chapter": "Know your vehicle",
   "type": "choice",
   "question": "When is the first APK normally due for a new private diesel car under 3,500 kg?",
   "scene": "",
@@ -446,7 +446,7 @@
  },
  {
   "id": 269,
-  "chapter": "Vehicle",
+  "chapter": "Know your vehicle",
   "type": "choice",
   "question": "Does a new fully electric private car under 3,500 kg have a permanent exemption from APK inspections?",
   "scene": "",
@@ -461,7 +461,7 @@
  },
  {
   "id": 270,
-  "chapter": "Vehicle",
+  "chapter": "Know your vehicle",
   "type": "choice",
   "question": "Your ordinary private petrol car is ten years old. How often is its APK due?",
   "scene": "",
@@ -477,7 +477,7 @@
  },
  {
   "id": 271,
-  "chapter": "Licence & load",
+  "chapter": "Driving laws and responsibilities",
   "type": "choice",
   "question": "How many passengers may you carry with a category B licence in a suitably equipped ordinary car, excluding yourself?",
   "scene": "",
@@ -493,7 +493,7 @@
  },
  {
   "id": 272,
-  "chapter": "Licence & load",
+  "chapter": "Driving laws and responsibilities",
   "type": "choice",
   "question": "An ordinary petrol van has a maximum authorised mass of 3,600 kg. Is category B alone enough to drive it empty?",
   "scene": "",
@@ -508,7 +508,7 @@
  },
  {
   "id": 273,
-  "chapter": "Licence & load",
+  "chapter": "Driving laws and responsibilities",
   "type": "choice",
   "question": "Which maximum authorised mass normally applies to a conventional diesel passenger car driven on category B alone?",
   "scene": "",
@@ -524,7 +524,7 @@
  },
  {
   "id": 274,
-  "chapter": "Licence & load",
+  "chapter": "Driving laws and responsibilities",
   "type": "choice",
   "question": "At what age can you first take the Dutch category B theory exam?",
   "scene": "",
@@ -540,7 +540,7 @@
  },
  {
   "id": 275,
-  "chapter": "Licence & load",
+  "chapter": "Driving laws and responsibilities",
   "type": "choice",
   "question": "When may you normally begin category B driving lessons on public roads in the Netherlands?",
   "scene": "",
@@ -556,7 +556,7 @@
  },
  {
   "id": 276,
-  "chapter": "Licence & load",
+  "chapter": "Driving laws and responsibilities",
   "type": "choice",
   "question": "You are 17 and have your Dutch car licence. May you drive alone to school on public roads?",
   "scene": "",
@@ -571,7 +571,7 @@
  },
  {
   "id": 277,
-  "chapter": "Licence & load",
+  "chapter": "Driving laws and responsibilities",
   "type": "choice",
   "question": "You are 17 and driving with your approved coach. What must you carry in addition to the usual driving documents?",
   "scene": "",
@@ -587,7 +587,7 @@
  },
  {
   "id": 278,
-  "chapter": "Licence & load",
+  "chapter": "Driving laws and responsibilities",
   "type": "choice",
   "question": "Your first licence is category B, issued when you were 21. How long is your novice period?",
   "scene": "",
@@ -603,7 +603,7 @@
  },
  {
   "id": 279,
-  "chapter": "Licence & load",
+  "chapter": "Driving laws and responsibilities",
   "type": "choice",
   "question": "Your first licence was a moped licence at age 16. You did not obtain category B at 17. How long is your novice period?",
   "scene": "",
@@ -619,7 +619,7 @@
  },
  {
   "id": 280,
-  "chapter": "Licence & load",
+  "chapter": "Driving laws and responsibilities",
   "type": "choice",
   "question": "You have a photograph of your driving licence on your phone. Can it replace the original if police ask for your licence?",
   "scene": "",
@@ -634,7 +634,7 @@
  },
  {
   "id": 281,
-  "chapter": "Licence & load",
+  "chapter": "Driving laws and responsibilities",
   "type": "choice",
   "question": "You are driving your Dutch car several months after receiving the registration card. Which registration document should travel with you?",
   "scene": "",
@@ -650,7 +650,7 @@
  },
  {
   "id": 282,
-  "chapter": "Licence & load",
+  "chapter": "Driving laws and responsibilities",
   "type": "choice",
   "question": "Where should the nine-digit registration transfer code normally be kept?",
   "scene": "",
@@ -666,7 +666,7 @@
  },
  {
   "id": 283,
-  "chapter": "Licence & load",
+  "chapter": "Driving laws and responsibilities",
   "type": "choice",
   "question": "What is the minimum compulsory insurance for an ordinary car registered to you and used on Dutch roads?",
   "scene": "",
@@ -682,7 +682,7 @@
  },
  {
   "id": 284,
-  "chapter": "Licence & load",
+  "chapter": "Driving laws and responsibilities",
   "type": "choice",
   "question": "Your registered car will stay in a private garage for months. Is simply leaving it unused enough to end compulsory WA cover?",
   "scene": "",
@@ -697,7 +697,7 @@
  },
  {
   "id": 285,
-  "chapter": "Licence & load",
+  "chapter": "Driving laws and responsibilities",
   "type": "choice",
   "question": "Which masses determine whether your category B licence covers a car and trailer combination?",
   "scene": "",
@@ -713,7 +713,7 @@
  },
  {
   "id": 286,
-  "chapter": "Licence & load",
+  "chapter": "Driving laws and responsibilities",
   "type": "choice",
   "question": "A trailer weighs 240 kg empty and has a permitted payload of 510 kg. What is its maximum authorised mass?",
   "scene": "",
@@ -729,7 +729,7 @@
  },
  {
   "id": 287,
-  "chapter": "Licence & load",
+  "chapter": "Driving laws and responsibilities",
   "type": "choice",
   "question": "A car is rated at 3,200 kg and its trailer at exactly 750 kg maximum authorised mass. Does category B cover the combination if the car can tow it?",
   "scene": "",
@@ -744,7 +744,7 @@
  },
  {
   "id": 288,
-  "chapter": "Licence & load",
+  "chapter": "Driving laws and responsibilities",
   "type": "choice",
   "question": "Maximum authorised masses are 2,250 kg for the car and 1,250 kg for the caravan. Is standard B sufficient if technical limits are met?",
   "scene": "",
@@ -759,7 +759,7 @@
  },
  {
   "id": 289,
-  "chapter": "Licence & load",
+  "chapter": "Driving laws and responsibilities",
   "type": "choice",
   "question": "A car and trailer have maximum authorised masses of 2,400 kg and 1,200 kg. The trailer is empty today. Does standard B suffice?",
   "scene": "",
@@ -774,7 +774,7 @@
  },
  {
   "id": 290,
-  "chapter": "Licence & load",
+  "chapter": "Driving laws and responsibilities",
   "type": "choice",
   "question": "The car is rated at 2,100 kg. What is the largest trailer maximum authorised mass covered by standard B if towing capacity is sufficient?",
   "scene": "",
@@ -790,7 +790,7 @@
  },
  {
   "id": 291,
-  "chapter": "Licence & load",
+  "chapter": "Driving laws and responsibilities",
   "type": "choice",
   "question": "Which limit applies to the combined maximum authorised masses of a category B car and trailer with code 96 (B+)?",
   "scene": "",
@@ -806,7 +806,7 @@
  },
  {
   "id": 292,
-  "chapter": "Licence & load",
+  "chapter": "Driving laws and responsibilities",
   "type": "choice",
   "question": "A car rated at 2,500 kg tows a caravan rated at 1,600 kg. Which is the least extensive licence listed that covers these masses?",
   "scene": "",
@@ -822,7 +822,7 @@
  },
  {
   "id": 293,
-  "chapter": "Licence & load",
+  "chapter": "Driving laws and responsibilities",
   "type": "choice",
   "question": "You obtained BE in 2024. What is the usual maximum authorised mass of an ordinary drawbar trailer under that licence?",
   "scene": "",
@@ -838,7 +838,7 @@
  },
  {
   "id": 294,
-  "chapter": "Licence & load",
+  "chapter": "Driving laws and responsibilities",
   "type": "choice",
   "question": "Your licence covers the combination. Your car may tow 1,200 kg braked, but the loaded braked trailer actually weighs 1,350 kg. May you set off?",
   "scene": "",
@@ -853,7 +853,7 @@
  },
  {
   "id": 295,
-  "chapter": "Licence & load",
+  "chapter": "Know your vehicle",
   "type": "choice",
   "question": "Is a bicycle rack mounted on the towbar classified as a trailer for driving licence purposes?",
   "scene": "",
@@ -868,7 +868,7 @@
  },
  {
   "id": 296,
-  "chapter": "Licence & load",
+  "chapter": "Know your vehicle",
   "type": "choice",
   "question": "A modern Dutch car tows a trailer rated at exactly 750 kg. Which plate should the trailer display?",
   "scene": "",
@@ -884,7 +884,7 @@
  },
  {
   "id": 297,
-  "chapter": "Licence & load",
+  "chapter": "Know your vehicle",
   "type": "choice",
   "question": "A modern Dutch caravan is rated at 1,300 kg. Which registration must it display?",
   "scene": "",
@@ -900,7 +900,7 @@
  },
  {
   "id": 298,
-  "chapter": "Licence & load",
+  "chapter": "Know your vehicle",
   "type": "choice",
   "question": "Your bicycle rack hides the car's rear number plate. What must you fit?",
   "scene": "",
@@ -916,7 +916,7 @@
  },
  {
   "id": 299,
-  "chapter": "Licence & load",
+  "chapter": "Know your vehicle",
   "type": "choice",
   "question": "Where should you place the heaviest suitcase when using a roof box?",
   "scene": "",
@@ -932,7 +932,7 @@
  },
  {
   "id": 300,
-  "chapter": "Licence & load",
+  "chapter": "Know your vehicle",
   "type": "choice",
   "question": "Your roof box locks securely. Do items inside still need to be secured?",
   "scene": "",
@@ -947,7 +947,7 @@
  },
  {
   "id": 301,
-  "chapter": "Licence & load",
+  "chapter": "Know your vehicle",
   "type": "choice",
   "question": "You fit a roof box before entering a low car park. Which measurement should you compare with the entrance limit?",
   "scene": "",
@@ -963,7 +963,7 @@
  },
  {
   "id": 302,
-  "chapter": "Licence & load",
+  "chapter": "Know your vehicle",
   "type": "choice",
   "question": "What is a good reason to remove an unused roof box after your holiday?",
   "scene": "",
@@ -979,7 +979,7 @@
  },
  {
   "id": 303,
-  "chapter": "Licence & load",
+  "chapter": "Know your vehicle",
   "type": "choice",
   "question": "Where should heavy luggage go inside a caravan to help prevent swaying?",
   "scene": "",
@@ -995,7 +995,7 @@
  },
  {
   "id": 304,
-  "chapter": "Licence & load",
+  "chapter": "Know your vehicle",
   "type": "choice",
   "question": "The caravan places too little downward load on the towball. What risk increases?",
   "scene": "",
@@ -1011,7 +1011,7 @@
  },
  {
   "id": 305,
-  "chapter": "Licence & load",
+  "chapter": "Know your vehicle",
   "type": "choice",
   "question": "Your caravan nose weight is too high because of heavy luggage in the front locker. Which change is preferable?",
   "scene": "",
@@ -1027,7 +1027,7 @@
  },
  {
   "id": 306,
-  "chapter": "Licence & load",
+  "chapter": "Know your vehicle",
   "type": "choice",
   "question": "When checking the actual loaded weight of the towing car, what must you include?",
   "scene": "",
@@ -1043,7 +1043,7 @@
  },
  {
   "id": 307,
-  "chapter": "Road signs",
+  "chapter": "Signs, signals and road markings",
   "type": "choice",
   "question": "What does this sign mean?",
   "scene": "Dutch road sign A1",
@@ -1059,7 +1059,7 @@
  },
  {
   "id": 308,
-  "chapter": "Road signs",
+  "chapter": "Signs, signals and road markings",
   "type": "image",
   "question": "Select the sign that means “Maximum speed of 50 km/h”.",
   "scene": "",
@@ -1075,7 +1075,7 @@
  },
  {
   "id": 309,
-  "chapter": "Road signs",
+  "chapter": "Signs, signals and road markings",
   "type": "choice",
   "question": "What does this sign mean?",
   "scene": "Dutch road sign A2",
@@ -1091,7 +1091,7 @@
  },
  {
   "id": 310,
-  "chapter": "Road signs",
+  "chapter": "Signs, signals and road markings",
   "type": "image",
   "question": "Select the sign that means “End of the 50 km/h limit”.",
   "scene": "",
@@ -1107,7 +1107,7 @@
  },
  {
   "id": 311,
-  "chapter": "Road signs",
+  "chapter": "Signs, signals and road markings",
   "type": "choice",
   "question": "What does this sign mean?",
   "scene": "Dutch road sign A3",
@@ -1123,7 +1123,7 @@
  },
  {
   "id": 312,
-  "chapter": "Road signs",
+  "chapter": "Signs, signals and road markings",
   "type": "image",
   "question": "Select the sign that means “Electronic speed limit of 70 km/h”.",
   "scene": "",
@@ -1139,7 +1139,7 @@
  },
  {
   "id": 313,
-  "chapter": "Road signs",
+  "chapter": "Signs, signals and road markings",
   "type": "choice",
   "question": "What does this sign mean?",
   "scene": "Dutch road sign A4",
@@ -1155,7 +1155,7 @@
  },
  {
   "id": 314,
-  "chapter": "Road signs",
+  "chapter": "Signs, signals and road markings",
   "type": "image",
   "question": "Select the sign that means “Advisory speed of 50 km/h”.",
   "scene": "",
@@ -1171,7 +1171,7 @@
  },
  {
   "id": 315,
-  "chapter": "Road signs",
+  "chapter": "Signs, signals and road markings",
   "type": "choice",
   "question": "What does this sign mean?",
   "scene": "Dutch road sign A5",
@@ -1187,7 +1187,7 @@
  },
  {
   "id": 316,
-  "chapter": "Road signs",
+  "chapter": "Signs, signals and road markings",
   "type": "image",
   "question": "Select the sign that means “End of the 50 km/h advisory speed”.",
   "scene": "",
@@ -1203,7 +1203,7 @@
  },
  {
   "id": 317,
-  "chapter": "Road signs",
+  "chapter": "Signs, signals and road markings",
   "type": "choice",
   "question": "What does this sign mean?",
   "scene": "Dutch road sign B1",
@@ -1219,7 +1219,7 @@
  },
  {
   "id": 318,
-  "chapter": "Road signs",
+  "chapter": "Signs, signals and road markings",
   "type": "image",
   "question": "Select the sign that means “Priority road”.",
   "scene": "",
@@ -1235,7 +1235,7 @@
  },
  {
   "id": 319,
-  "chapter": "Road signs",
+  "chapter": "Signs, signals and road markings",
   "type": "choice",
   "question": "What does this sign mean?",
   "scene": "Dutch road sign B2",
@@ -1251,7 +1251,7 @@
  },
  {
   "id": 320,
-  "chapter": "Road signs",
+  "chapter": "Signs, signals and road markings",
   "type": "image",
   "question": "Select the sign that means “End of priority road”.",
   "scene": "",

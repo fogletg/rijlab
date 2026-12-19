@@ -4,7 +4,7 @@ const assert=require('node:assert/strict')
 // See RVV 1990 articles 15, 18, 21, 22 and 80 and Annex 1.
 module.exports=(bank,pages)=>{
  const data=require('./data/manifest.json').parts.flatMap(f=>require('./data/'+f))
- assert.equal(bank.length,1080)
+ assert.equal(bank.length,1090)
  assert.equal(data.length,bank.length)
  let checked=0
  for(const [i,x] of data.entries()){
@@ -13,7 +13,7 @@ module.exports=(bank,pages)=>{
   assert.equal(x.question,orig.q)
   assert.equal(new Set(x.choices).size,x.choices.length)
   assert.equal(JSON.stringify(orig.ans),JSON.stringify(x.answer))
-  if(!orig.clip||x.chapter!=='Priority')continue
+  if(!orig.clip||x.chapter!=='Who goes first?')continue
   const scene=x.scene
   const people=Array.from(scene.matchAll(/([A-D]) (\w+) from (the right|the left|below|above) (turning left|going straight)/g),m=>({id:m[1],type:m[2],side:m[3],turn:m[4]==='turning left'}))
   assert.equal(people.length,x.choices.length+(x.type==='multi'?1:0),'Description '+x.id)

@@ -17,7 +17,7 @@ function openReport(id){
  const options=[['answer','The answer looks wrong'],['picture','The picture looks wrong'],['unclear','The question is confusing'],['explanation','The explanation is unclear']]
  modal(`<div class="reportForm">
   <h2 id="reportTitle">${title}</h2>
-  ${q?`<p class="reportContext"><b>Question #${id+1} included</b><span> · ${esc(q.cat)}</span></p>
+  ${q?`<p class="reportContext"><b>Question #${id+1} included</b><span> · ${esc(q.chapter)}</span></p>
   ${s.exam&&!reviewing?'<p class="danger">The exam clock is still running.</p>':''}
   <fieldset><legend>What’s wrong? <span>(optional)</span></legend>
    ${options.map(([value,label])=>`<label><input type="radio" name="reason" value="${value}">${label}</label>`).join('')}

@@ -87,16 +87,23 @@ function checkedBackup(raw){
  const pack=JSON.parse(raw)
  check(['rijlab-progress-v1','rijlab-progress-v2'].includes(pack.format)&&object(pack.progress))
  const x=pack.progress,y=empty()
+ check(x.routeVersion==null||x.routeVersion===2)
+ const legacy=x.routeVersion==null,limit=legacy?oldTopics.length-1:names.length-1
+ if(legacy)delete y.routeVersion
  if(x.plan!=null)y.plan=validatePlan(x.plan,check,object,integer)
  pairs(x.seen,bank.length-1,(id,v)=>{check(object(v)&&typeof v.last==='boolean'&&integer(v.count,1e8));check(integer(v.misses??0,v.count));y.seen[id]={last:v.last,count:v.count,misses:v.misses??0}})
  const bools=(o,max)=>{let b={};pairs(o,max,(id,v)=>{check(typeof v==='boolean');if(v)b[id]=true});return b}
  y.units=bools(x.units||{},courseUnits.length-1)
+ if(x.previousRoute){
+  check(!legacy&&object(x.previousRoute))
+  y.previousRoute={studied:bools(x.previousRoute.studied,12),checkpoints:bools(x.previousRoute.checkpoints,12)}
+ }
  if(x.lastUnit!=null){check(integer(x.lastUnit,courseUnits.length-1));y.lastUnit=x.lastUnit}
- if(x.lastChapter!=null){check(integer(x.lastChapter,names.length-1));y.lastChapter=x.lastChapter}
+ if(x.lastChapter!=null){check(integer(x.lastChapter,limit));y.lastChapter=x.lastChapter}
  if(x.retryUnit!=null){check(integer(x.retryUnit,courseUnits.length-1));y.retryUnit=x.retryUnit}
- if(x.checkpoints)y.checkpoints=bools(x.checkpoints,names.length-1)
+ if(x.checkpoints)y.checkpoints=bools(x.checkpoints,limit)
  if(['plan','chapter','lesson','exam','quick','practice','visual','daily','reading'].includes(x.lastSlot))y.lastSlot=x.lastSlot
- y.flags=bools(x.flags,bank.length-1);y.studied=bools(x.studied||{},names.length-1)
+ y.flags=bools(x.flags,bank.length-1);y.studied=bools(x.studied||{},limit)
  check(Array.isArray(x.history)&&x.history.length<=100)
  y.history=x.history.map(({title,at,score,max,exam,mastery})=>{
   check(validTitle(title)&&integer(at,8640000000000000)&&integer(max,bank.length)&&max>0&&integer(score,max)&&typeof exam==='boolean')
@@ -132,13 +139,17 @@ function checkedBackup(raw){
   check(!exam||Object.keys(safe.checked).length===0)
   if(run.chapterTest!=null){
    const test=run.chapterTest
-   check(object(test)&&!exam&&integer(test.chapter,names.length-1)&&Object.hasOwn(chapterModes,test.mode))
+   check(object(test)&&!exam&&integer(test.chapter,limit)&&Object.hasOwn(chapterModes,test.mode))
    const {chapter,mode}=test
-   const pool=bank.filter(q=>q.cat===names[chapter])
+   const old=legacy?chapter:test.legacyTopic
+   if(old!=null)check(integer(old,oldTopics.length-1)&&(legacy||defaultChapter[old]===chapter))
+   const belongs=q=>old==null?q.chapter===names[chapter]:q.id<oldBankSize&&q.cat===oldTopics[old]
+   const pool=bank.filter(belongs)
    const set=new Set(ids)
-   check(ids.every(id=>bank[id].cat===names[chapter])&&Object.keys(safe.checked).every(id=>set.has(+id)&&completeAnswer(bank[id],clean[id])))
+   check(ids.every(id=>belongs(bank[id]))&&Object.keys(safe.checked).every(id=>set.has(+id)&&completeAnswer(bank[id],clean[id])))
    check(mode==='mastery'?ids.length===pool.length:mode==='quick'?ids.length===Math.min(10,pool.length):true)
    safe.chapterTest={chapter,mode}
+   if(!legacy&&old!=null)safe.chapterTest.legacyTopic=old
    if(mode==='mastery'){
     const {round,pending}=test
     check(integer(round,1e8)&&round>0&&Array.isArray(pending)&&pending.length>0&&pending.length<=ids.length&&pending.includes(ids[i]))
@@ -168,7 +179,7 @@ function checkedBackup(raw){
    y.runs[slot]=clean
   }
  }
- return y
+ return upgradeRoute(y)
 }
 let pendingBackup=null
 async function restorePreview(file){

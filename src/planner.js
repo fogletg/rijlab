@@ -86,8 +86,8 @@ function planStats(today=planToday()){
  const measured=n>=10&&ms>0,accuracy=n>=10&&correct>0?correct/n:null
  const perQuestion=measured?ms/n:180000
  const attempts=accuracy?Math.ceil(left*n/correct):left
- const pending=courseUnits.filter(u=>!db.units?.[u.index])
- const next=pending.find(u=>u.index===db.lastUnit)||pending[0]
+ const pending=orderedUnits.filter(u=>!db.units?.[u.index])
+ const next=pending.find(u=>u.index===db.lastUnit&&u.chapterIndex===(db.lastChapter??u.chapterIndex))||pending.find(u=>u.chapterIndex===db.lastChapter)||pending[0]
  const read=sum(recent,'lessons'),reading=sum(recent,'reading')
  const timedLessons=read>=3&&reading>0
  const perLesson=timedLessons?reading/read:600000
@@ -183,7 +183,7 @@ function drawPlan(stats){
  const {next,unread,lessonGoal,lessonsToday,timedLessons,perLesson}=stats
  const resumePlan=db.runs.plan
  const action=resumePlan?'Resume my set':!left?'Try a mock exam':remaining?'Practise '+remaining+' now':'Practise extra'
- const lessonAction=next?button(forecast.due?'Read next lesson':'Read ahead','chapter('+next.chapterIndex+','+next.index+')','outline','book'):''
+ const lessonAction=next?button(forecast.due?'Read next lesson':'Read ahead','guidedLesson('+next.index+')','outline','book'):''
  $('planToday').innerHTML=`<div class="bar"><b>Today</b><span>${planTime(forecast.todayTime)} left</span></div>
  <div class="planTasks">
  <div><span>${next?lessonsToday+' / '+lessonGoal+' lessons':'All lessons read'}</span>${track(Math.min(lessonGoal,lessonsToday),lessonGoal)}
