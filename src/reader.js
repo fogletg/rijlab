@@ -165,6 +165,7 @@ function unitPractice(n){
 }
 function finishUnit(n){
  const u=courseUnits[n],i=u.chapterIndex
+ if(!db.units?.[n])practiceRow().lessons++
  db.units||={};db.units[n]=true
  if(completedIn(i)===courseByChapter[i].length){db.studied||={};db.studied[i]=true}
  const next=courseByChapter[i].find(t=>t.index>n&&!db.units[t.index])||courseByChapter[i].find(t=>!db.units[t.index])
