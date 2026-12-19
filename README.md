@@ -8,13 +8,17 @@ Independent study material for the Dutch category B car theory exam. Study 66 le
 
 These are original study exercises. CBR does not supply or endorse them. Some road illustrations are AI generated. Check the linked sources for current rules and the [CBR website](https://www.cbr.nl/) for exam requirements. Use **Report a mistake** under the answer choices to flag a question.
 
+## Guided study
+
+Open the first lesson, read one rule and try up to five questions. Retry missed questions before continuing. Finishing a lesson set correctly marks the lesson read. After the last lesson in a chapter, check your progress with ten questions and revisit mistakes. This is a sample of the chapter. The full chapter test is available under Chapters. Completing this path does not guarantee an exam pass.
+
 ## Daily five and saved progress
 
 Guido van de Graaf built this beta with AI assistance. Errors are possible. Choose **Report a mistake** and then **Send report**. The question number is included automatically. Picking a reason or writing a note is optional. **Save for later** bookmarks a question for your own review. See [About us and contact](https://freedrivingtheory.nl/about-us/#contact). Forks should replace the author details before deploying.
 
 Open [Daily five](https://freedrivingtheory.nl/#daily) for a 30-day calendar download, a prompt to paste into an AI assistant or a link to share with a study partner. The calendar uses local times and includes the questions and a link for each date. Import once and enable notifications in your calendar. These controls do not enrol you in a mailing list or send automatic messages.
 
-Progress saves the mock exam, guided chapter test, lesson practice, 10 random questions, visual practice, Daily five and other practice separately, plus the 100 most recent results. Practice and Progress show a separate resume action for each unfinished activity. Previous single-session saves and backups are supported. Use **Progress → Backup & restore** to transfer a private file between browsers. Importing replaces local progress after confirmation. The countdown on a timed exam keeps its original deadline. Only import backups you trust.
+Progress saves the mock exam, guided chapter test, lesson practice, 10 random questions, visual practice, Daily five and other practice separately, plus the 100 most recent results. The home page highlights one next step. A running timed exam takes priority. Open Other saved sessions or Progress for other paused activities, and More ways to practise for the full selection. Previous single-session saves and backups are supported. Use **Progress → Backup & restore** to transfer a private file between browsers. Importing replaces local progress after confirmation. The countdown on a timed exam keeps its original deadline. Only import backups you trust.
 
 After generating the site, run `node test-course.cjs` for all examples and `node test-practice.cjs` to check daily sets, calendar structure, scoring and progress restoration.
 

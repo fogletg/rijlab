@@ -112,7 +112,7 @@ assert(!aboutPage.includes('{{')&&aboutPage.includes('id="contact"'))
 fs.mkdirSync('site/about-us',{recursive:true})
 write('about-us/index.html',aboutPage)
 const app=source.replaceAll('https://freedrivingtheory.nl/about-us/','/about-us/').replace('</head>','<link rel="canonical" href="'+base+'/"></head>').replace('</main>',nav+'</main>')
- .replace('// Public website study links',"root.insertAdjacentHTML('beforeend',"+JSON.stringify(nav)+")")
+ .replace('// Public website study links',";(root.querySelector?.('#morePractice')||root).insertAdjacentHTML('beforeend',"+JSON.stringify(nav)+")")
  .replace('// Public website entry points',`
 const entryPoints={'#feedback':()=>openReport(null),'#daily':dailyTools,'#mixed':()=>begin(0,10),'#signs':()=>chapterTest(0,'quick'),'#priority':()=>chapterTest(1,'quick'),'#exam':setupExam,'#guide':guide}
 const dayRoute=entryHash.match(/^#daily-([0-9]{4}-[0-9]{2}-[0-9]{2})$/)
@@ -125,7 +125,7 @@ if(Object.hasOwn(entryPoints,entryHash)){
  openEntry()
 }
 `)
-assert(app.includes('const entryPoints=')&&app.includes('root.insertAdjacentHTML'))
+assert(app.includes('const entryPoints=')&&app.includes('insertAdjacentHTML'))
 write('index.html',app)
 write('sitemap.xml','<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'+['/','/about-us/',...pages.map(p=>'/'+p.slug+'/')].map(path=>'<url><loc>'+base+path+'</loc></url>').join('\n')+'</urlset>\n')
 write('robots.txt','User-agent: *\nAllow: /\nSitemap: '+base+'/sitemap.xml\n')

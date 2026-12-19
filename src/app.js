@@ -69,10 +69,8 @@ function guidedRow(){
  const {correct,all}=chapterStats(i)
  const u=courseUnits[db.lastUnit]
  const active=db.lastChapter!=null||!!u
- const read=u?.chapterIndex===i&&!db.units?.[u.index]
  const detail=active?'Chapter '+(i+1)+' of '+names.length+' · '+names[i]+' · '+unitProgress(i)+' · '+correct+' of '+all.length+' correct':'Learn one chapter at a time and test your progress across all '+names.length+' chapters.'
- const ready=completedIn(i)===courseByChapter[i].length
- const action=read?'chapter('+i+','+u.index+')':ready?'chapter('+i+',-2)':'chapter('+i+')'
+ const action=courseStep(i).action
  return '<div class="resume"><div><b>Guided learning</b><small>'+detail+'</small></div>'+button(active?'Resume guided learning':'Start guided learning',action,'primary','book')+'</div>'
 }
 function studyActions(){
@@ -81,18 +79,34 @@ function studyActions(){
   (db.runs.chapter?savedRow('lesson','Resume lesson practice'):'')+savedRow('visual','Resume visual practice')+savedRow('practice','Resume practice')+'</section>'
 }
 function home(){
-nav('home')
-let remaining=total-done()
-root.innerHTML=`${!storageOK?'<p>Browser storage is off. Progress lasts only until you close or reload this page.</p>':''}
-<div class="intro"><h1>Dutch driving theory</h1><span class="tag">${icon('car',18)} Category B</span></div>
-
-<div class="beta-note"><b>Beta</b> Created by Guido van de Graaf with AI assistance. Questions and illustrations may contain mistakes. Independent of CBR. <a href="https://freedrivingtheory.nl/about-us/#contact">Contact Free Driving Theory</a> · <a href="https://freedrivingtheory.nl/about-us/">About us</a></div>${db.runs.exam?'':`<section class="hero"><div class="art">${landscape()}</div><div class="heroCopy"><span class="cap">Free CBR-style practice</span><h2>Mock theory exam</h2><div class="spec">${icon('list',19)}52 questions <i></i>${icon('clock',18)}30 minutes</div><p>Get 44 of 50 scored questions right to pass.</p>${button('Start mock exam','setupExam()','primary','play')}</div></section>`}
-<div class="heading"><h2>Study and practise</h2>${button('All chapters','topicsView()','text','grid')}</div>${planCard()}${studyActions()}
-<div class="tiles">${tile('target','Study by chapter','Choose a lesson or chapter test','topicsView()','green')}${tile('repeat','Review mistakes',missed().length?missed().length+' questions to retry':'No mistakes to review','startPool(1)','orange')}${tile('clock','Daily five','Optional daily challenge · Reminders &amp; AI','dailyTools()')}</div>
-${savedRow('daily','Resume Daily five')}
-<button class="startvisual" onclick="visualPractice()">${streetPhoto(12)}<span><b>Visual practice</b><small>Compare roads and tap vehicles in crossing order · 10 questions</small></span>${icon("play",25)}</button><div class="coverage"><div class="bar"><h3>Question bank</h3><span><strong>${fmt(done())}</strong> / ${fmt(total)} practised</span></div>${track(done(),total)}<div class="bar"><small>${remaining?fmt(remaining)+' questions still to try':'You’ve practised every question.'}</small>${button(remaining?'Practise unseen':'Practise again',remaining?'startPool(3)':'begin(0,10)','text')}</div></div>`
-showAd()
-// Public website study links
+ nav('home')
+ const step=nextStep(),remaining=total-done()
+ const saved=Object.keys(db.runs).filter(k=>k!==step.slot&&db.runs[k])
+ const exam=step.slot==='exam'&&db.runs.exam.exam
+ root.innerHTML=`<div class="intro"><h1>Dutch driving theory</h1><span class="tag">${icon('car',18)} Category B</span></div>
+ ${!storageOK?'<p>Browser storage is off. Progress lasts only until you close or reload this page.</p>':''}
+ <section class="hero nextLesson" aria-label="Your next step">
+  <div class="art" aria-hidden="true">${landscape()}</div>
+  <div class="heroCopy"><span class="cap">${esc(step.cap)}</span><h2>${esc(step.title)}</h2>
+  <p ${exam?'id="examDeadline"':''}>${esc(step.detail)}</p>${stepButton(step)}</div>
+ </section>
+ ${db.plan?.goal?planCard():''}<div class="saveHint">${storageOK?exam?'The exam clock keeps running while you’re away.':'You can pause at any time. Your progress is saved in this browser.':''}</div>
+ ${saved.length?'<details class="otherWays"><summary>Other saved sessions ('+saved.length+')</summary>'+saved.map(k=>savedRow(k,resumeLabels[k])).join('')+'</details>':''}
+ <details class="otherWays" id="morePractice"><summary>More ways to practise</summary>
+ ${db.plan?.goal?'':planCard()}<div class="tiles">
+ ${!db.runs.exam&&step.action!=='setupExam()'?tile('clock','Start mock exam','Practise with a timer when you feel ready','setupExam()'):''}
+ ${step.slot&&!db.runs.lesson?tile('book','Guided lessons','Read one rule and try a few questions',courseStep().action,'green'):''}
+ ${!db.runs.quick?tile('bolt','Start 10 questions','Mix topics without a timer','begin(0,10)'):''}
+ ${missed().length?tile('repeat','Review mistakes',missed().length+' questions to retry','startPool(1)','orange'):''}
+ ${tile('clock','Daily five','A short daily challenge and reminders','dailyTools()')}
+ ${tile('eye','Visual practice','Compare roads and work out crossing order','visualPractice()','green')}
+ ${tile('book','All chapters','Find a specific topic or take a chapter test','topicsView()')}
+ </div>
+ <div class="coverage"><div class="bar"><h3>Question bank</h3><span><strong>${fmt(done())}</strong> / ${fmt(total)} practised</span></div>${track(done(),total)}<div class="bar"><small>${remaining?fmt(remaining)+' questions still to try':'You’ve practised every question.'}</small>${button(remaining?'Practise unseen':'Practise again',remaining?'startPool(3)':'begin(0,10)','text')}</div></div>
+ </details>
+ <div class="beta-note"><b>Beta</b> Independent of CBR. Questions and illustrations may contain mistakes.</div>`
+ showAd()
+ // Public website study links
 }
 function guide(){
 nav('guide');root.innerHTML=`<div class="intro"><h1>Sign guide</h1>${button('Practise signs','chapter(0,-2)','primary')}</div><input id="search" type="search" placeholder="Search ${SIGNS.length} signs by code or meaning" aria-label="Search signs" oninput="showSigns(this.value)"><section class="signs" id="signs"></section>`;showSigns('')
@@ -172,12 +186,12 @@ function activate(){
 if(slot!=='exam'&&replaceRun(slot,activate))return
 activate()
 }
-function persist(){if(s&&!reviewing)db.runs[runSlot(s)]=s;save()}
+function persist(){if(s&&!reviewing){db.lastSlot=runSlot(s);db.runs[db.lastSlot]=s}save()}
 function resume(slot){
  const run=db.runs[slot]
  if(!run)return home()
  pendingStart=null
- s=run;reviewing=false
+ s=run;reviewing=false;persist()
  if(s.warm)minutes=s.minutes
  if(s.exam&&s.end<=Date.now())return finish(true)
  render()
@@ -322,7 +336,7 @@ function overview(){
 const ids=activeIds(),mastery=activeMastery()
 let open=ids.filter(id=>s.exam?!complete(bank[id]):!s.checked[id]).length
 const flag=questionMarks(),label=s.exam&&!reviewing?'marked for review':'saved'
-panel('overview',`<h1>${mastery?'Round '+mastery.round+' overview':'Question overview'}</h1><p>${reviewing?'Green is correct. Red is incorrect or unanswered.':s.exam?open+' unanswered · '+Object.keys(flag).length+' marked for review':open+' still to check'}</p>${ids.some(id=>flag[id])?'<p>Orange markers show questions you '+label+'.</p>':''}<div class="grid">${ids.map((id,i)=>button(i+1,'jump('+s.ids.indexOf(id)+')',(reviewing||s.checked[id]?right(bank[id])?'good':'bad':complete(bank[id])?'chosen':'')+(flag[id]?' marked':'')+(current().id===id?' here':''),'','aria-label="Question '+(i+1)+(flag[id]?', '+label:'')+'"')).join('')}</div>${reviewing?button('Results','leaveReview()','primary'):s.exam?button('Submit exam','confirmFinish('+open+')','primary'):s.chapterTest?button('Pause test','leave()','outline'):!s.warm?button('End practice','confirmFinish('+open+')','outline'):''}<section id="submitPrompt"></section>`)
+panel('overview',`<h1>${mastery?'Round '+mastery.round+' overview':'Question overview'}</h1><p>${reviewing?'Green is correct. Red is incorrect or unanswered.':s.exam?open+' unanswered · '+Object.keys(flag).length+' marked for review':open+' still to check'}</p>${ids.some(id=>flag[id])?'<p>Orange markers show questions you '+label+'.</p>':''}<div class="grid">${ids.map((id,i)=>button(i+1,'jump('+s.ids.indexOf(id)+')',(reviewing||s.checked[id]?right(bank[id])?'good':'bad':complete(bank[id])?'chosen':'')+(flag[id]?' marked':'')+(current().id===id?' here':''),'','aria-label="Question '+(i+1)+(flag[id]?', '+label:'')+'"')).join('')}</div>${reviewing?button('Results','leaveReview()','primary'):s.exam?button('Submit exam','confirmFinish('+open+')','primary'):lessonOf(s)?button('Pause lesson','leave()','outline'):s.chapterTest?button('Pause test','leave()','outline'):!s.warm?button('End practice','confirmFinish('+open+')','outline'):''}<section id="submitPrompt"></section>`)
 }
 function jump(i){
  s.i=i;persist()
@@ -345,7 +359,7 @@ if(fromPanel())return backOne(()=>finish(expired))
 dialog.close();if(!s||reviewing)return
 const mastery=activeMastery()
 if(mastery&&masteryCount(s)!==s.ids.length)return
-if(s.chapterTest&&s.ids.some(id=>!s.checked[id]))return
+if((s.chapterTest||lessonOf(s))&&s.ids.some(id=>!s.checked[id]))return
 setStudyMode(null)
 let qs=s.ids.map(id=>bank[id]).filter(q=>s.exam||s.checked[q.id])
 if(!qs.length){delete db.runs[runSlot(s)];save();return home()}
@@ -356,6 +370,7 @@ if(mastery&&s.chapterTest.chapter<names.length-1){
  db.lastChapter=s.chapterTest.chapter+1
  db.lastUnit=courseByChapter[db.lastChapter][0].index
 }
+updateCourse(score,scored.length)
 if(mastery)summary.mastery={rounds:mastery.round,attempts:chapterAttempts(mastery)}
 db.history.unshift(summary);db.history.length=Math.min(100,db.history.length);delete db.runs[runSlot(s)];save()
 last={...summary,expired,run:{...s,ids:qs.map(q=>q.id),options:qs.map(q=>s.options[s.ids.indexOf(q.id)])}};result()
@@ -364,10 +379,14 @@ function result(){
 nav('progress',{page:'results',path:'results',title:'Results',at:last.at});s=last.run;reviewing=true
 let {score,max,exam,expired,mastery}=last,bad=s.ids.filter(id=>!right(bank[id])),pct=Math.round(score*100/max)
 const test=s.chapterTest
+const unit=lessonOf(s)
+if(unit)return lessonResult(unit,bad,score,max)
+const follow=bad.length?{label:'Retry missed',action:'retry()'}:courseStep()
+const nextInfo=!bad.length?'<p>Next up · '+esc(follow.title)+'</p>':''
 const firstPass=mastery?Object.values(test.attempts).filter(n=>n===1).length:0
-root.innerHTML=`<div class="intro"><h1>${exam?(score>=44?'Mock exam passed':'Below the pass mark'):mastery?'Chapter test complete':test?'Chapter test results':'Practice complete'}</h1></div><section class="card report"><div class="ring" style="--pct:${pct}%"><strong>${score} / ${max}</strong></div><div><h2>${mastery?'Every question correct':pct+'% correct'}</h2><p>${expired?'Time expired. ':''}${exam?'Pass mark 44 / 50. Two trial questions excluded.':mastery?attemptSummary(mastery.rounds,mastery.attempts)+'. '+firstPass+' of '+max+' correct on the first attempt.':test?esc(s.title):'Only checked questions count.'}</p>${button('Review answers','jump(0)','primary')}${bad.length?button('Retry missed','retry()','text','repeat'):''}</div></section>
+root.innerHTML=`<div class="intro"><h1>${exam?(score>=44?'Mock exam passed':'Below the pass mark'):mastery?'Chapter test complete':test?'Chapter test results':'Practice complete'}</h1></div><section class="card report"><div class="ring" style="--pct:${pct}%"><strong>${score} / ${max}</strong></div><div><h2>${mastery?'Every question correct':pct+'% correct'}</h2><p>${expired?'Time expired. ':''}${exam?'Pass mark 44 / 50. Two trial questions excluded.':mastery?attemptSummary(mastery.rounds,mastery.attempts)+'. '+firstPass+' of '+max+' correct on the first attempt.':test?esc(s.title):'Only checked questions count.'}</p>${nextInfo}${stepButton(follow)}${button('Review answers','jump(0)','text')}</div></section>
 ${planCard()}
-${test?`<div class="chapterResultActions">${button('Back to '+names[test.chapter],'chapter('+test.chapter+',-2)','outline')}${mastery&&test.chapter<names.length-1?button('Next chapter','chapter('+(test.chapter+1)+')','primary'):''}</div>`:courseReturn()}${coachSummary(bad.filter(id=>!s.trial.includes(id)))}${recap()}<div class="heading"><h2>Answer review</h2>${test?'':button('Back to practice','home()','text')}</div><div class="card reviewlist">${s.ids.map((id,i)=>{let q=bank[id],attempts=mastery?test.attempts[id]:0;return `<button onclick="jump(${i})"><span class="${right(q)?'good':'bad'}">${i+1}</span><div><small>${q.cat}${s.trial.includes(id)?' · Unscored trial':''}${db.flags[id]?' · Saved':''}${attempts>1?' · '+attempts+' attempts':''}</small>${esc(q.q)}</div>${icon(right(q)?'check':'close')}</button>`}).join('')}</div>`
+${test?`<div class="chapterResultActions">${button('Back to '+names[test.chapter],'chapter('+test.chapter+',-2)','outline')}</div>`:courseReturn()}${coachSummary(bad.filter(id=>!s.trial.includes(id)))}${recap()}<div class="heading"><h2>Answer review</h2>${test?'':button('Back to practice','home()','text')}</div><div class="card reviewlist">${s.ids.map((id,i)=>{let q=bank[id],attempts=mastery?test.attempts[id]:0;return `<button onclick="jump(${i})"><span class="${right(q)?'good':'bad'}">${i+1}</span><div><small>${q.cat}${s.trial.includes(id)?' · Unscored trial':''}${db.flags[id]?' · Saved':''}${attempts>1?' · '+attempts+' attempts':''}</small>${esc(q.q)}</div>${icon(right(q)?'check':'close')}</button>`}).join('')}</div>`
 }
 function retry(){
  const a=shuffle(s.ids.map(id=>bank[id]).filter(q=>!right(q)))
