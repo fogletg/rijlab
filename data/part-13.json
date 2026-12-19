@@ -1,7 +1,7 @@
 [
  {
   "id": 961,
-  "chapter": "Safe distance",
+  "chapter": "Recognising risks and responsible driving",
   "type": "number",
   "question": "How many metres correspond to this time gap at constant speed? Round to the nearest metre.",
   "scene": "Speed 70 km/h Time gap 2 s",
@@ -13,7 +13,7 @@
  },
  {
   "id": 962,
-  "chapter": "Safe distance",
+  "chapter": "Recognising risks and responsible driving",
   "type": "number",
   "question": "How many metres correspond to this time gap at constant speed? Round to the nearest metre.",
   "scene": "Speed 70 km/h Time gap 3 s",
@@ -25,7 +25,7 @@
  },
  {
   "id": 963,
-  "chapter": "Safe distance",
+  "chapter": "Recognising risks and responsible driving",
   "type": "choice",
   "question": "Does this gap meet the two-second guideline at a steady speed in good conditions?",
   "scene": "Speed 70 km/h Distance 33 m",
@@ -40,7 +40,7 @@
  },
  {
   "id": 964,
-  "chapter": "Safe distance",
+  "chapter": "Recognising risks and responsible driving",
   "type": "choice",
   "question": "Does this gap meet the two-second guideline at a steady speed in good conditions?",
   "scene": "Speed 70 km/h Distance 43 m",
@@ -55,7 +55,7 @@
  },
  {
   "id": 965,
-  "chapter": "Safe distance",
+  "chapter": "Recognising risks and responsible driving",
   "type": "number",
   "question": "At a constant speed, how far do you travel during this reaction time? Round to the nearest metre.",
   "scene": "Speed 80 km/h Reaction 1 s",
@@ -67,7 +67,7 @@
  },
  {
   "id": 966,
-  "chapter": "Safe distance",
+  "chapter": "Recognising risks and responsible driving",
   "type": "number",
   "question": "How many metres correspond to this time gap at constant speed? Round to the nearest metre.",
   "scene": "Speed 80 km/h Time gap 2 s",
@@ -79,7 +79,7 @@
  },
  {
   "id": 967,
-  "chapter": "Safe distance",
+  "chapter": "Recognising risks and responsible driving",
   "type": "number",
   "question": "How many metres correspond to this time gap at constant speed? Round to the nearest metre.",
   "scene": "Speed 80 km/h Time gap 3 s",
@@ -91,7 +91,7 @@
  },
  {
   "id": 968,
-  "chapter": "Safe distance",
+  "chapter": "Recognising risks and responsible driving",
   "type": "choice",
   "question": "Does this gap meet the two-second guideline at a steady speed in good conditions?",
   "scene": "Speed 80 km/h Distance 38 m",
@@ -106,7 +106,7 @@
  },
  {
   "id": 969,
-  "chapter": "Safe distance",
+  "chapter": "Recognising risks and responsible driving",
   "type": "choice",
   "question": "Does this gap meet the two-second guideline at a steady speed in good conditions?",
   "scene": "Speed 80 km/h Distance 48 m",
@@ -121,7 +121,7 @@
  },
  {
   "id": 970,
-  "chapter": "Safe distance",
+  "chapter": "Recognising risks and responsible driving",
   "type": "number",
   "question": "At a constant speed, how far do you travel during this reaction time? Round to the nearest metre.",
   "scene": "Speed 90 km/h Reaction 1 s",
@@ -133,7 +133,7 @@
  },
  {
   "id": 971,
-  "chapter": "Safe distance",
+  "chapter": "Recognising risks and responsible driving",
   "type": "number",
   "question": "How many metres correspond to this time gap at constant speed? Round to the nearest metre.",
   "scene": "Speed 90 km/h Time gap 2 s",
@@ -145,7 +145,7 @@
  },
  {
   "id": 972,
-  "chapter": "Safe distance",
+  "chapter": "Recognising risks and responsible driving",
   "type": "number",
   "question": "How many metres correspond to this time gap at constant speed? Round to the nearest metre.",
   "scene": "Speed 90 km/h Time gap 3 s",
@@ -157,7 +157,7 @@
  },
  {
   "id": 973,
-  "chapter": "Safe distance",
+  "chapter": "Recognising risks and responsible driving",
   "type": "choice",
   "question": "Does this gap meet the two-second guideline at a steady speed in good conditions?",
   "scene": "Speed 90 km/h Distance 44 m",
@@ -172,7 +172,7 @@
  },
  {
   "id": 974,
-  "chapter": "Safe distance",
+  "chapter": "Recognising risks and responsible driving",
   "type": "choice",
   "question": "Does this gap meet the two-second guideline at a steady speed in good conditions?",
   "scene": "Speed 90 km/h Distance 54 m",
@@ -187,7 +187,7 @@
  },
  {
   "id": 975,
-  "chapter": "Safe distance",
+  "chapter": "Recognising risks and responsible driving",
   "type": "number",
   "question": "At a constant speed, how far do you travel during this reaction time? Round to the nearest metre.",
   "scene": "Speed 100 km/h Reaction 1 s",
@@ -199,7 +199,7 @@
  },
  {
   "id": 976,
-  "chapter": "Safe distance",
+  "chapter": "Recognising risks and responsible driving",
   "type": "number",
   "question": "How many metres correspond to this time gap at constant speed? Round to the nearest metre.",
   "scene": "Speed 100 km/h Time gap 2 s",
@@ -211,7 +211,7 @@
  },
  {
   "id": 977,
-  "chapter": "Safe distance",
+  "chapter": "Recognising risks and responsible driving",
   "type": "number",
   "question": "How many metres correspond to this time gap at constant speed? Round to the nearest metre.",
   "scene": "Speed 100 km/h Time gap 3 s",
@@ -223,7 +223,7 @@
  },
  {
   "id": 978,
-  "chapter": "Safe distance",
+  "chapter": "Recognising risks and responsible driving",
   "type": "choice",
   "question": "Does this gap meet the two-second guideline at a steady speed in good conditions?",
   "scene": "Speed 100 km/h Distance 50 m",
@@ -238,7 +238,7 @@
  },
  {
   "id": 979,
-  "chapter": "Safe distance",
+  "chapter": "Recognising risks and responsible driving",
   "type": "choice",
   "question": "Does this gap meet the two-second guideline at a steady speed in good conditions?",
   "scene": "Speed 100 km/h Distance 60 m",
@@ -253,7 +253,7 @@
  },
  {
   "id": 980,
-  "chapter": "Safe distance",
+  "chapter": "Recognising risks and responsible driving",
   "type": "number",
   "question": "At a constant speed, how far do you travel during this reaction time? Round to the nearest metre.",
   "scene": "Speed 120 km/h Reaction 1 s",
@@ -265,7 +265,7 @@
  },
  {
   "id": 981,
-  "chapter": "Safe distance",
+  "chapter": "Recognising risks and responsible driving",
   "type": "number",
   "question": "How many metres correspond to this time gap at constant speed? Round to the nearest metre.",
   "scene": "Speed 120 km/h Time gap 2 s",
@@ -277,7 +277,7 @@
  },
  {
   "id": 982,
-  "chapter": "Safe distance",
+  "chapter": "Recognising risks and responsible driving",
   "type": "number",
   "question": "How many metres correspond to this time gap at constant speed? Round to the nearest metre.",
   "scene": "Speed 120 km/h Time gap 3 s",
@@ -289,7 +289,7 @@
  },
  {
   "id": 983,
-  "chapter": "Safe distance",
+  "chapter": "Recognising risks and responsible driving",
   "type": "choice",
   "question": "Does this gap meet the two-second guideline at a steady speed in good conditions?",
   "scene": "Speed 120 km/h Distance 61 m",
@@ -304,7 +304,7 @@
  },
  {
   "id": 984,
-  "chapter": "Safe distance",
+  "chapter": "Recognising risks and responsible driving",
   "type": "choice",
   "question": "Does this gap meet the two-second guideline at a steady speed in good conditions?",
   "scene": "Speed 120 km/h Distance 71 m",
@@ -319,7 +319,7 @@
  },
  {
   "id": 985,
-  "chapter": "Safe distance",
+  "chapter": "Recognising risks and responsible driving",
   "type": "number",
   "question": "At a constant speed, how far do you travel during this reaction time? Round to the nearest metre.",
   "scene": "Speed 130 km/h Reaction 1 s",
@@ -331,7 +331,7 @@
  },
  {
   "id": 986,
-  "chapter": "Safe distance",
+  "chapter": "Recognising risks and responsible driving",
   "type": "number",
   "question": "How many metres correspond to this time gap at constant speed? Round to the nearest metre.",
   "scene": "Speed 130 km/h Time gap 2 s",
@@ -343,7 +343,7 @@
  },
  {
   "id": 987,
-  "chapter": "Safe distance",
+  "chapter": "Recognising risks and responsible driving",
   "type": "number",
   "question": "How many metres correspond to this time gap at constant speed? Round to the nearest metre.",
   "scene": "Speed 130 km/h Time gap 3 s",
@@ -355,7 +355,7 @@
  },
  {
   "id": 988,
-  "chapter": "Safe distance",
+  "chapter": "Recognising risks and responsible driving",
   "type": "choice",
   "question": "Does this gap meet the two-second guideline at a steady speed in good conditions?",
   "scene": "Speed 130 km/h Distance 66 m",
@@ -370,7 +370,7 @@
  },
  {
   "id": 989,
-  "chapter": "Safe distance",
+  "chapter": "Recognising risks and responsible driving",
   "type": "choice",
   "question": "Does this gap meet the two-second guideline at a steady speed in good conditions?",
   "scene": "Speed 130 km/h Distance 76 m",
@@ -385,7 +385,7 @@
  },
  {
   "id": 990,
-  "chapter": "Safe distance",
+  "chapter": "Recognising risks and responsible driving",
   "type": "choice",
   "question": "You can see 35 m of clear road. Can you stop within that distance at your present speed?",
   "scene": "Bend · 35 m clear Reaction 9 m Braking 16 m",
@@ -400,7 +400,7 @@
  },
  {
   "id": 991,
-  "chapter": "Safe distance",
+  "chapter": "Recognising risks and responsible driving",
   "type": "choice",
   "question": "You can see 35 m of clear road. Can you stop within that distance at your present speed?",
   "scene": "Bend · 35 m clear Reaction 12 m Braking 20 m",
@@ -415,7 +415,7 @@
  },
  {
   "id": 992,
-  "chapter": "Safe distance",
+  "chapter": "Recognising risks and responsible driving",
   "type": "choice",
   "question": "You can see 35 m of clear road. Can you stop within that distance at your present speed?",
   "scene": "Bend · 35 m clear Reaction 15 m Braking 25 m",
@@ -430,7 +430,7 @@
  },
  {
   "id": 993,
-  "chapter": "Safe distance",
+  "chapter": "Recognising risks and responsible driving",
   "type": "choice",
   "question": "You can see 35 m of clear road. Can you stop within that distance at your present speed?",
   "scene": "Bend · 35 m clear Reaction 19 m Braking 31 m",
@@ -445,7 +445,7 @@
  },
  {
   "id": 994,
-  "chapter": "Safe distance",
+  "chapter": "Recognising risks and responsible driving",
   "type": "choice",
   "question": "You can see 55 m of clear road. Can you stop within that distance at your present speed?",
   "scene": "Crest · 55 m clear Reaction 17 m Braking 28 m",
@@ -460,7 +460,7 @@
  },
  {
   "id": 995,
-  "chapter": "Safe distance",
+  "chapter": "Recognising risks and responsible driving",
   "type": "choice",
   "question": "You can see 55 m of clear road. Can you stop within that distance at your present speed?",
   "scene": "Crest · 55 m clear Reaction 19 m Braking 33 m",
@@ -475,7 +475,7 @@
  },
  {
   "id": 996,
-  "chapter": "Safe distance",
+  "chapter": "Recognising risks and responsible driving",
   "type": "choice",
   "question": "You can see 55 m of clear road. Can you stop within that distance at your present speed?",
   "scene": "Crest · 55 m clear Reaction 22 m Braking 38 m",
@@ -490,7 +490,7 @@
  },
  {
   "id": 997,
-  "chapter": "Safe distance",
+  "chapter": "Recognising risks and responsible driving",
   "type": "choice",
   "question": "You can see 55 m of clear road. Can you stop within that distance at your present speed?",
   "scene": "Crest · 55 m clear Reaction 26 m Braking 44 m",
@@ -505,7 +505,7 @@
  },
  {
   "id": 998,
-  "chapter": "Safe distance",
+  "chapter": "Recognising risks and responsible driving",
   "type": "choice",
   "question": "You can see 45 m of clear road. Can you stop within that distance at your present speed?",
   "scene": "Fog · 45 m clear Reaction 13 m Braking 22 m",
@@ -520,7 +520,7 @@
  },
  {
   "id": 999,
-  "chapter": "Safe distance",
+  "chapter": "Recognising risks and responsible driving",
   "type": "choice",
   "question": "You can see 45 m of clear road. Can you stop within that distance at your present speed?",
   "scene": "Fog · 45 m clear Reaction 15 m Braking 27 m",
@@ -535,7 +535,7 @@
  },
  {
   "id": 1000,
-  "chapter": "Safe distance",
+  "chapter": "Recognising risks and responsible driving",
   "type": "choice",
   "question": "You can see 45 m of clear road. Can you stop within that distance at your present speed?",
   "scene": "Fog · 45 m clear Reaction 19 m Braking 31 m",
@@ -550,7 +550,7 @@
  },
  {
   "id": 1001,
-  "chapter": "Safe distance",
+  "chapter": "Recognising risks and responsible driving",
   "type": "choice",
   "question": "You can see 45 m of clear road. Can you stop within that distance at your present speed?",
   "scene": "Fog · 45 m clear Reaction 22 m Braking 38 m",
@@ -565,7 +565,7 @@
  },
  {
   "id": 1002,
-  "chapter": "Safe distance",
+  "chapter": "Recognising risks and responsible driving",
   "type": "choice",
   "question": "You can see 70 m of clear road. Can you stop within that distance at your present speed?",
   "scene": "Queue · 70 m clear Reaction 22 m Braking 38 m",
@@ -580,7 +580,7 @@
  },
  {
   "id": 1003,
-  "chapter": "Safe distance",
+  "chapter": "Recognising risks and responsible driving",
   "type": "choice",
   "question": "You can see 70 m of clear road. Can you stop within that distance at your present speed?",
   "scene": "Queue · 70 m clear Reaction 25 m Braking 42 m",
@@ -595,7 +595,7 @@
  },
  {
   "id": 1004,
-  "chapter": "Safe distance",
+  "chapter": "Recognising risks and responsible driving",
   "type": "choice",
   "question": "You can see 70 m of clear road. Can you stop within that distance at your present speed?",
   "scene": "Queue · 70 m clear Reaction 28 m Braking 47 m",
@@ -610,7 +610,7 @@
  },
  {
   "id": 1005,
-  "chapter": "Safe distance",
+  "chapter": "Recognising risks and responsible driving",
   "type": "choice",
   "question": "You can see 70 m of clear road. Can you stop within that distance at your present speed?",
   "scene": "Queue · 70 m clear Reaction 32 m Braking 53 m",
@@ -625,7 +625,7 @@
  },
  {
   "id": 1006,
-  "chapter": "Safe distance",
+  "chapter": "Recognising risks and responsible driving",
   "type": "choice",
   "question": "You can see 60 m of clear road. Can you stop within that distance at your present speed?",
   "scene": "Night · 60 m clear Reaction 19 m Braking 31 m",
@@ -640,7 +640,7 @@
  },
  {
   "id": 1007,
-  "chapter": "Safe distance",
+  "chapter": "Recognising risks and responsible driving",
   "type": "choice",
   "question": "You can see 60 m of clear road. Can you stop within that distance at your present speed?",
   "scene": "Night · 60 m clear Reaction 21 m Braking 36 m",
@@ -655,7 +655,7 @@
  },
  {
   "id": 1008,
-  "chapter": "Safe distance",
+  "chapter": "Recognising risks and responsible driving",
   "type": "choice",
   "question": "You can see 60 m of clear road. Can you stop within that distance at your present speed?",
   "scene": "Night · 60 m clear Reaction 24 m Braking 41 m",
@@ -670,7 +670,7 @@
  },
  {
   "id": 1009,
-  "chapter": "Safe distance",
+  "chapter": "Recognising risks and responsible driving",
   "type": "choice",
   "question": "You can see 60 m of clear road. Can you stop within that distance at your present speed?",
   "scene": "Night · 60 m clear Reaction 28 m Braking 47 m",
@@ -685,7 +685,7 @@
  },
  {
   "id": 1010,
-  "chapter": "Safe distance",
+  "chapter": "Recognising risks and responsible driving",
   "type": "choice",
   "question": "You can see 50 m of clear road. Can you stop within that distance at your present speed?",
   "scene": "Heavy rain · 50 m clear Reaction 15 m Braking 25 m",
@@ -700,7 +700,7 @@
  },
  {
   "id": 1011,
-  "chapter": "Safe distance",
+  "chapter": "Recognising risks and responsible driving",
   "type": "choice",
   "question": "You can see 50 m of clear road. Can you stop within that distance at your present speed?",
   "scene": "Heavy rain · 50 m clear Reaction 17 m Braking 30 m",
@@ -715,7 +715,7 @@
  },
  {
   "id": 1012,
-  "chapter": "Safe distance",
+  "chapter": "Recognising risks and responsible driving",
   "type": "choice",
   "question": "You can see 50 m of clear road. Can you stop within that distance at your present speed?",
   "scene": "Heavy rain · 50 m clear Reaction 20 m Braking 35 m",
@@ -730,7 +730,7 @@
  },
  {
   "id": 1013,
-  "chapter": "Safe distance",
+  "chapter": "Recognising risks and responsible driving",
   "type": "choice",
   "question": "You can see 50 m of clear road. Can you stop within that distance at your present speed?",
   "scene": "Heavy rain · 50 m clear Reaction 24 m Braking 41 m",
@@ -745,7 +745,7 @@
  },
  {
   "id": 1014,
-  "chapter": "Hazards",
+  "chapter": "Recognising risks and responsible driving",
   "type": "multi",
   "question": "A ball rolls from behind parked cars outside a school.",
   "scene": "Dutch road sign J21",
@@ -765,7 +765,7 @@
  },
  {
   "id": 1015,
-  "chapter": "Hazards",
+  "chapter": "Recognising risks and responsible driving",
   "type": "multi",
   "question": "You are turning right across a parallel cycle lane.",
   "scene": "Dutch road sign J24",
@@ -785,7 +785,7 @@
  },
  {
   "id": 1016,
-  "chapter": "Hazards",
+  "chapter": "Recognising risks and responsible driving",
   "type": "multi",
   "question": "A van is slowing just before a zebra crossing.",
   "scene": "Dutch road sign J22",
@@ -805,7 +805,7 @@
  },
  {
   "id": 1017,
-  "chapter": "Hazards",
+  "chapter": "Recognising risks and responsible driving",
   "type": "multi",
   "question": "The barrier is rising, the red lights still flash and traffic ahead is queuing.",
   "scene": "Dutch road sign J10",
@@ -825,7 +825,7 @@
  },
  {
   "id": 1018,
-  "chapter": "Hazards",
+  "chapter": "Recognising risks and responsible driving",
   "type": "multi",
   "question": "One train has passed and the warning is still active.",
   "scene": "Dutch road sign J13",
@@ -845,7 +845,7 @@
  },
  {
   "id": 1019,
-  "chapter": "Hazards",
+  "chapter": "Recognising risks and responsible driving",
   "type": "multi",
   "question": "You see stationary traffic beyond the bend. There is still ample braking room.",
   "scene": "Dutch road sign J33",
@@ -865,7 +865,7 @@
  },
  {
   "id": 1020,
-  "chapter": "Hazards",
+  "chapter": "Recognising risks and responsible driving",
   "type": "multi",
   "question": "Rain has left standing water in your lane. You have time to respond.",
   "scene": "Dutch road sign J20",
@@ -885,7 +885,7 @@
  },
  {
   "id": 1021,
-  "chapter": "Hazards",
+  "chapter": "Recognising risks and responsible driving",
   "type": "multi",
   "question": "A shaded bridge looks icy. You are still on dry asphalt.",
   "scene": "Dutch road sign J36",
@@ -905,7 +905,7 @@
  },
  {
   "id": 1022,
-  "chapter": "Hazards",
+  "chapter": "Recognising risks and responsible driving",
   "type": "multi",
   "question": "You leave the shelter of a noise barrier on a windy day.",
   "scene": "Dutch road sign J31",
@@ -925,7 +925,7 @@
  },
  {
   "id": 1023,
-  "chapter": "Hazards",
+  "chapter": "Special roads and manoeuvres",
   "type": "multi",
   "question": "Yellow temporary lane lines cross the original white lines.",
   "scene": "Dutch road sign J16",
@@ -945,7 +945,7 @@
  },
  {
   "id": 1024,
-  "chapter": "Hazards",
+  "chapter": "Special roads and manoeuvres",
   "type": "multi",
   "question": "Your side of a narrow street is obstructed. An oncoming bus is close.",
   "scene": "Dutch road sign J18",
@@ -965,7 +965,7 @@
  },
  {
   "id": 1025,
-  "chapter": "Hazards",
+  "chapter": "Recognising risks and responsible driving",
   "type": "multi",
   "question": "A green light faces a junction blocked by a queue.",
   "scene": "Dutch road sign J32",
@@ -985,7 +985,7 @@
  },
  {
   "id": 1026,
-  "chapter": "Hazards",
+  "chapter": "Recognising risks and responsible driving",
   "type": "multi",
   "question": "The view around this bend is blocked by a hedge.",
   "scene": "Dutch road sign J2",
@@ -1005,7 +1005,7 @@
  },
  {
   "id": 1027,
-  "chapter": "Hazards",
+  "chapter": "Recognising risks and responsible driving",
   "type": "multi",
   "question": "You enter this area. Children are walking in the middle of the road.",
   "scene": "Dutch road sign G5",
@@ -1025,7 +1025,7 @@
  },
  {
   "id": 1028,
-  "chapter": "Hazards",
+  "chapter": "Recognising risks and responsible driving",
   "type": "multi",
   "question": "There is no other traffic in sight. You face this sign with a stop line.",
   "scene": "Dutch road sign B7",
@@ -1045,7 +1045,7 @@
  },
  {
   "id": 1029,
-  "chapter": "Hazards",
+  "chapter": "Recognising risks and responsible driving",
   "type": "multi",
   "question": "You approach a roundabout with shark teeth at your entrance.",
   "scene": "Dutch road sign D1",
@@ -1065,7 +1065,7 @@
  },
  {
   "id": 1030,
-  "chapter": "Hazards",
+  "chapter": "Special roads and manoeuvres",
   "type": "multi",
   "question": "You missed your motorway exit.",
   "scene": "Dutch road sign G1",
@@ -1085,7 +1085,7 @@
  },
  {
   "id": 1031,
-  "chapter": "Hazards",
+  "chapter": "Special roads and manoeuvres",
   "type": "multi",
   "question": "Your lane is ending in moving traffic.",
   "scene": "Dutch road sign L5",
@@ -1105,7 +1105,7 @@
  },
  {
   "id": 1032,
-  "chapter": "Hazards",
+  "chapter": "Recognising risks and responsible driving",
   "type": "multi",
   "question": "Traffic slows in a tunnel.",
   "scene": "Dutch road sign L13",
@@ -1125,7 +1125,7 @@
  },
  {
   "id": 1033,
-  "chapter": "Hazards",
+  "chapter": "Recognising risks and responsible driving",
   "type": "multi",
   "question": "A pedestrian with a white cane with red rings is starting to cross away from a zebra.",
   "scene": "Dutch road sign J23",
@@ -1145,7 +1145,7 @@
  },
  {
   "id": 1034,
-  "chapter": "Hazards",
+  "chapter": "Special roads and manoeuvres",
   "type": "multi",
   "question": "A car approaches the narrow section from the other end.",
   "scene": "Dutch road sign F5",
@@ -1165,7 +1165,7 @@
  },
  {
   "id": 1035,
-  "chapter": "Hazards",
+  "chapter": "Special roads and manoeuvres",
   "type": "multi",
   "question": "An oncoming van has already entered the narrow passage and cannot safely pass you.",
   "scene": "Dutch road sign F6",
@@ -1185,7 +1185,7 @@
  },
  {
   "id": 1036,
-  "chapter": "Hazards",
+  "chapter": "Recognising risks and responsible driving",
   "type": "multi",
   "question": "You plan to exit a roundabout. A cyclist on the same road is continuing beside you across your exit. No contrary signs apply.",
   "scene": "Dutch road sign J9",
@@ -1205,7 +1205,7 @@
  },
  {
   "id": 1037,
-  "chapter": "Hazards",
+  "chapter": "Recognising risks and responsible driving",
   "type": "multi",
   "question": "You approach an equal, uncontrolled junction. A tram comes from the left.",
   "scene": "Dutch road sign J14",
@@ -1225,7 +1225,7 @@
  },
  {
   "id": 1038,
-  "chapter": "Hazards",
+  "chapter": "Recognising risks and responsible driving",
   "type": "multi",
   "question": "A friend asks for a lift on the side of the road with this sign.",
   "scene": "Dutch road sign E2",
@@ -1245,7 +1245,7 @@
  },
  {
   "id": 1039,
-  "chapter": "Hazards",
+  "chapter": "Recognising risks and responsible driving",
   "type": "multi",
   "question": "Along this kerb, no other restriction applies. Which actions are allowed if safe?",
   "scene": "Dutch road sign E1",
@@ -1265,7 +1265,7 @@
  },
  {
   "id": 1040,
-  "chapter": "Hazards",
+  "chapter": "Special roads and manoeuvres",
   "type": "multi",
   "question": "Your passenger wants to change seats while you are on this road.",
   "scene": "Dutch road sign G3",

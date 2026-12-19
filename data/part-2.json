@@ -1,7 +1,7 @@
 [
  {
   "id": 81,
-  "chapter": "Lights & signals",
+  "chapter": "Signs, signals and road markings",
   "type": "choice",
   "question": "The priority-road sign is in your favour but your working traffic light is red. What must you do?",
   "scene": "",
@@ -17,7 +17,7 @@
  },
  {
   "id": 82,
-  "chapter": "Lights & signals",
+  "chapter": "Signs, signals and road markings",
   "type": "choice",
   "question": "A uniformed police officer directs you to stop while your light is green. Which instruction must you follow?",
   "scene": "",
@@ -33,7 +33,7 @@
  },
  {
   "id": 83,
-  "chapter": "Lights & signals",
+  "chapter": "Signs, signals and road markings",
   "type": "choice",
   "question": "At roadworks, a clearly identifiable authorised traffic controller directs you to wait. Is the direction binding even though the person is not a police officer?",
   "scene": "",
@@ -48,7 +48,7 @@
  },
  {
   "id": 84,
-  "chapter": "Lights & signals",
+  "chapter": "Signs, signals and road markings",
   "type": "choice",
   "question": "A Rijkswaterstaat road inspector’s vehicle displays an illuminated red STOP directed at you. Must you stop?",
   "scene": "",
@@ -63,7 +63,7 @@
  },
  {
   "id": 85,
-  "chapter": "Lights & signals",
+  "chapter": "Signs, signals and road markings",
   "type": "choice",
   "question": "A restriction has a plate reading “uitgezonderd” followed by a bicycle symbol. Which of these road users is exempt under that plate?",
   "scene": "",
@@ -79,7 +79,7 @@
  },
  {
   "id": 86,
-  "chapter": "Lights & signals",
+  "chapter": "Signs, signals and road markings",
   "type": "choice",
   "question": "You turn down a side street inside a signed restriction zone with no separate area map. There is no end-of-zone sign. Does the zone still apply?",
   "scene": "",
@@ -94,7 +94,7 @@
  },
  {
   "id": 87,
-  "chapter": "Stopping & parking",
+  "chapter": "Using the road",
   "type": "choice",
   "question": "You stop by the kerb, keep the engine running and wait for a friend who is still inside a shop. Does that count as parking?",
   "scene": "",
@@ -109,7 +109,7 @@
  },
  {
   "id": 88,
-  "chapter": "Stopping & parking",
+  "chapter": "Using the road",
   "type": "choice",
   "question": "A passenger is already waiting at the kerb. You stop only long enough for them to get in. Is that parking under the traffic rules?",
   "scene": "",
@@ -124,7 +124,7 @@
  },
  {
   "id": 89,
-  "chapter": "Stopping & parking",
+  "chapter": "Using the road",
   "type": "choice",
   "question": "You stop just long enough to carry a heavy washing machine directly from the van into the adjoining shop. Are you parking while actively unloading it?",
   "scene": "",
@@ -139,7 +139,7 @@
  },
  {
   "id": 90,
-  "chapter": "Stopping & parking",
+  "chapter": "Using the road",
   "type": "choice",
   "question": "Your passenger wants to get out alongside a continuous yellow kerb line. What should you do?",
   "scene": "",
@@ -155,7 +155,7 @@
  },
  {
   "id": 91,
-  "chapter": "Stopping & parking",
+  "chapter": "Using the road",
   "type": "choice",
   "question": "A broken yellow line runs along the kerb. No other restrictions apply. What does it prohibit?",
   "scene": "",
@@ -171,7 +171,7 @@
  },
  {
   "id": 92,
-  "chapter": "Stopping & parking",
+  "chapter": "Using the road",
   "type": "choice",
   "question": "At a broken yellow kerb line, your passenger is ready to get out immediately. You can stop safely and no other restrictions apply. May you do so?",
   "scene": "",
@@ -186,7 +186,7 @@
  },
  {
   "id": 93,
-  "chapter": "Stopping & parking",
+  "chapter": "Using the road",
   "type": "choice",
   "question": "On an otherwise unrestricted road, which location is outside the stopping ban around a zebra crossing?",
   "scene": "",
@@ -202,7 +202,7 @@
  },
  {
   "id": 94,
-  "chapter": "Stopping & parking",
+  "chapter": "Using the road",
   "type": "choice",
   "question": "A cycle lane has a broken boundary and painted bicycle symbols. May you stop in it to collect a parcel?",
   "scene": "",
@@ -217,7 +217,7 @@
  },
  {
   "id": 95,
-  "chapter": "Stopping & parking",
+  "chapter": "Using the road",
   "type": "choice",
   "question": "On a street with a marked cycle lane, which areas are covered by the cycle-lane stopping ban?",
   "scene": "",
@@ -233,7 +233,7 @@
  },
  {
   "id": 96,
-  "chapter": "Stopping & parking",
+  "chapter": "Using the road",
   "type": "choice",
   "question": "A marked bus lane runs along the kerb. Which restriction applies to the carriageway directly alongside it?",
   "scene": "",
@@ -249,7 +249,7 @@
  },
  {
   "id": 97,
-  "chapter": "Stopping & parking",
+  "chapter": "Using the road",
   "type": "choice",
   "question": "You need to consult a map while driving through a road tunnel. Where should you make this planned stop?",
   "scene": "",
@@ -265,7 +265,7 @@
  },
  {
   "id": 98,
-  "chapter": "Stopping & parking",
+  "chapter": "Using the road",
   "type": "choice",
   "question": "At an empty junction you want to stop on the junction itself to hand a parcel to someone. Is that permitted?",
   "scene": "",
@@ -280,7 +280,7 @@
  },
  {
   "id": 99,
-  "chapter": "Stopping & parking",
+  "chapter": "Using the road",
   "type": "choice",
   "question": "A bus stop has no block markings. How far from its sign does the specific stopping prohibition extend on either side, apart from immediate passenger transfers?",
   "scene": "",
@@ -296,7 +296,7 @@
  },
  {
   "id": 100,
-  "chapter": "Stopping & parking",
+  "chapter": "Using the road",
   "type": "choice",
   "question": "A bus stop has a clearly marked block pattern along the kerb. What determines the length of its specific stopping restriction?",
   "scene": "",
@@ -312,7 +312,7 @@
  },
  {
   "id": 101,
-  "chapter": "Stopping & parking",
+  "chapter": "Using the road",
   "type": "choice",
   "question": "At a bus stop, a passenger is ready to board your car immediately. No bus is being obstructed and there is no other restriction. Is this brief stop allowed?",
   "scene": "",
@@ -327,7 +327,7 @@
  },
  {
   "id": 102,
-  "chapter": "Stopping & parking",
+  "chapter": "Using the road",
   "type": "choice",
   "question": "At a marked bus stop, which activity has a specific exception to the usual stopping prohibition if safe and otherwise lawful?",
   "scene": "",
@@ -343,7 +343,7 @@
  },
  {
   "id": 103,
-  "chapter": "Stopping & parking",
+  "chapter": "Using the road",
   "type": "choice",
   "question": "You find a parking spot four metres from a junction, with no signs nearby. May you park there?",
   "scene": "",
@@ -358,7 +358,7 @@
  },
  {
   "id": 104,
-  "chapter": "Stopping & parking",
+  "chapter": "Using the road",
   "type": "choice",
   "question": "Your car is entirely six metres from the nearest junction. There is no crossing or other restriction and it is safe. May you park here?",
   "scene": "",
@@ -373,7 +373,7 @@
  },
  {
   "id": 105,
-  "chapter": "Stopping & parking",
+  "chapter": "Using the road",
   "type": "choice",
   "question": "You own the driveway. May you park across its entrance on the public road?",
   "scene": "",
@@ -388,7 +388,7 @@
  },
  {
   "id": 106,
-  "chapter": "Stopping & parking",
+  "chapter": "Using the road",
   "type": "choice",
   "question": "Outside a built-up area, which rule applies on the carriageway of a priority road?",
   "scene": "",
@@ -404,7 +404,7 @@
  },
  {
   "id": 107,
-  "chapter": "Stopping & parking",
+  "chapter": "Using the road",
   "type": "choice",
   "question": "A bay is reserved for immediate loading and unloading. Which activity matches that purpose?",
   "scene": "",
@@ -420,7 +420,7 @@
  },
  {
   "id": 108,
-  "chapter": "Stopping & parking",
+  "chapter": "Using the road",
   "type": "choice",
   "question": "The bays of a signed car park are full. Where may you park within this car park?",
   "scene": "",
@@ -436,7 +436,7 @@
  },
  {
   "id": 109,
-  "chapter": "Stopping & parking",
+  "chapter": "Using the road",
   "type": "choice",
   "question": "What do you need to use a permit-only space during restricted hours?",
   "scene": "",
@@ -452,7 +452,7 @@
  },
  {
   "id": 110,
-  "chapter": "Stopping & parking",
+  "chapter": "Using the road",
   "type": "choice",
   "question": "A bay is marked exclusively for charging electric vehicles. You have an electric car but will not charge it. May you park there?",
   "scene": "",
@@ -467,7 +467,7 @@
  },
  {
   "id": 111,
-  "chapter": "Stopping & parking",
+  "chapter": "Using the road",
   "type": "choice",
   "question": "You wait alongside a parked car while your passenger shops. Your hazard lights are flashing. Does this still count as illegal double parking?",
   "scene": "",
@@ -482,7 +482,7 @@
  },
  {
   "id": 112,
-  "chapter": "Stopping & parking",
+  "chapter": "Using the road",
   "type": "choice",
   "question": "A street is narrow and there are no signs allowing pavement parking. May you park with two wheels on the pavement to leave more room?",
   "scene": "",
@@ -497,7 +497,7 @@
  },
  {
   "id": 113,
-  "chapter": "Stopping & parking",
+  "chapter": "Using the road",
   "type": "choice",
   "question": "An ordinary no-parking sign stands on the right, outside any zone. Which side of the road does that sign restrict?",
   "scene": "",
@@ -513,7 +513,7 @@
  },
  {
   "id": 114,
-  "chapter": "Stopping & parking",
+  "chapter": "Using the road",
   "type": "choice",
   "question": "Inside a signed erf, where may you normally park a car?",
   "scene": "",
@@ -529,7 +529,7 @@
  },
  {
   "id": 115,
-  "chapter": "Stopping & parking",
+  "chapter": "Using the road",
   "type": "choice",
   "question": "You arrive at 10:08 in a blue-lined bay while the disc requirement applies. To what time may you round your arrival on the disc?",
   "scene": "",
@@ -545,7 +545,7 @@
  },
  {
   "id": 116,
-  "chapter": "Stopping & parking",
+  "chapter": "Using the road",
   "type": "choice",
   "question": "Your disc shows 14:30 and the sign allows 90 minutes. By what time must you leave if the restriction continues all afternoon?",
   "scene": "",
@@ -561,7 +561,7 @@
  },
  {
   "id": 117,
-  "chapter": "Stopping & parking",
+  "chapter": "Using the road",
   "type": "choice",
   "question": "Your car has a windscreen. Where should the parking disc be displayed in a blue-lined bay during controlled hours?",
   "scene": "",
@@ -577,7 +577,7 @@
  },
  {
   "id": 118,
-  "chapter": "Stopping & parking",
+  "chapter": "Using the road",
   "type": "choice",
   "question": "A device automatically moves the disc’s displayed arrival time forward while your car stays parked. Is this allowed?",
   "scene": "",
@@ -592,7 +592,7 @@
  },
  {
   "id": 119,
-  "chapter": "Stopping & parking",
+  "chapter": "Using the road",
   "type": "choice",
   "question": "A blue-zone plate states “ma t/m vr 09.00–18.00”. Which arrival falls inside the disc requirement?",
   "scene": "",
@@ -608,7 +608,7 @@
  },
  {
   "id": 120,
-  "chapter": "Stopping & parking",
+  "chapter": "Using the road",
   "type": "choice",
   "question": "In a blue zone you display a correctly set disc. Where may you park if no other restrictions apply?",
   "scene": "",
@@ -624,7 +624,7 @@
  },
  {
   "id": 121,
-  "chapter": "Stopping & parking",
+  "chapter": "Using the road",
   "type": "choice",
   "question": "Your passenger left their disabled parking card in the car. Today’s journey has no connection to transporting them. May you use the card for a disabled bay?",
   "scene": "",
@@ -639,7 +639,7 @@
  },
  {
   "id": 122,
-  "chapter": "Stopping & parking",
+  "chapter": "Using the road",
   "type": "choice",
   "question": "A disabled bay is reserved for one registration number. Which vehicle may park there?",
   "scene": "",
@@ -655,7 +655,7 @@
  },
  {
   "id": 123,
-  "chapter": "Stopping & parking",
+  "chapter": "Using the road",
   "type": "choice",
   "question": "A disabled parking bay has a signed maximum stay but no blue line. You qualify to use the bay. Must you also display a parking disc?",
   "scene": "",
@@ -670,7 +670,7 @@
  },
  {
   "id": 124,
-  "chapter": "Stopping & parking",
+  "chapter": "Using the road",
   "type": "choice",
   "question": "You transport a valid disabled parking card holder and display the card and disc correctly. At a standard E1 no-parking sign with no other restrictions, how long is the parking exemption?",
   "scene": "",
@@ -686,7 +686,7 @@
  },
  {
   "id": 125,
-  "chapter": "Other road users",
+  "chapter": "Using the road",
   "type": "choice",
   "question": "Someone is walking alongside a bicycle and pushing it across the street. Which rules apply to that person?",
   "scene": "",
@@ -702,7 +702,7 @@
  },
  {
   "id": 126,
-  "chapter": "Other road users",
+  "chapter": "Using the road",
   "type": "choice",
   "question": "You see someone riding a horse on the road. Is the rider classed as a driver under Dutch traffic rules?",
   "scene": "",
@@ -717,7 +717,7 @@
  },
  {
   "id": 127,
-  "chapter": "Other road users",
+  "chapter": "Using the road",
   "type": "choice",
   "question": "A mobility scooter designed as a disabled vehicle crosses from one pavement to the other. Which rules apply to its user during that crossing?",
   "scene": "",
@@ -733,7 +733,7 @@
  },
  {
   "id": 128,
-  "chapter": "Other road users",
+  "chapter": "Using the road",
   "type": "choice",
   "question": "Two ordinary cyclists ride alongside one another. Is this allowed in principle?",
   "scene": "",
@@ -748,7 +748,7 @@
  },
  {
   "id": 129,
-  "chapter": "Other road users",
+  "chapter": "Using the road",
   "type": "choice",
   "question": "Two riders on blue-plate light mopeds are riding side by side. Do they have the same permission to ride abreast as two cyclists?",
   "scene": "",
@@ -763,7 +763,7 @@
  },
  {
   "id": 130,
-  "chapter": "Other road users",
+  "chapter": "Using the road",
   "type": "choice",
   "question": "There is no pavement or footpath but there is a cycle path. Where should you expect a pedestrian walking along the road?",
   "scene": "",
@@ -779,7 +779,7 @@
  },
  {
   "id": 131,
-  "chapter": "Other road users",
+  "chapter": "Using the road",
   "type": "choice",
   "question": "A country road has no pavement, footpath or cycle path. Where may pedestrians walk?",
   "scene": "",
@@ -795,7 +795,7 @@
  },
  {
   "id": 132,
-  "chapter": "Other road users",
+  "chapter": "Using the road",
   "type": "choice",
   "question": "A three-wheeled cargo cycle is 90 cm wide including its load. There is a compulsory cycle path. What may its rider use?",
   "scene": "",
@@ -811,7 +811,7 @@
  },
  {
   "id": 133,
-  "chapter": "Other road users",
+  "chapter": "Using the road",
   "type": "choice",
   "question": "There is only an optional cycle path next to a normal street. May a cyclist choose to ride on the carriageway instead?",
   "scene": "",
@@ -826,7 +826,7 @@
  },
  {
   "id": 134,
-  "chapter": "Other road users",
+  "chapter": "Using the road",
   "type": "choice",
   "question": "A standard yellow-plate two-wheel moped is riding along a street with a bicycle-only path and no shared cycle/moped path. Where should you expect it?",
   "scene": "",
@@ -842,7 +842,7 @@
  },
  {
   "id": 135,
-  "chapter": "Other road users",
+  "chapter": "Using the road",
   "type": "choice",
   "question": "A mobility scooter classed as a disabled vehicle is using the cycle path. Is this type of vehicle allowed there in principle?",
   "scene": "",
@@ -857,7 +857,7 @@
  },
  {
   "id": 136,
-  "chapter": "Other road users",
+  "chapter": "Using the road",
   "type": "choice",
   "question": "There is no bridle path on a rural road. Where are horse riders permitted to travel?",
   "scene": "",
@@ -873,7 +873,7 @@
  },
  {
   "id": 137,
-  "chapter": "Other road users",
+  "chapter": "Using the road",
   "type": "choice",
   "question": "Your car is moving slowly near the kerb. May a cyclist overtake your car on the right if safe?",
   "scene": "",
@@ -888,7 +888,7 @@
  },
  {
   "id": 138,
-  "chapter": "Other road users",
+  "chapter": "Using the road",
   "type": "choice",
   "question": "One cyclist catches up with another cyclist on a normal straight cycle path. Which side is used to overtake?",
   "scene": "",
@@ -904,7 +904,7 @@
  },
  {
   "id": 139,
-  "chapter": "Other road users",
+  "chapter": "Who goes first?",
   "type": "choice",
   "question": "On entering an erf, where can you expect pedestrians to be walking lawfully?",
   "scene": "",
@@ -920,7 +920,7 @@
  },
  {
   "id": 140,
-  "chapter": "Other road users",
+  "chapter": "Who goes first?",
   "type": "choice",
   "question": "A person with a white cane with red rings wants to cross where there is no zebra. What must you do?",
   "scene": "",
@@ -936,7 +936,7 @@
  },
  {
   "id": 141,
-  "chapter": "Other road users",
+  "chapter": "Who goes first?",
   "type": "choice",
   "question": "A person who clearly has difficulty walking is trying to cross an ordinary road away from a zebra. Must you let them go first?",
   "scene": "",
@@ -951,7 +951,7 @@
  },
  {
   "id": 142,
-  "chapter": "Other road users",
+  "chapter": "Who goes first?",
   "type": "choice",
   "question": "A pedestrian at an unsignalled zebra is clearly about to step onto it. When does your duty to let them cross begin?",
   "scene": "",
@@ -967,7 +967,7 @@
  },
  {
   "id": 143,
-  "chapter": "Other road users",
+  "chapter": "Who goes first?",
   "type": "choice",
   "question": "At an unsignalled zebra, a cyclist dismounts and pushes the bicycle to cross. Must an ordinary car driver let them cross?",
   "scene": "",
@@ -982,7 +982,7 @@
  },
  {
   "id": 144,
-  "chapter": "Other road users",
+  "chapter": "Who goes first?",
   "type": "choice",
   "question": "A cyclist stays mounted and rides across an unsignalled zebra. Do the zebra stripes alone give the rider the same right as a pedestrian?",
   "scene": "",
@@ -997,7 +997,7 @@
  },
  {
   "id": 145,
-  "chapter": "Other road users",
+  "chapter": "Who goes first?",
   "type": "choice",
   "question": "A person in a powered wheelchair is about to cross at an unsignalled zebra. Must you give them the opportunity to cross?",
   "scene": "",
@@ -1012,7 +1012,7 @@
  },
  {
   "id": 146,
-  "chapter": "Other road users",
+  "chapter": "Special roads and manoeuvres",
   "type": "choice",
   "question": "A tram stops and passengers must cross your lane to reach it. How should you pass on the door side?",
   "scene": "",
@@ -1028,7 +1028,7 @@
  },
  {
   "id": 147,
-  "chapter": "Other road users",
+  "chapter": "Special roads and manoeuvres",
   "type": "choice",
   "question": "A stopped bus has passengers stepping down across the side where you want to pass. Does your duty to allow them to get off depend on there being a zebra crossing?",
   "scene": "",
@@ -1043,7 +1043,7 @@
  },
  {
   "id": 148,
-  "chapter": "Other road users",
+  "chapter": "Special roads and manoeuvres",
   "type": "choice",
   "question": "In a built-up area, a bus at a bus stop signals to pull out. You can slow down safely. What must you do?",
   "scene": "",
@@ -1059,7 +1059,7 @@
  },
  {
   "id": 149,
-  "chapter": "Other road users",
+  "chapter": "Special roads and manoeuvres",
   "type": "choice",
   "question": "Outside a built-up area, a bus signals to leave a stop. Does the special rule requiring ordinary drivers to let the bus pull out apply here?",
   "scene": "",
@@ -1074,7 +1074,7 @@
  },
  {
   "id": 150,
-  "chapter": "Other road users",
+  "chapter": "Special roads and manoeuvres",
   "type": "choice",
   "question": "A Dutch ambulance using flashing blue lights and a two-tone siren is approaching. What is required?",
   "scene": "",
@@ -1090,7 +1090,7 @@
  },
  {
   "id": 151,
-  "chapter": "Other road users",
+  "chapter": "Special roads and manoeuvres",
   "type": "choice",
   "question": "A roadside maintenance vehicle shows only an amber beacon. Does that light alone make it a priority vehicle?",
   "scene": "",
@@ -1105,7 +1105,7 @@
  },
  {
   "id": 152,
-  "chapter": "Other road users",
+  "chapter": "Special roads and manoeuvres",
   "type": "choice",
   "question": "At an uncontrolled junction of equal roads, a clearly marked motor funeral procession is already passing. May you slip between two of its vehicles?",
   "scene": "",
@@ -1120,7 +1120,7 @@
  },
  {
   "id": 153,
-  "chapter": "Other road users",
+  "chapter": "Special roads and manoeuvres",
   "type": "choice",
   "question": "The first vehicle in a legally recognised military convoy crossed on green. Your light is now green but the convoy is still passing. May the rest of that convoy continue?",
   "scene": "",
@@ -1135,7 +1135,7 @@
  },
  {
   "id": 154,
-  "chapter": "Other road users",
+  "chapter": "Who goes first?",
   "type": "choice",
   "question": "A pedestrian signal flashes green while you wait at a junction. What does that mean for pedestrians?",
   "scene": "",
@@ -1151,7 +1151,7 @@
  },
  {
   "id": 155,
-  "chapter": "Other road users",
+  "chapter": "Who goes first?",
   "type": "choice",
   "question": "The pedestrian signal turns red while someone is halfway across. What should you expect?",
   "scene": "",
@@ -1167,7 +1167,7 @@
  },
  {
   "id": 156,
-  "chapter": "Other road users",
+  "chapter": "Special roads and manoeuvres",
   "type": "choice",
   "question": "A clearly identifiable authorised school crossing patrol gives the official stop signal. Are you required to stop?",
   "scene": "",
@@ -1182,7 +1182,7 @@
  },
  {
   "id": 157,
-  "chapter": "Driver fitness",
+  "chapter": "Driving laws and responsibilities",
   "type": "choice",
   "question": "What is the Dutch blood alcohol limit for a novice car driver?",
   "scene": "",
@@ -1198,7 +1198,7 @@
  },
  {
   "id": 158,
-  "chapter": "Driver fitness",
+  "chapter": "Driving laws and responsibilities",
   "type": "choice",
   "question": "An experienced driver has a blood alcohol level of 0.6‰. Is this over the Dutch limit?",
   "scene": "",
@@ -1213,7 +1213,7 @@
  },
  {
   "id": 159,
-  "chapter": "Driver fitness",
+  "chapter": "Driving laws and responsibilities",
   "type": "choice",
   "question": "You passed your first driving test at 42 last year. Which blood alcohol limit applies to you now?",
   "scene": "",
@@ -1229,7 +1229,7 @@
  },
  {
   "id": 160,
-  "chapter": "Driver fitness",
+  "chapter": "Driving laws and responsibilities",
   "type": "choice",
   "question": "You had several drinks late last night. Does a full night's sleep guarantee that you are below the limit?",
   "scene": "",

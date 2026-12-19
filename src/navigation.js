@@ -8,7 +8,7 @@ function rememberPage(){
  if(!state?.page)return
  const search=$('lessonSearch')||$('search')
  const units=Array.from(root.querySelectorAll('details.unit[open]'),el=>el.id)
- history.replaceState({...state,y:window.scrollY,query:search?.value,units,all:$('bookToggle')?.getAttribute('aria-pressed')==='true'},'')
+ history.replaceState({...state,y:window.scrollY,testsOpen:$('chapterTests')?.open,query:search?.value,units,all:$('bookToggle')?.getAttribute('aria-pressed')==='true'},'')
 }
 function visit(page,path,title,data={},replace=false){
  if(!browserNav)return
@@ -64,8 +64,10 @@ function restorePage(state){
  try{
   const route=state?.parent||state||{}
   const {page,slot,at,index}=route
-  if(page==='chapter'&&courseByChapter[route.chapter]){
-   chapter(route.chapter,route.unit)
+  const ch=route.routeVersion===2?route.chapter:previousChapter(route.chapter,route.unit)
+  if(page==='chapter'&&courseByChapter[ch]){
+   chapter(ch,route.unit)
+   if(route.testsOpen!=null)$('chapterTests').open=route.testsOpen
    if(route.all)flipBook($('bookToggle'))
    if(route.units)for(const el of root.querySelectorAll('details.unit'))el.open=route.units.includes(el.id)
   }else if(page==='guided'&&courseUnits[route.unit])guidedLesson(route.unit)
@@ -95,7 +97,7 @@ function restorePage(state){
   }else if(!fallback&&state.page==='panel'){
    if(state.kind==='overview')overview()
    if(state.kind==='rule')focusRule(current().id)
-   if(state.kind==='summary')studyInPlace(names.indexOf(current().cat))
+   if(state.kind==='summary')studyInPlace(names.indexOf(current().chapter))
    if(state.kind==='lesson')reviewLesson(state.n)
    if(state.kind==='round')roundComplete()
   }
@@ -127,6 +129,14 @@ function startNavigation(){
 function openEntryPage(){
  const entryHash=location.hash
  home()
+ if(entryHash==='#chapters')return topicsView()
+ const chapterLink=entryHash.match(/^#chapters\/([1-8])(?:\/(tests|lesson\/(\d+)))?$/)
+ if(chapterLink){
+  const n=Number(chapterLink[3])-1
+  return chapter(Number(chapterLink[1])-1,chapterLink[2]==='tests'?-2:courseUnits[n]?n:undefined)
+ }
+ const lessonLink=entryHash.match(/^#learn\/(\d+)$/)
+ if(lessonLink&&courseUnits[Number(lessonLink[1])-1])return guidedLesson(Number(lessonLink[1])-1)
  if(entryHash==='#plan')return learningPlan()
  // Public website entry points
 }

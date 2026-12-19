@@ -1,10 +1,9 @@
 'use strict'
 const $=s=>document.getElementById(s), root=$('main'),dialog=$('modal'),key='rijlab-en-v1'
-const topics={'Road signs':'sign','Priority':'cross','Speed limits':'speed','Hazards':'eye','Road use':'car','Other road users':'person','Lights & signals':'sun','Stopping & parking':'park','Safe distance':'clock','Vehicle':'car','Driver fitness':'person','Safety':'shield','Licence & load':'load'}
-const names=Object.keys(topics),total=bank.length,fmt=n=>n.toLocaleString('en-GB'),esc=s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;')
+const total=bank.length,fmt=n=>n.toLocaleString('en-GB'),esc=s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;')
 const button=(txt,fn,cls='',ic='',extra='')=>`<button type="button" class="${cls}" onclick="${fn}" ${extra}>${ic?icon(ic):''}${txt}</button>`
 const link=(url,txt)=>`<a href="${esc(url)}" target="_blank" rel="noopener noreferrer">${txt}</a>`
-const empty=()=>({seen:{},history:[],flags:{},runs:{}})
+const empty=()=>({routeVersion:2,seen:{},history:[],flags:{},runs:{}})
 let db=empty(),storageOK=true,s=null,last=null,reviewing=false,view='home',filter='',size=10,drag=null
 function runSlot(run){
  if(run.exam||run.warm)return 'exam'
@@ -20,7 +19,7 @@ function migrateProgress(data){
  data.runs??={}
  if(data.run)data.runs[runSlot(data.run)]??=data.run
  delete data.run
- return data
+ return upgradeRoute(data)
 }
 try{db=migrateProgress(JSON.parse(localStorage.getItem(key))||db)}catch{storageOK=false}
 function save(){try{localStorage.setItem(key,JSON.stringify(db))}catch{storageOK=false}}
@@ -34,7 +33,7 @@ view=v;s=null;reviewing=false;dialog.close();window.scrollTo(0,0)
 $('head').innerHTML=`<div class="wrap bar"><button class="logo" onclick="home()" aria-label="Free Driving Theory home"><span><svg width="26" height="26" viewBox="0 0 32 32"><path d="M4 28 11 4H21L28 28Z" fill="white"/><path d="M16 4V28" stroke="#3158e6" stroke-dasharray="4 4" stroke-width="2.6"/></svg></span>Free Driving Theory</button><nav>${[['Practice','home','home'],['Chapters','topicsView','book'],['Progress','progress','stats'],['Sign guide','guide','sign']].map(([t,id,ic])=>button(t,id+'()',v===id?'active':'',ic)).join('')}</nav><div class="lang"><i></i> English</div></div>`
 $('foot').innerHTML=`<div class="wrap bar"><span>Beta · Guido van de Graaf with AI · Errors possible</span><a href="https://freedrivingtheory.nl/about-us/">About us</a><a href="https://freedrivingtheory.nl/about-us/#contact">Contact Free Driving Theory</a>${button('Privacy','privacy()','text')}${button('Sources & exam format','about()','text','info')}</div>`
 }
-function about(){modal(`<h2>About Free Driving Theory</h2><p>English practice for the Dutch category B car theory exam. The ${fmt(total)} original questions include variations of similar scenarios. The road photographs are AI-generated illustrations. Use the stated conditions, sign insets and measurements for each problem. Junction diagrams show the intended routes in white. There is no affiliation with CBR or instructor certification.</p><h3>Exam simulation</h3><p>Two warm-ups, then 52 questions, including two randomly placed trial questions. Pass with 44 out of 50. Here the countdown starts after the warm-ups. Topic distribution, illustrations and controls are for practice.</p><p>${link(CBR,'CBR exam rules')} · ${link('https://www.cbr.nl/nl/service/nl/nl/testvragen-in-het-theorie-examen-1','Trial questions')}</p><h3>Check the rules</h3><p>Each explanation links to a source. The current Dutch rules take precedence over translations. Some questions test safe choices or calculation skills rather than a legal requirement.</p><p>${link(RVV,'RVV 1990 and official signs')} · ${link(EN,'English government handbook (2024)')} · ${link(SPEED,'Motorway limits')} · ${link(TOW,'Trailer licences')}</p><p>Progress is stored in this browser on this device. Clearing site data removes it.</p>`)}
+function about(){modal(`<h2>About Free Driving Theory</h2><p>English practice for the Dutch category B car theory exam. The ${fmt(total)} original questions include variations of similar scenarios. The road photographs are AI-generated illustrations. Use the stated conditions, sign insets and measurements for each problem. Junction diagrams show the intended routes in white. There is no affiliation with CBR or instructor certification.</p><h3>Exam simulation</h3><p>Two warm-ups, then 52 questions, including two randomly placed trial questions. Pass with 44 out of 50. Here the countdown starts after the warm-ups. Topic distribution, illustrations and controls are for practice.</p><p>${link(CBR,'CBR exam rules')} · ${link('https://www.cbr.nl/nl/service/nl/nl/testvragen-in-het-theorie-examen-1','Trial questions')}</p><h3>How the course is organised</h3><p>Our eight chapters cover the ${link(cbrSubjects,'CBR subject areas')} in our own study order. See the ${link(bRequirements,'Dutch category B requirements')}. We use independent examples and questions.</p><h3>Check the rules</h3><p>Each explanation links to a source. The current Dutch rules take precedence over translations. Some questions test safe choices or calculation skills rather than a legal requirement.</p><p>${link(RVV,'RVV 1990 and official signs')} · ${link(EN,'English government handbook (2024)')} · ${link(SPEED,'Motorway limits')} · ${link(TOW,'Trailer licences')}</p><p>Progress is stored in this browser on this device. Clearing site data removes it.</p>`)}
 function modal(html){dialog.innerHTML=button('','dialog.close()','x','close','aria-label="Close dialog"')+html;if(!dialog.open)dialog.showModal();dialog.scrollTop=0}
 const track=(n,max)=>`<div class="track"><div style="width:${100*n/max}%"></div></div>`
 const tile=(ic,title,line,fn,cl='')=>button(`<span class="tileicon ${cl}">${icon(ic,25)}</span><span><b>${title}</b><small>${line}</small></span>`,fn,'tile')
@@ -56,7 +55,7 @@ function savedRow(slot,label){
  else if(test?.mode==='mastery')detail='Round '+test.round+' · '+detail+' · '+masteryCount(run)+' of '+run.ids.length+' correct'
  else detail+=' · '+Object.keys(run.checked).length+' checked'
  let title=esc(run.title)
- if(test)title='Guided learning · '+title
+ if(test)title=(test.legacyTopic==null?'Guided learning':'Earlier course')+' · '+title
  if(run.warm)title='Mock exam · Warm-up'
  if(slot==='lesson')title='Guided learning · '+title
  if(slot==='quick')title+=' · '+run.ids.length+' random questions'
@@ -109,7 +108,7 @@ function home(){
  // Public website study links
 }
 function guide(){
-nav('guide');root.innerHTML=`<div class="intro"><h1>Sign guide</h1>${button('Practise signs','chapter(0,-2)','primary')}</div><input id="search" type="search" placeholder="Search ${SIGNS.length} signs by code or meaning" aria-label="Search signs" oninput="showSigns(this.value)"><section class="signs" id="signs"></section>`;showSigns('')
+nav('guide');root.innerHTML=`<div class="intro"><h1>Sign guide</h1>${button('Practise signs','chapter(6,-2)','primary')}</div><input id="search" type="search" placeholder="Search ${SIGNS.length} signs by code or meaning" aria-label="Search signs" oninput="showSigns(this.value)"><section class="signs" id="signs"></section>`;showSigns('')
 }
 function showSigns(q){$('signs').innerHTML=SIGNS.filter(([c,n,,w])=>[c,n,w].join(' ').toLowerCase().includes(q.trim().toLowerCase())).map(([c,n,,w])=>`<article>${pic(c)}<small>${c}</small><b>${n}</b><p>${w}</p></article>`).join('')||'<p>No matching signs. Try a different word.</p>'}
 function progress(){
@@ -156,14 +155,14 @@ function pick(pool,n){
 }
 function begin(n,len){
 if(n===0&&db.runs.quick)return resume('quick')
-let pool=[bank,missed(),marked(),bank.filter(q=>!db.seen[q.id])][n]||bank.filter(q=>q.cat===names[n-4])
+let pool=[bank,missed(),marked(),bank.filter(q=>!db.seen[q.id])][n]||bank.filter(q=>q.chapter===names[n-4])
 let a=pick(pool,len)
 if(!a.length)return home()
 start(a,['Quick practice','Review mistakes','Saved questions','Unseen questions'][n]||names[n-4])
 }
 function exam(){
 let sizes=[7,6,4,3,5,4,4,4,3,3,3,3,3],out=[],except=s?.warm?s.ids:[]
-names.forEach((t,i)=>{let pool=bank.filter(o=>o.cat===t&&!except.includes(o.id))
+oldTopics.forEach((t,i)=>{let pool=bank.filter(o=>o.cat===t&&!except.includes(o.id))
 let need=t==='Road signs'?['image','choice']:t==='Priority'?[]:t==='Speed limits'?['number']:[]
 let force=need.map(k=>pick(pool.filter(o=>o.type===k),1)[0])
 if(t==='Priority')for(let g of ['triple','crossmulti'])force.push(pick(pool.filter(o=>o.group===g),1)[0])
@@ -242,7 +241,7 @@ root.innerHTML=`<div class="quiz">
 ${selected?'<p class="bookmarkHint">'+(examReview?'Find this question in Overview. It will be saved when you submit.':'Find it in Progress &rsaquo; Saved questions. Select Saved again to remove it.')+'</p>':''}
 ${mastery?`<p class="masteryStatus" role="status">Round ${mastery.round} · ${correct} of ${s.ids.length} correct · ${attempts} answer ${attempts===1?'attempt':'attempts'}</p>${track(correct,s.ids.length)}`:track(position+1,ids.length)}
 <div class="question ${q.art?'hasart':''}">${q.art?`<div class="figure"><div class="scene" id="scene">${q.art(roadInteraction(q,lock))}</div>${q.clip?button('Play approach','play()','clip','play'):''}</div>`:''}
-<section><div class="cap">${s.exam&&!reviewing?'Car theory':q.cat}${reviewing&&s.trial.includes(q.id)?' · Unscored trial':''}</div>
+<section><div class="cap">${s.exam&&!reviewing?'Car theory':q.chapter}${reviewing&&s.trial.includes(q.id)?' · Unscored trial':''}</div>
 <h1 tabindex="-1">${esc(q.q)}</h1><p class="hint">${hint}</p>
 ${q.type==='order'?`<div class="slots">${many(q.opts.length,i=>button((i+1)+'. '+(a?.[i]||'…'),'unplace('+i+')','','',`ondragover="event.preventDefault()" ondrop="dropChoice(event,${i})" ${lock?'disabled':''}`))}</div>`:''}
 <div class="options ${q.type}">${q.type==='number'?`<label><input id="number" type="text" inputmode="decimal" aria-describedby="numberNote" autocomplete="off" aria-label="Answer in ${q.unit}" value="${esc(a||'')}" oninput="numberChange(this)" ${lock?'disabled':''}> ${q.unit}</label><small id="numberNote" role="status"></small>`:s.options[s.i].map((x,i)=>{
@@ -366,7 +365,7 @@ if(!qs.length){delete db.runs[runSlot(s)];save();return home()}
 if(s.exam)for(let q of qs){record(q);if(s.flags[q.id])db.flags[q.id]=true}
 let scored=qs.filter(q=>!s.trial.includes(q.id)),score=scored.filter(right).length
 let summary={title:s.title,exam:s.exam,score,max:scored.length,at:Date.now()}
-if(mastery&&s.chapterTest.chapter<names.length-1){
+if(mastery&&s.chapterTest.legacyTopic==null&&s.chapterTest.chapter<names.length-1){
  db.lastChapter=s.chapterTest.chapter+1
  db.lastUnit=courseByChapter[db.lastChapter][0].index
 }
@@ -386,12 +385,12 @@ const nextInfo=!bad.length?'<p>Next up · '+esc(follow.title)+'</p>':''
 const firstPass=mastery?Object.values(test.attempts).filter(n=>n===1).length:0
 root.innerHTML=`<div class="intro"><h1>${exam?(score>=44?'Mock exam passed':'Below the pass mark'):mastery?'Chapter test complete':test?'Chapter test results':'Practice complete'}</h1></div><section class="card report"><div class="ring" style="--pct:${pct}%"><strong>${score} / ${max}</strong></div><div><h2>${mastery?'Every question correct':pct+'% correct'}</h2><p>${expired?'Time expired. ':''}${exam?'Pass mark 44 / 50. Two trial questions excluded.':mastery?attemptSummary(mastery.rounds,mastery.attempts)+'. '+firstPass+' of '+max+' correct on the first attempt.':test?esc(s.title):'Only checked questions count.'}</p>${nextInfo}${stepButton(follow)}${button('Review answers','jump(0)','text')}</div></section>
 ${planCard()}
-${test?`<div class="chapterResultActions">${button('Back to '+names[test.chapter],'chapter('+test.chapter+',-2)','outline')}</div>`:courseReturn()}${coachSummary(bad.filter(id=>!s.trial.includes(id)))}${recap()}<div class="heading"><h2>Answer review</h2>${test?'':button('Back to practice','home()','text')}</div><div class="card reviewlist">${s.ids.map((id,i)=>{let q=bank[id],attempts=mastery?test.attempts[id]:0;return `<button onclick="jump(${i})"><span class="${right(q)?'good':'bad'}">${i+1}</span><div><small>${q.cat}${s.trial.includes(id)?' · Unscored trial':''}${db.flags[id]?' · Saved':''}${attempts>1?' · '+attempts+' attempts':''}</small>${esc(q.q)}</div>${icon(right(q)?'check':'close')}</button>`}).join('')}</div>`
+${test?`<div class="chapterResultActions">${button('Back to '+names[test.chapter],'chapter('+test.chapter+',-2)','outline')}</div>`:courseReturn()}${coachSummary(bad.filter(id=>!s.trial.includes(id)))}${recap()}<div class="heading"><h2>Answer review</h2>${test?'':button('Back to practice','home()','text')}</div><div class="card reviewlist">${s.ids.map((id,i)=>{let q=bank[id],attempts=mastery?test.attempts[id]:0;return `<button onclick="jump(${i})"><span class="${right(q)?'good':'bad'}">${i+1}</span><div><small>${q.chapter}${s.trial.includes(id)?' · Unscored trial':''}${db.flags[id]?' · Saved':''}${attempts>1?' · '+attempts+' attempts':''}</small>${esc(q.q)}</div>${icon(right(q)?'check':'close')}</button>`}).join('')}</div>`
 }
 function retry(){
  const a=shuffle(s.ids.map(id=>bank[id]).filter(q=>!right(q)))
  const test=s.chapterTest
- if(test)return start(a,names[test.chapter]+' · '+chapterModes.weak,false,false,{chapter:test.chapter,mode:'weak'})
+ if(test&&test.legacyTopic==null)return start(a,names[test.chapter]+' · '+chapterModes.weak,false,false,{chapter:test.chapter,mode:'weak'})
  start(a,'Retry missed')
 }
 installPracticeClock()

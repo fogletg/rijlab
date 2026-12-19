@@ -1,8 +1,20 @@
 const fs=require('node:fs'),vm=require('node:vm'),assert=require('node:assert/strict')
 const read=p=>fs.readFileSync(p,'utf8')
 const scripts=[...read('src/index.html').matchAll(/<script src="([^"]+)"/g)].map(m=>m[1]).filter(x=>x!=='app.js')
-const {bank,courseUnits,courseByQuestion,atlas}=vm.runInNewContext(scripts.map(p=>read('src/'+p)).join('\n;\n')+
- '\n;({bank,courseUnits,courseByQuestion,atlas:SIGNS.map(([code,name,,note])=>[code,name,note])})')
+const {bank,courseUnits,courseByQuestion,atlas,courseByChapter,names,lessonSources}=vm.runInNewContext(scripts.map(p=>read('src/'+p)).join('\n;\n')+
+ '\n;({bank,courseUnits,courseByQuestion,courseByChapter,names,lessonSources,atlas:SIGNS.map(([code,name,,note])=>[code,name,note])})')
+assert.equal(names.length,8)
+assert.equal(courseByChapter.length,names.length)
+assert.equal(new Set(courseByChapter.flat()).size,courseUnits.length)
+assert.equal(courseByChapter.flat().length,courseUnits.length)
+for(const [i,units] of courseByChapter.entries()){
+ assert(units.length>0)
+ for(const [j,u] of units.entries()){
+  assert(u.step===j+1&&u.chapterIndex===i&&courseUnits[u.index]===u)
+  assert(u.ids.length&&u.ids.every(id=>bank[id].chapter===names[i]))
+  assert(lessonSources(u).every(url=>url.startsWith('https://')))
+ }
+}
 const owners=bank.map(()=>[])
 for(const u of courseUnits)for(const id of u.ids)owners[id].push(u)
 const tokens=s=>new Set(s.toLowerCase().match(/[a-z]{4,}/g)?.filter(x=>!('this that must from with have when your they into then here there than before after only first goes also what should'.split(' ').includes(x)))||[])
@@ -44,9 +56,9 @@ const rows=bank.map((q,id)=>{
   if(!lesson.includes(match[1])&&q.type!=='number'&&!q.group?.match(/disc|measure|gap|speed|licenceCalc/i))flags.push('Check value '+match[0])
  }
  if(/\b(except|unless|exempt|exception)\w*/i.test(q.why)&&!/\b(except|unless|exempt|instead|however|only|but|different|other|even|does not)\w*/i.test(lesson))flags.push('Check exception')
- return [id+1,q.cat,u.title,flags.join(' / ')||'No automatic flag',checks.map(c=>c[2]).join(', '),q.q,q.why,evidence.join(', '),lesson,q.src]
+ return [id+1,q.chapter,u.title,flags.join(' / ')||'No automatic flag',checks.map(c=>c[2]).join(', '),q.q,q.why,evidence.join(', '),lesson,q.src,lessonSources(u).join(' ')]
 })
-const fields=['Question','Chapter','Lesson','Review signal','Specific check','Prompt','Feedback','Shared words','Teaching text','Source']
+const fields=['Question','Chapter','Lesson','Review signal','Specific check','Prompt','Feedback','Shared words','Teaching text','Source','Lesson references']
 fs.writeFileSync('Coverage.csv',[fields,...rows].map(row=>row.map(v=>'"'+String(v).replaceAll('"','""')+'"').join(',')).join('\r\n')+'\r\n')
 const flagged=rows.filter(r=>r[3]!=='No automatic flag')
 console.log(rows.length,'checked.',flagged.length,'review candidates (wording, numbers or short feedback, not verified errors).')

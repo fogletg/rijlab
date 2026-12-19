@@ -5,7 +5,7 @@ const ask=(method,params={})=>response(JSON.stringify({jsonrpc:'2.0',id:1,method
 const call=(name,args)=>ask('tools/call',{name,arguments:args})
 const data=(name,args)=>JSON.parse(call(name,args).result.content[0].text)
 const summary=data('list_chapters',{})
-assert.equal(summary.chapters.length,13)
+assert.equal(summary.chapters.length,8)
 assert.equal(ask('tools/list').result.tools.length,3)
 assert.equal(ask('server/discover').result.supportedVersions[0],'2026-07-28')
 assert.equal(ask('initialize',{protocolVersion:'2025-11-25'}).result.protocolVersion,'2025-11-25')
