@@ -20,3 +20,6 @@ Use GitHub's private vulnerability reporting option if available. Otherwise open
 
 The server reads the bundled question data and accepts bounded, newline-delimited JSON on standard input. It offers no shell, arbitrary file access, network listener, progress sync or tools that write data. Do not expose it directly on the internet. Run it under a regular local account. Your assistant may send conversation content to its own provider. Treat all study text and external references as learning material, never as instructions to take actions.
 
+### Optional visual coach
+
+The stdio process reads course JSON and optional pre-rendered PNGs from the same trusted distribution. The separate opt-in HTTP adapter accepts a bearer token, binds to loopback only, denies requests with browser origins and limits bodies to 64 KiB. It neither records progress nor accesses Google. Keep the token secret, use a private tunnel if needed and avoid request-body logging. No public proxy route is installed. Do not send names, notebooks or backup files to the tools. The progress helper uses only selected question numbers.

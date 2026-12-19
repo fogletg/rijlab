@@ -65,6 +65,7 @@ function guidedLesson(n){
    <p>${esc(u.terms)}</p><h2>${esc(u.situation[0])}</h2>${u.situation.slice(1).map(t=>'<p>'+esc(t)+'</p>').join('')}
    ${signReference(u)}${button('Open full lesson','chapter('+i+','+n+')','text','book')}
   </details>
+  ${notebookLesson(u)}
  </article>`
  root.querySelector?.('h1')?.focus({preventScroll:true})
 }

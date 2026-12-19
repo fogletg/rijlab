@@ -129,6 +129,7 @@ function unitPanel(u,modalMode=false){
  ${modalMode?'':signReference(u)}
  <div class="worked"><span class="cap">Try another situation</span><p>${esc(u.ask)}</p><details><summary>Reveal the reasoning</summary><p>${esc(u.answer)}</p></details></div>
  ${modalMode?'':`<details class="examples" id="examples${n}" ontoggle="if(this.open&&!document.getElementById('case${n}').innerHTML)loadCase(${n},${Math.max(first,0)})"><summary>Explore all ${ids.length} practice examples</summary><div id="case${n}"></div></details>`}
+ ${modalMode?'':notebookLesson(u)}
  <details class="sources"><summary>Sources for this lesson</summary><div>${sourcesText}</div></details>
  ${modalMode?'':`<small>${tried} of ${ids.length} tried · ${wrong} to review</small>
  <div class="unitactions">${button('Practise '+Math.min(ids.length,5)+' questions','unitPractice('+n+')','primary')}${button(already?'Read · Next':'Mark read &amp; continue','finishUnit('+n+')','outline','check')}</div>`}

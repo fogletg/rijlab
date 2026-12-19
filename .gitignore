@@ -7,4 +7,6 @@ node_modules/
 .DS_Store
 *.local
 site/
-
+data/coach.json
+data/coach-images/
+notebook-output/
