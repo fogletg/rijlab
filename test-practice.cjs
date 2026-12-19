@@ -204,4 +204,5 @@ assert(!db.runs.exam)
 assert.deepEqual(Object.keys(db.runs).sort(),['chapter','daily','lesson','quick'])
 console.log('Passed independent resume, legacy migration, backup validation, warm-up, replacement and exam expiry')
 `,scope,{timeout:15000})
+require('./test-planner.cjs')
 

@@ -87,6 +87,7 @@ function checkedBackup(raw){
  const pack=JSON.parse(raw)
  check(['rijlab-progress-v1','rijlab-progress-v2'].includes(pack.format)&&object(pack.progress))
  const x=pack.progress,y=empty()
+ if(x.plan!=null)y.plan=validatePlan(x.plan,check,object,integer)
  pairs(x.seen,bank.length-1,(id,v)=>{check(object(v)&&typeof v.last==='boolean'&&integer(v.count,1e8));check(integer(v.misses??0,v.count));y.seen[id]={last:v.last,count:v.count,misses:v.misses??0}})
  const bools=(o,max)=>{let b={};pairs(o,max,(id,v)=>{check(typeof v==='boolean');if(v)b[id]=true});return b}
  y.units=bools(x.units||{},courseUnits.length-1)
@@ -181,5 +182,5 @@ function restoreNow(){
  catch{modal('<h2>Storage unavailable</h2><p>Allow browser storage before importing a backup.</p>')}
 }
 function backupTools(){
- modal('<h2>Move your progress</h2><p>Resume your saved activities and see up to 100 recent scores on this browser. Progress is local. Clearing site data or changing devices or domains starts a separate history.</p><p>Download a backup, then restore it on the other device or domain. Keep it private. There is no automatic cloud sync.</p>'+button('Download backup','exportProgress()','primary')+'<p><label>Restore a backup <input style="width:100%" type="file" accept=".json,application/json" onchange="restorePreview(this.files[0])"></label></p>')
+ modal('<h2>Move your progress</h2><p>Restore your learning plan, daily history, saved activities and up to 100 recent scores on this browser. Progress is local. Clearing site data or changing devices or domains starts a separate history.</p><p>Download a backup, then restore it on the other device or domain. Keep it private. There is no automatic cloud sync.</p>'+button('Download backup','exportProgress()','primary')+'<p><label>Restore a backup <input style="width:100%" type="file" accept=".json,application/json" onchange="restorePreview(this.files[0])"></label></p>')
 }

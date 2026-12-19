@@ -11,6 +11,7 @@ function runSlot(run){
  if(run.chapterTest)return 'chapter'
  if(run.title.startsWith('Lesson '))return 'lesson'
  if(run.title.startsWith('Daily five'))return 'daily'
+ if(run.title==='My learning plan')return 'plan'
  if(run.title==='Quick practice')return 'quick'
  if(run.title==='Visual practice')return 'visual'
  return 'practice'
@@ -25,6 +26,7 @@ try{db=migrateProgress(JSON.parse(localStorage.getItem(key))||db)}catch{storageO
 function save(){try{localStorage.setItem(key,JSON.stringify(db))}catch{storageOK=false}}
 const missed=()=>bank.filter(q=>db.seen[q.id]?.last===false),marked=()=>bank.filter(q=>db.flags[q.id])
 function nav(v,route){
+ setStudyMode(null)
  const {page,path,title,...data}=route||{page:v,path:v==='home'?'':v==='topicsView'?'chapters':v,title:({topicsView:'Chapters',guide:'Sign guide',progress:'Progress'})[v]}
  visit(page,path,title,data,page==='results'&&browserNav&&history.state?.page==='practice')
  root.className=''
@@ -75,7 +77,7 @@ function guidedRow(){
 }
 function studyActions(){
  const quick=savedRow('quick','Resume quick practice')||'<div class="resume"><div><b>Quick practice</b><small>10 random questions from across the course. No timer.</small></div>'+button('Start 10 questions','begin(0,10)','outline','bolt')+'</div>'
- return '<section aria-label="Study options">'+savedRow('exam','Resume mock exam')+guidedRow()+quick+
+ return '<section aria-label="Study options">'+savedRow('exam','Resume mock exam')+savedRow('plan','Resume my plan')+guidedRow()+quick+
   (db.runs.chapter?savedRow('lesson','Resume lesson practice'):'')+savedRow('visual','Resume visual practice')+savedRow('practice','Resume practice')+'</section>'
 }
 function home(){
@@ -85,7 +87,7 @@ root.innerHTML=`${!storageOK?'<p>Browser storage is off. Progress lasts only unt
 <div class="intro"><h1>Dutch driving theory</h1><span class="tag">${icon('car',18)} Category B</span></div>
 
 <div class="beta-note"><b>Beta</b> Created by Guido van de Graaf with AI assistance. Questions and illustrations may contain mistakes. Independent of CBR. <a href="https://freedrivingtheory.nl/about-us/#contact">Contact Free Driving Theory</a> · <a href="https://freedrivingtheory.nl/about-us/">About us</a></div>${db.runs.exam?'':`<section class="hero"><div class="art">${landscape()}</div><div class="heroCopy"><span class="cap">Free CBR-style practice</span><h2>Mock theory exam</h2><div class="spec">${icon('list',19)}52 questions <i></i>${icon('clock',18)}30 minutes</div><p>Get 44 of 50 scored questions right to pass.</p>${button('Start mock exam','setupExam()','primary','play')}</div></section>`}
-<div class="heading"><h2>Study and practise</h2>${button('All chapters','topicsView()','text','grid')}</div>${studyActions()}
+<div class="heading"><h2>Study and practise</h2>${button('All chapters','topicsView()','text','grid')}</div>${planCard()}${studyActions()}
 <div class="tiles">${tile('target','Study by chapter','Choose a lesson or chapter test','topicsView()','green')}${tile('repeat','Review mistakes',missed().length?missed().length+' questions to retry':'No mistakes to review','startPool(1)','orange')}${tile('clock','Daily five','Optional daily challenge · Reminders &amp; AI','dailyTools()')}</div>
 ${savedRow('daily','Resume Daily five')}
 <button class="startvisual" onclick="visualPractice()">${streetPhoto(12)}<span><b>Visual practice</b><small>Compare roads and tap vehicles in crossing order · 10 questions</small></span>${icon("play",25)}</button><div class="coverage"><div class="bar"><h3>Question bank</h3><span><strong>${fmt(done())}</strong> / ${fmt(total)} practised</span></div>${track(done(),total)}<div class="bar"><small>${remaining?fmt(remaining)+' questions still to try':'You’ve practised every question.'}</small>${button(remaining?'Practise unseen':'Practise again',remaining?'startPool(3)':'begin(0,10)','text')}</div></div>`
@@ -98,11 +100,11 @@ nav('guide');root.innerHTML=`<div class="intro"><h1>Sign guide</h1>${button('Pra
 function showSigns(q){$('signs').innerHTML=SIGNS.filter(([c,n,,w])=>[c,n,w].join(' ').toLowerCase().includes(q.trim().toLowerCase())).map(([c,n,,w])=>`<article>${pic(c)}<small>${c}</small><b>${n}</b><p>${w}</p></article>`).join('')||'<p>No matching signs. Try a different word.</p>'}
 function progress(){
 nav('progress');let hist=db.history.filter(h=>h.exam),passed=hist.filter(h=>h.score>=44).length
-root.innerHTML=`<div class="intro"><h1>Your progress</h1><button class="outline" onclick="backupTools()">Backup &amp; restore</button>${button('Storage & reset','settings()','text')}</div>${studyActions()}${savedRow('daily','Resume Daily five')}${coachSummary()}<div class="tiles">${tile('stats','Mock exams',passed+' of '+hist.length+' passed','setupExam()')}${tile('repeat','Review mistakes',missed().length+' questions','startPool(1)','orange')}${tile('bookmark','Saved questions',marked().length+' bookmarked','startPool(2)','green')}</div>
+root.innerHTML=`<div class="intro"><h1>Your progress</h1><button class="outline" onclick="backupTools()">Backup &amp; restore</button>${button('Storage & reset','settings()','text')}</div>${planCard()}${studyActions()}${savedRow('daily','Resume Daily five')}${coachSummary()}<div class="tiles">${tile('stats','Mock exams',passed+' of '+hist.length+' passed','setupExam()')}${tile('repeat','Review mistakes',missed().length+' questions','startPool(1)','orange')}${tile('bookmark','Saved questions',marked().length+' bookmarked','startPool(2)','green')}</div>
 <div class="heading"><h2>By chapter</h2><small>Based on your latest answer</small></div><section class="card rows">${names.map((t,i)=>{const {all,tried,wrong,correct}=chapterStats(i);return `<button onclick="chapter(${i})"><b>${t}</b>${track(correct,all.length)}<span>${correct} / ${all.length} correct</span><span>${wrong.length?wrong.length+' to retry':all.length-tried.length+' unseen'}</span></button>`}).join('')}</section>
 <div class="heading"><h2>Recent sessions</h2><small>Last 100 on this browser</small></div><section class="card">${db.history.slice(0,100).map(h=>`<div class="bar hist"><span>${esc(h.title)}<small>${new Date(h.at).toLocaleString('en-GB')}${h.mastery?' · '+attemptSummary(h.mastery.rounds,h.mastery.attempts):''}</small></span><b>${h.score} / ${h.max} ${h.exam?h.score>=44?' · Passed':' · Below pass mark':''}</b></div>`).join('')||'Complete your first set to see your scores here.'}</section>`
 }
-function settings(){modal('<h2>Browser storage</h2><p>Progress is saved on this browser only. Resetting removes all answers, saved questions, scores and unfinished sessions. This cannot be undone.</p>'+button('Keep progress','dialog.close()','primary')+button('Delete all progress','db=empty();save();home()','text danger'))}
+function settings(){modal('<h2>Browser storage</h2><p>Progress is saved on this browser only. Resetting removes all answers, saved questions, scores, your plan, daily log and unfinished sessions. This cannot be undone.</p>'+button('Keep progress','dialog.close()','primary')+button('Delete all progress','db=empty();save();home()','text danger'))}
 function setupExam(){
  if(db.runs.exam)return resume('exam')
  showSetup('examSetup','exam','Mock exam',`<h1>Mock theory exam</h1><p>Try two warm-up questions before the clock starts. Then answer 52 questions. Two hidden trial questions are excluded from your score.</p><p>You can skip questions and change answers. Choose <b>Mark for review</b> to find a question in Overview. Marked questions are saved when you submit. You need <b>44 out of 50</b> to pass. Answers appear after submission.</p><div class="stack">${button('Standard · 30 minutes','warm(30)','primary','clock')}${button('Extra time · 45 minutes','warm(45)','outline')}</div>`)}
@@ -193,6 +195,7 @@ const activeIds=()=>activeMastery()?.pending??s.ids
 const attemptSummary=(rounds,attempts)=>`${rounds} ${rounds===1?'round':'rounds'} · ${attempts} answer ${attempts===1?'attempt':'attempts'}`
 function record(q){if(!complete(q)&&!s.exam)return;const prev=db.seen[q.id],last=right(q)
  const misses=s.trial.includes(q.id)||!complete(q)?prev?.misses||0:last?0:(prev?.misses||0)+1
+ if(!s.exam)logPractice(last,prev?.last===true)
  db.seen[q.id]={last,count:(prev?.count||0)+1,misses}}
 function tick(){
  if(!s){
@@ -210,6 +213,7 @@ if($('time')){$('time').textContent=String(Math.floor(n/60)).padStart(2,'0')+':'
 }
 setInterval(tick,400)
 function render(keep=false){
+ setStudyMode(!reviewing&&!s.exam&&!s.warm?'ms':null)
 if(!keep)visitSet()
  root.className='session'
  dialog.close();let q=current(),ids=activeIds(),position=ids.indexOf(q.id),lastQ=position===ids.length-1,lock=reviewing||s.checked[q.id],examReview=s.exam&&!reviewing,selected=!!questionMarks()[q.id]
@@ -342,6 +346,7 @@ dialog.close();if(!s||reviewing)return
 const mastery=activeMastery()
 if(mastery&&masteryCount(s)!==s.ids.length)return
 if(s.chapterTest&&s.ids.some(id=>!s.checked[id]))return
+setStudyMode(null)
 let qs=s.ids.map(id=>bank[id]).filter(q=>s.exam||s.checked[q.id])
 if(!qs.length){delete db.runs[runSlot(s)];save();return home()}
 if(s.exam)for(let q of qs){record(q);if(s.flags[q.id])db.flags[q.id]=true}
@@ -361,6 +366,7 @@ let {score,max,exam,expired,mastery}=last,bad=s.ids.filter(id=>!right(bank[id]))
 const test=s.chapterTest
 const firstPass=mastery?Object.values(test.attempts).filter(n=>n===1).length:0
 root.innerHTML=`<div class="intro"><h1>${exam?(score>=44?'Mock exam passed':'Below the pass mark'):mastery?'Chapter test complete':test?'Chapter test results':'Practice complete'}</h1></div><section class="card report"><div class="ring" style="--pct:${pct}%"><strong>${score} / ${max}</strong></div><div><h2>${mastery?'Every question correct':pct+'% correct'}</h2><p>${expired?'Time expired. ':''}${exam?'Pass mark 44 / 50. Two trial questions excluded.':mastery?attemptSummary(mastery.rounds,mastery.attempts)+'. '+firstPass+' of '+max+' correct on the first attempt.':test?esc(s.title):'Only checked questions count.'}</p>${button('Review answers','jump(0)','primary')}${bad.length?button('Retry missed','retry()','text','repeat'):''}</div></section>
+${planCard()}
 ${test?`<div class="chapterResultActions">${button('Back to '+names[test.chapter],'chapter('+test.chapter+',-2)','outline')}${mastery&&test.chapter<names.length-1?button('Next chapter','chapter('+(test.chapter+1)+')','primary'):''}</div>`:courseReturn()}${coachSummary(bad.filter(id=>!s.trial.includes(id)))}${recap()}<div class="heading"><h2>Answer review</h2>${test?'':button('Back to practice','home()','text')}</div><div class="card reviewlist">${s.ids.map((id,i)=>{let q=bank[id],attempts=mastery?test.attempts[id]:0;return `<button onclick="jump(${i})"><span class="${right(q)?'good':'bad'}">${i+1}</span><div><small>${q.cat}${s.trial.includes(id)?' · Unscored trial':''}${db.flags[id]?' · Saved':''}${attempts>1?' · '+attempts+' attempts':''}</small>${esc(q.q)}</div>${icon(right(q)?'check':'close')}</button>`}).join('')}</div>`
 }
 function retry(){
@@ -369,4 +375,5 @@ function retry(){
  if(test)return start(a,names[test.chapter]+' · '+chapterModes.weak,false,false,{chapter:test.chapter,mode:'weak'})
  start(a,'Retry missed')
 }
+installPracticeClock()
 startNavigation()
