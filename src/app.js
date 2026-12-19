@@ -396,3 +396,4 @@ function retry(){
 }
 installPracticeClock()
 startNavigation()
+watchStart(sendStart)
