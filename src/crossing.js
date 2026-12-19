@@ -1,5 +1,5 @@
 // Oblique projection. The local y axis runs towards each approaching driver.
-function streetScene(cars,rule,turn){
+function streetScene(cars,rule,turn,highlight=false){
  const P=(x,y,z=0)=>{let k=1.28/(1-y/1000-z/1250);return [450+k*x,304+k*(.8*y-.72*z)]}
  const pt=p=>p.map(x=>+x.toFixed(1)).join(',')
  const shape=(list,fill,stroke='none',w=1)=>'<polygon points="'+list.map(pt).join(' ')+'" fill="'+fill+'" stroke="'+stroke+'" stroke-width="'+w+'" stroke-linejoin="round"/>'
@@ -45,6 +45,7 @@ function streetScene(cars,rule,turn){
  body+=floor([M(-1.6,y),M(1.6,y),M(1.6,y+32),M(-1.6,y+32)],'#eeeee9')
  }
  if(give){
+ if(highlight&&cars.some(c=>c[1]===r))body+=shape([[0,89],[89,89],[89,110],[0,110]].map(([x,y])=>P(...M(x,y))),"#ffca3420","#ffce43",5)
  for(let j=0;j<5;j++)body+=floor([M(3+17*j,92),M(17+17*j,92),M(10+17*j,105)],'#fff')
  if(r===0||r===90||r===-90){
  let [x,y]=M(107,136),base=P(x,y),[a,b]=P(x,y,64)

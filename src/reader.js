@@ -223,6 +223,7 @@ function unitReader(i,selected){
  </section>`
 }
 function focusRule(id){
+ if(bank[id].crossing)return reviewCrossing(id)
  const u=courseByQuestion[id]
  panel('rule','<span class="cap">'+names[u.chapterIndex]+' · Lesson '+u.step+'</span><h2>'+esc(u.title)+'</h2>'+unitPanel(u,true)+button('Back to question','closePanel()','primary'))
 }
