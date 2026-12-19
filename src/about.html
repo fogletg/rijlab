@@ -4,21 +4,32 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>About us | Free Driving Theory</title>
-<meta name="description" content="Meet Guido van de Graaf, the creator of Free Driving Theory. Learn how this free Dutch car theory site uses AI, check the sources and report a mistake.">
+<meta name="description" content="Why we built Free Driving Theory. Read how Sangeeta studied for her Dutch car theory exam in English and try two free practice questions.">
 <link rel="canonical" href="{{origin}}/about-us/">
 <meta property="og:title" content="About Free Driving Theory">
-<meta property="og:description" content="Why I built a free way to practise Dutch car theory in English, and how you can help improve it.">
+<meta property="og:description" content="Take as long as you need to learn Dutch driving theory in English. No subscription or expiry date.">
 <meta property="og:url" content="{{origin}}/about-us/">
 <meta property="og:type" content="website">
 <style>
 {{css}}
-.hero{gap:5%;padding:48px 0}
+.hero{grid-template-columns:1.55fr 1fr;gap:6%;padding:42px 0}
 .hero p+p,.study p+p{margin-top:14px}
-.hero article{padding:10px}
-.hero figure{background:#e8efff}
-.hero figcaption{padding:16px}
-.hero figcaption strong{display:block;color:#172644;font-size:19px;margin-bottom:3px}
-.hero h1{max-width:16ch}
+.promise{border-radius:18px;background:#142c55;padding:clamp(22px,3vw,34px);color:white}
+.promise p{color:#ebf1ff;margin-top:12px}
+.promise .start{background:white;color:#163da8;margin-bottom:0}
+.promise .start:hover,#contact .start:hover{background:#e8efff}
+.demo>p{max-width:76ch;margin-top:12px}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin:22px 0;align-items:start}
+.pair article{scroll-margin-top:1rem}
+.pair figcaption{font-size:16px;color:#172644}
+.pair .clue{visibility:hidden;fill:none;stroke:#ffdf42;stroke-width:7;filter:drop-shadow(0 1px 3px #162339)}
+.pair article:has(input:checked) .clue{visibility:visible}
+.pair .explain p{margin:4px 0}
+.pair .choices label{min-height:48px}
+.pair .choices input{flex-shrink:0}
+.pair .explain a{display:inline-block;margin-top:6px}
+.practice{display:flex;flex-wrap:wrap;gap:10px 24px;align-items:center}
+.practice .start{margin:0}
 .study{border-top:1px solid #ccd8e7;padding:32px 0}
 .story{display:grid;grid-template-columns:1.04fr 1fr;gap:6%}
 .story h2{margin-bottom:13px;font-size:27px}
@@ -27,10 +38,7 @@
 #contact p{color:#ebf1ff;max-width:65ch;margin-top:12px}
 #contact a{color:white;overflow-wrap:anywhere}
 #contact .start{display:inline-block;background:white;color:#163da8;margin:18px 0 0}
-summary{cursor:pointer;color:#2246c2;font-weight:650}
-details{padding:0 16px 15px}
-details p{font-size:16px;margin-top:8px}
-@media(max-width:800px){.hero{padding:28px 0;gap:22px}.story{grid-template-columns:1fr;gap:26px}.hero h1{max-width:none}.study{padding:22px 0}}
+@media(max-width:800px){.hero,.pair{grid-template-columns:1fr}.hero{padding:28px 0;gap:22px}.story{grid-template-columns:1fr;gap:26px}.hero h1{max-width:none}.study{padding:22px 0}}
 </style>
 </head>
 <body>
@@ -39,22 +47,68 @@ details p{font-size:16px;margin-top:8px}
 <div class="hero">
 <section>
 <small>About us &nbsp; / &nbsp; Independent beta</small>
-<h1>About Free Driving Theory</h1>
-<p>I'm Guido van de Graaf. I built Free Driving Theory to make it easier to learn Dutch road rules in English.</p>
-<p>When you get a question wrong, a red cross only tells you half the story. I wanted you to see the clue you missed, understand the rule and try it again for free.</p>
-<a class="start" href="/#daily">Try today's five questions <span aria-hidden="true">→</span></a>
+<h1>Why we built this</h1>
+<p>I'm Guido van de Graaf, a tourism marketing and AI consultant at FOGLET. I built this website for my wife, Sangeeta, who's from Nepal.</p>
+<p>Sangeeta was using a book and Gemini to study for her Dutch car theory exam in English. She found the book hard to read. The print was small, and light reflected off the glossy pages.</p>
+<p>She wanted to practise online, but she was hesitant to pay for a one-month subscription. What if she needed more time?</p>
+<p>So I built Free Driving Theory to give her as much time as she needed. Now you can take your time, too.</p>
 </section>
-<article aria-label="Sample priority question">
-<figure>{{diagram}}<figcaption><strong>Who goes first?</strong>You're driving car A. A cyclist approaches from your right at this equal junction.</figcaption></figure>
-<details><summary>See the answer and the clue</summary><p>{{answer}}</p><p><a href="/dutch-priority-rules/">Practise priority rules</a></p></details>
+<div class="promise">
+<h2>This site will stay free forever.</h2>
+<p>Practise for five minutes today. Come back next month. Every lesson, practice question and mock exam will still be free. No subscription, no expiry date.</p>
+<a class="start" href="#try-it">Try two questions <span aria-hidden="true">↓</span></a>
+</div>
+</div>
+<section class="study demo" id="try-it">
+<h2>Same cyclist. Same junction. Who goes first?</h2>
+<p>A red cross tells you that you got it wrong. I wanted you to see <strong>what to look for next time</strong>. Try both pictures. Choose an answer to highlight the clue and see why it matters.</p>
+<p>You're driving car A. Cyclist B approaches from your right. You're both going straight ahead.</p>
+<div class="pair">
+<article aria-label="First question">
+<figure>{{diagram}}<figcaption>1 &nbsp; Both roads are paved and equal.</figcaption></figure>
+<fieldset>
+<legend>Who goes first?</legend>
+<div class="choices">
+<label><input name="equal" type="radio" class="miss">A · The car</label>
+<label><input name="equal" type="radio" class="right">B · The cyclist</label>
+</div>
+<div role="status" aria-live="polite">
+<div class="explain">
+<strong class="no">Look to your right. The cyclist goes first.</strong>
+<strong class="yes">Correct. The cyclist goes first.</strong>
+<p>A cyclist counts as a driver. At this equal junction, you must give way to drivers coming from your right.</p>
+<a href="#second">Now try the second picture</a>
+</div>
+</div>
+</fieldset>
+</article>
+<article id="second" aria-label="Second question">
+<figure>{{markedDiagram}}<figcaption>2 &nbsp; Look closely at the cyclist's lane.</figcaption></figure>
+<fieldset>
+<legend>Who goes first now?</legend>
+<div class="choices">
+<label><input name="marked" type="radio" class="right">A · The car</label>
+<label><input name="marked" type="radio" class="miss">B · The cyclist</label>
+</div>
+<div role="status" aria-live="polite">
+<div class="explain">
+<strong class="no">The cyclist is still on your right, but the car goes first.</strong>
+<strong class="yes">Correct. This time the car goes first.</strong>
+<p>The white triangles (<em lang="nl">haaientanden</em>) point towards the cyclist. They tell the cyclist to give way to drivers on the crossing road, including you.</p>
+<a href="/dutch-priority-rules/">Review the priority rules</a>
+</div>
+</div>
+</fieldset>
 </article>
 </div>
+<div class="practice"><a class="start" href="/#priority">Try 10 priority questions <span aria-hidden="true">→</span></a><a href="https://wetten.overheid.nl/BWBR0004825/">Check the Dutch rules (articles 15 and 80)</a></div>
+</section>
 <section class="study">
-<h2>Three ways to practise</h2>
+<h2>What happens when I get a question wrong?</h2>
 <div class="tips">
-<section><small>01 &nbsp; / &nbsp; Learn</small><h3>One topic at a time</h3><p>Explore 66 lessons in 13 chapters with explanations and visuals. Start with <a href="/dutch-road-signs/">Dutch road signs</a> or pick the chapter you find hardest.</p></section>
-<section><small>02 &nbsp; / &nbsp; Repeat</small><h3>Five questions a day</h3><p>Set aside 15 minutes for <a href="/#daily">Daily five</a>. Answer at your own pace, then spend the remaining time on the explanations.</p></section>
-<section><small>03 &nbsp; / &nbsp; Check</small><h3>Try a timed exam</h3><p>Take a <a href="/dutch-theory-mock-exam/">mock exam</a> when you're ready. Afterwards, go back through the questions you missed.</p></section>
+<section><small>01 &nbsp; / &nbsp; Check</small><h3>See what you missed</h3><p>In practice, check your answer straight away. You'll see what you chose, the correct answer and the reason. In a <a href="/dutch-theory-mock-exam/">mock exam</a>, review your answers at the end.</p></section>
+<section><small>02 &nbsp; / &nbsp; Learn</small><h3>Go straight to the rule</h3><p>Choose <strong>Review rule</strong> under the explanation to open the relevant lesson. You can also check the source yourself.</p></section>
+<section><small>03 &nbsp; / &nbsp; Retry</small><h3>Try again when you're ready</h3><p>On the <a href="/">home page</a>, choose <strong>Review mistakes</strong>. A missed question stays on that list until you answer it correctly. Or try <a href="/#daily">today's five questions</a>.</p></section>
 </div>
 </section>
 <div class="study story">
@@ -62,14 +116,15 @@ details p{font-size:16px;margin-top:8px}
 <p>I used AI to help write questions and explanations, create illustrations and build the site. The 1,080 exercises include variations of similar situations so you can practise spotting what changes.</p>
 <p><strong>This is a beta. Mistakes are possible.</strong> The questions are original practice material. The site is independent of the CBR and has no instructor certification.</p>
 <p>Follow the source link in each explanation. For current rules, check the <a href="https://wetten.overheid.nl/BWBR0004825/">Dutch traffic regulations</a>. For exam information, visit the <a href="https://www.cbr.nl/">CBR</a>.</p></section>
-<section><h2>Free to use, with no login</h2>
-<p>Practice is free. Your progress and recent results stay in this browser. To switch devices, open <strong>Progress → Backup &amp; restore</strong> and save a copy before moving.</p>
-<p>You can adapt and share the materials for free with credit. Paid courses and paid access require written permission. Read the <a href="https://github.com/fogletg/rijlab/blob/main/LICENSE">reuse terms</a>. If you teach, code or spot an unclear explanation, you can <a href="https://github.com/fogletg/rijlab">explore the project on GitHub</a> and suggest an improvement.</p></section>
+<section><h2>Why I share the source code</h2>
+<p>I want you to be able to check how the answers work and help make them clearer. The <a href="https://github.com/fogletg/rijlab">source code, questions and explanations are public on GitHub</a>.</p>
+<p>You can translate a lesson, share a free quiz or run your own free version. Keep the credits and licence, and say what you changed. Paid courses and paid access need prior written permission. See the <a href="https://github.com/fogletg/rijlab/blob/main/LICENSE">Free Use Licence</a> for the full terms.</p>
+<p><strong>No login needed.</strong> Your results stay in this browser. To move them, go to <strong>Progress → Backup &amp; restore</strong>.</p></section>
 </div>
 <section id="contact"><h2>Contact Free Driving Theory</h2>
-<p>Found a mistake or a confusing illustration? Please include the question number, what you think is wrong and a link to the rule if you have one. The <strong>Report publicly on GitHub</strong> link beside an explanation includes the question number for you.</p>
-<p>GitHub requires an account and reports are public. Leave out personal details, licence numbers and exam bookings.</p>
-<a class="start" href="https://github.com/fogletg/rijlab/issues/new?title=Free%20Driving%20Theory%20feedback">Open a public GitHub report</a>
+<p>Spotted a mistake? Choose <strong>Report a mistake</strong> under the answers. We attach the question automatically. You can send it without typing anything.</p>
+<p>For anything else, send us a private note. No account needed. Leave out personal details.</p>
+<a class="start" href="/#feedback">Send feedback</a>
 </section>
 <footer><nav aria-label="Practice"><a href="/">All practice</a>{{links}}</nav><p>Free Driving Theory · Created by Guido van de Graaf with AI assistance</p></footer>
 </main></body></html>

@@ -1,6 +1,7 @@
 services:
   practice:
     build: .
+    depends_on: [reports]
     environment:
       SITE_DOMAIN: ${SITE_DOMAIN:?Set SITE_DOMAIN to a hostname resolving to this server}
     ports:
@@ -18,5 +19,19 @@ services:
     mem_limit: 192m
     pids_limit: 80
     cpus: 0.5
+  reports:
+    build:
+      context: .
+      target: reports
+    volumes:
+      - reports_data:/inbox
+    read_only: true
+    cap_drop: [ALL]
+    security_opt: ["no-new-privileges:true"]
+    restart: unless-stopped
+    mem_limit: 128m
+    pids_limit: 40
+    cpus: 0.3
 volumes:
+  reports_data: {}
   site_tls: {}

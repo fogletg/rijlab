@@ -1,4 +1,4 @@
-const resumeLabels={chapter:'Resume guided learning',lesson:'Resume lesson practice',quick:'Resume quick practice',practice:'Resume practice',daily:'Resume Daily five',visual:'Resume visual practice',exam:'Resume mock exam'}
+const resumeLabels={plan:'Resume my plan',chapter:'Resume guided learning',lesson:'Resume lesson practice',quick:'Resume quick practice',practice:'Resume practice',daily:'Resume Daily five',visual:'Resume visual practice',exam:'Resume mock exam'}
 // Home, lesson results and the chapter list use the same next step.
 function courseStep(preferred=db.lastChapter??courseUnits[db.lastUnit]?.chapterIndex){
  const start=preferred??courseByQuestion[missed()[0]?.id]?.chapterIndex??0
@@ -46,8 +46,12 @@ function stepButton(step){
 }
 function guidedLesson(n){
  const u=courseUnits[n],i=u.chapterIndex
- nav('home')
- db.lastChapter=i;db.lastUnit=n;db.lastSlot='reading';save()
+ nav('home',{page:'guided',path:'learn/'+(n+1),title:u.title,unit:n})
+ setStudyMode('reading')
+ if(!restoringPage){
+  db.lastChapter=i;db.lastUnit=n;db.lastSlot='reading';save()
+ }
+ const paused=db.runs.lesson&&lessonOf(db.runs.lesson)?.index===n
  const signs=n===0?'<div class="compareSigns"><div>'+pic('A1')+'Maximum speed</div><div>'+pic('A4')+'Advisory speed</div></div>':''
  const count=Math.min(5,u.ids.length)
  root.innerHTML=`<article class="focusLesson">
@@ -56,7 +60,7 @@ function guidedLesson(n){
   <h1 tabindex="-1">${esc(n===0?'How to read speed signs':u.title)}</h1>
   ${signs}<p>${esc(u.rule)}</p><p>${esc(u.change)}</p>
   <div class="worked"><b>Think it through</b><p>${esc(u.ask)}</p><details><summary>Show explanation</summary><p>${esc(u.answer)}</p></details></div>
-  ${button('Try '+count+' questions','unitPractice('+n+')','primary','play')}
+  ${paused?stepButton(resumeStep('lesson')):button('Try '+count+' questions','unitPractice('+n+')','primary','play')}
   <details class="moreRule"><summary>More examples and Dutch words</summary>
    <p>${esc(u.terms)}</p><h2>${esc(u.situation[0])}</h2>${u.situation.slice(1).map(t=>'<p>'+esc(t)+'</p>').join('')}
    ${signReference(u)}${button('Open full lesson','chapter('+i+','+n+')','text','book')}
@@ -85,6 +89,7 @@ function updateCourse(score,count){
   if(score<count)db.retryUnit=u.index
   else if(db.retryUnit===u.index&&!lessonMisses(u).length)delete db.retryUnit
   if(count===s.ids.length&&score===count){
+   if(!db.units?.[u.index])practiceRow().lessons++
    db.units??={};db.units[u.index]=true
    if(completedIn(u.chapterIndex)===courseByChapter[u.chapterIndex].length){
     db.studied??={};db.studied[u.chapterIndex]=true

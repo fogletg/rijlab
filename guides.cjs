@@ -59,7 +59,7 @@ const pages=[
  choices:['Yes, I got 45 right','No, only 43 count'],correct:1,
  why:'Only 43 scored answers were correct. You need 44 out of 50. You cannot see which two are trial questions during the exam, so answer every question.',
  heading:'What to expect in the mock exam',
- tips:[['Start with two warm-ups','Try the controls without using exam time. The two warm-up questions are separate from the 52 questions that follow.'],['Flag difficult questions','Use Overview to return to a question before time runs out. Aim to finish a first pass in about 25 minutes so you have time to check your answers.'],['Review your score','Two hidden trial questions are excluded. Review the explanation for each mistake, practise the chapter and try another exam when you can explain the rule yourself.']],
+ tips:[['Start with two warm-ups','Try the controls without using exam time. The two warm-up questions are separate from the 52 questions that follow.'],['Mark difficult questions for review','Choose Mark for review, then use Overview to return to a question before time runs out. Aim to finish a first pass in about 25 minutes so you have time to check your answers.'],['Review your score','Two hidden trial questions are excluded. Review the explanation for each mistake, practise the chapter and try another exam when you can explain the rule yourself.']],
  more:'The practice format follows CBR’s public guidance. These are original exercises with variations. The topic mix, controls and drawings can differ from the official exam. A practice pass cannot guarantee an exam result.',
  refs:[[CBR,'CBR · Timing, scored questions and pass mark'],['https://www.cbr.nl/nl/rijbewijs-halen/auto/theorie-examen-auto/soort-vragen-tijdens-theorie','CBR · Examples of question types']]
  }
@@ -91,30 +91,40 @@ for(const p of pages){
  write(p.slug+'/index.html',page)
 }
 const nav='<nav aria-label="Study guides" style="display:flex;gap:12px 24px;flex-wrap:wrap;margin:26px auto;font-weight:600">'+links()+'</nav>'
+// The same two road users appear in both questions. Highlight the deciding clue
+// in the junction's 900 x 600 viewBox only once the learner selects an answer.
+function aboutDiagram(id,answer,ring){
+ const q=byId(id), svg=diagram(id)
+ assert.equal(q.ans,answer)
+ assert(svg.includes('A car from below going straight, B cyclist from the right going straight'))
+ assert.equal(svg.includes('Triangular yield markings on left and right approaches'),id===585)
+ // Each embedded SVG needs its own gradient IDs.
+ return svg.replace(/(id="|url\(#)([\w-]+)/g,'$1q'+id+'-$2')
+  .replace('</svg>','<ellipse aria-hidden="true" class="clue" '+ring+'/></svg>')
+}
 const aboutPage=read('src/about.html')
  .replace('{{origin}}',base).replace('{{origin}}',base)
  .replace('{{css}}',()=>css)
- .replace('{{diagram}}',()=>pages[0].visual)
- .replace('{{answer}}',()=>pages[0].why)
+ .replace('{{diagram}}',()=>aboutDiagram(537,'B · cyclist','cx="644" cy="241" rx="57" ry="42"'))
+ .replace('{{markedDiagram}}',()=>aboutDiagram(585,'A · car','cx="571" cy="262" rx="29" ry="52"'))
  .replace('{{links}}',()=>links())
 assert(!aboutPage.includes('{{')&&aboutPage.includes('id="contact"'))
 fs.mkdirSync('site/about-us',{recursive:true})
 write('about-us/index.html',aboutPage)
 const app=source.replaceAll('https://freedrivingtheory.nl/about-us/','/about-us/').replace('</head>','<link rel="canonical" href="'+base+'/"></head>').replace('</main>',nav+'</main>')
  .replace('// Public website study links',";(root.querySelector?.('#morePractice')||root).insertAdjacentHTML('beforeend',"+JSON.stringify(nav)+")")
- .replace(/home\(\)\s*<\/script>\s*<\/body>/,`home()
-const entryPoints={'#daily':dailyTools,'#mixed':()=>begin(0,10),'#signs':()=>chapterTest(0,'quick'),'#priority':()=>chapterTest(1,'quick'),'#exam':setupExam,'#guide':guide}
-const dayRoute=location.hash.match(/^#daily-([0-9]{4}-[0-9]{2}-[0-9]{2})$/)
+ .replace('// Public website entry points',`
+const entryPoints={'#feedback':()=>openReport(null),'#daily':dailyTools,'#mixed':()=>begin(0,10),'#signs':()=>chapterTest(0,'quick'),'#priority':()=>chapterTest(1,'quick'),'#exam':setupExam,'#guide':guide}
+const dayRoute=entryHash.match(/^#daily-([0-9]{4}-[0-9]{2}-[0-9]{2})$/)
 if(dayRoute){
  const n=Date.parse(dayRoute[1]+'T00:00:00Z')/86400000
- if(Number.isSafeInteger(n)&&n>=20000&&n<50000)entryPoints[location.hash]=()=>dailyBegin(n)
+ if(Number.isSafeInteger(n)&&n>=20000&&n<50000)entryPoints[entryHash]=()=>dailyBegin(n)
 }
-if(Object.hasOwn(entryPoints,location.hash)){
- const openEntry=entryPoints[location.hash]
- history.replaceState(null,'',location.pathname+location.search)
+if(Object.hasOwn(entryPoints,entryHash)){
+ const openEntry=entryPoints[entryHash]
  openEntry()
 }
-</script></body>`)
+`)
 assert(app.includes('const entryPoints=')&&app.includes('insertAdjacentHTML'))
 write('index.html',app)
 write('sitemap.xml','<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'+['/','/about-us/',...pages.map(p=>'/'+p.slug+'/')].map(path=>'<url><loc>'+base+path+'</loc></url>').join('\n')+'</urlset>\n')

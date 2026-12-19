@@ -8,7 +8,9 @@ Use GitHub's private vulnerability reporting option if available. Otherwise open
 
 ## Website
 
-- The practice site serves static files. Progress is browser-local and can be visible to others who share the same browser profile. Hosting infrastructure may log normal web requests.
+- Practice pages are static. Only explicit feedback submissions use the private reports service. Progress is browser-local and can be visible to others who share the same browser profile. Hosting infrastructure may log normal web requests.
+- The inbox stores a random receipt token, time, question ID and prompt (when applicable), reason and optional note. It does not record IP addresses, learner answers or browser identifiers. Records expire after 90 days with an hourly cleanup and a check on startup. Limit access to the named volume and any backups. Avoid logging request bodies. There is no public read route.
+- The reports service caps body size, requests per minute and accepted reports per hour across the site. Add per-client throttling at the public proxy for larger installations. Keep port 3000 private.
 - Ad serving is disabled. A public publisher identifier in the release does not enable ads. Rebuild before hosting a fork.
 - The container runs as an unprivileged user. The supplied Compose configurations drop capabilities, limit resources and use a read-only root filesystem.
 - The Caddy configuration restricts public paths and hashes embedded scripts. Inline style and event handler permissions remain for the current interface. Never inject untrusted HTML or treat browser storage as trusted data.
