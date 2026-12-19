@@ -68,7 +68,18 @@ $('lessonSearch').value='#537';lookupUnits()
 assert($('lessonHits').innerHTML.includes('studyExample(536)'))
 studyExample(536)
 assert($('case'+courseByQuestion[536].index).innerHTML.includes('#537 ·'))
-$('lessonSearch').value='kogeldruk';lookupUnits()
+topicsView()
+assert(root.innerHTML.includes('>Find a lesson</label>'))
+assert(root.innerHTML.includes('Try fog, priority or #537'))
+for(const term of ['voorrang','kogeldruk','haaientanden']){
+ $('lessonSearch').value=term;lookupUnits()
+ assert($('lessonHits').innerHTML.includes('No matching lesson'),term)
+}
+for(const term of ['fog','priority']){
+ $('lessonSearch').value=term;lookupUnits()
+ assert($('lessonHits').innerHTML.includes('chapter('),term)
+}
+$('lessonSearch').value=' Nose Weight ';lookupUnits()
 assert($('lessonHits').innerHTML.includes('trailer stability'))
 console.log('Verified six site pages, 66 lesson checks and '+covered.size+' worked examples with practice, topic lookup and restore.')
 `,scope,{timeout:15000})

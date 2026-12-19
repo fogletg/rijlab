@@ -93,7 +93,9 @@ function lookupUnits(){
   $('lessonHits').innerHTML=u?button('#'+(id+1)+' · '+esc(u.title),'studyExample('+id+')','text'):'Enter a number from #1 to #'+bank.length
   return
  }
- const matches=q?courseUnits.filter(u=>[names[u.chapterIndex],u.title,u.terms,u.rule,u.change,u.ask,u.answer,...u.situation,...chapterTrips[u.chapterIndex].steps.filter(step=>step.unit===u.index).map(step=>step.ask+' '+step.why),...u.ids.map(id=>bank[id].q+' '+bank[id].why)].join(' ').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').includes(q)):[]
+ // This course is in English. Only index the English side of each Dutch · English pair.
+ const englishTerms=u=>u.terms.split(' / ').map(pair=>pair.split(' · ')[1]).join(' ')
+ const matches=q?courseUnits.filter(u=>[names[u.chapterIndex],u.title,englishTerms(u),u.rule,u.change,u.ask,u.answer,...u.situation,...chapterTrips[u.chapterIndex].steps.filter(step=>step.unit===u.index).map(step=>step.ask+' '+step.why),...u.ids.map(id=>bank[id].q+' '+bank[id].why)].join(' ').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').includes(q)):[]
  $('lessonHits').innerHTML=q?(matches.length?matches.map(u=>button(esc(names[u.chapterIndex])+' · '+esc(u.title),'chapter('+u.chapterIndex+','+u.index+')','text')).join(''):'No matching lesson. Try a shorter word.'):''
 }
 function studyExample(id){
