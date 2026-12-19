@@ -245,4 +245,4 @@ assert.equal(nextStep().action,'setupExam()')
 console.log('Passed guided reading, pause, backup, retry and progression through all lessons and chapters')
 `,scope,{timeout:15000})
 require('./test-planner.cjs')
-
+require('./test-startmetric.cjs')
