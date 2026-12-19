@@ -7,7 +7,10 @@ const chapterAttempts=test=>Object.values(test.attempts).reduce((sum,n)=>sum+n,0
 function masteryCount(run){
  return run.ids.filter(id=>run.checked[id]&&isRight(bank[id],run.answers[id])).length
 }
-function chapterResume(){return savedRow('chapter','Resume test')}
+function chapterResume(){
+ const active=pausedChapters()
+ return active.map(i=>savedRow(chapterSlot(i),'Resume '+esc(names[i]))).join('')
+}
 function chapterTest(i,mode){
  const {all,wrong}=chapterStats(i)
  if(mode==='weak'&&!wrong.length)return chapter(i)
@@ -19,7 +22,7 @@ function chapterTest(i,mode){
 }
 function chapterTestPanel(i,stats){
  const {all,tried,wrong,correct}=stats
- const resume=db.runs.chapter?.chapterTest?.chapter===i?chapterResume():''
+ const resume=savedRow(chapterSlot(i),'Resume test')
  const weakUnits=courseByChapter[i].map(u=>({u,count:u.ids.filter(id=>db.seen[id]?.last===false).length})).filter(x=>x.count).sort((a,b)=>b.count-a.count)
  const testButton=(mode,label,cls='outline')=>button(label,`chapterTest(${i},&quot;${mode}&quot;)`,cls)
  return `<aside class="card studytools" id="chapterTests" aria-labelledby="chapterTestsTitle">
@@ -37,7 +40,7 @@ function chapterTestPanel(i,stats){
 }
 function chapterCard(i) {
  const {all,tried,wrong,correct}=chapterStats(i)
- const active=db.runs.chapter?.chapterTest?.chapter===i
+ const active=db.runs[chapterSlot(i)]
  return `<button class="chaptercard" onclick="chapter(${i})">${streetPhoto(teaching[i][0])}<span class="cap">Chapter ${i+1}</span><b>${names[i]}</b><span class="artmark">${pic(lessons[i][1])}</span>${track(correct,all.length)}<small>${correct} of ${all.length} correct · ${all.length-tried.length} unseen</small><small>${unitProgress(i)}</small><small class="retryline">${active?'Test in progress':correct===all.length?'All questions correct':wrong.length?wrong.length+' to review':db.lastChapter===i?'Last opened':''}</small></button>`
 }
 function topicsView(){

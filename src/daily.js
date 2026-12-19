@@ -160,8 +160,10 @@ function checkedBackup(raw){
   check(object(x.runs))
   for(const [slot,run] of Object.entries(x.runs)){
    const clean=checkedRun(run)
-   check(runSlot(clean)===slot)
-   y.runs[slot]=clean
+   const target=runSlot(clean)
+   check(target===slot||(slot==='chapter'&&clean.chapterTest))
+   check(!Object.hasOwn(y.runs,target))
+   y.runs[target]=clean
   }
  }
  return y
