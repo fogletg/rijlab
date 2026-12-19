@@ -37,7 +37,7 @@ for(let i=0;i<12;i++){
  let ids=[[1,2,3],[2,3,1],[3,1,2],[3,2,1],[1,3,2],[2,1,3]][i%6]
  let cars=[['car',0,0],...ids.map((id,j)=>[types[(i+j*(i<6?1:5))%6],[90,-90,180][j],id])]
  let opts=cars.slice(1).map(([kind,,id])=>'ABCD'[id]+' · '+kind)
- add({cat:'Priority',q:'You drive car A straight ahead. Everyone arrives together. Which two drivers must you give way to?',type:'multi',opts,ans:opts.slice(0,2),why:'The shark teeth point towards A. Give way to '+opts[0]+' from your left and '+opts[1]+' from your right. The oncoming '+cars[3][0]+' continues straight on a separate lane.',art:interact=>junction(cars,'yieldA',-1,interact),group:'crossmulti',clip:true})
+ add({cat:'Priority',q:'You drive car A straight ahead. Everyone arrives together. Which two drivers must you give way to?',type:'multi',opts,ans:opts.slice(0,2),why:'The shark teeth point towards A. Give way to '+opts[0]+' from your left and '+opts[1]+' from your right. The oncoming '+cars[3][0]+' continues straight on a separate lane.',crossing:{cars,rule:'yieldA',turn:-1,priority:[1,2]},art:interact=>junction(cars,'yieldA',-1,interact),group:'crossmulti',clip:true})
 }
 const teaching=[
  [16,'Which clue decides priority here?','Read the triangles at your approach. Their points face the drivers who must yield. A roundabout sign alone does not settle priority.'],

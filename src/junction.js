@@ -11,7 +11,7 @@ let cars=[[types[a],0,swap],[rule==='tram'?'tram':types[b],turn>=0?180:side,1-sw
 let first=rule==='equal'?+(side===-90):rule==='turn'?1-turn:+(['yieldA','dirtA','tram'].includes(rule))
 let labels=cars.map(([t,r,id])=>'ABC'[id]+' · '+t),mode=n++%3
 let correct=labels[first],subject=(k+Math.floor(k/2))%2
-add({cat:'Priority',q:intro+' '+(mode===1?'Must '+labels[subject].replace(' · ',' (')+') give way to the other driver?':mode===2?'Put the two road users in crossing order.':'Who has priority?'),type:['choice','choice','order'][mode],opts:mode===1?['Yes','No']:labels.slice().sort(),ans:mode===1?(subject!==first?'Yes':'No'):mode===2?[correct,labels[1-first]]:correct,why:why+' '+correct+' goes first.',src:RVV,art:interact=>junction(cars,rule,turn,interact),clip:true,group:'junction'+rule})
+add({cat:'Priority',q:intro+' '+(mode===1?'Must '+labels[subject].replace(' · ',' (')+') give way to the other driver?':mode===2?'Put the two road users in crossing order.':'Who has priority?'),type:['choice','choice','order'][mode],opts:mode===1?['Yes','No']:labels.slice().sort(),ans:mode===1?(subject!==first?'Yes':'No'):mode===2?[correct,labels[1-first]]:correct,why:why+' '+correct+' goes first.',src:RVV,crossing:{cars,rule,turn,order:[first,1-first]},art:interact=>junction(cars,rule,turn,interact),clip:true,group:'junction'+rule})
 }
 }
 }
@@ -19,6 +19,6 @@ for(let i=0;i<24;i++){
 let flip=i%2, ids=[[0,1,2],[0,2,1],[1,2,0],[2,0,1],[2,1,0],[1,0,2]][i%6]
 let cars=[[types[i%6],0,ids[0]],[types[(i+2+Math.floor(i/6))%6],90,ids[1]],[types[(i+3+Math.floor(i/6))%6],-90,ids[2]]]
 let labels=cars.map(([t,r,id])=>'ABC'[id]+' · '+t),ans=[labels[flip?1:2],labels[flip?2:1],labels[0]]
-add({cat:'Priority',q:'All three arrive together. Who goes first, second and last?',type:'order',opts:labels.slice().sort(),ans,why:'The driver facing the shark teeth waits for both crossing drivers. On the through road, the left turn must wait for oncoming traffic going straight.',src:RVV,art:interact=>junction(cars,'yieldA',flip?2:1,interact),clip:true,group:'triple'})
+add({cat:'Priority',q:'All three arrive together. Who goes first, second and last?',type:'order',opts:labels.slice().sort(),ans,why:'The driver facing the shark teeth waits for both crossing drivers. On the through road, the left turn must wait for oncoming traffic going straight.',src:RVV,crossing:{cars,rule:'yieldA',turn:flip?2:1,order:[flip?1:2,flip?2:1,0]},art:interact=>junction(cars,'yieldA',flip?2:1,interact),clip:true,group:'triple'})
 }
 }

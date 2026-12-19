@@ -1,0 +1,34 @@
+.priorityDemo{background:white;border:1px solid #ccd9e9;border-radius:18px;overflow:hidden;color:#162946}
+.priorityTop{display:flex;align-items:center;gap:14px;justify-content:space-between;padding:18px 20px}
+.priorityTop strong{display:block;line-height:1.35;font-size:1.08rem}
+.priorityTop small{line-height:1.45;margin-top:5px}
+.priorityViews{display:flex;flex:none;padding:4px;background:#edf2fc;border-radius:12px}
+.priorityViews button{border-radius:9px;min-height:42px;padding:8px 12px;color:#23479a;font-size:.94rem}
+.priorityViews [aria-pressed=true]{color:white;background:#254ecc}
+.priorityLayout{display:grid;grid-template-columns:1.45fr 1fr;align-items:center;border-top:1px solid #e1e8ed;background:#f2f7fc}
+.priorityDemo figure{margin:0;align-self:stretch;display:flex;flex-direction:column;justify-content:center}
+.priorityDemo figure svg{display:block;width:100%;height:auto;font-family:Arial,sans-serif}
+.priorityDemo figcaption{color:#344866;font-size:.9rem;padding:10px 14px;text-align:center;line-height:1.4}
+.priorityWhy{padding:18px 20px}
+.priorityWhy h3{margin:0;font-size:1.35rem;line-height:1.23;color:#153657;letter-spacing:-.02em}
+.priorityWhy p{color:#263e59;margin:7px 0 12px;line-height:1.45}
+.priorityWhy ol{margin:0;padding:0;list-style:none}
+.priorityWhy li{display:flex;gap:10px;align-items:center;margin-top:6px;line-height:1.35}
+.priorityWhy li span{background:#e0e9f4;border-radius:7px;min-width:42px;text-align:center;color:#234167;font-weight:700;font-size:.89rem;padding:4px 6px}
+.priorityWhy li:first-child span,.priorityWhy li.priorityBoth span{color:#fff;background:#00644f}
+.priorityWhy .outline{min-height:44px;padding:9px 14px;margin-top:15px;color:#2248b7}
+.priorityPick{display:flex;gap:8px;flex-wrap:wrap}
+.priorityPick .outline{flex:1 1 130px}
+.priorityMore{margin:14px 0 20px}
+.priorityMore>summary{cursor:pointer;color:#2346b0;padding:12px 0;font-weight:650}
+@media(max-width:740px){
+ .priorityTop{display:block;padding:14px}
+ .priorityViews{margin-top:11px}
+ .priorityViews button{flex:1;padding:8px 4px}
+ .priorityLayout{display:block}
+ .priorityDemo figure{max-width:480px;margin:auto}
+ .priorityWhy{padding:12px 16px 16px;border-top:1px solid #d5e0eb}
+ .priorityWhy ol{display:flex;gap:8px 14px;flex-wrap:wrap}
+ .priorityWhy li{font-size:.94rem;gap:6px;margin:0}
+ .priorityWhy .outline{width:100%}
+}
