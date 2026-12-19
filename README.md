@@ -34,6 +34,20 @@ Run `node build.cjs --site` in a reviewed checkout to regenerate the current sta
 
 ## Practise with an AI assistant
 
+### Use an existing Gemini notebook
+
+In a guided lesson, open **Study this chapter in Gemini**. Print the chapter to PDF with background graphics enabled. Add the PDF as a source to your existing notebook and keep the sources you want to compare selected. Each sheet includes one practice example, the rule and a second situation. For any exercise open **Help me understand** and save its picture as a PDF. Before checking, this sheet omits the answer. After checking, it includes the course explanation. The site does not access Google.
+
+Try asking the notebook this question.
+
+> Start with lesson 10, #561. Compare the picture with my existing notes. Ask me which markings matter, then wait. After I answer, explain the difference in plain English. Cite the sources and flag any disagreement.
+
+The Progress page lets you preview and copy up to five outstanding question IDs, lesson titles and miss counts. Question prompts after checking include the answer you gave. Only paste them into a notebook where you want that information shared. Voice playback uses the browser's speech service, which may use an online provider.
+
+### Build a local visual tutor
+
+Run `node build.cjs --site` once from a trusted copy to build the question bank and coach metadata. Run `node guides.cjs` to build the site. The three basic tools also work with the original JSON bank alone. To add the PNGs and PDFs, run `node make-notebook.cjs` in a development environment with Playwright and its Chromium installed. Use `CHROME_PATH` to select an installed Chrome executable. The exporter blocks external web requests. It writes one combined PDF and 13 chapter PDFs under `notebook-output/`, plus an image cache under `data/coach-images/`. Use `--images-only` for MCP assets alone or `--single` for the combined PDF alone. Regenerate after every change to illustrations, lessons or bank. These generated files are excluded from Git. Run `node test-mcp.cjs --images` and `node test-notebook.cjs` to verify the result.
+
 Use a client that supports **local MCP over stdio** and Node.js 24. Download the repository, keep `data/` beside `mcp.cjs` and run `node test-mcp.cjs` from the repository root. No npm install is needed. Use your client's local server settings and replace the example with the absolute path on your computer. Windows paths can use forward slashes.
 
 ```json
@@ -56,10 +70,18 @@ Restart the client and try this prompt.
 | `list_chapters` | None | Chapter names and counts |
 | `practice_question` | Optional `id`, `chapter` or `type` | One question with shuffled choices and no answer key |
 | `explain_answer` | Integer `id` from the previous result | Answer, explanation and source |
+| `visual_hint` | Question ID | Observation prompt and available image, without the solution |
+| `review_lesson` | Question ID after an attempt | Rule, vocabulary, follow-up, reasoning, and a related ID |
+| `review_mistakes` | `ids` array of 1 to 50 question IDs | Prioritised lessons. Repeat a number to indicate multiple misses |
+| `notebook_note` | Question ID after an attempt | A source note to review and paste into an existing notebook |
 
-Use IDs 1 to 1080 and chapter names exactly as returned. Types are `choice`, `multi`, `order`, `image` and `number`. The text interface uses scene descriptions and Dutch sign codes. Use the website for visual recognition. The assistant controls when it requests the answer. This is a study aid with a public answer key.
+Use IDs 1 to 1080 and chapter names exactly as returned. Types are `choice`, `multi`, `order`, `image` and `number`. When the image cache is present, exercise and hint responses include a PNG. Otherwise use the original course picture for recognition. Sign choices use sign codes. The assistant controls when it requests the answer. This is a study aid with a public answer key.
 
 The website URL cannot be used as a remote MCP endpoint. Check how your AI client handles conversation data before sharing personal information.
+
+### Optional private HTTP endpoint
+
+Run `node mcp-http.cjs` with a randomly generated `MCP_TOKEN` of at least 32 URL-safe characters in the environment. The stateless JSON endpoint listens only on `http://127.0.0.1:18743/mcp`. Use a native client that supports a custom Authorization header with a Bearer token. Use a private tunnel for another machine. It is separate from the public site, rejects browser origins and has no access to notebook contents. Never put tokens in URLs or the public site.
 
 ## Customise a copy
 

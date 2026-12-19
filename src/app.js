@@ -26,6 +26,7 @@ try{db=migrateProgress(JSON.parse(localStorage.getItem(key))||db)}catch{storageO
 function save(){try{localStorage.setItem(key,JSON.stringify(db))}catch{storageOK=false}}
 const missed=()=>bank.filter(q=>db.seen[q.id]?.last===false),marked=()=>bank.filter(q=>db.flags[q.id])
 function nav(v,route){
+ stopTutorVoice()
  setStudyMode(null)
  const {page,path,title,...data}=route||{page:v,path:v==='home'?'':v==='topicsView'?'chapters':v,title:({topicsView:'Chapters',guide:'Sign guide',progress:'Progress'})[v]}
  visit(page,path,title,data,page==='results'&&browserNav&&history.state?.page==='practice')
@@ -114,7 +115,7 @@ nav('guide');root.innerHTML=`<div class="intro"><h1>Sign guide</h1>${button('Pra
 function showSigns(q){$('signs').innerHTML=SIGNS.filter(([c,n,,w])=>[c,n,w].join(' ').toLowerCase().includes(q.trim().toLowerCase())).map(([c,n,,w])=>`<article>${pic(c)}<small>${c}</small><b>${n}</b><p>${w}</p></article>`).join('')||'<p>No matching signs. Try a different word.</p>'}
 function progress(){
 nav('progress');let hist=db.history.filter(h=>h.exam),passed=hist.filter(h=>h.score>=44).length
-root.innerHTML=`<div class="intro"><h1>Your progress</h1><button class="outline" onclick="backupTools()">Backup &amp; restore</button>${button('Storage & reset','settings()','text')}</div>${planCard()}${studyActions()}${savedRow('daily','Resume Daily five')}${coachSummary()}<div class="tiles">${tile('stats','Mock exams',passed+' of '+hist.length+' passed','setupExam()')}${tile('repeat','Review mistakes',missed().length+' questions','startPool(1)','orange')}${tile('bookmark','Saved questions',marked().length+' bookmarked','startPool(2)','green')}</div>
+root.innerHTML=`<div class="intro"><h1>Your progress</h1><button class="outline" onclick="backupTools()">Backup &amp; restore</button>${button('Storage & reset','settings()','text')}</div>${planCard()}${studyActions()}${savedRow('daily','Resume Daily five')}${notebookProgress()}${coachSummary()}<div class="tiles">${tile('stats','Mock exams',passed+' of '+hist.length+' passed','setupExam()')}${tile('repeat','Review mistakes',missed().length+' questions','startPool(1)','orange')}${tile('bookmark','Saved questions',marked().length+' bookmarked','startPool(2)','green')}</div>
 <div class="heading"><h2>By chapter</h2><small>Based on your latest answer</small></div><section class="card rows">${names.map((t,i)=>{const {all,tried,wrong,correct}=chapterStats(i);return `<button onclick="chapter(${i})"><b>${t}</b>${track(correct,all.length)}<span>${correct} / ${all.length} correct</span><span>${wrong.length?wrong.length+' to retry':all.length-tried.length+' unseen'}</span></button>`}).join('')}</section>
 <div class="heading"><h2>Recent sessions</h2><small>Last 100 on this browser</small></div><section class="card">${db.history.slice(0,100).map(h=>`<div class="bar hist"><span>${esc(h.title)}<small>${new Date(h.at).toLocaleString('en-GB')}${h.mastery?' · '+attemptSummary(h.mastery.rounds,h.mastery.attempts):''}</small></span><b>${h.score} / ${h.max} ${h.exam?h.score>=44?' · Passed':' · Below pass mark':''}</b></div>`).join('')||'Complete your first set to see your scores here.'}</section>`
 }
@@ -227,6 +228,7 @@ if($('time')){$('time').textContent=String(Math.floor(n/60)).padStart(2,'0')+':'
 }
 setInterval(tick,400)
 function render(keep=false){
+ stopTutorVoice()
  setStudyMode(!reviewing&&!s.exam&&!s.warm?'ms':null)
 if(!keep)visitSet()
  root.className='session'
@@ -249,6 +251,7 @@ ${q.type==='order'?`<div class="slots">${many(q.opts.length,i=>button((i+1)+'. '
 let sel=Array.isArray(a)?a.includes(x):a===x,correct=Array.isArray(q.ans)?q.ans.includes(x):q.ans===x
 let state=lock&&q.type!=='order'?(correct?'good':sel?'bad':''):sel?'chosen':''
 return button(`<span class="letter">${q.type==='order'&&sel?a.indexOf(x)+1:q.type==='order'?'○':q.type==='image'?'ABCDEF'[i]:sel?'✓':''}</span>${q.type==='image'?pic(x):esc(x)}`,'choose('+i+')',state,'',`${lock?'disabled':''} aria-pressed="${sel}" ${q.type==='order'&&!lock?'draggable="true" ondragstart="drag='+i+'"':''}`) }).join('')}</div>
+${examReview?'':tutorPanel(q,lock)}
 ${reportLink(q)}
 ${lock?explain(q):''}</section></div>
 <div class="bar controls">${button('Previous','move(-1)','outline','',position===0?'disabled':'')}

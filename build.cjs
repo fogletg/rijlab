@@ -16,7 +16,7 @@ const web=ui.replace(/<link rel="stylesheet" href="([a-z]+\.css)">/g,(_,n)=>'<st
  })
 assert(!web.includes('<script src=') && !/ca-pub-[0-9]{10}/.test(web))
 // The build evaluates local source modules only. The MCP runtime reads plain JSON.
-const {bank,pairs}=vm.runInNewContext(js.join('\n;\n')+'\n;({bank,pairs})',{}, {timeout:3000})
+const {bank,pairs,courseUnits,tutorCue}=vm.runInNewContext(js.join('\n;\n')+'\n;({bank,pairs,courseUnits,tutorCue})',{}, {timeout:3000})
 function context(q){
  const h=q.art?.()||''
  if(q.clip)return h.match(/aria-label="([^"]+)"/)[1]+(q.group==='junctiondirtA'?'. Vertical road unpaved.':q.group==='junctiondirtB'?'. Horizontal road unpaved.':'')
@@ -36,6 +36,13 @@ const items=bank.map(q=>{
 })
 assert(items.length>0)
 fs.mkdirSync('data',{recursive:true})
+// Offline tutor metadata. Only course content is exported.
+const coach={
+ digest:require('node:crypto').createHash('sha256').update(JSON.stringify(items)).digest('hex'),
+ lessons:courseUnits.map(({index,title,terms,rule,change,ask,answer,ids})=>({lesson:index+1,title,terms,rule,change,ask,answer,ids:ids.map(i=>i+1)})),
+ cues:bank.map(q=>tutorCue(q)),groups:bank.map(q=>q.group||'')
+}
+fs.writeFileSync('data/coach.json',JSON.stringify(coach)+'\n')
 const parts=[]
 for(let n=0;n<items.length;n+=80){
  let name='part-'+(n/80+1)+'.json'

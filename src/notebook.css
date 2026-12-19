@@ -1,0 +1,46 @@
+.tutor,.tutorCopy{margin:14px 0;padding:12px 15px;border-radius:12px;background:#edf5fa;color:#163750;overflow-wrap:anywhere;min-width:0}
+.tutor summary,.tutorCopy summary{font-weight:700;color:#174e83;cursor:pointer;padding:5px 0}
+.tutor details{margin:10px 0}
+.tutor p,.tutorCopy p{line-height:1.55}
+.tutor button,.tutorCopy button{margin:6px 6px 6px 0;white-space:normal;max-width:100%}
+.tutorCopy textarea{display:block;width:100%;font:inherit;padding:9px;resize:vertical;border:1px solid #7693b0;border-radius:6px}
+.tutorCopy small{display:block}
+.tutorArt{overflow:hidden;margin:auto;min-width:0}
+.tutorArt>*{min-width:0;max-width:100%}
+.tutorArt .inset .sign{margin:0}
+.tutorSigns{display:flex;justify-content:center;align-items:center;width:100%;gap:3%;background:white;padding:10px}
+.tutorSigns>div{text-align:center;width:28%;min-width:0}
+.tutorSigns .sign,.tutorSigns svg{width:100%;max-width:140px;margin:0 auto;display:block}
+.tutorArt *{animation:none!important;transition:none!important}
+#tutorPrint{display:none}
+@page{size:A4;margin:0}
+@media print{
+ body:has(#tutorPrint)>:not(#tutorPrint){display:none!important}
+ body:has(#tutorPrint){margin:0!important;padding:0!important;background:white;print-color-adjust:exact;-webkit-print-color-adjust:exact}
+ #tutorPrint{display:block;font:12pt/1.38 Arial,sans-serif;color:#142e44}
+ .sheetLesson{display:flex;flex-direction:column;align-items:stretch;box-sizing:border-box;min-height:296mm;padding:13mm 16mm;break-after:page;gap:3.3mm;overflow-wrap:anywhere}
+ .sheetLesson:last-child{break-after:auto}
+ .sheetLesson>*{margin:0}
+ .sheetLesson{width:210mm;min-height:292mm;gap:2.8mm;line-height:1.32}
+ .sheetLesson:has(.paired),.sheetLesson:has(.instrument){gap:2mm;font-size:11pt}
+ .sheetLesson header,.sheetLesson footer{display:flex!important}
+ .sheetLesson.dense{font-size:11pt;gap:2.4mm}
+ .sheetLesson.dense .tutorArt>svg{max-height:58mm}
+ .sheetLesson header,.sheetLesson footer{display:flex;position:static;align-items:center;justify-content:space-between;font-size:10pt;line-height:1.4;background:white;padding:0 0 3mm;color:#14685d;border:0;border-bottom:1pt solid #aacdc6;font-weight:700}
+ .sheetLesson h1{font:bold 23pt/1.12 Arial;color:#123052;letter-spacing:-.4pt}
+ .sheetLesson h2{font:bold 15pt/1.22 Arial;letter-spacing:0}
+ .sheetLesson h3{font:bold 14pt/1.1 Arial;color:#09695e}
+ .sheetLesson .terms{font-size:11pt;color:#405c75}
+ .sheetLesson .tutorArt{width:100%;background:#eef4f7;border-radius:9px;min-height:40mm}
+ .sheetLesson .tutorArt>svg{max-height:68mm;width:auto;max-width:100%}
+ .sheetLesson .tutorArt>.crop{width:87mm;max-width:100%;aspect-ratio:4/3}
+ .sheetLesson .tutorArt>.spot{width:65mm;aspect-ratio:1}
+ .sheetLesson .tutorArt>.paired{width:141mm}
+ .sheetLesson .instrument{width:91mm}
+ .sheetLesson .tutorSigns{width:122mm;background:transparent}
+ .sheetLesson .sheetOptions{font-weight:600;text-align:center;font-size:11.5pt}
+ .sheetLesson .key{background:#e5f5ec;border-left:3pt solid #08786a;padding:3mm 4mm}
+ .sheetLesson .key p{margin:1mm 0 0}
+ .sheetLesson footer{margin-top:auto;border:0;border-top:1pt solid #aacdc6;padding:3mm 0 0;color:#435f6e;font-size:9pt;font-weight:400}
+ .sheetLesson footer a{color:#075788}
+}
