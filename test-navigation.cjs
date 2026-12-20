@@ -58,7 +58,7 @@ const url=require('node:url').pathToFileURL(require('node:path').resolve('site/i
    await page.locator('.unit[open] .primary').first().click()
    await checkPage('.question h1')
    await answer()
-   await page.locator('.feedback button').first().click()
+   await page.getByRole('button',{name:/^Review rule/}).click()
    await checkPage('.studyPage .unitbody')
    await page.goBack()
    await checkPage('.feedback')

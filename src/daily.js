@@ -90,12 +90,13 @@ function checkedBackup(raw){
  if(x.plan!=null)y.plan=validatePlan(x.plan,check,object,integer)
  pairs(x.seen,bank.length-1,(id,v)=>{check(object(v)&&typeof v.last==='boolean'&&integer(v.count,1e8));check(integer(v.misses??0,v.count));y.seen[id]={last:v.last,count:v.count,misses:v.misses??0}})
  const bools=(o,max)=>{let b={};pairs(o,max,(id,v)=>{check(typeof v==='boolean');if(v)b[id]=true});return b}
+ if(x.unclear!=null)y.unclear=bools(x.unclear,bank.length-1)
  y.units=bools(x.units||{},courseUnits.length-1)
  if(x.lastUnit!=null){check(integer(x.lastUnit,courseUnits.length-1));y.lastUnit=x.lastUnit}
  if(x.lastChapter!=null){check(integer(x.lastChapter,names.length-1));y.lastChapter=x.lastChapter}
  if(x.retryUnit!=null){check(integer(x.retryUnit,courseUnits.length-1));y.retryUnit=x.retryUnit}
  if(x.checkpoints)y.checkpoints=bools(x.checkpoints,names.length-1)
- if(['plan','chapter','lesson','exam','quick','practice','visual','daily','reading'].includes(x.lastSlot))y.lastSlot=x.lastSlot
+ if(['plan','chapter','lesson','exam','quick','practice','visual','daily','reading','help'].includes(x.lastSlot))y.lastSlot=x.lastSlot
  y.flags=bools(x.flags,bank.length-1);y.studied=bools(x.studied||{},names.length-1)
  check(Array.isArray(x.history)&&x.history.length<=100)
  y.history=x.history.map(({title,at,score,max,exam,mastery})=>{
@@ -125,6 +126,10 @@ function checkedBackup(raw){
    clean[id]=a
   })
   const safe={title,exam,warm:false,ids,i,answers:clean,checked:bools(checked,bank.length-1),flags:bools(flags,bank.length-1),options,trial,end}
+  if(run.unclear!=null){
+   safe.unclear=bools(run.unclear,bank.length-1)
+   check(exam&&Object.keys(safe.unclear).every(id=>ids.includes(+id)))
+  }
   if(run.warm){
    check(!exam&&!run.chapterTest&&ids.length===2&&[30,45].includes(run.minutes))
    safe.warm=true;safe.minutes=run.minutes
