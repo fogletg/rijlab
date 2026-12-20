@@ -71,6 +71,7 @@ function restorePage(state){
   }else if(page==='guided'&&courseUnits[route.unit])guidedLesson(route.unit)
   else if(page==='topicsView')topicsView()
   else if(page==='guide')guide()
+  else if(page==='questionHelp')questionHelpPage()
   else if(page==='plan')learningPlan()
   else if(page==='progress')progress()
   else if(page==='examSetup'&&!db.runs.exam)setupExam()
@@ -127,6 +128,7 @@ function startNavigation(){
 function openEntryPage(){
  const entryHash=location.hash
  home()
+ if(entryHash==='#question-help')return questionHelpPage()
  if(entryHash==='#plan')return learningPlan()
  // Public website entry points
 }

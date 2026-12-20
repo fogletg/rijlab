@@ -1,4 +1,4 @@
-const resumeLabels={plan:'Resume my plan',chapter:'Resume guided learning',lesson:'Resume lesson practice',quick:'Resume quick practice',practice:'Resume practice',daily:'Resume Daily five',visual:'Resume visual practice',exam:'Resume mock exam'}
+const resumeLabels={help:'Resume question help',plan:'Resume my plan',chapter:'Resume guided learning',lesson:'Resume lesson practice',quick:'Resume quick practice',practice:'Resume practice',daily:'Resume Daily five',visual:'Resume visual practice',exam:'Resume mock exam'}
 // Home, lesson results and the chapter list use the same next step.
 function courseStep(preferred=db.lastChapter??courseUnits[db.lastUnit]?.chapterIndex){
  const start=preferred??courseByQuestion[missed()[0]?.id]?.chapterIndex??0

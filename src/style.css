@@ -1,4 +1,12 @@
 *{box-sizing:border-box}
+.helpToggle{color:var(--blue);font-size:.96rem;min-height:44px;text-align:left;text-decoration:underline;text-underline-offset:3px}
+.helpToggle:hover{color:var(--ink)}
+.helpNote,.helpList{margin-top:12px;padding:14px 16px;border-radius:12px;background:#edf4ff;border-left:4px solid #416ad5}
+.helpNote p,.helpList p{margin:5px 0 10px}
+.helpNote small{display:block;color:#405272}
+.helpNote button.text{min-height:44px;padding:8px 15px 3px 0}
+.helpList h2{font-size:1.16rem}
+.question #questionHelp+.hint{margin-top:5px}
 :root{--ink:#172644;--muted:#586880;--blue:#284fd9;--line:#dce3ed;--bg:#f5f7fb;--paper:#fff;--pale:#eaf0ff;font:16px/1.48 "Segoe UI",Arial,sans-serif;color:var(--ink);background:var(--bg)}
 body,h1,h2,h3,p{margin:0}button,input{font:inherit;color:inherit}button{background:none;border:0;cursor:pointer;padding:0;display:inline-flex;align-items:center;justify-content:center;gap:9px;font-weight:600;transition:background .16s,border-color .16s,box-shadow .16s,transform .16s}button:disabled{cursor:default}button:focus-visible,input:focus-visible,a:focus-visible{outline:3px solid #db7719;outline-offset:3px}
 svg{display:block;flex-shrink:0}a,.text{color:var(--blue)}.text{padding:9px 10px;border-radius:10px;font-size:.95rem}.text:hover,nav button:hover{background:#e8effe}.wrap,main{width:min(1110px,91%);margin:auto}header{background:#fff;border-bottom:1px solid var(--line)}.bar,.intro,.heading{display:flex;align-items:center;justify-content:space-between;gap:12px}header .bar{min-height:76px}.logo{font-size:1.55rem;font-weight:780;letter-spacing:-1px;gap:10px}.logo span{background:var(--blue);border-radius:11px;width:37px;height:37px;display:grid;place-items:center;transform:rotate(-4deg)}nav{display:flex;gap:9px}nav button{padding:10px 17px;color:var(--muted);border-radius:10px;font-weight:600;font-size:.98rem}nav .active{color:var(--blue);background:#edf2ff}.lang,.tag,.spec,.cap,.timer{display:flex;align-items:center;gap:9px}.lang{font-size:.92rem;font-weight:600;color:#405373}.lang i{display:block;width:23px;height:16px;border-radius:3px;box-shadow:0 0 0 1px #0001;background:linear-gradient(#ba2534 33%,#fff 33% 66%,#224a90 66%)}
@@ -80,3 +88,11 @@ body:has(.session){background:white;min-height:100dvh}
  .reportForm fieldset label{min-height:44px;margin-top:4px;padding-block:6px}
  .reportForm textarea{height:48px}
 }
+#questionHelp{scroll-margin-bottom:110px}
+.helpPage{max-width:680px;margin:36px auto}.helpPage p,.helpPage .helpList{margin:12px 0 18px}
+.helpAI{margin:10px 0}.helpAI summary{color:#2048b9;cursor:pointer;font-weight:600;padding:9px 0}
+.helpAI textarea{width:100%;display:block;font:inherit;padding:9px;border:1px solid #9db4dc;border-radius:7px;resize:vertical}
+.helpAI a{display:inline-flex;align-items:center;min-height:44px;font-weight:600;font-size:.95rem}
+.helpAI p{overflow-wrap:anywhere}.helpAI .localAI{margin:6px 0}
+.countChoice{font-size:.87rem;line-height:1.45;display:flex;align-items:flex-start;gap:8px;cursor:pointer;padding:11px 0 4px;border-top:1px solid #c5d5ef}
+.countChoice input{width:18px;height:18px;flex-shrink:0;margin:1px 0}
