@@ -14,7 +14,7 @@ Open the first lesson, read one rule and try up to five questions. Retry missed 
 
 ## Daily five and saved progress
 
-Guido van de Graaf built this beta with AI assistance. Errors are possible. Choose **Report a mistake** and then **Send report**. The question number is included automatically. Picking a reason or writing a note is optional. **Save for later** bookmarks a question for your own review. See [About us and contact](https://freedrivingtheory.nl/about-us/#contact). Forks should replace the author details before deploying.
+Guido van de Graaf built this beta with AI assistance. Errors are possible. Choose **Report a mistake** while answering or **Report wrong answer** beside a result, then **Send report**. After grading, the answer reason is preselected and can be changed. Each report includes the question number. Sharing your answer and adding a note are optional. **Save for later** bookmarks a question for your own review. See [About us and contact](https://freedrivingtheory.nl/about-us/#contact). Forks should replace the author details before deploying.
 
 Open [Daily five](https://freedrivingtheory.nl/#daily) for a 30-day calendar download, a prompt to paste into an AI assistant or a link to share with a study partner. The calendar uses local times and includes the questions and a link for each date. Import once and enable notifications in your calendar. These controls do not enrol you in a mailing list or send automatic messages.
 

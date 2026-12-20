@@ -61,14 +61,17 @@ yn(li,'May you use your rear fog light in these conditions?',weather!=='Heavy ra
 }
 for(let v of [30,40,50,60,70,80,90,100,120,130]){
 for(let t of [1,2,3]){
-let d=Math.round(v*t/3.6)
-num(ds,t===1?'At a constant speed, how far do you travel during this reaction time? Round to the nearest metre.':'How many metres correspond to this time gap at constant speed? Round to the nearest metre.',d,'m',v+' ÷ 3.6 × '+t+' ≈ '+d+' metres. This is distance travelled, excluding any braking calculation.',()=>meter('Speed',v+' km/h',t===1?'Reaction':'Time gap',t+' s','speed'),'timeGap'+t,GAP)
+let metres=v*t/3.6,d=Math.round(metres)
+let working=v+' km/h ÷ 3.6 × '+t+' s'+(Number.isInteger(metres)?' = '+d+' m.':' ≈ '+metres.toFixed(2)+' m. Round only the final distance to get '+d+' m.')
+num(ds,t===1?'At a constant speed, how far do you travel during this reaction time? Round to the nearest metre.':'How many metres correspond to this time gap at constant speed? Round to the nearest metre.',d,'m',working+' This is distance travelled before any braking.',()=>meter('Speed',v+' km/h',t===1?'Reaction':'Time gap',t+' s','speed'),'timeGap'+t,GAP)
 }
 for(let delta of [-6,4]){
-let d=Math.round(v*2/3.6)+delta
-yn(ds,'Does this gap meet the two-second guideline at a steady speed in good conditions?',delta>0,'Two seconds here is about '+Math.round(v*2/3.6)+' m. This is a rule of thumb. Allow more space in poor conditions.',()=>meter('Speed',v+' km/h','Distance',d+' m','speed'),'gap',GAP)
+let threshold=v*2/3.6,d=Math.round(threshold)+delta
+let why='At '+v+' km/h, in two seconds you cover '+(Number.isInteger(threshold)?threshold:'about '+threshold.toFixed(2))+' m. Your '+d+' m gap '+(d>=threshold?'meets':'falls short of')+' the two-second guideline. Allow more space in poor conditions.'
+yn(ds,'Does this gap meet the two-second guideline at a steady speed in good conditions?',d>=threshold,why,()=>meter('Speed',v+' km/h','Distance',d+' m','speed'),'gap',GAP)
 }}
 for(let [label,dist] of [['Bend',35],['Crest',55],['Fog',45],['Queue',70],['Night',60],['Heavy rain',50]])for(let delta of [-10,-3,5,15]){
-let stop=dist+delta, reaction=Math.floor(stop*.38)
-yn(ds,'You can see '+dist+' m of clear road. Can you stop within that distance at your present speed?',delta<0,'Add the reaction distance to the braking distance. You need '+stop+' m in total. You must be able to stop within the clear road you can see.',()=>'<div class="speedpanel"><b>'+label+' · '+dist+' m clear</b>'+meter('Reaction',reaction+' m','Braking',stop-reaction+' m','eye')+'</div>','stopping')
+let stop=dist+delta, reaction=Math.floor(stop*.38),braking=stop-reaction
+let why='Reaction distance + braking distance = '+reaction+' m + '+braking+' m = '+stop+' m. With '+dist+' m clear, '+(stop<=dist?'you have '+(dist-stop)+' m left.':'you need '+(stop-dist)+' m more.')
+yn(ds,'You can see '+dist+' m of clear road. Can you stop within that distance at your present speed?',stop<=dist,why,()=>'<div class="speedpanel"><b>'+label+' · '+dist+' m clear</b>'+meter('Reaction',reaction+' m','Braking',braking+' m','eye')+'</div>','stopping')
 }

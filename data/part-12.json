@@ -917,7 +917,7 @@
   "choices": [],
   "unit": "m",
   "answer": "8",
-  "explanation": "30 ÷ 3.6 × 1 ≈ 8 metres. This is distance travelled, excluding any braking calculation.",
+  "explanation": "30 km/h ÷ 3.6 × 1 s ≈ 8.33 m. Round only the final distance to get 8 m. This is distance travelled before any braking.",
   "source": "https://www.anwb.nl/auto/rijden/bumperkleven"
  },
  {
@@ -929,7 +929,7 @@
   "choices": [],
   "unit": "m",
   "answer": "17",
-  "explanation": "30 ÷ 3.6 × 2 ≈ 17 metres. This is distance travelled, excluding any braking calculation.",
+  "explanation": "30 km/h ÷ 3.6 × 2 s ≈ 16.67 m. Round only the final distance to get 17 m. This is distance travelled before any braking.",
   "source": "https://www.anwb.nl/auto/rijden/bumperkleven"
  },
  {
@@ -941,7 +941,7 @@
   "choices": [],
   "unit": "m",
   "answer": "25",
-  "explanation": "30 ÷ 3.6 × 3 ≈ 25 metres. This is distance travelled, excluding any braking calculation.",
+  "explanation": "30 km/h ÷ 3.6 × 3 s = 25 m. This is distance travelled before any braking.",
   "source": "https://www.anwb.nl/auto/rijden/bumperkleven"
  },
  {
@@ -956,7 +956,7 @@
   ],
   "unit": "",
   "answer": "No",
-  "explanation": "Two seconds here is about 17 m. This is a rule of thumb. Allow more space in poor conditions.",
+  "explanation": "At 30 km/h, in two seconds you cover about 16.67 m. Your 11 m gap falls short of the two-second guideline. Allow more space in poor conditions.",
   "source": "https://www.anwb.nl/auto/rijden/bumperkleven"
  },
  {
@@ -971,7 +971,7 @@
   ],
   "unit": "",
   "answer": "Yes",
-  "explanation": "Two seconds here is about 17 m. This is a rule of thumb. Allow more space in poor conditions.",
+  "explanation": "At 30 km/h, in two seconds you cover about 16.67 m. Your 21 m gap meets the two-second guideline. Allow more space in poor conditions.",
   "source": "https://www.anwb.nl/auto/rijden/bumperkleven"
  },
  {
@@ -983,7 +983,7 @@
   "choices": [],
   "unit": "m",
   "answer": "11",
-  "explanation": "40 ÷ 3.6 × 1 ≈ 11 metres. This is distance travelled, excluding any braking calculation.",
+  "explanation": "40 km/h ÷ 3.6 × 1 s ≈ 11.11 m. Round only the final distance to get 11 m. This is distance travelled before any braking.",
   "source": "https://www.anwb.nl/auto/rijden/bumperkleven"
  },
  {
@@ -995,7 +995,7 @@
   "choices": [],
   "unit": "m",
   "answer": "22",
-  "explanation": "40 ÷ 3.6 × 2 ≈ 22 metres. This is distance travelled, excluding any braking calculation.",
+  "explanation": "40 km/h ÷ 3.6 × 2 s ≈ 22.22 m. Round only the final distance to get 22 m. This is distance travelled before any braking.",
   "source": "https://www.anwb.nl/auto/rijden/bumperkleven"
  },
  {
@@ -1007,7 +1007,7 @@
   "choices": [],
   "unit": "m",
   "answer": "33",
-  "explanation": "40 ÷ 3.6 × 3 ≈ 33 metres. This is distance travelled, excluding any braking calculation.",
+  "explanation": "40 km/h ÷ 3.6 × 3 s ≈ 33.33 m. Round only the final distance to get 33 m. This is distance travelled before any braking.",
   "source": "https://www.anwb.nl/auto/rijden/bumperkleven"
  },
  {
@@ -1022,7 +1022,7 @@
   ],
   "unit": "",
   "answer": "No",
-  "explanation": "Two seconds here is about 22 m. This is a rule of thumb. Allow more space in poor conditions.",
+  "explanation": "At 40 km/h, in two seconds you cover about 22.22 m. Your 16 m gap falls short of the two-second guideline. Allow more space in poor conditions.",
   "source": "https://www.anwb.nl/auto/rijden/bumperkleven"
  },
  {
@@ -1037,7 +1037,7 @@
   ],
   "unit": "",
   "answer": "Yes",
-  "explanation": "Two seconds here is about 22 m. This is a rule of thumb. Allow more space in poor conditions.",
+  "explanation": "At 40 km/h, in two seconds you cover about 22.22 m. Your 26 m gap meets the two-second guideline. Allow more space in poor conditions.",
   "source": "https://www.anwb.nl/auto/rijden/bumperkleven"
  },
  {
@@ -1049,7 +1049,7 @@
   "choices": [],
   "unit": "m",
   "answer": "14",
-  "explanation": "50 ÷ 3.6 × 1 ≈ 14 metres. This is distance travelled, excluding any braking calculation.",
+  "explanation": "50 km/h ÷ 3.6 × 1 s ≈ 13.89 m. Round only the final distance to get 14 m. This is distance travelled before any braking.",
   "source": "https://www.anwb.nl/auto/rijden/bumperkleven"
  },
  {
@@ -1061,7 +1061,7 @@
   "choices": [],
   "unit": "m",
   "answer": "28",
-  "explanation": "50 ÷ 3.6 × 2 ≈ 28 metres. This is distance travelled, excluding any braking calculation.",
+  "explanation": "50 km/h ÷ 3.6 × 2 s ≈ 27.78 m. Round only the final distance to get 28 m. This is distance travelled before any braking.",
   "source": "https://www.anwb.nl/auto/rijden/bumperkleven"
  },
  {
@@ -1073,7 +1073,7 @@
   "choices": [],
   "unit": "m",
   "answer": "42",
-  "explanation": "50 ÷ 3.6 × 3 ≈ 42 metres. This is distance travelled, excluding any braking calculation.",
+  "explanation": "50 km/h ÷ 3.6 × 3 s ≈ 41.67 m. Round only the final distance to get 42 m. This is distance travelled before any braking.",
   "source": "https://www.anwb.nl/auto/rijden/bumperkleven"
  },
  {
@@ -1088,7 +1088,7 @@
   ],
   "unit": "",
   "answer": "No",
-  "explanation": "Two seconds here is about 28 m. This is a rule of thumb. Allow more space in poor conditions.",
+  "explanation": "At 50 km/h, in two seconds you cover about 27.78 m. Your 22 m gap falls short of the two-second guideline. Allow more space in poor conditions.",
   "source": "https://www.anwb.nl/auto/rijden/bumperkleven"
  },
  {
@@ -1103,7 +1103,7 @@
   ],
   "unit": "",
   "answer": "Yes",
-  "explanation": "Two seconds here is about 28 m. This is a rule of thumb. Allow more space in poor conditions.",
+  "explanation": "At 50 km/h, in two seconds you cover about 27.78 m. Your 32 m gap meets the two-second guideline. Allow more space in poor conditions.",
   "source": "https://www.anwb.nl/auto/rijden/bumperkleven"
  },
  {
@@ -1115,7 +1115,7 @@
   "choices": [],
   "unit": "m",
   "answer": "17",
-  "explanation": "60 ÷ 3.6 × 1 ≈ 17 metres. This is distance travelled, excluding any braking calculation.",
+  "explanation": "60 km/h ÷ 3.6 × 1 s ≈ 16.67 m. Round only the final distance to get 17 m. This is distance travelled before any braking.",
   "source": "https://www.anwb.nl/auto/rijden/bumperkleven"
  },
  {
@@ -1127,7 +1127,7 @@
   "choices": [],
   "unit": "m",
   "answer": "33",
-  "explanation": "60 ÷ 3.6 × 2 ≈ 33 metres. This is distance travelled, excluding any braking calculation.",
+  "explanation": "60 km/h ÷ 3.6 × 2 s ≈ 33.33 m. Round only the final distance to get 33 m. This is distance travelled before any braking.",
   "source": "https://www.anwb.nl/auto/rijden/bumperkleven"
  },
  {
@@ -1139,7 +1139,7 @@
   "choices": [],
   "unit": "m",
   "answer": "50",
-  "explanation": "60 ÷ 3.6 × 3 ≈ 50 metres. This is distance travelled, excluding any braking calculation.",
+  "explanation": "60 km/h ÷ 3.6 × 3 s = 50 m. This is distance travelled before any braking.",
   "source": "https://www.anwb.nl/auto/rijden/bumperkleven"
  },
  {
@@ -1154,7 +1154,7 @@
   ],
   "unit": "",
   "answer": "No",
-  "explanation": "Two seconds here is about 33 m. This is a rule of thumb. Allow more space in poor conditions.",
+  "explanation": "At 60 km/h, in two seconds you cover about 33.33 m. Your 27 m gap falls short of the two-second guideline. Allow more space in poor conditions.",
   "source": "https://www.anwb.nl/auto/rijden/bumperkleven"
  },
  {
@@ -1169,7 +1169,7 @@
   ],
   "unit": "",
   "answer": "Yes",
-  "explanation": "Two seconds here is about 33 m. This is a rule of thumb. Allow more space in poor conditions.",
+  "explanation": "At 60 km/h, in two seconds you cover about 33.33 m. Your 37 m gap meets the two-second guideline. Allow more space in poor conditions.",
   "source": "https://www.anwb.nl/auto/rijden/bumperkleven"
  },
  {
@@ -1181,7 +1181,7 @@
   "choices": [],
   "unit": "m",
   "answer": "19",
-  "explanation": "70 ÷ 3.6 × 1 ≈ 19 metres. This is distance travelled, excluding any braking calculation.",
+  "explanation": "70 km/h ÷ 3.6 × 1 s ≈ 19.44 m. Round only the final distance to get 19 m. This is distance travelled before any braking.",
   "source": "https://www.anwb.nl/auto/rijden/bumperkleven"
  }
 ]
