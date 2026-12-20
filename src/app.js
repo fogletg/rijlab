@@ -249,8 +249,7 @@ ${q.type==='order'?`<div class="slots">${many(q.opts.length,i=>button((i+1)+'. '
 let sel=Array.isArray(a)?a.includes(x):a===x,correct=Array.isArray(q.ans)?q.ans.includes(x):q.ans===x
 let state=lock&&q.type!=='order'?(correct?'good':sel?'bad':''):sel?'chosen':''
 return button(`<span class="letter">${q.type==='order'&&sel?a.indexOf(x)+1:q.type==='order'?'○':q.type==='image'?'ABCDEF'[i]:sel?'✓':''}</span>${q.type==='image'?pic(x):esc(x)}`,'choose('+i+')',state,'',`${lock?'disabled':''} aria-pressed="${sel}" ${q.type==='order'&&!lock?'draggable="true" ondragstart="drag='+i+'"':''}`) }).join('')}</div>
-${reportLink(q)}
-${lock?explain(q):''}</section></div>
+${lock?explain(q):reportLink(q)}</section></div>
 <div class="bar controls">${button('Previous','move(-1)','outline','',position===0?'disabled':'')}
 ${s.exam&&!reviewing?button('Finish exam','overview()','text'):''}
 ${!s.exam&&!lock?button('Check answer','check()','primary','','id="check" '+(complete(q)?'':'disabled')):button(lastQ?lastLabel:'Next question','advance()','primary')}</div></div>`

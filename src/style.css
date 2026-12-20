@@ -61,7 +61,9 @@ body:has(.session){background:white;min-height:100dvh}
 .reportContext,.reportForm span,#reportHint{color:var(--muted);font-weight:400}
 .reportForm fieldset{margin:4px 0;padding:0;border:0;min-width:0}
 .reportForm legend,.reportForm>label{font-weight:600;padding:0}
-.reportForm fieldset label{display:flex;align-items:center;gap:10px;padding:8px 10px;min-height:46px;border:1px solid var(--line);border-radius:10px;cursor:pointer;margin-top:6px}
+.feedback .reportLink{display:flex;margin:4px 0 8px;padding:8px 0;text-align:left;white-space:normal}
+.reportForm .shareAnswer{overflow-wrap:anywhere}
+.reportForm fieldset label,.reportForm .shareAnswer{display:flex;align-items:center;gap:10px;padding:8px 10px;min-height:46px;border:1px solid var(--line);border-radius:10px;cursor:pointer;margin-top:6px}
 .reportForm label:has(:checked){background:var(--pale);border-color:var(--blue)}
 .reportForm input{accent-color:var(--blue);width:18px;height:18px;flex-shrink:0;margin:0}
 .reportForm textarea{width:100%;resize:vertical;font:inherit;border:1px solid #8798b0;border-radius:9px;padding:8px}

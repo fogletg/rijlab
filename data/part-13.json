@@ -8,7 +8,7 @@
   "choices": [],
   "unit": "m",
   "answer": "39",
-  "explanation": "70 ÷ 3.6 × 2 ≈ 39 metres. This is distance travelled, excluding any braking calculation.",
+  "explanation": "70 km/h ÷ 3.6 × 2 s ≈ 38.89 m. Round only the final distance to get 39 m. This is distance travelled before any braking.",
   "source": "https://www.anwb.nl/auto/rijden/bumperkleven"
  },
  {
@@ -20,7 +20,7 @@
   "choices": [],
   "unit": "m",
   "answer": "58",
-  "explanation": "70 ÷ 3.6 × 3 ≈ 58 metres. This is distance travelled, excluding any braking calculation.",
+  "explanation": "70 km/h ÷ 3.6 × 3 s ≈ 58.33 m. Round only the final distance to get 58 m. This is distance travelled before any braking.",
   "source": "https://www.anwb.nl/auto/rijden/bumperkleven"
  },
  {
@@ -35,7 +35,7 @@
   ],
   "unit": "",
   "answer": "No",
-  "explanation": "Two seconds here is about 39 m. This is a rule of thumb. Allow more space in poor conditions.",
+  "explanation": "At 70 km/h, in two seconds you cover about 38.89 m. Your 33 m gap falls short of the two-second guideline. Allow more space in poor conditions.",
   "source": "https://www.anwb.nl/auto/rijden/bumperkleven"
  },
  {
@@ -50,7 +50,7 @@
   ],
   "unit": "",
   "answer": "Yes",
-  "explanation": "Two seconds here is about 39 m. This is a rule of thumb. Allow more space in poor conditions.",
+  "explanation": "At 70 km/h, in two seconds you cover about 38.89 m. Your 43 m gap meets the two-second guideline. Allow more space in poor conditions.",
   "source": "https://www.anwb.nl/auto/rijden/bumperkleven"
  },
  {
@@ -62,7 +62,7 @@
   "choices": [],
   "unit": "m",
   "answer": "22",
-  "explanation": "80 ÷ 3.6 × 1 ≈ 22 metres. This is distance travelled, excluding any braking calculation.",
+  "explanation": "80 km/h ÷ 3.6 × 1 s ≈ 22.22 m. Round only the final distance to get 22 m. This is distance travelled before any braking.",
   "source": "https://www.anwb.nl/auto/rijden/bumperkleven"
  },
  {
@@ -74,7 +74,7 @@
   "choices": [],
   "unit": "m",
   "answer": "44",
-  "explanation": "80 ÷ 3.6 × 2 ≈ 44 metres. This is distance travelled, excluding any braking calculation.",
+  "explanation": "80 km/h ÷ 3.6 × 2 s ≈ 44.44 m. Round only the final distance to get 44 m. This is distance travelled before any braking.",
   "source": "https://www.anwb.nl/auto/rijden/bumperkleven"
  },
  {
@@ -86,7 +86,7 @@
   "choices": [],
   "unit": "m",
   "answer": "67",
-  "explanation": "80 ÷ 3.6 × 3 ≈ 67 metres. This is distance travelled, excluding any braking calculation.",
+  "explanation": "80 km/h ÷ 3.6 × 3 s ≈ 66.67 m. Round only the final distance to get 67 m. This is distance travelled before any braking.",
   "source": "https://www.anwb.nl/auto/rijden/bumperkleven"
  },
  {
@@ -101,7 +101,7 @@
   ],
   "unit": "",
   "answer": "No",
-  "explanation": "Two seconds here is about 44 m. This is a rule of thumb. Allow more space in poor conditions.",
+  "explanation": "At 80 km/h, in two seconds you cover about 44.44 m. Your 38 m gap falls short of the two-second guideline. Allow more space in poor conditions.",
   "source": "https://www.anwb.nl/auto/rijden/bumperkleven"
  },
  {
@@ -116,7 +116,7 @@
   ],
   "unit": "",
   "answer": "Yes",
-  "explanation": "Two seconds here is about 44 m. This is a rule of thumb. Allow more space in poor conditions.",
+  "explanation": "At 80 km/h, in two seconds you cover about 44.44 m. Your 48 m gap meets the two-second guideline. Allow more space in poor conditions.",
   "source": "https://www.anwb.nl/auto/rijden/bumperkleven"
  },
  {
@@ -128,7 +128,7 @@
   "choices": [],
   "unit": "m",
   "answer": "25",
-  "explanation": "90 ÷ 3.6 × 1 ≈ 25 metres. This is distance travelled, excluding any braking calculation.",
+  "explanation": "90 km/h ÷ 3.6 × 1 s = 25 m. This is distance travelled before any braking.",
   "source": "https://www.anwb.nl/auto/rijden/bumperkleven"
  },
  {
@@ -140,7 +140,7 @@
   "choices": [],
   "unit": "m",
   "answer": "50",
-  "explanation": "90 ÷ 3.6 × 2 ≈ 50 metres. This is distance travelled, excluding any braking calculation.",
+  "explanation": "90 km/h ÷ 3.6 × 2 s = 50 m. This is distance travelled before any braking.",
   "source": "https://www.anwb.nl/auto/rijden/bumperkleven"
  },
  {
@@ -152,7 +152,7 @@
   "choices": [],
   "unit": "m",
   "answer": "75",
-  "explanation": "90 ÷ 3.6 × 3 ≈ 75 metres. This is distance travelled, excluding any braking calculation.",
+  "explanation": "90 km/h ÷ 3.6 × 3 s = 75 m. This is distance travelled before any braking.",
   "source": "https://www.anwb.nl/auto/rijden/bumperkleven"
  },
  {
@@ -167,7 +167,7 @@
   ],
   "unit": "",
   "answer": "No",
-  "explanation": "Two seconds here is about 50 m. This is a rule of thumb. Allow more space in poor conditions.",
+  "explanation": "At 90 km/h, in two seconds you cover 50 m. Your 44 m gap falls short of the two-second guideline. Allow more space in poor conditions.",
   "source": "https://www.anwb.nl/auto/rijden/bumperkleven"
  },
  {
@@ -182,7 +182,7 @@
   ],
   "unit": "",
   "answer": "Yes",
-  "explanation": "Two seconds here is about 50 m. This is a rule of thumb. Allow more space in poor conditions.",
+  "explanation": "At 90 km/h, in two seconds you cover 50 m. Your 54 m gap meets the two-second guideline. Allow more space in poor conditions.",
   "source": "https://www.anwb.nl/auto/rijden/bumperkleven"
  },
  {
@@ -194,7 +194,7 @@
   "choices": [],
   "unit": "m",
   "answer": "28",
-  "explanation": "100 ÷ 3.6 × 1 ≈ 28 metres. This is distance travelled, excluding any braking calculation.",
+  "explanation": "100 km/h ÷ 3.6 × 1 s ≈ 27.78 m. Round only the final distance to get 28 m. This is distance travelled before any braking.",
   "source": "https://www.anwb.nl/auto/rijden/bumperkleven"
  },
  {
@@ -206,7 +206,7 @@
   "choices": [],
   "unit": "m",
   "answer": "56",
-  "explanation": "100 ÷ 3.6 × 2 ≈ 56 metres. This is distance travelled, excluding any braking calculation.",
+  "explanation": "100 km/h ÷ 3.6 × 2 s ≈ 55.56 m. Round only the final distance to get 56 m. This is distance travelled before any braking.",
   "source": "https://www.anwb.nl/auto/rijden/bumperkleven"
  },
  {
@@ -218,7 +218,7 @@
   "choices": [],
   "unit": "m",
   "answer": "83",
-  "explanation": "100 ÷ 3.6 × 3 ≈ 83 metres. This is distance travelled, excluding any braking calculation.",
+  "explanation": "100 km/h ÷ 3.6 × 3 s ≈ 83.33 m. Round only the final distance to get 83 m. This is distance travelled before any braking.",
   "source": "https://www.anwb.nl/auto/rijden/bumperkleven"
  },
  {
@@ -233,7 +233,7 @@
   ],
   "unit": "",
   "answer": "No",
-  "explanation": "Two seconds here is about 56 m. This is a rule of thumb. Allow more space in poor conditions.",
+  "explanation": "At 100 km/h, in two seconds you cover about 55.56 m. Your 50 m gap falls short of the two-second guideline. Allow more space in poor conditions.",
   "source": "https://www.anwb.nl/auto/rijden/bumperkleven"
  },
  {
@@ -248,7 +248,7 @@
   ],
   "unit": "",
   "answer": "Yes",
-  "explanation": "Two seconds here is about 56 m. This is a rule of thumb. Allow more space in poor conditions.",
+  "explanation": "At 100 km/h, in two seconds you cover about 55.56 m. Your 60 m gap meets the two-second guideline. Allow more space in poor conditions.",
   "source": "https://www.anwb.nl/auto/rijden/bumperkleven"
  },
  {
@@ -260,7 +260,7 @@
   "choices": [],
   "unit": "m",
   "answer": "33",
-  "explanation": "120 ÷ 3.6 × 1 ≈ 33 metres. This is distance travelled, excluding any braking calculation.",
+  "explanation": "120 km/h ÷ 3.6 × 1 s ≈ 33.33 m. Round only the final distance to get 33 m. This is distance travelled before any braking.",
   "source": "https://www.anwb.nl/auto/rijden/bumperkleven"
  },
  {
@@ -272,7 +272,7 @@
   "choices": [],
   "unit": "m",
   "answer": "67",
-  "explanation": "120 ÷ 3.6 × 2 ≈ 67 metres. This is distance travelled, excluding any braking calculation.",
+  "explanation": "120 km/h ÷ 3.6 × 2 s ≈ 66.67 m. Round only the final distance to get 67 m. This is distance travelled before any braking.",
   "source": "https://www.anwb.nl/auto/rijden/bumperkleven"
  },
  {
@@ -284,7 +284,7 @@
   "choices": [],
   "unit": "m",
   "answer": "100",
-  "explanation": "120 ÷ 3.6 × 3 ≈ 100 metres. This is distance travelled, excluding any braking calculation.",
+  "explanation": "120 km/h ÷ 3.6 × 3 s = 100 m. This is distance travelled before any braking.",
   "source": "https://www.anwb.nl/auto/rijden/bumperkleven"
  },
  {
@@ -299,7 +299,7 @@
   ],
   "unit": "",
   "answer": "No",
-  "explanation": "Two seconds here is about 67 m. This is a rule of thumb. Allow more space in poor conditions.",
+  "explanation": "At 120 km/h, in two seconds you cover about 66.67 m. Your 61 m gap falls short of the two-second guideline. Allow more space in poor conditions.",
   "source": "https://www.anwb.nl/auto/rijden/bumperkleven"
  },
  {
@@ -314,7 +314,7 @@
   ],
   "unit": "",
   "answer": "Yes",
-  "explanation": "Two seconds here is about 67 m. This is a rule of thumb. Allow more space in poor conditions.",
+  "explanation": "At 120 km/h, in two seconds you cover about 66.67 m. Your 71 m gap meets the two-second guideline. Allow more space in poor conditions.",
   "source": "https://www.anwb.nl/auto/rijden/bumperkleven"
  },
  {
@@ -326,7 +326,7 @@
   "choices": [],
   "unit": "m",
   "answer": "36",
-  "explanation": "130 ÷ 3.6 × 1 ≈ 36 metres. This is distance travelled, excluding any braking calculation.",
+  "explanation": "130 km/h ÷ 3.6 × 1 s ≈ 36.11 m. Round only the final distance to get 36 m. This is distance travelled before any braking.",
   "source": "https://www.anwb.nl/auto/rijden/bumperkleven"
  },
  {
@@ -338,7 +338,7 @@
   "choices": [],
   "unit": "m",
   "answer": "72",
-  "explanation": "130 ÷ 3.6 × 2 ≈ 72 metres. This is distance travelled, excluding any braking calculation.",
+  "explanation": "130 km/h ÷ 3.6 × 2 s ≈ 72.22 m. Round only the final distance to get 72 m. This is distance travelled before any braking.",
   "source": "https://www.anwb.nl/auto/rijden/bumperkleven"
  },
  {
@@ -350,7 +350,7 @@
   "choices": [],
   "unit": "m",
   "answer": "108",
-  "explanation": "130 ÷ 3.6 × 3 ≈ 108 metres. This is distance travelled, excluding any braking calculation.",
+  "explanation": "130 km/h ÷ 3.6 × 3 s ≈ 108.33 m. Round only the final distance to get 108 m. This is distance travelled before any braking.",
   "source": "https://www.anwb.nl/auto/rijden/bumperkleven"
  },
  {
@@ -365,7 +365,7 @@
   ],
   "unit": "",
   "answer": "No",
-  "explanation": "Two seconds here is about 72 m. This is a rule of thumb. Allow more space in poor conditions.",
+  "explanation": "At 130 km/h, in two seconds you cover about 72.22 m. Your 66 m gap falls short of the two-second guideline. Allow more space in poor conditions.",
   "source": "https://www.anwb.nl/auto/rijden/bumperkleven"
  },
  {
@@ -380,7 +380,7 @@
   ],
   "unit": "",
   "answer": "Yes",
-  "explanation": "Two seconds here is about 72 m. This is a rule of thumb. Allow more space in poor conditions.",
+  "explanation": "At 130 km/h, in two seconds you cover about 72.22 m. Your 76 m gap meets the two-second guideline. Allow more space in poor conditions.",
   "source": "https://www.anwb.nl/auto/rijden/bumperkleven"
  },
  {
@@ -395,7 +395,7 @@
   ],
   "unit": "",
   "answer": "Yes",
-  "explanation": "Add the reaction distance to the braking distance. You need 25 m in total. You must be able to stop within the clear road you can see.",
+  "explanation": "Reaction distance + braking distance = 9 m + 16 m = 25 m. With 35 m clear, you have 10 m left.",
   "source": "https://wetten.overheid.nl/BWBR0004825/"
  },
  {
@@ -410,7 +410,7 @@
   ],
   "unit": "",
   "answer": "Yes",
-  "explanation": "Add the reaction distance to the braking distance. You need 32 m in total. You must be able to stop within the clear road you can see.",
+  "explanation": "Reaction distance + braking distance = 12 m + 20 m = 32 m. With 35 m clear, you have 3 m left.",
   "source": "https://wetten.overheid.nl/BWBR0004825/"
  },
  {
@@ -425,7 +425,7 @@
   ],
   "unit": "",
   "answer": "No",
-  "explanation": "Add the reaction distance to the braking distance. You need 40 m in total. You must be able to stop within the clear road you can see.",
+  "explanation": "Reaction distance + braking distance = 15 m + 25 m = 40 m. With 35 m clear, you need 5 m more.",
   "source": "https://wetten.overheid.nl/BWBR0004825/"
  },
  {
@@ -440,7 +440,7 @@
   ],
   "unit": "",
   "answer": "No",
-  "explanation": "Add the reaction distance to the braking distance. You need 50 m in total. You must be able to stop within the clear road you can see.",
+  "explanation": "Reaction distance + braking distance = 19 m + 31 m = 50 m. With 35 m clear, you need 15 m more.",
   "source": "https://wetten.overheid.nl/BWBR0004825/"
  },
  {
@@ -455,7 +455,7 @@
   ],
   "unit": "",
   "answer": "Yes",
-  "explanation": "Add the reaction distance to the braking distance. You need 45 m in total. You must be able to stop within the clear road you can see.",
+  "explanation": "Reaction distance + braking distance = 17 m + 28 m = 45 m. With 55 m clear, you have 10 m left.",
   "source": "https://wetten.overheid.nl/BWBR0004825/"
  },
  {
@@ -470,7 +470,7 @@
   ],
   "unit": "",
   "answer": "Yes",
-  "explanation": "Add the reaction distance to the braking distance. You need 52 m in total. You must be able to stop within the clear road you can see.",
+  "explanation": "Reaction distance + braking distance = 19 m + 33 m = 52 m. With 55 m clear, you have 3 m left.",
   "source": "https://wetten.overheid.nl/BWBR0004825/"
  },
  {
@@ -485,7 +485,7 @@
   ],
   "unit": "",
   "answer": "No",
-  "explanation": "Add the reaction distance to the braking distance. You need 60 m in total. You must be able to stop within the clear road you can see.",
+  "explanation": "Reaction distance + braking distance = 22 m + 38 m = 60 m. With 55 m clear, you need 5 m more.",
   "source": "https://wetten.overheid.nl/BWBR0004825/"
  },
  {
@@ -500,7 +500,7 @@
   ],
   "unit": "",
   "answer": "No",
-  "explanation": "Add the reaction distance to the braking distance. You need 70 m in total. You must be able to stop within the clear road you can see.",
+  "explanation": "Reaction distance + braking distance = 26 m + 44 m = 70 m. With 55 m clear, you need 15 m more.",
   "source": "https://wetten.overheid.nl/BWBR0004825/"
  },
  {
@@ -515,7 +515,7 @@
   ],
   "unit": "",
   "answer": "Yes",
-  "explanation": "Add the reaction distance to the braking distance. You need 35 m in total. You must be able to stop within the clear road you can see.",
+  "explanation": "Reaction distance + braking distance = 13 m + 22 m = 35 m. With 45 m clear, you have 10 m left.",
   "source": "https://wetten.overheid.nl/BWBR0004825/"
  },
  {
@@ -530,7 +530,7 @@
   ],
   "unit": "",
   "answer": "Yes",
-  "explanation": "Add the reaction distance to the braking distance. You need 42 m in total. You must be able to stop within the clear road you can see.",
+  "explanation": "Reaction distance + braking distance = 15 m + 27 m = 42 m. With 45 m clear, you have 3 m left.",
   "source": "https://wetten.overheid.nl/BWBR0004825/"
  },
  {
@@ -545,7 +545,7 @@
   ],
   "unit": "",
   "answer": "No",
-  "explanation": "Add the reaction distance to the braking distance. You need 50 m in total. You must be able to stop within the clear road you can see.",
+  "explanation": "Reaction distance + braking distance = 19 m + 31 m = 50 m. With 45 m clear, you need 5 m more.",
   "source": "https://wetten.overheid.nl/BWBR0004825/"
  },
  {
@@ -560,7 +560,7 @@
   ],
   "unit": "",
   "answer": "No",
-  "explanation": "Add the reaction distance to the braking distance. You need 60 m in total. You must be able to stop within the clear road you can see.",
+  "explanation": "Reaction distance + braking distance = 22 m + 38 m = 60 m. With 45 m clear, you need 15 m more.",
   "source": "https://wetten.overheid.nl/BWBR0004825/"
  },
  {
@@ -575,7 +575,7 @@
   ],
   "unit": "",
   "answer": "Yes",
-  "explanation": "Add the reaction distance to the braking distance. You need 60 m in total. You must be able to stop within the clear road you can see.",
+  "explanation": "Reaction distance + braking distance = 22 m + 38 m = 60 m. With 70 m clear, you have 10 m left.",
   "source": "https://wetten.overheid.nl/BWBR0004825/"
  },
  {
@@ -590,7 +590,7 @@
   ],
   "unit": "",
   "answer": "Yes",
-  "explanation": "Add the reaction distance to the braking distance. You need 67 m in total. You must be able to stop within the clear road you can see.",
+  "explanation": "Reaction distance + braking distance = 25 m + 42 m = 67 m. With 70 m clear, you have 3 m left.",
   "source": "https://wetten.overheid.nl/BWBR0004825/"
  },
  {
@@ -605,7 +605,7 @@
   ],
   "unit": "",
   "answer": "No",
-  "explanation": "Add the reaction distance to the braking distance. You need 75 m in total. You must be able to stop within the clear road you can see.",
+  "explanation": "Reaction distance + braking distance = 28 m + 47 m = 75 m. With 70 m clear, you need 5 m more.",
   "source": "https://wetten.overheid.nl/BWBR0004825/"
  },
  {
@@ -620,7 +620,7 @@
   ],
   "unit": "",
   "answer": "No",
-  "explanation": "Add the reaction distance to the braking distance. You need 85 m in total. You must be able to stop within the clear road you can see.",
+  "explanation": "Reaction distance + braking distance = 32 m + 53 m = 85 m. With 70 m clear, you need 15 m more.",
   "source": "https://wetten.overheid.nl/BWBR0004825/"
  },
  {
@@ -635,7 +635,7 @@
   ],
   "unit": "",
   "answer": "Yes",
-  "explanation": "Add the reaction distance to the braking distance. You need 50 m in total. You must be able to stop within the clear road you can see.",
+  "explanation": "Reaction distance + braking distance = 19 m + 31 m = 50 m. With 60 m clear, you have 10 m left.",
   "source": "https://wetten.overheid.nl/BWBR0004825/"
  },
  {
@@ -650,7 +650,7 @@
   ],
   "unit": "",
   "answer": "Yes",
-  "explanation": "Add the reaction distance to the braking distance. You need 57 m in total. You must be able to stop within the clear road you can see.",
+  "explanation": "Reaction distance + braking distance = 21 m + 36 m = 57 m. With 60 m clear, you have 3 m left.",
   "source": "https://wetten.overheid.nl/BWBR0004825/"
  },
  {
@@ -665,7 +665,7 @@
   ],
   "unit": "",
   "answer": "No",
-  "explanation": "Add the reaction distance to the braking distance. You need 65 m in total. You must be able to stop within the clear road you can see.",
+  "explanation": "Reaction distance + braking distance = 24 m + 41 m = 65 m. With 60 m clear, you need 5 m more.",
   "source": "https://wetten.overheid.nl/BWBR0004825/"
  },
  {
@@ -680,7 +680,7 @@
   ],
   "unit": "",
   "answer": "No",
-  "explanation": "Add the reaction distance to the braking distance. You need 75 m in total. You must be able to stop within the clear road you can see.",
+  "explanation": "Reaction distance + braking distance = 28 m + 47 m = 75 m. With 60 m clear, you need 15 m more.",
   "source": "https://wetten.overheid.nl/BWBR0004825/"
  },
  {
@@ -695,7 +695,7 @@
   ],
   "unit": "",
   "answer": "Yes",
-  "explanation": "Add the reaction distance to the braking distance. You need 40 m in total. You must be able to stop within the clear road you can see.",
+  "explanation": "Reaction distance + braking distance = 15 m + 25 m = 40 m. With 50 m clear, you have 10 m left.",
   "source": "https://wetten.overheid.nl/BWBR0004825/"
  },
  {
@@ -710,7 +710,7 @@
   ],
   "unit": "",
   "answer": "Yes",
-  "explanation": "Add the reaction distance to the braking distance. You need 47 m in total. You must be able to stop within the clear road you can see.",
+  "explanation": "Reaction distance + braking distance = 17 m + 30 m = 47 m. With 50 m clear, you have 3 m left.",
   "source": "https://wetten.overheid.nl/BWBR0004825/"
  },
  {
@@ -725,7 +725,7 @@
   ],
   "unit": "",
   "answer": "No",
-  "explanation": "Add the reaction distance to the braking distance. You need 55 m in total. You must be able to stop within the clear road you can see.",
+  "explanation": "Reaction distance + braking distance = 20 m + 35 m = 55 m. With 50 m clear, you need 5 m more.",
   "source": "https://wetten.overheid.nl/BWBR0004825/"
  },
  {
@@ -740,7 +740,7 @@
   ],
   "unit": "",
   "answer": "No",
-  "explanation": "Add the reaction distance to the braking distance. You need 65 m in total. You must be able to stop within the clear road you can see.",
+  "explanation": "Reaction distance + braking distance = 24 m + 41 m = 65 m. With 50 m clear, you need 15 m more.",
   "source": "https://wetten.overheid.nl/BWBR0004825/"
  },
  {

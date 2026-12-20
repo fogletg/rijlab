@@ -1,14 +1,16 @@
-// Reports are independent of answers, bookmarks and saved progress.
+// Only attach the displayed response when the learner opts in after grading.
 const officialReports=typeof location!=='undefined'&&location.origin==='https://freedrivingtheory.nl'
 const reportEndpoint=officialReports?'https://irsdzfyfuvlxmlxtwxbi.supabase.co/functions/v1/rijlab-feedback':'/api/reports'
 const sentReports=new Set()
-function reportLink(q){
+function reportLink(q,graded=false){
  if(sentReports.has(q.id))return '<div class="reportThanks" role="status">'+icon('check')+'Report sent. Thank you!</div>'
- return button('Report a mistake','openReport('+q.id+')','text reportLink','flag','id="reportQuestion"')
+ return button(graded?'Report wrong answer':'Report a mistake','openReport('+q.id+(graded?',true':'')+')','text reportLink','flag','id="reportQuestion"')
 }
 
-function openReport(id){
+function openReport(id,graded=false){
  const q=id===null?null:bank[id]
+ const afterCheck=!!(graded&&q&&s&&current()===q&&(reviewing||s.checked[id]))
+ const answer=afterCheck&&complete(q)?format(q,response(q)):''
  const title=q?'Report a mistake':'Send feedback'
  if(location.protocol==='file:'){
   modal('<h2>'+title+'</h2><p>This copy is offline. Open the online version of your course to send feedback.'+(q?' Include question #'+(id+1)+'.':'')+'</p>')
@@ -20,8 +22,9 @@ function openReport(id){
   ${q?`<p class="reportContext"><b>Question #${id+1} included</b><span> · ${esc(q.cat)}</span></p>
   ${s.exam&&!reviewing?'<p class="danger">The exam clock is still running.</p>':''}
   <fieldset><legend>What’s wrong? <span>(optional)</span></legend>
-   ${options.map(([value,label])=>`<label><input type="radio" name="reason" value="${value}">${label}</label>`).join('')}
-  </fieldset>`:''}
+   ${options.map(([value,label])=>`<label><input type="radio" name="reason" value="${value}" ${afterCheck&&value==='answer'?'checked':''}>${label}</label>`).join('')}
+  </fieldset>
+  ${answer?`<label class="shareAnswer"><input id="includeAnswer" type="checkbox">Include my answer (${esc(answer)})</label>`:''}`:''}
   <label for="reportNote">${q?'Add a note <span>(optional)</span>':'What would you like us to know?'}</label>
   <textarea id="reportNote" rows="2" maxlength="400" aria-describedby="reportHint"></textarea>
   <p id="reportHint">${officialReports?'Private report. Our team uses AI to check it.':'Private report.'} Leave out personal details.</p>
@@ -35,8 +38,10 @@ function openReport(id){
  let previous,token
  send.onclick=async()=>{
   if(send.disabled)return
-  const reason=q?dialog.querySelector('input:checked')?.value||'check':'general'
-  const message=note.value.trim()
+  const reason=q?dialog.querySelector('input[name="reason"]:checked')?.value||'check':'general'
+  const attach=answer&&$('includeAnswer').checked
+  const message=(attach?'My answer: '+answer+'\n':'')+note.value.trim()
+  if(message.length>400){status.textContent='Please shorten your note by '+(message.length-400)+' characters to include your answer.';note.focus();return}
   if(!q&&!message){status.textContent='Write a short note first.';note.focus();return}
   const key=JSON.stringify([reason,message])
   if(previous!==key){token=typeof crypto.randomUUID==='function'?crypto.randomUUID():crypto.getRandomValues(new Uint8Array(16)).reduce((str,n,i)=>str+([4,6,8,10].includes(i)?'-':'')+n.toString(16).padStart(2,'0'),'');previous=key}
