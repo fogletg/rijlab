@@ -17,7 +17,7 @@ async function test(){
   assert.equal((await fetch(url)).status,405)
   assert.equal(await post(item,{headers:{}}),403)
   assert.equal(await post(item,{headers:{...headers,'Sec-Fetch-Site':'cross-site'}}),403)
-  for(const invalid of [{question:0},{question:1081},{question:'3'},{question:null},{note:3},{note:'x'.repeat(401)},{reason:'bogus'},{answer:1},{token:'x'}])assert.equal(await post({...item,...invalid}),400)
+  for(const invalid of [{question:0},{question:1091},{question:'3'},{question:null},{note:3},{note:'x'.repeat(401)},{reason:'bogus'},{answer:1},{token:'x'}])assert.equal(await post({...item,...invalid}),400)
   assert.equal(await post({...item,note:'x'.repeat(5000)}),413)
   assert.equal(await post(item),201)
   assert.equal(await post(item),200)

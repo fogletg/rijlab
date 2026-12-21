@@ -5,11 +5,11 @@ const {join}=require('node:path')
 const {randomInt}=require('node:crypto')
 const {once}=require('node:events')
 const read=name=>JSON.parse(readFileSync(join(__dirname,'data',name),'utf8'))
-const {count,parts}=read('manifest.json')
+const {count,parts,chapters}=read('manifest.json')
 if(!Array.isArray(parts)||parts.length>100||parts.some((x,i)=>x!=='part-'+(i+1)+'.json'))throw Error('Invalid manifest')
 const items=parts.flatMap(read)
 if(count!==items.length||items.some((q,i)=>q.id!==i+1||!q.question||!Array.isArray(q.choices)||!q.explanation||!q.source.startsWith('https://')))throw Error('Invalid bank')
-const chapters=[...new Set(items.map(x=>x.chapter))]
+if(!Array.isArray(chapters)||items.some(x=>!chapters.includes(x.chapter)))throw Error('Rebuild course data with node build.cjs')
 const kinds=[...new Set(items.map(x=>x.type))]
 const limitation='Independent Dutch B practice. Sign codes refer to RVV Annex 1. Use the visual app for sign recognition.'
 const idField={type:'integer',minimum:1,maximum:count}

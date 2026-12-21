@@ -1,5 +1,15 @@
 {
-  "count": 1080,
+  "count": 1090,
+  "chapters": [
+    "Driving laws and responsibilities",
+    "Know your vehicle",
+    "Using the road",
+    "Who goes first?",
+    "Special roads and manoeuvres",
+    "Driving safely and emergencies",
+    "Signs, signals and road markings",
+    "Recognising risks and responsible driving"
+  ],
   "parts": [
     "part-1.json",
     "part-2.json",

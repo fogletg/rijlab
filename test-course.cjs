@@ -14,15 +14,16 @@ const nodes={}
 const getElementById=id=>nodes[id]??={innerHTML:'',close(){},showModal(){},insertAdjacentHTML(_,s){this.innerHTML+=s}}
 const scope={assert,TextEncoder,location:{origin:'https://freedrivingtheory.nl',hash:''},setInterval(){},document:{getElementById},window:{scrollTo(){}},localStorage:{getItem(){},setItem(){}},console}
 vm.runInNewContext(source+`
-assert.equal(courseUnits.length,66)
-assert.equal(courseByChapter.length,13)
+assert.equal(courseUnits.length,68)
+assert.equal(courseByChapter.length,8)
 assert.equal(chapterTrips.length,13)
 for(const [i,t] of chapterTrips.entries()){
- chapter(i)
+ chapter(route.findIndex(c=>c.trips.includes(i)))
  assert(root.innerHTML.includes(esc(t.scene)))
  assert.equal(t.steps.length,3)
  for(const step of t.steps){
-  assert.equal(courseUnits[step.unit].chapterIndex,i)
+  const u=courseUnits[step.unit]
+  assert(root.innerHTML.includes('chapter('+u.chapterIndex+','+u.index+')'))
   assert(step.why.length>75&&root.innerHTML.includes(esc(step.why)))
   assert(root.innerHTML.includes(esc(step.ask)))
  }
@@ -35,7 +36,7 @@ for(const u of courseUnits){
  assert(u.situation.every(Boolean))
  chapter(u.chapterIndex,u.index)
  for(const line of u.situation)assert(root.innerHTML.includes(esc(line)))
- if(u.chapterIndex===0)assert(signReference(u).includes('<svg'))
+ if(u.index<8)assert(signReference(u).includes('<svg'))
  for(let start=0;start<u.ids.length;start+=5){
   casePage(u.index,start)
   const group=$('case'+u.index).innerHTML
@@ -44,7 +45,7 @@ for(const u of courseUnits){
  assert(root.innerHTML.includes(esc(u.title)))
  for(const [j,id] of u.ids.entries()){
   assert(!covered.has(id));covered.add(id)
-  assert.equal(bank[id].cat,names[u.chapterIndex],id)
+  assert.equal(bank[id].chapter,names[u.chapterIndex],id)
   assert.equal(courseByQuestion[id],u)
   loadCase(u.index,j)
   const out=$('case'+u.index).innerHTML
@@ -60,9 +61,9 @@ for(const u of courseUnits){
  assert(db.units[u.index])
 }
 assert.equal(covered.size,bank.length)
-assert.equal(Object.keys(db.studied).length,13)
+assert.equal(Object.keys(db.studied).length,8)
 const copy=checkedBackup(JSON.stringify({format:'rijlab-progress-v1',progress:db}))
-assert.equal(Object.keys(copy.units).length,66)
+assert.equal(Object.keys(copy.units).length,68)
 assert.equal(copy.lastUnit,db.lastUnit)
 $('lessonSearch').value='#537';lookupUnits()
 assert($('lessonHits').innerHTML.includes('studyExample(536)'))
@@ -70,5 +71,5 @@ studyExample(536)
 assert($('case'+courseByQuestion[536].index).innerHTML.includes('#537 ·'))
 $('lessonSearch').value='kogeldruk';lookupUnits()
 assert($('lessonHits').innerHTML.includes('trailer stability'))
-console.log('Verified six site pages, 66 lesson checks and '+covered.size+' worked examples with practice, topic lookup and restore.')
+console.log('Verified six site pages, 68 lesson checks and '+covered.size+' worked examples with practice, topic lookup and restore.')
 `,scope,{timeout:15000})

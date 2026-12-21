@@ -5,7 +5,7 @@ const nodes={}
 const getElementById=id=>nodes[id]??={classList:{toggle(){}},innerHTML:'',close(){},showModal(){},insertAdjacentHTML(_,s){this.innerHTML+=s}}
 const scope={assert,TextEncoder,location:{origin:'https://freedrivingtheory.nl',hash:''},setInterval(){},document:{getElementById,querySelector(){}},window:{scrollTo(){}},localStorage:{getItem(){},setItem(){}},console}
 vm.runInNewContext(source+`
-chapter(1)
+chapter(3)
 assert(root.innerHTML.includes('Interactive junction'))
 for(const side of [true,false])for(const rider of [true,false]){
  const winners=side?'BBABABBA':'ABABABBA'

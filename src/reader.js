@@ -93,7 +93,7 @@ function lookupUnits(){
   $('lessonHits').innerHTML=u?button('#'+(id+1)+' · '+esc(u.title),'studyExample('+id+')','text'):'Enter a number from #1 to #'+bank.length
   return
  }
- const matches=q?courseUnits.filter(u=>[names[u.chapterIndex],u.title,u.terms,u.rule,u.change,u.ask,u.answer,...u.situation,...chapterTrips[u.chapterIndex].steps.filter(step=>step.unit===u.index).map(step=>step.ask+' '+step.why),...u.ids.map(id=>bank[id].q+' '+bank[id].why)].join(' ').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').includes(q)):[]
+ const matches=q?orderedUnits.filter(u=>[names[u.chapterIndex],u.title,u.terms,u.rule,u.change,u.ask,u.answer,...u.situation,...chapterTrips.flatMap(trip=>trip.steps).filter(step=>step.unit===u.index).map(step=>step.ask+' '+step.why),...u.ids.map(id=>bank[id].q+' '+bank[id].why)].join(' ').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').includes(q)):[]
  $('lessonHits').innerHTML=q?(matches.length?matches.map(u=>button(esc(names[u.chapterIndex])+' · '+esc(u.title),'chapter('+u.chapterIndex+','+u.index+')','text')).join(''):'No matching lesson. Try a shorter word.'):''
 }
 function studyExample(id){
@@ -105,7 +105,7 @@ function studyExample(id){
  box.scrollIntoView?.({block:'start'})
 }
 function signReference(u){
- if(u.chapterIndex!==0)return ''
+ if(u.chapterIndex!==6)return ''
  const codes=new Set(u.ids.map(id=>bank[id].why.split(' · ')[0]))
  const signs=SIGNS.filter(([code])=>codes.has(code))
  if(!signs.length)return ''
@@ -114,7 +114,7 @@ function signReference(u){
 }
 function unitPanel(u,modalMode=false){
  const ids=u.ids,first=ids.findIndex(id=>bank[id].art||bank[id].type==='image')
- const sources=[...new Set(ids.map(id=>bank[id].src))]
+ const sources=lessonSources(u)
  const [heading,scene,question,reason]=u.situation
  const already=db.units?.[u.index],n=u.index
  const tried=ids.filter(id=>db.seen[id]).length,wrong=ids.filter(id=>db.seen[id]?.last===false).length
@@ -161,15 +161,15 @@ function casePage(n,start){
 }
 function unitPractice(n){
  const u=courseUnits[n]
- start(pick(u.ids.map(id=>bank[id]),Math.min(5,u.ids.length)),'Lesson '+(n+1)+' · '+names[u.chapterIndex])
+ start(pick(u.ids.map(id=>bank[id]),Math.min(5,u.ids.length)),'Lesson '+u.step+' · '+names[u.chapterIndex])
 }
 function finishUnit(n){
  const u=courseUnits[n],i=u.chapterIndex
  if(!db.units?.[n])practiceRow().lessons++
  db.units||={};db.units[n]=true
  if(completedIn(i)===courseByChapter[i].length){db.studied||={};db.studied[i]=true}
- const next=courseByChapter[i].find(t=>t.index>n&&!db.units[t.index])||courseByChapter[i].find(t=>!db.units[t.index])
- db.lastUnit=next?.index??(courseUnits[n+1]?.index??0)
+ const next=courseByChapter[i].find(t=>t.step>u.step&&!db.units[t.index])||courseByChapter[i].find(t=>!db.units[t.index])
+ db.lastUnit=next?.index??n
  save()
  if(next)chapter(i,next.index)
  else chapter(i,-1)
@@ -199,11 +199,14 @@ Hiring a trailer|Your car has a permitted maximum mass of 2,200 kg. The hire tra
  return {title,scene,steps}
 })
 function tripPanel(i){
+ return '<div id="trip">'+route[i].trips.map((id,j)=>j?'<details><summary>More practice · '+esc(chapterTrips[id].title)+'</summary>'+tripStory(id)+'</details>':tripStory(id)).join('')+'</div>'
+}
+function tripStory(i){
  const trip=chapterTrips[i]
- return '<section class="roadStory" id="trip"><span class="cap">Chapter challenge · 3 decisions</span><h3>'+esc(trip.title)+'</h3><p>'+esc(trip.scene)+'</p><p>Explain each choice in your own words before checking it.</p>'+
+ return '<section class="roadStory"><span class="cap">Chapter challenge · 3 decisions</span><h3>'+esc(trip.title)+'</h3><p>'+esc(trip.scene)+'</p><p>Explain each choice in your own words before checking it.</p>'+
  trip.steps.map(({unit,ask,why},k)=>{
   const u=courseUnits[unit]
-  return '<div class="roadCase"><b>'+(k+1)+'. '+esc(ask)+'</b><details><summary>Check your reasoning</summary><p>'+esc(why)+'</p>'+button('Review '+esc(u.title),'chapter('+i+','+unit+')','text')+'</details></div>'
+  return '<div class="roadCase"><b>'+(k+1)+'. '+esc(ask)+'</b><details><summary>Check your reasoning</summary><p>'+esc(why)+'</p>'+button('Review '+esc(u.title),'chapter('+u.chapterIndex+','+unit+')','text')+'</details></div>'
  }).join('')+'</section>'
 }
 function flipBook(control){

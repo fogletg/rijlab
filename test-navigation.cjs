@@ -123,6 +123,26 @@ const url=require('node:url').pathToFileURL(require('node:path').resolve('site/i
    await checkPage('.hero')
    assert.deepEqual(errors,[])
    console.log(width,'passed chapter, lesson, overview, reload, history, exam, review and guide link')
+   await page.evaluate(()=>{db=empty();save()})
+   await page.goto(url+'#chapters')
+   assert.equal(await page.locator('.chaptercard').count(),8)
+   for(let i=0;i<8;i++){
+    await page.locator('.chaptercard').nth(i).click()
+    await checkPage('.routeStart')
+    assert.equal(await page.locator('#chapterTests[open]').count(),0)
+    await page.locator('.routeStart button').click()
+    await checkPage('.focusLesson')
+    assert.equal(await page.evaluate(()=>db.lastChapter),i)
+    await click('Pause')
+    await click('Chapters')
+   }
+   for(const [hash,id] of [['#signs',6],['#priority',3]]){
+    await page.evaluate(()=>{db=empty();save()})
+    await page.goto(url+hash)
+    await checkPage('.question')
+    assert(await page.evaluate(i=>s.ids.every(id=>bank[id].chapter===names[i]),id))
+   }
+   assert.deepEqual(errors,[])
    await page.close()
   }
  }finally{await browser.close()}

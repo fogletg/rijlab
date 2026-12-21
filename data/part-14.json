@@ -1,7 +1,7 @@
 [
  {
   "id": 1041,
-  "chapter": "Hazards",
+  "chapter": "Special roads and manoeuvres",
   "type": "multi",
   "question": "You leave a one-way section and see this warning.",
   "scene": "Dutch road sign J29",
@@ -21,7 +21,7 @@
  },
  {
   "id": 1042,
-  "chapter": "Hazards",
+  "chapter": "Recognising risks and responsible driving",
   "type": "multi",
   "question": "A cyclist in front approaches the speed hump at an angle.",
   "scene": "Dutch road sign J38",
@@ -41,7 +41,7 @@
  },
  {
   "id": 1043,
-  "chapter": "Hazards",
+  "chapter": "Recognising risks and responsible driving",
   "type": "multi",
   "question": "You face this sign. A cyclist approaches from the left on the crossing road.",
   "scene": "Dutch road sign B6",
@@ -61,7 +61,7 @@
  },
  {
   "id": 1044,
-  "chapter": "Speed limits",
+  "chapter": "Using the road",
   "type": "choice",
   "question": "Your trailer has a permitted maximum mass of 1,200 kg. Both roads are outside town. Without other restrictions, where is your legal maximum 90 km/h?",
   "scene": "A — H2, Ordinary road. B — G3, Autoweg",
@@ -77,7 +77,7 @@
  },
  {
   "id": 1045,
-  "chapter": "Speed limits",
+  "chapter": "Using the road",
   "type": "choice",
   "question": "You enter each area by car. In which one does a 15 km/h limit apply by default?",
   "scene": "A — G5. B — H1",
@@ -93,7 +93,7 @@
  },
  {
   "id": 1046,
-  "chapter": "Speed limits",
+  "chapter": "Using the road",
   "type": "choice",
   "question": "Which sign imposes a maximum speed of 50 km/h?",
   "scene": "A — A4. B — A1",
@@ -109,7 +109,7 @@
  },
  {
   "id": 1047,
-  "chapter": "Speed limits",
+  "chapter": "Using the road",
   "type": "choice",
   "question": "Your car can and may drive at most 55 km/h. Which road meets the speed requirement for entry?",
   "scene": "A — G3. B — G1",
@@ -125,7 +125,7 @@
  },
  {
   "id": 1048,
-  "chapter": "Road signs",
+  "chapter": "Signs, signals and road markings",
   "type": "choice",
   "question": "Where must you come to a complete stop even if the junction is clear?",
   "scene": "A — B6. B — B7",
@@ -141,7 +141,7 @@
  },
  {
   "id": 1049,
-  "chapter": "Road signs",
+  "chapter": "Signs, signals and road markings",
   "type": "choice",
   "question": "Where must you give priority to drivers on the intersecting road?",
   "scene": "A — B7. B — B6",
@@ -157,7 +157,7 @@
  },
  {
   "id": 1050,
-  "chapter": "Road signs",
+  "chapter": "Signs, signals and road markings",
   "type": "choice",
   "question": "The narrow section is clear. You and an oncoming car approach at the same time. Which sign tells you to wait for the other car?",
   "scene": "A — F5. B — F6",
@@ -173,7 +173,7 @@
  },
  {
   "id": 1051,
-  "chapter": "Road signs",
+  "chapter": "Signs, signals and road markings",
   "type": "choice",
   "question": "You want to go straight. Which sign allows this?",
   "scene": "A — D5. B — D6",
@@ -189,7 +189,7 @@
  },
  {
   "id": 1052,
-  "chapter": "Road signs",
+  "chapter": "Signs, signals and road markings",
   "type": "choice",
   "question": "You are driving an ordinary petrol car. Which sign bars you from entering?",
   "scene": "A — C6. B — C12",
@@ -205,7 +205,7 @@
  },
  {
   "id": 1053,
-  "chapter": "Stopping & parking",
+  "chapter": "Using the road",
   "type": "choice",
   "question": "Where does the sign allow a brief stop for a passenger to get out immediately? Assume it is safe and no other restrictions apply.",
   "scene": "A — E1. B — E2",
@@ -221,7 +221,7 @@
  },
  {
   "id": 1054,
-  "chapter": "Lights & signals",
+  "chapter": "Driving safely and emergencies",
   "type": "choice",
   "question": "Where may you use a rear fog light?",
   "scene": "A — Rain · 35 m visibility. B — Fog · 35 m visibility",
@@ -237,7 +237,7 @@
  },
  {
   "id": 1055,
-  "chapter": "Lights & signals",
+  "chapter": "Driving safely and emergencies",
   "type": "choice",
   "question": "In which situation does fog allow you to use a rear fog light?",
   "scene": "A — Fog · 49 m visibility. B — Fog · 50 m visibility",
@@ -253,7 +253,7 @@
  },
  {
   "id": 1056,
-  "chapter": "Road use",
+  "chapter": "Special roads and manoeuvres",
   "type": "choice",
   "question": "You are driving a passenger car without a trailer. Which sign prohibits you from overtaking another car?",
   "scene": "A — F1. B — F3",
@@ -269,7 +269,7 @@
  },
  {
   "id": 1057,
-  "chapter": "Other road users",
+  "chapter": "Using the road",
   "type": "choice",
   "question": "Which sign designates a path for ordinary bicycles and two-wheel bromfietsen (yellow-plate mopeds)?",
   "scene": "A — G11. B — G12a",
@@ -285,7 +285,7 @@
  },
  {
   "id": 1058,
-  "chapter": "Licence & load",
+  "chapter": "Know your vehicle",
   "type": "choice",
   "question": "Which sign prohibits entry with your car and trailer?",
   "scene": "A — C10. B — C11",
@@ -301,7 +301,7 @@
  },
  {
   "id": 1059,
-  "chapter": "Road signs",
+  "chapter": "Signs, signals and road markings",
   "type": "choice",
   "question": "Which sign indicates the zebra crossing itself?",
   "scene": "A — J22. B — L2",
@@ -317,7 +317,7 @@
  },
  {
   "id": 1060,
-  "chapter": "Priority",
+  "chapter": "Who goes first?",
   "type": "multi",
   "question": "You drive car A straight ahead. Everyone arrives together. Which two drivers must you give way to?",
   "scene": "A car from below going straight, B cyclist from the left going straight, C motorcyclist from the right going straight, D van from above going straight. Triangular yield markings on upper and lower approaches.",
@@ -336,7 +336,7 @@
  },
  {
   "id": 1061,
-  "chapter": "Priority",
+  "chapter": "Who goes first?",
   "type": "multi",
   "question": "You drive car A straight ahead. Everyone arrives together. Which two drivers must you give way to?",
   "scene": "A car from below going straight, C motorcyclist from the left going straight, D van from the right going straight, B lorry from above going straight. Triangular yield markings on upper and lower approaches.",
@@ -355,7 +355,7 @@
  },
  {
   "id": 1062,
-  "chapter": "Priority",
+  "chapter": "Who goes first?",
   "type": "multi",
   "question": "You drive car A straight ahead. Everyone arrives together. Which two drivers must you give way to?",
   "scene": "A car from below going straight, D van from the left going straight, B lorry from the right going straight, C bus from above going straight. Triangular yield markings on upper and lower approaches.",
@@ -374,7 +374,7 @@
  },
  {
   "id": 1063,
-  "chapter": "Priority",
+  "chapter": "Who goes first?",
   "type": "multi",
   "question": "You drive car A straight ahead. Everyone arrives together. Which two drivers must you give way to?",
   "scene": "A car from below going straight, D lorry from the left going straight, C bus from the right going straight, B car from above going straight. Triangular yield markings on upper and lower approaches.",
@@ -393,7 +393,7 @@
  },
  {
   "id": 1064,
-  "chapter": "Priority",
+  "chapter": "Who goes first?",
   "type": "multi",
   "question": "You drive car A straight ahead. Everyone arrives together. Which two drivers must you give way to?",
   "scene": "A car from below going straight, B bus from the left going straight, D car from the right going straight, C cyclist from above going straight. Triangular yield markings on upper and lower approaches.",
@@ -412,7 +412,7 @@
  },
  {
   "id": 1065,
-  "chapter": "Priority",
+  "chapter": "Who goes first?",
   "type": "multi",
   "question": "You drive car A straight ahead. Everyone arrives together. Which two drivers must you give way to?",
   "scene": "A car from below going straight, C car from the left going straight, B cyclist from the right going straight, D motorcyclist from above going straight. Triangular yield markings on upper and lower approaches.",
@@ -431,7 +431,7 @@
  },
  {
   "id": 1066,
-  "chapter": "Priority",
+  "chapter": "Who goes first?",
   "type": "multi",
   "question": "You drive car A straight ahead. Everyone arrives together. Which two drivers must you give way to?",
   "scene": "A car from below going straight, B cyclist from the left going straight, C car from the right going straight, D bus from above going straight. Triangular yield markings on upper and lower approaches.",
@@ -450,7 +450,7 @@
  },
  {
   "id": 1067,
-  "chapter": "Priority",
+  "chapter": "Who goes first?",
   "type": "multi",
   "question": "You drive car A straight ahead. Everyone arrives together. Which two drivers must you give way to?",
   "scene": "A car from below going straight, C motorcyclist from the left going straight, D cyclist from the right going straight, B car from above going straight. Triangular yield markings on upper and lower approaches.",
@@ -469,7 +469,7 @@
  },
  {
   "id": 1068,
-  "chapter": "Priority",
+  "chapter": "Who goes first?",
   "type": "multi",
   "question": "You drive car A straight ahead. Everyone arrives together. Which two drivers must you give way to?",
   "scene": "A car from below going straight, D van from the left going straight, B motorcyclist from the right going straight, C cyclist from above going straight. Triangular yield markings on upper and lower approaches.",
@@ -488,7 +488,7 @@
  },
  {
   "id": 1069,
-  "chapter": "Priority",
+  "chapter": "Who goes first?",
   "type": "multi",
   "question": "You drive car A straight ahead. Everyone arrives together. Which two drivers must you give way to?",
   "scene": "A car from below going straight, D lorry from the left going straight, C van from the right going straight, B motorcyclist from above going straight. Triangular yield markings on upper and lower approaches.",
@@ -507,7 +507,7 @@
  },
  {
   "id": 1070,
-  "chapter": "Priority",
+  "chapter": "Who goes first?",
   "type": "multi",
   "question": "You drive car A straight ahead. Everyone arrives together. Which two drivers must you give way to?",
   "scene": "A car from below going straight, B bus from the left going straight, D lorry from the right going straight, C van from above going straight. Triangular yield markings on upper and lower approaches.",
@@ -526,7 +526,7 @@
  },
  {
   "id": 1071,
-  "chapter": "Priority",
+  "chapter": "Who goes first?",
   "type": "multi",
   "question": "You drive car A straight ahead. Everyone arrives together. Which two drivers must you give way to?",
   "scene": "A car from below going straight, C car from the left going straight, B bus from the right going straight, D lorry from above going straight. Triangular yield markings on upper and lower approaches.",
@@ -545,7 +545,7 @@
  },
  {
   "id": 1072,
-  "chapter": "Hazards",
+  "chapter": "Recognising risks and responsible driving",
   "type": "choice",
   "question": "Which detail suggests a child could run into your path next?",
   "scene": "A ball near a parked van",
@@ -561,7 +561,7 @@
  },
  {
   "id": 1073,
-  "chapter": "Hazards",
+  "chapter": "Recognising risks and responsible driving",
   "type": "choice",
   "question": "You intend to turn right. The road user in the mirror is continuing straight alongside you. What should you do?",
   "scene": "Cyclist in a side mirror",
@@ -577,7 +577,7 @@
  },
  {
   "id": 1074,
-  "chapter": "Hazards",
+  "chapter": "Recognising risks and responsible driving",
   "type": "choice",
   "question": "The pedestrian is clearly about to cross here. No signals are operating. What is required?",
   "scene": "Pedestrian near a zebra crossing",
@@ -593,7 +593,7 @@
  },
  {
   "id": 1075,
-  "chapter": "Hazards",
+  "chapter": "Recognising risks and responsible driving",
   "type": "choice",
   "question": "A train has just passed. The barrier is still down. What should you do?",
   "scene": "Level crossing with barriers",
@@ -609,7 +609,7 @@
  },
  {
   "id": 1076,
-  "chapter": "Hazards",
+  "chapter": "Recognising risks and responsible driving",
   "type": "choice",
   "question": "The vehicle shown is using blue flashing lights and a two-tone siren behind you. What should you do?",
   "scene": "Ambulance with blue lights",
@@ -625,7 +625,7 @@
  },
  {
   "id": 1077,
-  "chapter": "Safety",
+  "chapter": "Driving safely and emergencies",
   "type": "choice",
   "question": "You have broken down here. Everyone can safely leave the car. Where should you wait for help?",
   "scene": "Car on the hard shoulder",
@@ -641,7 +641,7 @@
  },
  {
   "id": 1078,
-  "chapter": "Road use",
+  "chapter": "Special roads and manoeuvres",
   "type": "choice",
   "question": "Your car develops a problem here. You can safely drive a short distance to the exit. Where should you stop?",
   "scene": "Inside a tunnel",
@@ -657,7 +657,7 @@
  },
  {
   "id": 1079,
-  "chapter": "Licence & load",
+  "chapter": "Know your vehicle",
   "type": "choice",
   "question": "Before carrying this load, what check helps protect the occupants in a sudden stop?",
   "scene": "Boxes in a car boot",
@@ -673,7 +673,7 @@
  },
  {
   "id": 1080,
-  "chapter": "Road use",
+  "chapter": "Using the road",
   "type": "choice",
   "question": "The temporary markings conflict with the original lines. Which route should you follow if there are no other instructions?",
   "scene": "Temporary road markings",
@@ -686,5 +686,165 @@
   "answer": "The temporary route",
   "explanation": "Temporary markings take precedence over conflicting ordinary markings. Look well ahead for shifts in lane position.",
   "source": "https://wetten.overheid.nl/BWBR0004825/"
+ },
+ {
+  "id": 1081,
+  "chapter": "Recognising risks and responsible driving",
+  "type": "choice",
+  "question": "Traffic ahead slows. Which aid can adjust speed to keep a selected gap?",
+  "scene": "",
+  "choices": [
+   "Adaptive cruise control",
+   "Lane departure warning",
+   "Blind spot warning"
+  ],
+  "unit": "",
+  "answer": "Adaptive cruise control",
+  "explanation": "Adaptive cruise control can reduce speed to follow a detected vehicle. Check the actual gap and brake yourself when needed.",
+  "source": "https://zoek.officielebekendmakingen.nl/stcrt-2025-40398.html"
+ },
+ {
+  "id": 1082,
+  "chapter": "Recognising risks and responsible driving",
+  "type": "choice",
+  "question": "Your car gives a lane departure warning. What can you assume?",
+  "scene": "",
+  "choices": [
+   "You have been alerted to possible drift",
+   "The car has steered back",
+   "The next lane is clear"
+  ],
+  "unit": "",
+  "answer": "You have been alerted to possible drift",
+  "explanation": "A lane departure warning alerts you. Check your position and steer safely yourself.",
+  "source": "https://zoek.officielebekendmakingen.nl/stcrt-2025-40398.html"
+ },
+ {
+  "id": 1083,
+  "chapter": "Recognising risks and responsible driving",
+  "type": "choice",
+  "question": "Which aid can make a steering correction if you drift towards a lane line?",
+  "scene": "",
+  "choices": [
+   "Lane keeping assistance",
+   "A reversing camera",
+   "Adaptive cruise control alone"
+  ],
+  "unit": "",
+  "answer": "Lane keeping assistance",
+  "explanation": "Lane keeping assistance can correct steering. Stay in control even when assistance is active.",
+  "source": "https://zoek.officielebekendmakingen.nl/stcrt-2025-40398.html"
+ },
+ {
+  "id": 1084,
+  "chapter": "Recognising risks and responsible driving",
+  "type": "choice",
+  "question": "You see a queue ahead. Should you wait for automatic emergency braking?",
+  "scene": "",
+  "choices": [
+   "No, respond and brake as needed",
+   "Yes, the car always stops in time",
+   "Yes, if cruise control is on"
+  ],
+  "unit": "",
+  "answer": "No, respond and brake as needed",
+  "explanation": "Automatic emergency braking can help when a collision threatens. It cannot guarantee a timely stop.",
+  "source": "https://zoek.officielebekendmakingen.nl/stcrt-2025-40398.html"
+ },
+ {
+  "id": 1085,
+  "chapter": "Recognising risks and responsible driving",
+  "type": "choice",
+  "question": "No blind spot warning appears before you move left. What should you do?",
+  "scene": "",
+  "choices": [
+   "Check mirrors and blind spot yourself",
+   "Move as soon as you signal",
+   "Check only the rear-view mirror"
+  ],
+  "unit": "",
+  "answer": "Check mirrors and blind spot yourself",
+  "explanation": "The absence of a warning does not prove that the blind spot is empty. Check before moving.",
+  "source": "https://zoek.officielebekendmakingen.nl/stcrt-2025-40398.html"
+ },
+ {
+  "id": 1086,
+  "chapter": "Recognising risks and responsible driving",
+  "type": "choice",
+  "question": "Your reversing camera shows an empty path. What still needs checking?",
+  "scene": "",
+  "choices": [
+   "The area around the car, including the sides",
+   "Only the parking lines",
+   "Only the dashboard"
+  ],
+  "unit": "",
+  "answer": "The area around the car, including the sides",
+  "explanation": "A camera has a limited view. Someone may be approaching from outside the picture.",
+  "source": "https://zoek.officielebekendmakingen.nl/stcrt-2025-40398.html"
+ },
+ {
+  "id": 1087,
+  "chapter": "Know your vehicle",
+  "type": "choice",
+  "question": "Before departure the steering wheel turns a long way before the wheels respond. What now?",
+  "scene": "",
+  "choices": [
+   "Leave the car parked and arrange a check",
+   "Drive slowly to test it in traffic",
+   "Wait for the next APK"
+  ],
+  "unit": "",
+  "answer": "Leave the car parked and arrange a check",
+  "explanation": "The wheels should respond to the steering. Excessive free movement needs investigation before driving.",
+  "source": "https://www.rdw.nl/apk/over-de-apk"
+ },
+ {
+  "id": 1088,
+  "chapter": "Know your vehicle",
+  "type": "choice",
+  "question": "The brake pedal feels unusually soft before you set off. What should you do?",
+  "scene": "",
+  "choices": [
+   "Have the brakes checked before driving",
+   "Rely on the parking brake during the trip",
+   "Drive with a slightly larger gap"
+  ],
+  "unit": "",
+  "answer": "Have the brakes checked before driving",
+  "explanation": "An unusually soft pedal can indicate a brake fault. Keep the vehicle parked and get qualified help.",
+  "source": "https://www.rdw.nl/apk/over-de-apk"
+ },
+ {
+  "id": 1089,
+  "chapter": "Know your vehicle",
+  "type": "choice",
+  "question": "With no load on level ground one corner of the car sits much lower. What needs checking?",
+  "scene": "",
+  "choices": [
+   "Tyres and suspension",
+   "The radio settings",
+   "The rear fog lamp switch"
+  ],
+  "unit": "",
+  "answer": "Tyres and suspension",
+  "explanation": "A low corner can indicate a tyre or suspension problem. Check the cause before using the car.",
+  "source": "https://www.rdw.nl/apk/over-de-apk"
+ },
+ {
+  "id": 1090,
+  "chapter": "Know your vehicle",
+  "type": "choice",
+  "question": "A brake light has failed since your recent APK inspection. What should you do?",
+  "scene": "",
+  "choices": [
+   "Have the defective light fixed before the trip",
+   "Wait for the next APK",
+   "Turn on the rear fog lamp instead"
+  ],
+  "unit": "",
+  "answer": "Have the defective light fixed before the trip",
+  "explanation": "An APK inspection checks the car at one point in time. A new light defect still needs attention.",
+  "source": "https://www.rdw.nl/apk/over-de-apk"
  }
 ]

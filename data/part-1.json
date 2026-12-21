@@ -1,7 +1,7 @@
 [
  {
   "id": 1,
-  "chapter": "Road use",
+  "chapter": "Using the road",
   "type": "choice",
   "question": "After overtaking, you have a clear lane to your right. Where should you drive once well past the other car?",
   "scene": "",
@@ -17,7 +17,7 @@
  },
  {
   "id": 2,
-  "chapter": "Road use",
+  "chapter": "Using the road",
   "type": "choice",
   "question": "There are queues in all three lanes going your way. Must you continually move into the rightmost lane?",
   "scene": "",
@@ -32,7 +32,7 @@
  },
  {
   "id": 3,
-  "chapter": "Road use",
+  "chapter": "Using the road",
   "type": "choice",
   "question": "A car is cruising slowly in the middle lane. Traffic flows freely and the left lane is open. How should you overtake?",
   "scene": "",
@@ -48,7 +48,7 @@
  },
  {
   "id": 4,
-  "chapter": "Road use",
+  "chapter": "Using the road",
   "type": "choice",
   "question": "The queue in your right lane starts moving faster than the queue on your left. May you stay in your lane and pass it?",
   "scene": "",
@@ -63,7 +63,7 @@
  },
  {
   "id": 5,
-  "chapter": "Road use",
+  "chapter": "Using the road",
   "type": "choice",
   "question": "A car ahead has moved left and is signalling a left turn. If there is enough clear road, which side do you pass on?",
   "scene": "",
@@ -78,7 +78,7 @@
  },
  {
   "id": 6,
-  "chapter": "Road use",
+  "chapter": "Using the road",
   "type": "choice",
   "question": "A moving tram is ahead. There is a clear traffic lane on its right. May you pass it there if safe?",
   "scene": "",
@@ -93,7 +93,7 @@
  },
  {
   "id": 7,
-  "chapter": "Road use",
+  "chapter": "Using the road",
   "type": "choice",
   "question": "A line of large rectangular blocks separates your exit lane from a slower through lane on your left. What is permitted if safe?",
   "scene": "",
@@ -109,7 +109,7 @@
  },
  {
   "id": 8,
-  "chapter": "Road use",
+  "chapter": "Using the road",
   "type": "choice",
   "question": "A van slows just before a zebra crossing. Your adjacent lane is clear. May you overtake it immediately before the crossing?",
   "scene": "",
@@ -124,7 +124,7 @@
  },
  {
   "id": 9,
-  "chapter": "Road use",
+  "chapter": "Using the road",
   "type": "choice",
   "question": "On a two-lane roundabout, your marked lane curves to the right of another car. May you pass it on that side if safe?",
   "scene": "",
@@ -139,7 +139,7 @@
  },
  {
   "id": 10,
-  "chapter": "Road use",
+  "chapter": "Using the road",
   "type": "choice",
   "question": "On the immediate approach to a roundabout, an inner lane leads to your exit. Must you always use the outside lane?",
   "scene": "",
@@ -154,7 +154,7 @@
  },
  {
   "id": 11,
-  "chapter": "Road use",
+  "chapter": "Using the road",
   "type": "choice",
   "question": "On a two-way street without arrows or cycle lanes, where may you position for a left turn?",
   "scene": "",
@@ -170,7 +170,7 @@
  },
  {
   "id": 12,
-  "chapter": "Road use",
+  "chapter": "Using the road",
   "type": "choice",
   "question": "You intend to turn left from a one-way street. Both lanes are clear with no direction arrows. Where may you position in advance?",
   "scene": "",
@@ -186,7 +186,7 @@
  },
  {
   "id": 13,
-  "chapter": "Road use",
+  "chapter": "Using the road",
   "type": "choice",
   "question": "On a narrow road, an oncoming car leaves too little room to pass without driving along a solid-bordered cycle lane. What should you do?",
   "scene": "",
@@ -202,7 +202,7 @@
  },
  {
   "id": 14,
-  "chapter": "Road use",
+  "chapter": "Using the road",
   "type": "choice",
   "question": "A strip at the edge of the carriageway has a broken boundary. Which marking identifies a legal cycle lane there?",
   "scene": "",
@@ -218,7 +218,7 @@
  },
  {
   "id": 15,
-  "chapter": "Road use",
+  "chapter": "Special roads and manoeuvres",
   "type": "choice",
   "question": "The light is green but the queue beyond the junction leaves no room for your car. Where should you wait?",
   "scene": "",
@@ -234,7 +234,7 @@
  },
  {
   "id": 16,
-  "chapter": "Road use",
+  "chapter": "Special roads and manoeuvres",
   "type": "choice",
   "question": "The railway barriers are up but a queue starts just beyond the tracks. When may you enter?",
   "scene": "",
@@ -250,7 +250,7 @@
  },
  {
   "id": 17,
-  "chapter": "Road use",
+  "chapter": "Special roads and manoeuvres",
   "type": "choice",
   "question": "You miss the motorway exit by a few metres. What should you do?",
   "scene": "",
@@ -266,7 +266,7 @@
  },
  {
   "id": 18,
-  "chapter": "Road use",
+  "chapter": "Special roads and manoeuvres",
   "type": "choice",
   "question": "A signed autoweg has a gap in its central reservation. May you make a U-turn there to reach a petrol station?",
   "scene": "",
@@ -281,7 +281,7 @@
  },
  {
   "id": 19,
-  "chapter": "Road use",
+  "chapter": "Special roads and manoeuvres",
   "type": "choice",
   "question": "Your passenger wants to change seats. Where can you make a planned stop on a motorway journey?",
   "scene": "",
@@ -297,7 +297,7 @@
  },
  {
   "id": 20,
-  "chapter": "Road use",
+  "chapter": "Special roads and manoeuvres",
   "type": "choice",
   "question": "A long traffic jam has formed. There is an ordinary hard shoulder, not an open rush-hour lane. Can you use it to reach your exit?",
   "scene": "",
@@ -312,7 +312,7 @@
  },
  {
   "id": 21,
-  "chapter": "Road use",
+  "chapter": "Special roads and manoeuvres",
   "type": "choice",
   "question": "Your car and caravan measure 8 metres together. There are four motorway lanes going your way and no junction ahead. Which lanes are available for normal travel and overtaking?",
   "scene": "",
@@ -328,7 +328,7 @@
  },
  {
   "id": 22,
-  "chapter": "Road use",
+  "chapter": "Special roads and manoeuvres",
   "type": "choice",
   "question": "A car and trailer are exactly 7 metres long together. Does the special motorway lane restriction for long combinations apply?",
   "scene": "",
@@ -343,7 +343,7 @@
  },
  {
   "id": 23,
-  "chapter": "Road use",
+  "chapter": "Special roads and manoeuvres",
   "type": "choice",
   "question": "A green arrow opens the right-hand rush-hour lane. May you cross its solid boundary to enter it?",
   "scene": "",
@@ -358,7 +358,7 @@
  },
  {
   "id": 24,
-  "chapter": "Road use",
+  "chapter": "Special roads and manoeuvres",
   "type": "choice",
   "question": "The rush-hour lane on your right is open, clear and safe to join. You are not overtaking. What should you do?",
   "scene": "",
@@ -374,7 +374,7 @@
  },
  {
   "id": 25,
-  "chapter": "Road use",
+  "chapter": "Using the road",
   "type": "choice",
   "question": "In free-flowing traffic, does an open right-hand rush-hour lane allow you to overtake an ordinary through-lane car on its right?",
   "scene": "",
@@ -389,7 +389,7 @@
  },
  {
   "id": 26,
-  "chapter": "Road use",
+  "chapter": "Using the road",
   "type": "choice",
   "question": "A solid centre line runs alongside a broken one. The broken line is on your side. May you cross to overtake if all other conditions allow it?",
   "scene": "",
@@ -404,7 +404,7 @@
  },
  {
   "id": 27,
-  "chapter": "Road use",
+  "chapter": "Using the road",
   "type": "choice",
   "question": "A tractor is ahead. There is a double centre line with the solid line nearest you and a broken line beyond it. What must you do if passing requires crossing?",
   "scene": "",
@@ -420,7 +420,7 @@
  },
  {
   "id": 28,
-  "chapter": "Road use",
+  "chapter": "Using the road",
   "type": "choice",
   "question": "A single solid line divides two ordinary through lanes going the same way. Can you cross it simply to pass slower traffic?",
   "scene": "",
@@ -435,7 +435,7 @@
  },
  {
   "id": 29,
-  "chapter": "Road use",
+  "chapter": "Using the road",
   "type": "choice",
   "question": "You want to take an exit but the painted triangle separating it from the motorway has started. What do you do?",
   "scene": "",
@@ -451,7 +451,7 @@
  },
  {
   "id": 30,
-  "chapter": "Road use",
+  "chapter": "Using the road",
   "type": "choice",
   "question": "You realise at a junction that your lane has a left-only arrow. Your route goes straight. What must you do from this lane?",
   "scene": "",
@@ -467,7 +467,7 @@
  },
  {
   "id": 31,
-  "chapter": "Road use",
+  "chapter": "Using the road",
   "type": "choice",
   "question": "You have reached the painted exit arrows in the motorway exit lane. May you cut back into the through lane because your satnav changed its route?",
   "scene": "",
@@ -482,7 +482,7 @@
  },
  {
   "id": 32,
-  "chapter": "Road use",
+  "chapter": "Using the road",
   "type": "choice",
   "question": "Traffic is queuing alongside an empty BUS lane. Which of these may use it without a special exemption?",
   "scene": "",
@@ -498,7 +498,7 @@
  },
  {
   "id": 33,
-  "chapter": "Road use",
+  "chapter": "Using the road",
   "type": "choice",
   "question": "Which vehicle may use a lane marked LIJNBUS without a special exemption?",
   "scene": "",
@@ -514,7 +514,7 @@
  },
  {
   "id": 34,
-  "chapter": "Road use",
+  "chapter": "Special roads and manoeuvres",
   "type": "choice",
   "question": "You are pulling out from the kerb. A motorcyclist is approaching from behind. Who must wait if pulling out would make the rider brake?",
   "scene": "",
@@ -529,7 +529,7 @@
  },
  {
   "id": 35,
-  "chapter": "Road use",
+  "chapter": "Special roads and manoeuvres",
   "type": "choice",
   "question": "You are reversing into a parking bay. Someone begins walking across your path. What must you do?",
   "scene": "",
@@ -545,7 +545,7 @@
  },
  {
   "id": 36,
-  "chapter": "Road use",
+  "chapter": "Special roads and manoeuvres",
   "type": "choice",
   "question": "You are leaving a driveway on a cyclist’s right. Does the cyclist have to let you enter the road first?",
   "scene": "",
@@ -560,7 +560,7 @@
  },
  {
   "id": 37,
-  "chapter": "Road use",
+  "chapter": "Special roads and manoeuvres",
   "type": "choice",
   "question": "You want to turn into a private driveway across a footway. A pedestrian is walking towards the entrance. Who goes first?",
   "scene": "",
@@ -575,7 +575,7 @@
  },
  {
   "id": 38,
-  "chapter": "Road use",
+  "chapter": "Special roads and manoeuvres",
   "type": "choice",
   "question": "You are on an acceleration lane approaching motorway traffic. Who has the duty to find a safe gap for you to join?",
   "scene": "",
@@ -591,7 +591,7 @@
  },
  {
   "id": 39,
-  "chapter": "Road use",
+  "chapter": "Special roads and manoeuvres",
   "type": "choice",
   "question": "You are leaving a through lane for an exit lane. A car already in the exit lane is alongside. What should you do?",
   "scene": "",
@@ -607,7 +607,7 @@
  },
  {
   "id": 40,
-  "chapter": "Road use",
+  "chapter": "Special roads and manoeuvres",
   "type": "choice",
   "question": "A gap is opening in the lane beside you. A motorcycle in that lane would have to brake if you moved now. Does your indicator entitle you to move?",
   "scene": "",
@@ -622,7 +622,7 @@
  },
  {
   "id": 41,
-  "chapter": "Road use",
+  "chapter": "Special roads and manoeuvres",
   "type": "choice",
   "question": "You plan a legal U-turn on a quiet street. A bicycle approaches from behind. What do you need to do?",
   "scene": "",
@@ -638,7 +638,7 @@
  },
  {
   "id": 42,
-  "chapter": "Road use",
+  "chapter": "Special roads and manoeuvres",
   "type": "choice",
   "question": "A bend hides the road beyond the distance you need to stop. How should you adapt?",
   "scene": "",
@@ -654,7 +654,7 @@
  },
  {
   "id": 43,
-  "chapter": "Lights & signals",
+  "chapter": "Driving safely and emergencies",
   "type": "choice",
   "question": "At night on a lit city street, what is the normal headlight setting when you meet traffic?",
   "scene": "",
@@ -670,7 +670,7 @@
  },
  {
   "id": 44,
-  "chapter": "Lights & signals",
+  "chapter": "Driving safely and emergencies",
   "type": "choice",
   "question": "Thick smoke seriously reduces daytime visibility. Your automatic lights are still off. What should you do about lighting?",
   "scene": "",
@@ -686,7 +686,7 @@
  },
  {
   "id": 45,
-  "chapter": "Lights & signals",
+  "chapter": "Driving safely and emergencies",
   "type": "choice",
   "question": "On a dark street inside a built-up area, you are alone with no one to dazzle. Is full beam allowed in principle?",
   "scene": "",
@@ -701,7 +701,7 @@
  },
  {
   "id": 46,
-  "chapter": "Lights & signals",
+  "chapter": "Driving safely and emergencies",
   "type": "choice",
   "question": "You meet a cyclist on an unlit road at night. What should you do with full beam?",
   "scene": "",
@@ -717,7 +717,7 @@
  },
  {
   "id": 47,
-  "chapter": "Lights & signals",
+  "chapter": "Driving safely and emergencies",
   "type": "choice",
   "question": "You catch up with a car at night. The opposite lane is empty. May you use full beam while following closely?",
   "scene": "",
@@ -732,7 +732,7 @@
  },
  {
   "id": 48,
-  "chapter": "Lights & signals",
+  "chapter": "Driving safely and emergencies",
   "type": "choice",
   "question": "In daylight, a patch of mist reduces visibility on a rural road. May you drive continuously on full beam?",
   "scene": "",
@@ -747,7 +747,7 @@
  },
  {
   "id": 49,
-  "chapter": "Lights & signals",
+  "chapter": "Driving safely and emergencies",
   "type": "choice",
   "question": "Your dipped headlights work but both rear lights are dark. Is the lighting working as required?",
   "scene": "",
@@ -762,7 +762,7 @@
  },
  {
   "id": 50,
-  "chapter": "Lights & signals",
+  "chapter": "Driving safely and emergencies",
   "type": "choice",
   "question": "You tow a trailer after dark. What illumination does the trailer need for its rear number plate?",
   "scene": "",
@@ -778,7 +778,7 @@
  },
  {
   "id": 51,
-  "chapter": "Lights & signals",
+  "chapter": "Driving safely and emergencies",
   "type": "choice",
   "question": "Heavy rain cuts visibility to 35 metres. Which fog lamps may you use in these conditions?",
   "scene": "",
@@ -794,7 +794,7 @@
  },
  {
   "id": 52,
-  "chapter": "Lights & signals",
+  "chapter": "Driving safely and emergencies",
   "type": "choice",
   "question": "You are in fog with only 40 metres of visibility. Is the rear fog lamp permitted?",
   "scene": "",
@@ -809,7 +809,7 @@
  },
  {
   "id": 53,
-  "chapter": "Lights & signals",
+  "chapter": "Driving safely and emergencies",
   "type": "choice",
   "question": "Snow is falling and you can see exactly 50 metres. Is the rear fog lamp allowed at that distance?",
   "scene": "",
@@ -824,7 +824,7 @@
  },
  {
   "id": 54,
-  "chapter": "Lights & signals",
+  "chapter": "Driving safely and emergencies",
   "type": "choice",
   "question": "The fog clears and you can now see 100 metres. What must you do with the rear fog lamp?",
   "scene": "",
@@ -840,7 +840,7 @@
  },
  {
   "id": 55,
-  "chapter": "Lights & signals",
+  "chapter": "Driving safely and emergencies",
   "type": "choice",
   "question": "Snowfall seriously limits your view to 80 metres. May you switch on front fog lamps?",
   "scene": "",
@@ -855,7 +855,7 @@
  },
  {
   "id": 56,
-  "chapter": "Lights & signals",
+  "chapter": "Driving safely and emergencies",
   "type": "choice",
   "question": "You are legally using front fog lamps in dense fog. Must dipped headlights also be switched on?",
   "scene": "",
@@ -870,7 +870,7 @@
  },
  {
   "id": 57,
-  "chapter": "Lights & signals",
+  "chapter": "Driving safely and emergencies",
   "type": "choice",
   "question": "It is a clear day. May daytime running lights operate as such together with dipped headlights?",
   "scene": "",
@@ -885,7 +885,7 @@
  },
  {
   "id": 58,
-  "chapter": "Lights & signals",
+  "chapter": "Driving safely and emergencies",
   "type": "choice",
   "question": "You park on the carriageway of an ordinary non-priority road outside a built-up area at night. Parking is allowed there. What lights are required?",
   "scene": "",
@@ -901,7 +901,7 @@
  },
  {
   "id": 59,
-  "chapter": "Lights & signals",
+  "chapter": "Driving safely and emergencies",
   "type": "choice",
   "question": "A friend is walking along the pavement. May you sound your horn just to say hello?",
   "scene": "",
@@ -916,7 +916,7 @@
  },
  {
   "id": 60,
-  "chapter": "Lights & signals",
+  "chapter": "Driving safely and emergencies",
   "type": "choice",
   "question": "A van begins reversing towards you and the driver appears unaware of your presence. Is a brief horn warning allowed to avert a collision?",
   "scene": "",
@@ -931,7 +931,7 @@
  },
  {
   "id": 61,
-  "chapter": "Lights & signals",
+  "chapter": "Driving safely and emergencies",
   "type": "choice",
   "question": "For which reason may you flash your headlights?",
   "scene": "",
@@ -947,7 +947,7 @@
  },
  {
   "id": 62,
-  "chapter": "Lights & signals",
+  "chapter": "Driving safely and emergencies",
   "type": "choice",
   "question": "The street appears empty. You want to pull away from a parked position. Must you signal?",
   "scene": "",
@@ -962,7 +962,7 @@
  },
  {
   "id": 63,
-  "chapter": "Lights & signals",
+  "chapter": "Driving safely and emergencies",
   "type": "choice",
   "question": "A parked removal van forces you to move well sideways without changing lanes. Should you signal the movement?",
   "scene": "",
@@ -977,7 +977,7 @@
  },
  {
   "id": 64,
-  "chapter": "Lights & signals",
+  "chapter": "Driving safely and emergencies",
   "type": "choice",
   "question": "You have passed a lorry on the motorway. Which signal do you give before moving back into the right lane?",
   "scene": "",
@@ -993,7 +993,7 @@
  },
  {
   "id": 65,
-  "chapter": "Lights & signals",
+  "chapter": "Driving safely and emergencies",
   "type": "choice",
   "question": "You are in a right-turn-only lane at a junction. Must you still signal before turning?",
   "scene": "",
@@ -1008,7 +1008,7 @@
  },
  {
   "id": 66,
-  "chapter": "Lights & signals",
+  "chapter": "Signs, signals and road markings",
   "type": "choice",
   "question": "The traffic light changes from green to steady amber. You can stop safely before the line. What must you do?",
   "scene": "",
@@ -1024,7 +1024,7 @@
  },
  {
   "id": 67,
-  "chapter": "Lights & signals",
+  "chapter": "Signs, signals and road markings",
   "type": "choice",
   "question": "The light changes to steady amber when you are too close to stop reasonably. What should you do?",
   "scene": "",
@@ -1040,7 +1040,7 @@
  },
  {
   "id": 68,
-  "chapter": "Lights & signals",
+  "chapter": "Signs, signals and road markings",
   "type": "choice",
   "question": "A green arrow points left while the through light is red. Which direction does the green arrow permit?",
   "scene": "",
@@ -1056,7 +1056,7 @@
  },
  {
   "id": 69,
-  "chapter": "Lights & signals",
+  "chapter": "Signs, signals and road markings",
   "type": "choice",
   "question": "Your car faces a red signal. A separate light showing a bicycle turns green. Does that light release you?",
   "scene": "",
@@ -1071,7 +1071,7 @@
  },
  {
   "id": 70,
-  "chapter": "Lights & signals",
+  "chapter": "Signs, signals and road markings",
   "type": "choice",
   "question": "You see “Rechtsaf voor fietsers vrij” below a red light. May you turn right in your car on that basis?",
   "scene": "",
@@ -1086,7 +1086,7 @@
  },
  {
   "id": 71,
-  "chapter": "Lights & signals",
+  "chapter": "Signs, signals and road markings",
   "type": "choice",
   "question": "A tram signal turns white while your normal traffic signal remains red. What should you do in your private car in the normal traffic lane?",
   "scene": "",
@@ -1102,7 +1102,7 @@
  },
  {
   "id": 72,
-  "chapter": "Lights & signals",
+  "chapter": "Signs, signals and road markings",
   "type": "choice",
   "question": "The railway barriers start rising but the red lights still flash. May you drive onto the crossing?",
   "scene": "",
@@ -1117,7 +1117,7 @@
  },
  {
   "id": 73,
-  "chapter": "Lights & signals",
+  "chapter": "Signs, signals and road markings",
   "type": "choice",
   "question": "At a railway crossing, what does a flashing white railway signal mean?",
   "scene": "",
@@ -1133,7 +1133,7 @@
  },
  {
   "id": 74,
-  "chapter": "Lights & signals",
+  "chapter": "Signs, signals and road markings",
   "type": "choice",
   "question": "A lifting bridge is still down, but the red bridge light has started flashing. Must you stop?",
   "scene": "",
@@ -1148,7 +1148,7 @@
  },
  {
   "id": 75,
-  "chapter": "Lights & signals",
+  "chapter": "Signs, signals and road markings",
   "type": "choice",
   "question": "Your motorway lane has a red cross above it, yet there is no visible obstruction. May you continue in that lane?",
   "scene": "",
@@ -1163,7 +1163,7 @@
  },
  {
   "id": 76,
-  "chapter": "Lights & signals",
+  "chapter": "Signs, signals and road markings",
   "type": "choice",
   "question": "A white diagonal arrow appears above your motorway lane. What is it warning you about?",
   "scene": "",
@@ -1179,7 +1179,7 @@
  },
  {
   "id": 77,
-  "chapter": "Lights & signals",
+  "chapter": "Signs, signals and road markings",
   "type": "choice",
   "question": "A green arrow is illuminated above a lane. What does it tell you?",
   "scene": "",
@@ -1195,7 +1195,7 @@
  },
  {
   "id": 78,
-  "chapter": "Lights & signals",
+  "chapter": "Signs, signals and road markings",
   "type": "choice",
   "question": "The traffic lights at a junction are flashing amber. What does that mean?",
   "scene": "",
@@ -1211,7 +1211,7 @@
  },
  {
   "id": 79,
-  "chapter": "Lights & signals",
+  "chapter": "Signs, signals and road markings",
   "type": "choice",
   "question": "At a red light there is a solid stop line several metres before the signal. Where must you stop?",
   "scene": "",
@@ -1227,7 +1227,7 @@
  },
  {
   "id": 80,
-  "chapter": "Lights & signals",
+  "chapter": "Signs, signals and road markings",
   "type": "choice",
   "question": "Temporary roadworks markings lead left but the original white markings lead straight ahead. Which markings govern where they conflict?",
   "scene": "",
